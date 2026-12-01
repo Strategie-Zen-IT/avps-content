@@ -19,7 +19,7 @@
       {
         "@type": "PropertyValue",
         "name": "Caractéristiques particulières de l'emploi",
-        "value": "Poste soumis à astreintes."
+        "value": "Poste soumis à astreintes"
       },
       {
         "@type": "PropertyValue",
@@ -46,7 +46,18 @@
   "url": null,
   "@context": "https://schema.org",
   "@type": "JobPosting",
-  "applicantLocationRequirements": null,
+  "applicantLocationRequirements": {
+    "@type": "Schedule",
+    "name": "CMS de POUM",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": null,
+      "addressLocality": "Poum",
+      "addressRegion": "Province Nord",
+      "addressCountry": "NC",
+      "province": "province Nord"
+    }
+  },
   "applicationContact": {
     "@type": "ContactPoint",
     "telephone": "47.71.00",
@@ -67,9 +78,9 @@
   "employerOverview": null,
   "employmentType": "FULL_TIME",
   "employmentUnit": {
-    "@type": "OrganizationalUnit",
-    "name": "PROVINCE NORD",
-    "url": "http://www.province-nord.nc",
+    "@type": "Organization",
+    "name": "CMS de POUM",
+    "url": null,
     "logo": null
   },
   "estimatedSalary": null,
@@ -82,7 +93,7 @@
   },
   "incentiveCompensation": null,
   "industry": "Santé",
-  "jobBenefits": null,
+  "jobBenefits": "Poste soumis à astreintes",
   "jobDuration": null,
   "jobImmediateStart": true,
   "jobLocation": {
@@ -99,13 +110,13 @@
     }
   },
   "jobLocationType": null,
-  "jobStartDate": null,
+  "jobStartDate": "Immédiatement",
   "occupationalCategory": [
     "Politique de santé publique",
     "Santé publique soins"
   ],
   "physicalRequirement": null,
-  "qualifications": "Être titulaire du permis de conduire B.",
+  "qualifications": "Être titulaire du permis de conduire B",
   "relevantOccupation": {
     "@type": "Occupation",
     "name": "Médecin"
@@ -114,7 +125,7 @@
     "Assurer la continuité de l'offre de soin au sein du centre médico-social",
     "La médecine curative : consultations, urgences, visites en tribu",
     "La médecine préventive : santé scolaire, PMI, dépistage tuberculose, médecin du travail et du sport, éducation pour la santé, hygiène publique",
-    "Les activités administratives : gestion des moyens en personnel et matériel, rapports, etc.",
+    "Les activités administratives : gestion des moyens en personnel et matériel, rapports",
     "La veille sanitaire et sociale",
     "L'établissement de partenariats extérieurs",
     "La gestion de la pharmacie de la structure",
@@ -132,11 +143,11 @@
     "Capacité d'écoute",
     "Goût du travail en équipe"
   ],
-  "specialCommitments": "Poste soumis à astreintes.",
+  "specialCommitments": "Astreintes",
   "title": "Médecin à Poum",
   "totalJobOpenings": 1,
-  "validThrough": "2026-11-13",
-  "workHours": null,
+  "validThrough": "2026-12-11",
+  "workHours": "Poste soumis à astreintes",
   "champs_open_data": 7,
   "employeur_sigle": "PVN",
   "collectivite": "Province Nord",
