@@ -9,25 +9,18 @@
     "relationsFonctionnelles": [
       "Professionnels médicaux",
       "Professionnels paramédicaux",
-      "Éducatifs intervenants auprès du public accueilli",
-      "Établissements scolaires",
-      "Acteurs sanitaires et sociaux du territoire"
+      "Professionnels éducatifs"
     ],
     "informationsLibres": [
       {
         "@type": "PropertyValue",
-        "name": "Durée de résidence exigée pour le recrutement sur titre",
-        "value": "Au moins égale à 5 ans"
+        "name": "Programme",
+        "value": "Prévention en addictologie"
       },
       {
         "@type": "PropertyValue",
         "name": "Caractéristiques particulières de l'emploi",
-        "value": "Déplacements fréquents sur l'ensemble de la Nouvelle-Calédonie (principalement en province Nord) ; Véhicule de service mis à disposition"
-      },
-      {
-        "@type": "PropertyValue",
-        "name": "Dispositif pilote",
-        "value": "Intervention en point écoute sur deux demi-journées par semaine en collège et lycée (80% agent DECLIC / 20% point écoute)"
+        "value": "Déplacements fréquents sur l'ensemble de la Nouvelle-Calédonie (principalement en province Nord) ; Véhicule de service mis à disposition."
       },
       {
         "@type": "PropertyValue",
@@ -37,8 +30,8 @@
     ]
   },
   "alternateName": null,
-  "description": "L'agence sanitaire et sociale de la Nouvelle-Calédonie recrute un psychologue itinérant pour la mise en œuvre des consultations DECLIC en province Nord au sein d'une équipe pluridisciplinaire et en transversalité. Le programme de prévention en addictologie propose des consultations gratuites et anonymes aux jeunes consommateurs et à leur entourage.",
-  "disambiguatingDescription": "Poste de psychologue itinérant basé en Zone province Nord, axé sur la prévention en addictologie et l'écoute des jeunes en milieu scolaire.",
+  "description": "Le psychologue aura pour mission la mise en œuvre des consultations DECLIC en province Nord au sein d'une équipe pluridisciplinaire et en transversalité. La consultation DECLIC du programme de prévention en addictologie offre, gratuitement et anonymement, aux jeunes consommateurs (mineurs ou majeurs jusqu'à 25 ans) et à leur entourage la possibilité d'effectuer un bilan de leurs consommations, d'obtenir information et conseil et, le cas échéant, une aide à l'arrêt de la consommation. Si nécessaire, peut être également proposé une prise en charge brève ou une orientation vers une structure spécialisée.",
+  "disambiguatingDescription": null,
   "identifier": "26-1552",
   "image": null,
   "mainEntityOfPage": null,
@@ -53,7 +46,17 @@
   "url": null,
   "@context": "https://schema.org",
   "@type": "JobPosting",
-  "applicantLocationRequirements": null,
+  "applicantLocationRequirements": {
+    "@type": "AreaServed",
+    "name": "Zone province Nord",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": null,
+      "addressLocality": null,
+      "addressRegion": "Province Nord",
+      "addressCountry": "NC"
+    }
+  },
   "applicationContact": {
     "@type": "ContactPoint",
     "telephone": "25.52.17",
@@ -63,7 +66,7 @@
   "datePosted": "2026-10-16",
   "directApply": false,
   "educationRequirements": {
-    "credentialCategory": "Bac+5",
+    "credentialCategory": "Master 2",
     "competencyRequired": [
       "DESS en psychologie ou master 2 mention psychologie",
       "Formation en addictologie et / ou expérience en addictologie souhaitable",
@@ -72,25 +75,25 @@
       "Formation ou expérience des thérapies cognitives comportementales souhaitable"
     ]
   },
-  "eligibilityToWorkRequirement": "Durée de résidence exigée pour le recrutement sur titre au moins égale à 5 ans",
+  "eligibilityToWorkRequirement": "Durée de résidence exigée pour le recrutement sur titre : au moins égale à 5 ans",
   "employerOverview": "L'agence sanitaire et sociale de la Nouvelle-Calédonie, établissement public administratif, a pour objet de faciliter la garantie du droit à la santé pour tous. Elle met en œuvre les programmes prioritaires de prévention et de promotion de la santé décidés par la Nouvelle-Calédonie.",
   "employmentType": "FULL_TIME",
   "employmentUnit": {
     "@type": "OrganizationalUnit",
-    "name": "Agence sanitaire et sociale de la Nouvelle-Calédonie",
+    "name": "Agence sanitaire et sociale de la Nouvelle-Calédonie (ASSNC)",
     "url": null,
     "logo": null
   },
   "estimatedSalary": null,
   "experienceInPlaceOfEducation": null,
-  "experienceRequirements": "Expérience en addictologie, éducation pour la santé, thérapie systémique familiale ou thérapies cognitives comportementales souhaitable.",
+  "experienceRequirements": "Expérience en addictologie souhaitable, ou expérience en éducation pour la santé, thérapie systémique familiale ou thérapies cognitives comportementales.",
   "hiringOrganization": {
     "@type": "Organization",
     "name": "Agence sanitaire et sociale"
   },
   "incentiveCompensation": null,
   "industry": "Santé publique",
-  "jobBenefits": "Véhicule de service mis à disposition pour les déplacements professionnels.",
+  "jobBenefits": null,
   "jobDuration": null,
   "jobImmediateStart": true,
   "jobLocation": {
@@ -99,18 +102,16 @@
     "address": {
       "@type": "PostalAddress",
       "streetAddress": null,
-      "addressLocality": "Koné",
+      "addressLocality": null,
       "addressRegion": "Province Nord",
-      "addressCountry": "NC",
-      "province": "province Nord",
-      "postalCode": "98860"
+      "addressCountry": "NC"
     }
   },
   "jobLocationType": null,
-  "jobStartDate": "Immédiatement",
+  "jobStartDate": null,
   "occupationalCategory": [
-    "Politique de santé publique",
-    "Santé publique soins"
+    "Santé publique soins",
+    "Politique de santé publique"
   ],
   "physicalRequirement": null,
   "qualifications": "Être titulaire du permis B",
@@ -130,7 +131,7 @@
     "Contribution à des activités visant à la promotion du dispositif",
     "Participation à des sensibilisations de professionnels notamment sur la thématique",
     "Encadrement et tutorat des stagiaires",
-    "Intervenir en point écoute sur deux demi-journées par semaine auprès d'élèves de collège et lycée"
+    "Intervenir en point écoute au sein de certains établissements scolaires en collège et lycée auprès d'élèves de 6e et de seconde sur deux demi-journées par semaine"
   ],
   "salaryCurrency": null,
   "securityClearanceRequirement": null,
@@ -155,11 +156,11 @@
     "Discrétion",
     "Rigueur"
   ],
-  "specialCommitments": "Déplacements fréquents sur l'ensemble de la Nouvelle-Calédonie",
+  "specialCommitments": null,
   "title": "Psychologue itinérant",
   "totalJobOpenings": 1,
-  "validThrough": "2026-11-27",
-  "workHours": "Temps plein avec répartition d'activité 80% agent DECLIC et 20% point écoute",
+  "validThrough": "2026-12-18",
+  "workHours": "80% agent DECLIC / 20% point écoute",
   "champs_open_data": 7,
   "employeur_sigle": "ASS-NC",
   "collectivite": "Agence sanitaire et sociale",
