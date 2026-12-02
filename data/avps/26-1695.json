@@ -17,7 +17,7 @@
       },
       {
         "@type": "PropertyValue",
-        "name": "Modalités d'accueil en séjour des agents fonctionnaires État dans les Universités du Pacifique",
+        "name": "Modalités d'accueil en séjour des agents fonctionnaires État",
         "value": "Séjour de 2 ans renouvelable une fois, indexation à 1,73 de la rémunération, perception d'indemnités d'éloignement, perception d'indemnités de frais de changement de résidence, remboursement partiel de loyer, octroi d'un congé administratif de 2 mois désindexé"
       },
       {
@@ -29,7 +29,7 @@
   },
   "alternateName": null,
   "description": "L'Université de la Nouvelle-Calédonie est un établissement pluridisciplinaire qui répond notamment aux besoins de formation et de recherche propres à la Nouvelle-Calédonie. La personne recrutée intégrera le Pôle Appui aux Scolarités et aux Enseignements (PASE) et sera rattachée hiérarchiquement au Directeur des études et de la vie étudiante (DEVE). La ou le gestionnaire de l'offre de formation aura pour mission de mettre en œuvre les campagnes d'admission des étudiants, d'effectuer la transposition des décisions dans le système d'information de la scolarité et d'assurer la préparation et le suivi de la Commission de la formation et de la vie universitaire (CFVU).",
-  "disambiguatingDescription": "Gestionnaire de l'offre de formation au sein de la Direction des études et de la vie étudiante de l'Université de la Nouvelle-Calédonie.",
+  "disambiguatingDescription": null,
   "identifier": "26-1695",
   "image": null,
   "mainEntityOfPage": null,
@@ -62,7 +62,7 @@
     ]
   },
   "eligibilityToWorkRequirement": null,
-  "employerOverview": "L'Université de la Nouvelle-Calédonie est un établissement pluridisciplinaire qui répond notamment aux besoins de formation et de recherche propres à la Nouvelle-Calédonie. Elle veille à accompagner efficacement les évolutions de la Nouvelle-Calédonie et à répondre à ses besoins spécifiques.",
+  "employerOverview": "L'Université de la Nouvelle-Calédonie est un établissement pluridisciplinaire qui répond notamment aux besoins de formation et de recherche propres à la Nouvelle-Calédonie. Elle veille à accompagner efficacement les évolutions de la Nouvelle-Calédonie et à répondre à ses besoins spécifiques. L'UNC en chiffres, c'est 250 personnels, 3 500 étudiants, 3 départements de formation, 1 IAE, 1 IUT, 1 INSPE, 1 CFA, 1 service de la formation continue, 3 unités de recherche, 2 UMR, 1 école doctorale.",
   "employmentType": "FULL_TIME",
   "employmentUnit": {
     "@type": "OrganizationalUnit",
@@ -79,7 +79,7 @@
   },
   "incentiveCompensation": "Indexation à 1,73 de la rémunération, des primes et indemnités pour les fonctionnaires d'État.",
   "industry": "Éducation",
-  "jobBenefits": "Séjour de 2 ans renouvelable une fois, indemnités d'éloignement, indemnités de frais de changement de résidence, remboursement partiel de loyer, congé administratif de 2 mois désindexé.",
+  "jobBenefits": "Perception d'indemnités d'éloignement, indemnités de frais de changement de résidence, remboursement partiel de loyer, octroi d'un congé administratif de 2 mois désindexé sous conditions réglementaires.",
   "jobDuration": "1 an renouvelable pour les contractuels",
   "jobImmediateStart": false,
   "jobLocation": {
@@ -136,16 +136,18 @@
     "Aisance relative au langage technique applicatif",
     "Autonomie dans la gestion quotidienne des responsabilités confiées",
     "Savoir rendre compte",
-    "Capacité d'adaptation, réactivité",
+    "Capacité d'adaptation",
+    "Réactivité",
     "Capacité à travailler en équipe",
     "Esprit de synthèse",
     "Gestion du stress en cas de conflit",
-    "Sens de l'organisation, anticipation"
+    "Sens de l'organisation",
+    "Anticipation"
   ],
   "specialCommitments": null,
   "title": "Une ou un gestionnaire de l'offre de formation",
   "totalJobOpenings": 4,
-  "validThrough": "2026-11-27",
+  "validThrough": "2026-12-04",
   "workHours": null,
   "champs_open_data": 9,
   "employeur_sigle": "UNC",
