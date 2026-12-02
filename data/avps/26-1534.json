@@ -8,9 +8,8 @@
     "placeOrganigramme": null,
     "relationsFonctionnelles": [
       "Régisseur principal",
-      "Réseau Tanéo",
-      "Magasins dépositaires",
       "Mandataires",
+      "Magasins dépositaires",
       "Trésorerie"
     ],
     "informationsLibres": [
@@ -21,13 +20,8 @@
       },
       {
         "@type": "PropertyValue",
-        "name": "Poste à pourvoir",
-        "value": "1er décembre 2026"
-      },
-      {
-        "@type": "PropertyValue",
-        "name": "Modification de la date initialement prévue",
-        "value": "20/11/2026"
+        "name": "Modification de date",
+        "value": "Modification de la date initialement prévue le 4/12/2026"
       },
       {
         "@type": "PropertyValue",
@@ -38,7 +32,7 @@
   },
   "alternateName": null,
   "description": "Le SMTU a pour objet l'organisation, la gestion et l'exploitation des services publics réguliers de transports en commun routiers, ferrés et maritimes et de transport scolaire du secondaire sur le territoire du Grand Nouméa.",
-  "disambiguatingDescription": "Le régisseur de recettes adjoint seconde le régisseur principal dans l'ensemble des flux de recettes du réseau Tanéo issus de la vente des titres de la gamme tarifaire, en direct ou par l'intermédiaire des magasins dépositaires.",
+  "disambiguatingDescription": null,
   "identifier": "26-1534",
   "image": null,
   "mainEntityOfPage": null,
@@ -76,17 +70,22 @@
   "eligibilityToWorkRequirement": null,
   "employerOverview": "Le SMTU a pour objet l'organisation, la gestion et l'exploitation des services publics réguliers de transports en commun routiers, ferrés et maritimes et de transport scolaire du secondaire sur le territoire du Grand Nouméa.",
   "employmentType": "FULL_TIME",
-  "employmentUnit": null,
+  "employmentUnit": {
+    "@type": "OrganizationalUnit",
+    "name": "Syndicat Mixte des Transports Urbains du Grand Nouméa - SMTU",
+    "url": "http://www.smtu.nc",
+    "logo": null
+  },
   "estimatedSalary": null,
   "experienceInPlaceOfEducation": null,
-  "experienceRequirements": null,
+  "experienceRequirements": "Le poste de régisseur adjoint requiert polyvalence, capacités d'analyse et d'adaptation rapide. Il implique rigueur et curiosité professionnelle, dans une logique d'amélioration continue des processus.",
   "hiringOrganization": {
     "@type": "Organization",
     "name": "Syndicat Mixte des Transports Urbains du Grand Nouméa - SMTU",
     "url": "http://www.smtu.nc"
   },
   "incentiveCompensation": null,
-  "industry": "Service public",
+  "industry": "Transports terrestres et maritimes",
   "jobBenefits": null,
   "jobDuration": null,
   "jobImmediateStart": false,
@@ -148,7 +147,7 @@
   "specialCommitments": null,
   "title": "Régisseur Adjoint",
   "totalJobOpenings": 4,
-  "validThrough": "2026-11-20",
+  "validThrough": "2026-12-04",
   "workHours": null,
   "champs_open_data": 9,
   "employeur_sigle": "SYNDICAT-MIXTE-DES-TRANSPORTS-URBAINS-DU-GRAND-NOUMEA-SMTU",
