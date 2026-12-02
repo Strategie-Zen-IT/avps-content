@@ -7,6 +7,7 @@
     "superieurHierarchique": "Directrice et directrice adjointe",
     "placeOrganigramme": null,
     "relationsFonctionnelles": [
+      "Pôle développement et épanouissement de la personne",
       "Chargé de mission proximité",
       "Directeurs d'école",
       "Familles",
@@ -20,19 +21,14 @@
       },
       {
         "@type": "PropertyValue",
-        "name": "Durée de résidence exigée pour le recrutement sur titre",
-        "value": null
-      },
-      {
-        "@type": "PropertyValue",
         "name": "Fiche d'emploi générique RESPNC",
         "value": "https://drhfpnc.gouv.nc/sites/default/files/atoms/files/12957366.PDF"
       }
     ]
   },
-  "alternateName": "Chef de service éducatif de proximité",
+  "alternateName": null,
   "description": "Rattachée au pôle développement et épanouissement de la personne, la direction de l’éducation et de la réussite de la province Sud (DERES) a pour mission de garantir l’épanouissement de la jeunesse plurielle dans un environnement éducatif, propice à la réussite quel que soit le niveau du système scolaire et de favoriser le bien-être de ses personnels.",
-  "disambiguatingDescription": "Le service éducatif de proximité est chargé principalement des inscriptions scolaires, de la gestion prévisionnelle des effectifs, de l'organisation des écoles primaires publiques, du pilotage des actions éducatives, du soutien aux écoles, et de la scolarisation des élèves à besoins éducatifs particuliers.",
+  "disambiguatingDescription": "Le/la chef de service éducatif de proximité (SEP) coordonne l’activité des agents du service sous l’autorité de la directrice et de la directrice adjointe.",
   "identifier": "26-1647",
   "image": null,
   "mainEntityOfPage": null,
@@ -87,13 +83,13 @@
     "url": "https://www.province-sud.nc"
   },
   "incentiveCompensation": null,
-  "industry": "Éducation",
+  "industry": "Service public",
   "jobBenefits": null,
   "jobDuration": null,
   "jobImmediateStart": true,
   "jobLocation": {
     "@type": "Place",
-    "name": "Province Sud",
+    "name": "Direction de l’Éducation et de la Réussite de la province Sud",
     "address": {
       "@type": "PostalAddress",
       "streetAddress": null,
@@ -121,16 +117,16 @@
     "Veiller à la bonne réalisation de l’ensemble des actions éducatives de la collectivité et d'en évaluer les résultats",
     "Participer à la préparation de la carte scolaire, en lien avec le chargé de mission proximité ainsi que l'ensemble des partenaires",
     "Piloter la scolarisation des élèves, y compris des élèves à besoins particuliers",
-    "Piloter la coordination des d'accompagnement des élèves à besoins éducatif particuliers (BEP) ou en situation d'handicap (SH)",
+    "Piloter la coordination des d'accompagnement des élèves à besoins éducatifs particuliers (BEP) ou en situation d'handicap (SH)",
     "Veiller à la qualité, notamment administrative et financière, de l’exhaustivité des documents issus du service",
-    "D'accompagner les directeurs d'école dans l'exercice de leurs fonctions",
+    "Accompagner les directeurs d'école dans l'exercice de leurs fonctions",
     "Veiller à la bonne relation avec les familles",
-    "D'organiser et de structurer l'accompagnement des familles, notamment celles accueillant des enfants BEP ou SH",
-    "De s’informer des évolutions en matière de politique éducative en Nouvelle-Calédonie et hors de la Nouvelle-Calédonie",
-    "D'être force de propositions pour améliorer l’efficience du service",
-    "De contribuer à la mise à jour et au développement des outils de gestions Educasud",
-    "De mettre en œuvre la transversalité entre le SEP et les autres acteurs de la direction, de la collectivité et les partenaires institutionnels",
-    "De rendre compte de l’activité du service, d'évaluer (suivi des indicateurs et tableaux de bord) et d'en valoriser les actions",
+    "Organiser et de structurer l'accompagnement des familles, notamment celles accueillant des enfants BEP ou SH",
+    "S’informer des évolutions en matière de politique éducative en Nouvelle-Calédonie et hors de la Nouvelle-Calédonie",
+    "Être force de propositions pour améliorer l’efficience du service",
+    "Contribuer à la mise à jour et au développement des outils de gestions Educasud",
+    "Mettre en œuvre la transversalité entre le SEP et les autres acteurs de la direction, de la collectivité et les partenaires institutionnels",
+    "Rendre compte de l’activité du service, d'évaluer (suivi des indicateurs et tableaux de bord) et d'en valoriser les actions",
     "Représenter la direction devant les institutions partenaires et/ou les usagers"
   ],
   "salaryCurrency": null,
@@ -152,7 +148,7 @@
   "specialCommitments": null,
   "title": "Chef du service éducatif de proximité",
   "totalJobOpenings": 1,
-  "validThrough": "2026-11-27",
+  "validThrough": "2026-12-04",
   "workHours": null,
   "champs_open_data": 7,
   "employeur_sigle": "PVS",
