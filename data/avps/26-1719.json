@@ -7,15 +7,15 @@
     "superieurHierarchique": "Responsable de l'UPASS de Bourail",
     "placeOrganigramme": "Au sein du pôle santé et territoires",
     "relationsFonctionnelles": [
-      "Services de la DPASS",
-      "Centres médico-sociaux (CMS)",
-      "Établissements médico-sociaux"
+      "Services centraux de la DPASS",
+      "Unités provinciales d'action sanitaire et sociale (UPASS)",
+      "Centres médico-sociaux (CMS)"
     ],
     "informationsLibres": [
       {
         "@type": "PropertyValue",
-        "name": "Durée de résidence exigée",
-        "value": "Au moins égale à 5 ans pour le recrutement sur titre"
+        "name": "Durée de résidence exigée pour le recrutement sur titre",
+        "value": "Au moins égale à 5 ans"
       },
       {
         "@type": "PropertyValue",
@@ -29,8 +29,8 @@
       }
     ]
   },
-  "alternateName": "Infirmier(ère) ou Infirmier(ère) anesthésiste diplômé(e)",
-  "description": "Rattachée au pôle développement et épanouissement de la personne, la direction de l’action sanitaire et sociale de la province Sud (DPASS) exerce son action sur l’ensemble du territoire provincial, au sein de ses services centraux, de ses unités provinciales d'action sanitaire et sociale (UPASS), ses centres médico-sociaux (CMS) et de ses autres sites excentrés. Grâce à ce maillage territorial, les services de la DPASS répartis en 4 pôles fonctionnels, contribuent dans une dynamique de synergie médico-sociale à offrir des prestations de santé publique, à mener des actions de prévention et de promotion de la santé, à permettre l'accès aux soins et à répondre aux difficultés sociales, à soutenir et à accompagner les établissements médico-sociaux, et à prendre en charge les difficultés intrafamiliales. Au sein du pôle santé et territoires, le ou la candidat(e) retenu(e) exercera ses missions à l'UPASS de Bourail, dans une équipe pluridisciplinaire.",
+  "alternateName": "Infirmier(ère) ou Infirmier(ère) anesthésiste diplômé(e) à l'UPASS de Bourail",
+  "description": "Rattachée au pôle développement et épanouissement de la personne, la direction de l'action sanitaire et sociale de la province Sud (DPASS) exerce son action sur l'ensemble du territoire provincial, au sein de ses services centraux, de ses unités provinciales d'action sanitaire et sociale (UPASS), ses centres médico-sociaux (CMS) et de ses autres sites excentrés. Grâce à ce maillage territorial, les services de la DPASS répartis en 4 pôles fonctionnels, contribuent dans une dynamique de synergie médico-sociale à offrir des prestations de santé publique, à mener des actions de prévention et de promotion de la santé, à permettre l'accès aux soins et à répondre aux difficultés sociales, à soutenir et à accompagner les établissements médico-sociaux, et à prendre en charge les difficultés intrafamiliales. Au sein du pôle santé et territoires, le ou la candidat(e) retenu(e) exercera ses missions à l'UPASS de Bourail, dans une équipe pluridisciplinaire.",
   "disambiguatingDescription": "Poste d'infirmier ou infirmier anesthésiste à l'UPASS de Bourail au sein de la DPASS de la Province Sud.",
   "identifier": "26-1719",
   "image": null,
@@ -48,7 +48,7 @@
   "@context": "https://schema.org",
   "@type": "JobPosting",
   "applicantLocationRequirements": {
-    "@type": "Place",
+    "@type": "Area",
     "name": "UPASS de Bourail",
     "address": {
       "@type": "PostalAddress",
@@ -71,13 +71,13 @@
     "credentialCategory": "Diplôme d'État d'infirmier(e) ou d'infirmier anesthésiste",
     "competencyRequired": [
       "Connaissances des spécificités culturelles néo-calédoniennes",
-      "Connaissances en prévention et en promotion de la santé (charte d'Ottawa)",
-      "Connaissances en calcul de dose, règles d’hygiène et d’asepsie",
+      "Connaissances en prévention et en promotion de la santé (charte d'Ottawa) souhaitée",
+      "Connaissances en calcul de dose, règles d'hygiène et d'asepsie",
       "Connaissances des règles de sécurité en matière de manutention"
     ]
   },
   "eligibilityToWorkRequirement": "Durée de résidence exigée pour le recrutement sur titre au moins égale à 5 ans",
-  "employerOverview": "La direction de l’action sanitaire et sociale de la province Sud (DPASS) exerce son action sur l’ensemble du territoire provincial, au sein de ses services centraux, de ses unités provinciales d'action sanitaire et sociale (UPASS), ses centres médico-sociaux (CMS) et de ses autres sites excentrés.",
+  "employerOverview": "La direction de l'action sanitaire et sociale de la province Sud (DPASS) exerce son action sur l'ensemble du territoire provincial, au sein de ses services centraux, de ses unités provinciales d'action sanitaire et sociale (UPASS), ses centres médico-sociaux (CMS) et de ses autres sites excentrés.",
   "employmentType": "FULL_TIME",
   "employmentUnit": {
     "@type": "OrganizationalUnit",
@@ -87,14 +87,14 @@
   },
   "estimatedSalary": null,
   "experienceInPlaceOfEducation": null,
-  "experienceRequirements": "Avoir une expérience du travail en poste isolé, en urgence, en prise en charge psychiatrique et en puériculture souhaitée.",
+  "experienceRequirements": "Expérience du travail en poste isolé, expérience en urgence, expérience en prise en charge psychiatrique, expérience en puériculture souhaitée.",
   "hiringOrganization": {
     "@type": "Organization",
     "name": "Province Sud",
     "url": "https://www.province-sud.nc"
   },
   "incentiveCompensation": null,
-  "industry": "Santé publique",
+  "industry": "Santé publique soins",
   "jobBenefits": "Permanence de soins en astreinte de nuit et de week-end",
   "jobDuration": null,
   "jobImmediateStart": false,
@@ -126,10 +126,10 @@
     "Réaliser des soins (biométrie, infections, prélèvements, pansements et stérilisation)",
     "Pratiquer les activités préventives individuelles (éducation du patient)",
     "Pratiquer les activités collectives (protection maternelle et infantile (PMI), santé scolaire, vaccinations)",
-    "Accueillir et de prendre en charge les urgences (relevage des victimes, conditionnement, évacuations)",
+    "Accueillir et prendre en charge les urgences (relevage des victimes, conditionnement, évacuations)",
     "Prendre en charge des patients admis en observation",
     "Réaliser le suivi de la pharmacie et du matériel",
-    "Réaliser des soins spécifiques et des gestes techniques dans les domaines de la médecine d’urgence extrahospitalière et de la prise en charge de la douleur (intubation, gestion des voies aériennes, titration des drogues anesthésiques, etc.) pour les titulaires du diplôme d'infirmier anesthésiste"
+    "Réaliser des soins spécifiques et des gestes techniques dans les domaines de la médecine d'urgence extrahospitalière et de la prise en charge de la douleur (intubation, gestion des voies aériennes, titration des drogues anesthésiques, etc.) pour les infirmiers anesthésistes"
   ],
   "salaryCurrency": null,
   "securityClearanceRequirement": null,
@@ -142,8 +142,8 @@
     "Savoir prendre rapidement des décisions adaptées aux situations",
     "Savoir évaluer les critères de gravité des patients",
     "Savoir prioriser",
-    "Gérer des situations imprévues (les situations de crise, agressivité…) et les familles",
-    "Travailler en collaboration dans la gestion de l’urgence",
+    "Gérer des situations imprévues (les situations de crise, agressivité...) et les familles",
+    "Travailler en collaboration dans la gestion de l'urgence",
     "Maîtriser l'outil informatique",
     "Volontaire",
     "Dynamique",
@@ -158,7 +158,7 @@
     "Disponibilité",
     "Adaptabilité"
   ],
-  "specialCommitments": "Permanence de soins en astreinte de nuit et de week-end",
+  "specialCommitments": "Astreinte de nuit et de week-end",
   "title": "Infirmier(e) anéthesiste diplômé(e) à l'UPASS de Bourail",
   "totalJobOpenings": 2,
   "validThrough": "2026-12-04",
