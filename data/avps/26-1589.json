@@ -2,29 +2,29 @@
   "additionalType": {
     "corpsDomaine": "Capitaine",
     "direction": "DES SERVICES D'INCENDIE ET DE SECOURS",
-    "uniteOrganisationnelle": "Des centres de secours",
+    "uniteOrganisationnelle": "des centres de secours",
     "nbAgentsEncadres": 96,
-    "superieurHierarchique": "Chef du service des centres de secours",
-    "placeOrganigramme": "Sous l'autorité directe du secrétaire général en charge du pôle sécurité, la direction des services d'incendie et de secours est composée de plusieurs unités opérationnelles",
+    "superieurHierarchique": "chef du service des centres de secours",
+    "placeOrganigramme": "Placée sous l’autorité directe du secrétaire général en charge du pôle sécurité",
     "relationsFonctionnelles": [
-      "Secrétaire général en charge du pôle sécurité",
-      "Chef du service des centres de secours"
+      "secrétaire général en charge du pôle sécurité",
+      "direction des services d’incendie et de secours"
     ],
     "informationsLibres": [
       {
         "@type": "PropertyValue",
         "name": "Caractéristiques particulières de l'emploi",
-        "value": "Assurer des astreintes de niveau \"chef de colonne\" et des astreintes de cadre de permanence de la ville de Nouméa."
+        "value": "Assurer des astreintes de niveau chef de colonne et des astreintes de cadre de permanence de la ville de Nouméa."
       },
       {
         "@type": "PropertyValue",
         "name": "Durée de résidence exigée pour le recrutement sur titre",
-        "value": null
+        "value": "Sans objet"
       },
       {
         "@type": "PropertyValue",
         "name": "Poste à pourvoir",
-        "value": "Susceptible d'être vacant"
+        "value": "susceptible d’être vacant"
       },
       {
         "@type": "PropertyValue",
@@ -34,8 +34,8 @@
     ]
   },
   "alternateName": null,
-  "description": "La ville de Nouméa et ses 1 500 collaborateurs sont engagés quotidiennement au service des 86 000 Nouméens. Ils œuvrent au développement de la Ville avec plus de 200 équipements et services en lien avec les nombreux domaines de compétence dévolus à la Commune. Placée sous l'autorité directe du secrétaire général en charge du pôle sécurité, la direction des services d'incendie et de secours est composée de plusieurs unités opérationnelles qui permettent la gestion des alertes (appel 18), le traitement des opérations, le secours aux personnes, la surveillance des plages ainsi que la protection des biens et de l'environnement. Son fonctionnement est organisé 24 heures sur 24 et 7 jours sur 7, au service de la population de la ville de Nouméa. Le centre de secours de Lucien Parent est composé de 36 sapeurs-pompiers professionnels et 60 sapeurs-pompiers volontaires.",
-  "disambiguatingDescription": "Sous l'autorité du chef du service des centres de secours, le chef de centre assure le pilotage du centre dont il a la responsabilité.",
+  "description": "La ville de Nouméa et ses 1 500 collaborateurs sont engagés quotidiennement au service des 86 000 Nouméens. Ils œuvrent au développement de la Ville avec plus de 200 équipements et services en lien avec les nombreux domaines de compétence dévolus à la Commune. Placée sous l’autorité directe du secrétaire général en charge du pôle sécurité, la direction des services d’incendie et de secours est composée de plusieurs unités opérationnelles qui permettent la gestion des alertes (appel 18), le traitement des opérations, le secours aux personnes, la surveillance des plages ainsi que la protection des biens et de l’environnement. Son fonctionnement est organisé 24 heures sur 24 et 7 jours sur 7, au service de la population de la ville de Nouméa. Le centre de secours de Lucien Parent est composé de 36 sapeurs-pompiers professionnels et 60 sapeurs-pompiers volontaires.",
+  "disambiguatingDescription": null,
   "identifier": "26-1589",
   "image": null,
   "mainEntityOfPage": null,
@@ -50,18 +50,7 @@
   "url": null,
   "@context": "https://schema.org",
   "@type": "JobPosting",
-  "applicantLocationRequirements": {
-    "@type": "Place",
-    "name": "Ville de Nouméa",
-    "address": {
-      "@type": "PostalAddress",
-      "streetAddress": "16, rue du général Mangin",
-      "addressLocality": "Nouméa",
-      "addressRegion": "Province Sud",
-      "addressCountry": "NC",
-      "province": "province Sud"
-    }
-  },
+  "applicantLocationRequirements": null,
   "applicationContact": {
     "@type": "ContactPoint",
     "telephone": "24.38.10",
@@ -71,9 +60,8 @@
   "datePosted": "2026-10-23",
   "directApply": false,
   "educationRequirements": {
-    "credentialCategory": "Chef de colonne",
+    "credentialCategory": "Diplômes exigés : chef de colonne",
     "competencyRequired": [
-      "Diplômes exigés : chef de colonne",
       "Diplômes souhaités : FDF3, RCH3",
       "Technique de management",
       "Maîtrise des techniques rédactionnelles et des outils informatiques (START, AGATT)"
@@ -84,13 +72,13 @@
   "employmentType": "FULL_TIME",
   "employmentUnit": {
     "@type": "OrganizationalUnit",
-    "name": "Centre de secours de Lucien Parent",
+    "name": "Mairie de Nouméa",
     "url": null,
     "logo": null
   },
   "estimatedSalary": null,
   "experienceInPlaceOfEducation": null,
-  "experienceRequirements": "Expérience en centre de secours souhaitée : fonction de chef de centre ou d'adjoint",
+  "experienceRequirements": "Expérience en centre de secours souhaitée : fonction de chef de centre ou d’adjoint",
   "hiringOrganization": {
     "@type": "Organization",
     "name": "Ville de Nouméa"
@@ -102,7 +90,7 @@
   "jobImmediateStart": false,
   "jobLocation": {
     "@type": "Place",
-    "name": "Centre de secours de Lucien Parent",
+    "name": "Mairie de Nouméa",
     "address": {
       "@type": "PostalAddress",
       "streetAddress": null,
@@ -127,14 +115,14 @@
   "responsibilities": [
     "Faire respecter les règlements intérieurs de la Ville et de la direction",
     "Assurer le suivi administratif de ses équipes, notamment en termes de ressources humaines",
-    "Maintenir la capacité opérationnelle du centre d'incendie et de secours, notamment le personnel et les engins",
-    "Assurer le suivi fonctionnel et opérationnel du centre afin d'assurer le Potentiel Opérationnel Journalier",
+    "Maintenir la capacité opérationnelle du centre d’incendie et de secours, notamment le personnel et les engins",
+    "Assurer le suivi fonctionnel et opérationnel du centre afin d’assurer le Potentiel Opérationnel Journalier",
     "Promouvoir et favoriser le développement du volontariat",
-    "Organiser la mise en œuvre des règles d'hygiène, de santé et de sécurité au travail",
+    "Organiser la mise en œuvre des règles d’hygiène, de santé et de sécurité au travail",
     "Mobiliser et faire évoluer les compétences professionnelles des agents",
     "Exécuter des tâches de gestion administrative et technique nécessaires au fonctionnement de la direction",
-    "Évaluer et optimiser la qualité des services, les procédures, l'organisation de travail, la performance et l'utilisation des ressources (aspect budgétaire, financier, administratif et humain)",
-    "Assister, conseiller et apporter des arguments stratégiques d'aide à la décision sur son domaine de compétences",
+    "Évaluer et optimiser la qualité des services, les procédures, l’organisation de travail, la performance et l’utilisation des ressources (aspect budgétaire, financier, administratif et humain)",
+    "Assister, conseiller et apporter des arguments stratégiques d’aide à la décision sur son domaine de compétences",
     "Être le relais des valeurs de la collectivité",
     "Participer aux cérémonies officielles",
     "Participer aux activités de formation"
@@ -143,14 +131,11 @@
   "securityClearanceRequirement": null,
   "sensoryRequirement": null,
   "skills": [
-    "Technique de management",
-    "Maîtrise des techniques rédactionnelles",
-    "Maîtrise des outils informatiques START et AGATT",
     "Autonomie",
     "Rigueur",
-    "Esprit d'initiative",
-    "Maîtrise de soi dans les situations de crise, d'urgence ou dangereuses",
-    "Disponibilité",
+    "Esprit d’initiative",
+    "Maîtrise de soi dans les situations de crise, d’urgence ou dangereuses",
+    "Grande disponibilité",
     "Réactivité",
     "Sens aigu du service public",
     "Discipline"
@@ -158,7 +143,7 @@
   "specialCommitments": "Astreintes de niveau chef de colonne et astreintes de cadre de permanence de la ville de Nouméa",
   "title": "Chef de centre de secours",
   "totalJobOpenings": 1,
-  "validThrough": "2026-11-13",
+  "validThrough": "2026-12-04",
   "workHours": "Fonctionnement organisé 24 heures sur 24 et 7 jours sur 7",
   "champs_open_data": 8,
   "employeur_sigle": "VILLE-DE-NOUMEA",
