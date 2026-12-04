@@ -1,0 +1,162 @@
+{
+  "additionalType": {
+    "corpsDomaine": "Conseiller socio-éducatif / attaché",
+    "direction": "DIRECTION DE LA POLITIQUE DE LA VILLE",
+    "uniteOrganisationnelle": "Section actions jeunesse",
+    "nbAgentsEncadres": 4,
+    "superieurHierarchique": "Chef du service vie de la cité",
+    "placeOrganigramme": null,
+    "relationsFonctionnelles": [
+      "Service du développement de la proximité",
+      "Service prévention et insertion sociale",
+      "Service vie de la cité",
+      "Service coordination administrative et financière",
+      "Conseil Local de la Jeunesse de Nouméa"
+    ],
+    "informationsLibres": [
+      {
+        "@type": "PropertyValue",
+        "name": "Caractéristiques particulières de l'emploi",
+        "value": "Travail en équipe. Déplacements fréquents sur différents sites. L'autorisation de congés en période de vacances scolaires est soumise aux nécessités de service. Les horaires sont atypiques, variables en fonction des obligations de service, souvent en fin de journée et certains samedis."
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Poste à pourvoir",
+        "value": "Février 2027"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Fiche d'emploi générique RESPNC",
+        "value": "https://drhfpnc.gouv.nc/sites/default/files/atoms/files/12952084.PDF"
+      }
+    ]
+  },
+  "alternateName": null,
+  "description": "La ville de Nouméa et ses 1 500 collaborateurs sont engagés quotidiennement au service des 86 000 Nouméens. Ils œuvrent au développement de la Ville avec plus de 200 équipements et services en lien avec les nombreux domaines de compétence dévolus à la Commune. Placée sous l’autorité du secrétaire général adjoint en charge du pôle vie locale, la direction politique de la Ville a pour mission principale de répondre aux ambitions fixées par l’Exécutif municipal avec une Ville solidaire et à l’écoute des quartiers et de la population.",
+  "disambiguatingDescription": "Le chef de section pilote la programmation spécifique jeunesse, l’animation du conseil local de la jeunesse et la gestion des ressources matérielles nécessaires à l’animation au sein du service vie de la cité.",
+  "identifier": "26-1819",
+  "image": null,
+  "mainEntityOfPage": null,
+  "name": "Chef de section actions jeunesse",
+  "owner": {
+    "@type": "Organization",
+    "name": "Ville de Nouméa"
+  },
+  "potentialAction": null,
+  "sameAs": null,
+  "subjectOf": null,
+  "url": null,
+  "@context": "https://schema.org",
+  "@type": "JobPosting",
+  "applicantLocationRequirements": null,
+  "applicationContact": {
+    "@type": "ContactPoint",
+    "telephone": "27.07.02",
+    "email": "antoine.bargain@ville-noumea.nc"
+  },
+  "baseSalary": null,
+  "datePosted": "2026-12-04",
+  "directApply": false,
+  "educationRequirements": {
+    "credentialCategory": "Bac+3",
+    "competencyRequired": [
+      "Diplôme de niveau 6 minimum (BAC+3), en rapport avec les domaines de la jeunesse, des sports ou des loisirs ou équivalent souhaité",
+      "DEJEPS mention animation socio-éducative ou expérience avérée dans des fonctions similaires appréciée",
+      "Connaissance des différents publics jeune et de leurs spécificités",
+      "Méthodes d'ingénierie participative de projets et d’innovation sociale",
+      "Maîtrise du fonctionnement administratif et budgétaire d’une collectivité",
+      "Maîtrise de l’outil informatique et des logiciels de bureautique (traitement de texte, tableur, agenda et messagerie électronique)",
+      "Maîtrise des outils Google Workspace (Drive, Docs, Sheets, Agenda et Messagerie)"
+    ]
+  },
+  "eligibilityToWorkRequirement": null,
+  "employerOverview": "La ville de Nouméa et ses 1 500 collaborateurs sont engagés quotidiennement au service des 86 000 Nouméens. Ils œuvrent au développement de la Ville avec plus de 200 équipements et services en lien avec les nombreux domaines de compétence dévolus à la Commune.",
+  "employmentType": "FULL_TIME",
+  "employmentUnit": {
+    "@type": "OrganizationalUnit",
+    "name": "Service vie de la cité",
+    "url": null,
+    "logo": null
+  },
+  "estimatedSalary": null,
+  "experienceInPlaceOfEducation": null,
+  "experienceRequirements": "Expérience professionnelle sur un poste similaire et notamment en management appréciée.",
+  "hiringOrganization": {
+    "@type": "Organization",
+    "name": "Ville de Nouméa"
+  },
+  "incentiveCompensation": null,
+  "industry": "Service public",
+  "jobBenefits": null,
+  "jobDuration": null,
+  "jobImmediateStart": false,
+  "jobLocation": {
+    "@type": "Place",
+    "name": "Mairie de Nouméa",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "16 rue du général Mangin",
+      "addressLocality": "Nouméa",
+      "addressRegion": "Province Sud",
+      "addressCountry": "NC",
+      "province": "province Sud",
+      "postalCode": "98800"
+    }
+  },
+  "jobLocationType": null,
+  "jobStartDate": "2027-02-01",
+  "occupationalCategory": [
+    "Animation",
+    "Action sociale"
+  ],
+  "physicalRequirement": null,
+  "qualifications": "Permis B exigé",
+  "relevantOccupation": {
+    "@type": "Occupation",
+    "name": "Conseiller jeunesse et sports"
+  },
+  "responsibilities": [
+    "Piloter la programmation spécifique jeunesse, l’animation du conseil local de la jeunesse et la gestion des ressources matérielles nécessaires à l’animation",
+    "Encadrer et animer une équipe de 2 animateurs jeunesse, 1 agent d’accueil jeunesse et 1 opérateur socio-éducatif",
+    "Participer à l’élaboration, la mise en œuvre et l’évaluation de la programmation Jeunesse de la Ville",
+    "Déployer et superviser la programmation Jeunesse de la Ville sur l’ensemble de son territoire",
+    "Concevoir et mettre en oeuvre des actions Jeunesse en cohérence avec les orientations",
+    "Assurer la gestion des espaces, du budget et des moyens dédiés aux actions Jeunesse portées par le service",
+    "Assurer l’animation de différentes instances associant le public cible en favorisant l’expression de la Jeunesse et la co construction de projets dédiés",
+    "Coordonner l’animation et les actions portées par le Conseil Local de la Jeunesse de Nouméa",
+    "Développer et organiser le partenariat avec les différents acteurs Jeunesse",
+    "Organiser et coordonner la visibilité de la programmation Jeunesse de la Ville",
+    "Garantir et contrôler l’application du cadre juridique et le respect des procédures internes à la collectivité notamment en terme de sécurité et de commande publique",
+    "Apporter un conseil technique, et assurer une veille sur les pratiques professionnelles socio-éducatives, notamment sur les fiches projets",
+    "Mettre en place des outils de suivi et d’évaluation"
+  ],
+  "salaryCurrency": null,
+  "securityClearanceRequirement": null,
+  "sensoryRequirement": null,
+  "skills": [
+    "Management d'équipe",
+    "Ingénierie participative de projets",
+    "Planification",
+    "Pilotage",
+    "Évaluation",
+    "Qualités rédactionnelles",
+    "Capacités relationnelles",
+    "Gestion budgétaire",
+    "Travail en équipe"
+  ],
+  "specialCommitments": "Astreintes et horaires atypiques (soirées et samedis)",
+  "title": "Chef de section actions jeunesse",
+  "totalJobOpenings": 4,
+  "validThrough": "2026-12-25",
+  "workHours": "Horaires atypiques, variables en fonction des obligations de service, souvent en fin de journée et certains samedis",
+  "champs_open_data": 9,
+  "employeur_sigle": "VILLE-DE-NOUMEA",
+  "collectivite": "Ville de Nouméa",
+  "direction": "DIRECTION DE LA POLITIQUE DE LA VILLE",
+  "direction_source": "document",
+  "employeur_source": "document",
+  "famille_respnc": "Animation",
+  "famille_source": "respnc",
+  "famille_score": 0.838,
+  "dossier": "animation"
+}
