@@ -1,0 +1,176 @@
+{
+  "additionalType": {
+    "corpsDomaine": "Technicien",
+    "direction": "ADMINISTRATIVE ET FINANCIERE",
+    "uniteOrganisationnelle": "Service des systèmes d'information",
+    "nbAgentsEncadres": 0,
+    "superieurHierarchique": "Cheffe de service des systèmes d'information",
+    "placeOrganigramme": null,
+    "relationsFonctionnelles": [
+      "Utilisateurs",
+      "Fournisseurs",
+      "Prestataires",
+      "Partenaires"
+    ],
+    "informationsLibres": [
+      {
+        "@type": "PropertyValue",
+        "name": "Durée de résidence exigée pour le recrutement sur titre",
+        "value": "au moins égale à 10 ans"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Caractéristiques particulières de l'emploi",
+        "value": "Déplacements réguliers sur l'ensemble des sites municipaux. Interventions ponctuelles en dehors des horaires habituels de service lors d'opérations techniques, de manifestations communales, de conseils municipaux ou d'échéances électorales. Manipulation et transport de matériels informatiques. Nombreux contacts avec les utilisateurs, fournisseurs et prestataires. Disponibilité et réactivité attendues lors des événements nécessitant un accompagnement technique."
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Fiche d'emploi générique RESPNC",
+        "value": "https://drhfpnc.gouv.nc/sites/default/files/atoms/files/12955518.PDF"
+      }
+    ]
+  },
+  "alternateName": "Technicien de maintenance poste de travail et gestionnaire de parc informatique",
+  "description": "Deuxième commune de Nouvelle-Calédonie avec ses 36 000 habitants, DUMBEA s'affiche comme une ville d'avenir, dynamique, vivante, et multiculturelle dans laquelle il fait bon vivre. Sa richesse est de réunir à la fois un caractère très urbain au sud et plus rural au nord. Dans l'organigramme général des services de la Ville, la Direction Administrative et Financière regroupe : le service des ressources humaines et de la rémunération, le service administratif et comptable, le service des élections et de l'état-civil, le service des finances et du budget et le service des systèmes d'information. Le service des systèmes d'information, composé de 4 agents, assure le support informatique de l'ensemble des directions municipales, intervient sur le parc informatique et les équipements réseau ainsi que sur les applications métiers essentielles au fonctionnement de la collectivité.",
+  "disambiguatingDescription": null,
+  "identifier": "26-1794",
+  "image": null,
+  "mainEntityOfPage": null,
+  "name": "Technicien de maintenance poste de travail et gestionnaire de parc informatique",
+  "owner": {
+    "@type": "Organization",
+    "name": "Ville de Dumbéa"
+  },
+  "potentialAction": null,
+  "sameAs": null,
+  "subjectOf": null,
+  "url": null,
+  "@context": "https://schema.org",
+  "@type": "JobPosting",
+  "applicantLocationRequirements": {
+    "@type": "Place",
+    "name": "Hôtel de ville",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "66 avenue de la vallée",
+      "addressLocality": "Dumbéa",
+      "addressRegion": "Province Sud",
+      "addressCountry": "NC",
+      "province": "province Sud"
+    }
+  },
+  "applicationContact": {
+    "@type": "ContactPoint",
+    "telephone": "41.40.00",
+    "email": "Isabelle.cubadda@ville-dumbea.nc"
+  },
+  "baseSalary": null,
+  "datePosted": "2026-12-04",
+  "directApply": false,
+  "educationRequirements": {
+    "credentialCategory": "Bac à Bac +2",
+    "competencyRequired": [
+      "Connaissance des environnements Microsoft Windows et Microsoft 365",
+      "Connaissance des matériels informatiques, périphériques et outils bureautiques",
+      "Notions en administration des réseaux et systèmes",
+      "Connaissance des principes de cybersécurité et des bonnes pratiques de sécurité informatique",
+      "Anglais technique"
+    ]
+  },
+  "eligibilityToWorkRequirement": "Durée de résidence exigée pour le recrutement sur titre au moins égale à 10 ans",
+  "employerOverview": "Deuxième commune de Nouvelle-Calédonie avec ses 36 000 habitants, DUMBEA s'affiche comme une ville d'avenir, dynamique, vivante, et multiculturelle dans laquelle il fait bon vivre.",
+  "employmentType": "FULL_TIME",
+  "employmentUnit": {
+    "@type": "OrganizationalUnit",
+    "name": "Service des systèmes d'information",
+    "url": null,
+    "logo": null
+  },
+  "estimatedSalary": null,
+  "experienceInPlaceOfEducation": null,
+  "experienceRequirements": null,
+  "hiringOrganization": {
+    "@type": "Organization",
+    "name": "Ville de Dumbéa"
+  },
+  "incentiveCompensation": null,
+  "industry": "Service public",
+  "jobBenefits": null,
+  "jobDuration": null,
+  "jobImmediateStart": false,
+  "jobLocation": {
+    "@type": "Place",
+    "name": "Hôtel de ville",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "66 avenue de la vallée",
+      "addressLocality": "Dumbéa",
+      "addressRegion": "Province Sud",
+      "addressCountry": "NC",
+      "province": "province Sud",
+      "postalCode": "98835"
+    }
+  },
+  "jobLocationType": null,
+  "jobStartDate": "2027-01-01",
+  "occupationalCategory": [
+    "Système d'information"
+  ],
+  "physicalRequirement": "Manipulation et transport de matériels informatiques",
+  "qualifications": "Permis B souhaité",
+  "relevantOccupation": {
+    "@type": "Occupation",
+    "name": "Technicien de maintenance"
+  },
+  "responsibilities": [
+    "Assurer l'installation, la configuration et le renouvellement des postes de travail, périphériques et logiciels",
+    "Prendre en charge les demandes et incidents des utilisateurs, en assurer le diagnostic, le traitement et le suivi",
+    "Réaliser les opérations de maintenance préventive et corrective de premier niveau",
+    "Accompagner, conseiller et former les utilisateurs dans l'utilisation des outils numériques",
+    "Gérer les comptes utilisateurs, les profils et les droits d'accès conformément aux procédures en vigueur",
+    "Assurer la gestion administrative et technique du parc informatique et téléphonique de la collectivité",
+    "Participer à la définition des besoins matériels en lien avec les services utilisateurs",
+    "Effectuer les demandes de devis, assurer le suivi des commandes et entretenir des relations de qualité avec les fournisseurs et prestataires",
+    "Réceptionner, contrôler et enregistrer les équipements acquis",
+    "Assurer l'immatriculation, l'étiquetage et la traçabilité des matériels informatiques",
+    "Réaliser les inventaires périodiques du parc et garantir la fiabilité des données patrimoniales",
+    "Organiser et suivre les opérations de réforme, de recyclage et de destruction des équipements conformément aux procédures de la collectivité",
+    "Assurer la gestion des stocks de matériels, périphériques et consommables",
+    "Participer au suivi des contrats de maintenance et des garanties fournisseurs",
+    "Assurer la permanence informatique lors des séances du conseil municipal",
+    "Participer à la préparation technique et au support informatique des manifestations organisées par la collectivité, notamment la fête de la ville",
+    "Participer à l'organisation et à la mise en œuvre des dispositifs informatiques nécessaires à la tenue des opérations électorales",
+    "Contribuer au déploiement des projets numériques portés par la collectivité"
+  ],
+  "salaryCurrency": null,
+  "securityClearanceRequirement": null,
+  "sensoryRequirement": null,
+  "skills": [
+    "Diagnostiquer et résoudre les incidents matériels et logiciels",
+    "Installer, configurer et maintenir un poste de travail informatique",
+    "Gérer un parc informatique et tenir à jour les inventaires",
+    "Rédiger des procédures et documentations techniques",
+    "Former et accompagner les utilisateurs",
+    "Prioriser les demandes et respecter les délais d'intervention",
+    "Utiliser un outil de gestion des tickets et de suivi d'activité",
+    "Sens du service public et de la satisfaction des utilisateurs",
+    "Aisance relationnelle et qualité de communication avec les fournisseurs, prestataires et partenaires",
+    "Capacité à représenter le service lors des interventions auprès des directions et services municipaux",
+    "Rigueur et fiabilité dans la gestion du patrimoine informatique"
+  ],
+  "specialCommitments": "Interventions ponctuelles en dehors des horaires habituels de service lors d'opérations techniques, de manifestations communales, de conseils municipaux ou d'échéances électorales",
+  "title": "Technicien de maintenance poste de travail et gestionnaire de parc informatique",
+  "totalJobOpenings": 4,
+  "validThrough": "2026-12-25",
+  "workHours": "Interventions ponctuelles en dehors des horaires habituels",
+  "champs_open_data": 9,
+  "employeur_sigle": "VILLE-DE-DUMBEA",
+  "collectivite": "Ville de Dumbéa",
+  "direction": "ADMINISTRATIVE ET FINANCIERE",
+  "direction_source": "document",
+  "employeur_source": "document",
+  "famille_respnc": "Système d'information",
+  "famille_source": "respnc",
+  "famille_score": 0.945,
+  "dossier": "systeme-d-information"
+}
