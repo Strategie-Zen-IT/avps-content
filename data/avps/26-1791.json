@@ -1,0 +1,175 @@
+{
+  "additionalType": {
+    "corpsDomaine": "Adjoint administratif",
+    "direction": "COMMUNE DE KOUMAC",
+    "uniteOrganisationnelle": "Point Information Jeunesse",
+    "nbAgentsEncadres": 0,
+    "superieurHierarchique": "Maire, secrétaire générale et coordinatrice du CLSPD",
+    "placeOrganigramme": null,
+    "relationsFonctionnelles": [
+      "Centre Information Jeunesse de Nouvelle-Calédonie (CIJNC)",
+      "CLSPD de Koumac",
+      "Services communaux"
+    ],
+    "informationsLibres": [
+      {
+        "@type": "PropertyValue",
+        "name": "Durée de résidence exigée pour le recrutement sans concours d'un adjoint administratif",
+        "value": "Au moins égale à 10 ans"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Contrainte du poste",
+        "value": "Accueil du public parfois difficile"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Informations complémentaires",
+        "value": "Possibilité de travail en week-end"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Fiche d'emploi générique RESPNC",
+        "value": "https://drhfpnc.gouv.nc/sites/default/files/atoms/files/12952088.PDF"
+      }
+    ]
+  },
+  "alternateName": null,
+  "description": "Placé sous l'autorité du Maire, de la secrétaire générale et de la coordinatrice du CLSPD, l'animateur informateur jeunesse (H/F) contribue, par ses missions, au déploiement d'une offre de services généraliste et d'éducation à l'information. Il accueille, informe, oriente, accompagne le public avec une attention particulière dédiée au 16-25 ans. Il tisse des partenariats et propose des actions et animations collectives en lien avec les problématiques des jeunes et les thématiques de l'information jeunesse.",
+  "disambiguatingDescription": "Animateur informateur jeunesse au sein du Point Information Jeunesse de la Mairie de Koumac.",
+  "identifier": "26-1791",
+  "image": null,
+  "mainEntityOfPage": null,
+  "name": "Animateur informateur jeunesse",
+  "owner": {
+    "@type": "Organization",
+    "name": "Commune de Koumac"
+  },
+  "potentialAction": null,
+  "sameAs": null,
+  "subjectOf": null,
+  "url": null,
+  "@context": "https://schema.org",
+  "@type": "JobPosting",
+  "applicantLocationRequirements": {
+    "@type": "Area",
+    "name": "Mairie de Koumac",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Avenue Émile FROUIN",
+      "addressLocality": "Koumac",
+      "addressRegion": "Province Nord",
+      "addressCountry": "NC",
+      "province": "province Nord"
+    }
+  },
+  "applicationContact": {
+    "@type": "ContactPoint",
+    "telephone": null,
+    "email": "i.morelli@mairie-koumac.nc"
+  },
+  "baseSalary": null,
+  "datePosted": "2026-12-04",
+  "directApply": false,
+  "educationRequirements": {
+    "credentialCategory": "Bac",
+    "competencyRequired": [
+      "Diplôme d'Etat dans l'animation apprécié (ex. BPJEPS)",
+      "Connaissances générales des acteurs et dispositifs Formation/Insertion/Jeunesse",
+      "Connaître le public adolescent et les jeunes adultes de la commune de Koumac",
+      "Avoir une bonne connaissance du tissu économique"
+    ]
+  },
+  "eligibilityToWorkRequirement": "Durée de résidence exigée pour le recrutement sans concours d'un adjoint administratif : au moins égale à 10 ans",
+  "employerOverview": "La Mairie de Koumac déploie des services d'animation et d'information à destination de la jeunesse en lien avec le Centre Information Jeunesse de Nouvelle-Calédonie (CIJNC) et le CLSPD.",
+  "employmentType": "FULL_TIME",
+  "employmentUnit": {
+    "@type": "OrganizationalUnit",
+    "name": "Point Information Jeunesse",
+    "url": null,
+    "logo": null
+  },
+  "estimatedSalary": null,
+  "experienceInPlaceOfEducation": null,
+  "experienceRequirements": "Expérience dans l'accueil et l'information du public, de préférence le public adolescent et jeunes adultes",
+  "hiringOrganization": {
+    "@type": "Organization",
+    "name": "Commune de Koumac"
+  },
+  "incentiveCompensation": null,
+  "industry": "Service public",
+  "jobBenefits": null,
+  "jobDuration": null,
+  "jobImmediateStart": true,
+  "jobLocation": {
+    "@type": "Place",
+    "name": "Point Information Jeunesse",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Avenue Émile FROUIN",
+      "addressLocality": "Koumac",
+      "addressRegion": "Province Nord",
+      "addressCountry": "NC",
+      "province": "province Nord",
+      "postalCode": "98850"
+    }
+  },
+  "jobLocationType": null,
+  "jobStartDate": "Immédiatement",
+  "occupationalCategory": [
+    "Animation",
+    "Administration générale"
+  ],
+  "physicalRequirement": null,
+  "qualifications": "Diplôme d'Etat dans l'animation apprécié (ex. BPJEPS)",
+  "relevantOccupation": {
+    "@type": "Occupation",
+    "name": "Educateur jeunesse et sport"
+  },
+  "responsibilities": [
+    "Accueillir, informer et orienter de façon physique et dématérialisée sur les thématiques de l'Information Jeunesse (IJ)",
+    "Accompagner de façon personnalisée les usagers (écoute active, reformulation de la demande...)",
+    "Assister le/la conseille(re) en insertion sur l'organisation et l'animation de l'espace d'accueil ainsi que sur l'accès des usagers à l'Espace Public Numérique",
+    "Concevoir, mettre en œuvre des actions partenariales et animer le réseau de partenaires",
+    "Concevoir et animer des séances d'information collectives sur les thématiques de l'Information Jeunesse",
+    "Suivre les aspects matériels liés aux projets (logistique, gestion de matériel...)",
+    "Participer à l'élaboration d'outil de communication",
+    "Participer à l'élaboration du programme d'activités du secteur 16-25 ans",
+    "Promouvoir le PIJ",
+    "Être en contact avec le réseau Information Jeunesse et participer à des forums, colloques, journée de travail de l'IJ",
+    "Participer aux réunions collectives organisées par le CIJNC",
+    "Participer aux grandes initiatives ponctuelles du CIJNC",
+    "Participer aux réunions collectives et aux grandes initiatives ponctuelles organisées par le service CLSPD",
+    "Participer à la démarche de prévention de proximité auprès des jeunes",
+    "Promouvoir la citoyenneté, le respect des règles collectives et le vivre-ensemble",
+    "Assurer un rôle de relai entre les jeunes, le service CLSPD, les acteurs sociaux et les partenaires de la prévention",
+    "Participer aux réunions, groupes de travail et actions partenariales du CLSPD"
+  ],
+  "salaryCurrency": null,
+  "securityClearanceRequirement": null,
+  "sensoryRequirement": null,
+  "skills": [
+    "Avoir le sens du service public",
+    "Avoir des capacités de rédaction et maîtrise de l'outil informatique",
+    "Avoir des capacités d'animation et aisance à l'oral",
+    "Avoir le sens du travail en équipe, du contact et de l'ouverture d'esprit",
+    "Avoir des capacités d'adaptation et de polyvalence",
+    "Être impérativement ponctuel(le) (accueil du public), rigoureux(se)",
+    "Être patient(e), diplomate, vigilant(e), discret(e), dynamique"
+  ],
+  "specialCommitments": "Possibilité de travail en week-end",
+  "title": "Animateur informateur jeunesse",
+  "totalJobOpenings": 1,
+  "validThrough": "2026-12-25",
+  "workHours": "Nécessité d'une organisation de travail pour concilier une disponibilité au public et le traitement de dossiers",
+  "champs_open_data": 7,
+  "employeur_sigle": "COMMUNE-DE-KOUMAC",
+  "collectivite": "Commune de Koumac",
+  "direction": "COMMUNE DE KOUMAC",
+  "direction_source": "document",
+  "employeur_source": "document",
+  "famille_respnc": "Animation",
+  "famille_source": "respnc",
+  "famille_score": 0.829,
+  "dossier": "animation"
+}
