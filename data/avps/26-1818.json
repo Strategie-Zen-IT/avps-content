@@ -1,0 +1,154 @@
+{
+  "additionalType": {
+    "corpsDomaine": "Attaché",
+    "direction": "DIRECTION DE LA POLITIQUE DE LA VILLE",
+    "uniteOrganisationnelle": "Service coordination administrative et financière",
+    "nbAgentsEncadres": 10,
+    "superieurHierarchique": "Directeur de la politique de la Ville",
+    "placeOrganigramme": "Sous l'autorité du directeur de la politique de la Ville",
+    "relationsFonctionnelles": [
+      "Directions supports"
+    ],
+    "informationsLibres": [
+      {
+        "@type": "PropertyValue",
+        "name": "Poste à pourvoir",
+        "value": "Susceptible d'être vacant"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Fiche d'emploi générique RESPNC",
+        "value": "https://drhfpnc.gouv.nc/sites/default/files/atoms/files/12953004.PDF"
+      }
+    ]
+  },
+  "alternateName": null,
+  "description": "La ville de Nouméa et ses 1 500 collaborateurs sont engagés quotidiennement au service des 86 000 Nouméens. Ils œuvrent au développement de la Ville avec plus de 200 équipements et services en lien avec les nombreux domaines de compétence dévolus à la Commune. Placée sous l'autorité du secrétaire général adjoint en charge du pôle vie locale, la direction politique de la ville a pour mission principale de répondre aux ambitions fixées par l'Exécutif municipal avec une Ville solidaire et à l'écoute des quartiers et de la population.",
+  "disambiguatingDescription": "Chef du service coordination administrative et financière au sein de la direction de la politique de la Ville de la Mairie de Nouméa.",
+  "identifier": "26-1818",
+  "image": null,
+  "mainEntityOfPage": null,
+  "name": "Chef du service coordination administrative et financière",
+  "owner": {
+    "@type": "Organization",
+    "name": "Ville de Nouméa"
+  },
+  "potentialAction": null,
+  "sameAs": null,
+  "subjectOf": null,
+  "url": null,
+  "@context": "https://schema.org",
+  "@type": "JobPosting",
+  "applicantLocationRequirements": null,
+  "applicationContact": {
+    "@type": "ContactPoint",
+    "telephone": "27.07.02",
+    "email": "agnes.letellier@ville-noumea.nc"
+  },
+  "baseSalary": null,
+  "datePosted": "2026-12-04",
+  "directApply": false,
+  "educationRequirements": {
+    "credentialCategory": "Bac+3",
+    "competencyRequired": [
+      "Diplôme de niveau 6 (BAC+3) minimum ou équivalent souhaité",
+      "Maîtrise des techniques de communication écrite et orale, et des outils bureautiques et informatiques",
+      "Maîtrise de l'organisation et des procédures administratives et budgétaires de la collectivité, ainsi que de la comptabilité publique"
+    ]
+  },
+  "eligibilityToWorkRequirement": null,
+  "employerOverview": "La ville de Nouméa et ses 1 500 collaborateurs sont engagés quotidiennement au service des 86 000 Nouméens. Ils œuvrent au développement de la Ville avec plus de 200 équipements et services en lien avec les nombreux domaines de compétence dévolus à la Commune.",
+  "employmentType": "FULL_TIME",
+  "employmentUnit": {
+    "@type": "OrganizationalUnit",
+    "name": "Mairie de Nouméa",
+    "url": null,
+    "logo": null
+  },
+  "estimatedSalary": null,
+  "experienceInPlaceOfEducation": null,
+  "experienceRequirements": "Expérience significative sur un poste similaire fortement souhaitée",
+  "hiringOrganization": {
+    "@type": "Organization",
+    "name": "Ville de Nouméa"
+  },
+  "incentiveCompensation": null,
+  "industry": "Service public",
+  "jobBenefits": null,
+  "jobDuration": null,
+  "jobImmediateStart": null,
+  "jobLocation": {
+    "@type": "Place",
+    "name": "Mairie de Nouméa",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "16 rue du général Mangin",
+      "addressLocality": "Nouméa",
+      "addressRegion": "Province Sud",
+      "addressCountry": "NC",
+      "province": "province Sud",
+      "postalCode": "98800"
+    }
+  },
+  "jobLocationType": null,
+  "jobStartDate": null,
+  "occupationalCategory": [
+    "Administration générale",
+    "Finances et budget"
+  ],
+  "physicalRequirement": null,
+  "qualifications": "Permis B nécessaire",
+  "relevantOccupation": {
+    "@type": "Occupation",
+    "name": "Contrôleur financier"
+  },
+  "responsibilities": [
+    "Assurer, contrôler et coordonner la gestion administrative, financière et logistique de la direction",
+    "Superviser et coordonner la commission communale pour l'accessibilité des personnes handicapées, et le suivi administratif des mesures pénales et du conseil des droits et devoirs des familles",
+    "Assurer la gestion du dispositif des maisons des associations",
+    "Assister le directeur dans la gestion quotidienne des dossiers",
+    "Accompagner, encadrer le personnel et l'activité du service",
+    "Préparer le budget et suivre l'exécution budgétaire en veillant au respect des règles et des procédures comptables",
+    "Rédiger et suivre la partie financière des marchés et des appels à concurrence de la direction",
+    "Gérer le courrier de la direction et contrôler son traitement par les services",
+    "Rédiger certains courriers et notes de direction (notes de service, délibérations, courriers, éléments de réponse, etc.)",
+    "Préparer des dossiers thématiques et vérifier les documents destinés à être validés par le directeur",
+    "Gérer et superviser la logistique et les moyens de la direction : stocks de fournitures et produits d'entretien, entretien des locaux, etc.",
+    "Superviser l'accueil physique et téléphonique à la direction",
+    "Établir et actualiser les tableaux de bord nécessaires à la direction",
+    "Alimenter le réseau interne de la direction et les bases de modèles",
+    "Analyser les données de l'activité comptable, budgétaire et des ressources humaines",
+    "Centraliser et assurer un relai avec les directions supports",
+    "Mettre en place, en accord avec le directeur et en coordination avec les services, les procédures internes"
+  ],
+  "salaryCurrency": null,
+  "securityClearanceRequirement": null,
+  "sensoryRequirement": null,
+  "skills": [
+    "Rigueur",
+    "Méthode",
+    "Bon relationnel",
+    "Discrétion",
+    "Sens du travail en équipe",
+    "Organisation",
+    "Anticipation",
+    "Autonomie",
+    "Esprit de synthèse",
+    "Esprit d'analyse"
+  ],
+  "specialCommitments": null,
+  "title": "Chef du service coordination administrative et financière",
+  "totalJobOpenings": 1,
+  "validThrough": "2026-12-25",
+  "workHours": null,
+  "champs_open_data": 8,
+  "employeur_sigle": "VILLE-DE-NOUMEA",
+  "collectivite": "Ville de Nouméa",
+  "direction": "DIRECTION DE LA POLITIQUE DE LA VILLE",
+  "direction_source": "document",
+  "employeur_source": "document",
+  "famille_respnc": "Finances et budget",
+  "famille_source": "respnc",
+  "famille_score": 0.785,
+  "dossier": "finances-et-budget"
+}
