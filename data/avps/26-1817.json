@@ -1,0 +1,143 @@
+{
+  "additionalType": {
+    "corpsDomaine": "Rédacteur",
+    "direction": "JURIDIQUE ET DE LA COORDINATION ADMINISTRATIVE",
+    "uniteOrganisationnelle": "Service de la coordination administrative",
+    "nbAgentsEncadres": 0,
+    "superieurHierarchique": "Chef de service",
+    "placeOrganigramme": "Sous l'autorité du secrétaire général adjoint en charge du pôle ressources",
+    "relationsFonctionnelles": [
+      "Cabinet",
+      "Secrétariat général",
+      "Directions municipales"
+    ],
+    "informationsLibres": [
+      {
+        "@type": "PropertyValue",
+        "name": "Poste à pourvoir",
+        "value": "Mars 2027"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Fiche d'emploi générique RESPNC",
+        "value": "https://drhfpnc.gouv.nc/sites/default/files/atoms/files/12957150.PDF"
+      }
+    ]
+  },
+  "alternateName": null,
+  "description": "La ville de Nouméa et ses 1 500 collaborateurs sont engagés quotidiennement au service des 86.000 Nouméens. Ils œuvrent au développement de la Ville avec plus de 200 équipements et services en lien avec les nombreux domaines de compétence dévolus à la commune.",
+  "disambiguatingDescription": null,
+  "identifier": "26-1817",
+  "image": null,
+  "mainEntityOfPage": null,
+  "name": "1 Chef de service adjoint (service de la coordination administrative)",
+  "owner": {
+    "@type": "Organization",
+    "name": "Ville de Nouméa"
+  },
+  "potentialAction": null,
+  "sameAs": null,
+  "subjectOf": null,
+  "url": null,
+  "@context": "https://schema.org",
+  "@type": "JobPosting",
+  "applicantLocationRequirements": null,
+  "applicationContact": {
+    "@type": "ContactPoint",
+    "telephone": "24.49.95",
+    "email": "celine.martini@ville-noumea.nc"
+  },
+  "baseSalary": null,
+  "datePosted": "2026-12-04",
+  "directApply": false,
+  "educationRequirements": {
+    "credentialCategory": "Bac",
+    "competencyRequired": [
+      "Une maîtrise parfaite de la langue française est essentielle, à l'oral comme à l'écrit",
+      "Des connaissances en droit public et une expérience en collectivité seront appréciées",
+      "Connaissance des structures et du fonctionnement de l'administration et des institutions de la Nouvelle-Calédonie"
+    ]
+  },
+  "eligibilityToWorkRequirement": null,
+  "employerOverview": "La ville de Nouméa et ses 1 500 collaborateurs sont engagés quotidiennement au service des 86.000 Nouméens. Ils œuvrent au développement de la Ville avec plus de 200 équipements et services en lien avec les nombreux domaines de compétence dévolus à la commune.",
+  "employmentType": "FULL_TIME",
+  "employmentUnit": {
+    "@type": "OrganizationalUnit",
+    "name": "Mairie de Nouméa",
+    "url": null,
+    "logo": null
+  },
+  "estimatedSalary": null,
+  "experienceInPlaceOfEducation": null,
+  "experienceRequirements": "Des connaissances en droit public et une expérience en collectivité seront appréciées",
+  "hiringOrganization": {
+    "@type": "Organization",
+    "name": "Ville de Nouméa"
+  },
+  "incentiveCompensation": null,
+  "industry": "Service public",
+  "jobBenefits": null,
+  "jobDuration": null,
+  "jobImmediateStart": false,
+  "jobLocation": {
+    "@type": "Place",
+    "name": "Hôtel de Ville",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "16, rue du général Mangin",
+      "addressLocality": "Nouméa",
+      "addressRegion": "Province Sud",
+      "addressCountry": "NC",
+      "province": "province Sud",
+      "postalCode": "98800"
+    }
+  },
+  "jobLocationType": null,
+  "jobStartDate": "2027-03-01",
+  "occupationalCategory": [
+    "Administration générale"
+  ],
+  "physicalRequirement": null,
+  "qualifications": null,
+  "relevantOccupation": {
+    "@type": "Occupation",
+    "name": "Assistant administratif"
+  },
+  "responsibilities": [
+    "Superviser l'intégralité du cycle de vie du courrier (entrant et sortant) et des actes (hors délibérations), et notamment la bonne affectation, le contrôle qualité et la diffusion",
+    "Assurer la coordination entre le service, le cabinet, le secrétariat général et les directions municipales",
+    "Rédiger et mettre en oeuvre les procédures pour améliorer l'efficacité du service et participer à l'optimisation des ressources",
+    "Accompagner les agents dans l'utilisation des outils et des bonnes pratiques de gestion administrative",
+    "Participer à la coordination des actions d'accompagnement et de formation des agents communaux à l'utilisation des applications métiers",
+    "Instruire des dossiers complexes, assurer le suivi comptable des dépenses et produire des rapports d'activité",
+    "Assurer la suppléance du chef de service en son absence"
+  ],
+  "salaryCurrency": null,
+  "securityClearanceRequirement": null,
+  "sensoryRequirement": null,
+  "skills": [
+    "Gérer les imprévus",
+    "Rigueur et méthode",
+    "Sens de l'organisation",
+    "Autonomie et sens de l'initiative",
+    "Forte capacité d'adaptation et sens de la pédagogie",
+    "Bon sens de la communication",
+    "Confidentialité",
+    "Maîtrise des outils informatiques et des logiciels de bureautique"
+  ],
+  "specialCommitments": null,
+  "title": "1 Chef de service adjoint (service de la coordination administrative)",
+  "totalJobOpenings": 4,
+  "validThrough": "2026-12-25",
+  "workHours": null,
+  "champs_open_data": 9,
+  "employeur_sigle": "VILLE-DE-NOUMEA",
+  "collectivite": "Ville de Nouméa",
+  "direction": "JURIDIQUE ET DE LA COORDINATION ADMINISTRATIVE",
+  "direction_source": "document",
+  "employeur_source": "document",
+  "famille_respnc": "Administration générale",
+  "famille_source": "respnc",
+  "famille_score": 0.826,
+  "dossier": "administration-generale"
+}
