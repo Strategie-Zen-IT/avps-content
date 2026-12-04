@@ -1,0 +1,167 @@
+{
+  "additionalType": {
+    "corpsDomaine": "Rédacteur",
+    "direction": "CENTRE HOSPITALIER TERRITORIAL \"GASTON BOURRET\"",
+    "uniteOrganisationnelle": null,
+    "nbAgentsEncadres": 0,
+    "superieurHierarchique": "Directrice des soins",
+    "placeOrganigramme": null,
+    "relationsFonctionnelles": [
+      "Direction des Affaire Médicales",
+      "Commission des soins infirmiers, de rééducation et médico-techniques (CSIRMT)",
+      "IFPSS NC",
+      "Instituts de formation"
+    ],
+    "informationsLibres": [
+      {
+        "@type": "PropertyValue",
+        "name": "Poste à pourvoir",
+        "value": "Janvier 2027"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Durée de résidence exigée pour le recrutement sur titre",
+        "value": "Non spécifiée"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Service RH de la collectivité",
+        "value": "Direction des Ressources Humaines / Cellule recrutement"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Adresse de dépôt du dossier",
+        "value": "Direction des Ressources Humaines - Cellule recrutement - Médipôle Koutio"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Adresse postale",
+        "value": "BP J5-98849 - Nouméa cedex"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Courriel de la collectivité",
+        "value": "kelly.miloud@cht.nc"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Fiche d'emploi générique RESPNC",
+        "value": "https://drhfpnc.gouv.nc/sites/default/files/atoms/files/12957152.PDF"
+      }
+    ]
+  },
+  "alternateName": null,
+  "description": "Assurer un appui administratif, organisationnel et documentaire fiable à la DCS, contribuer à la fluidité de son fonctionnement et faciliter la coordination entre la direction, l'encadrement, les instances, les services de soins et les partenaires. L'assistante de direction exerce une fonction d'interface, d'anticipation et de sécurisation des échéances, dans le respect strict de la confidentialité.",
+  "disambiguatingDescription": "Poste d'assistant de direction au sein de la Direction de la coordination des soins du Centre Hospitalier Territorial.",
+  "identifier": "26-1827",
+  "image": null,
+  "mainEntityOfPage": null,
+  "name": "Assistant(e) de direction - DCS",
+  "owner": {
+    "@type": "Organization",
+    "name": "Centre hospitalier territorial \"Gaston Bourret\""
+  },
+  "potentialAction": null,
+  "sameAs": null,
+  "subjectOf": null,
+  "url": null,
+  "@context": "https://schema.org",
+  "@type": "JobPosting",
+  "applicantLocationRequirements": null,
+  "applicationContact": {
+    "@type": "ContactPoint",
+    "telephone": null,
+    "email": "laurence.tuikalepa-bouton@cht.nc"
+  },
+  "baseSalary": null,
+  "datePosted": "2026-12-04",
+  "directApply": false,
+  "educationRequirements": {
+    "credentialCategory": "Bac+2",
+    "competencyRequired": [
+      "Diplôme de niveau 4 minimum",
+      "Maîtrise de Microsoft 365 : Outlook, Word, Excel, PowerPoint, OneNote, Forms, Teams, Planner et SharePoint",
+      "Connaissance de l'organisation du CHT et de l'environnement sanitaire"
+    ]
+  },
+  "eligibilityToWorkRequirement": null,
+  "employerOverview": null,
+  "employmentType": "FULL_TIME",
+  "employmentUnit": null,
+  "estimatedSalary": null,
+  "experienceInPlaceOfEducation": null,
+  "experienceRequirements": "Expérience sur un poste d'assistanat de direction fortement souhaitée",
+  "hiringOrganization": {
+    "@type": "Organization",
+    "name": "Centre hospitalier territorial \"Gaston Bourret\""
+  },
+  "incentiveCompensation": null,
+  "industry": "Santé",
+  "jobBenefits": "Grilles indiciaires de la fonction publique de Nouvelle-Calédonie (cadre de l'administration générale)",
+  "jobDuration": null,
+  "jobImmediateStart": false,
+  "jobLocation": {
+    "@type": "Place",
+    "name": "Médipôle Koutio",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": null,
+      "addressLocality": "Dumbéa",
+      "addressRegion": "Province Sud",
+      "addressCountry": "NC",
+      "province": "province Sud",
+      "postalCode": "98835"
+    }
+  },
+  "jobLocationType": null,
+  "jobStartDate": "2027-01-01",
+  "occupationalCategory": [
+    "Administration générale"
+  ],
+  "physicalRequirement": null,
+  "qualifications": null,
+  "relevantOccupation": {
+    "@type": "Occupation",
+    "name": "Assistant de direction"
+  },
+  "responsibilities": [
+    "Gérer les agendas de la directrice des soins et de la DCS, préparer rendez-vous, réunions et dossiers",
+    "Filtrer et orienter les sollicitations, alerter sur les échéances, urgences et arbitrages",
+    "Organiser les réunions, collèges de cadres et journées managériales (ordres du jour, convocations, comptes rendus)",
+    "Organiser l'intégration des nouveaux cadres et gérer les moyens administratifs de la direction",
+    "Gérer les courriers entrants et sortants, rédiger notes, rapports, tableaux de bord et présentations",
+    "Assurer le classement, l'archivage et la mise à jour des espaces documentaires (intranet, SharePoint, Teams)",
+    "Suivre administrativement les effectifs de la DCS et préparer les appels à candidatures et à projets",
+    "Élaborer les plannings de gardes et de permanences des cadres",
+    "Organiser et suivre les réunions de la CSIRMT : convocations, dossiers, procès-verbaux et avis",
+    "Tenir à jour le calendrier, les mandats et la gestion documentaire, et contribuer aux élections et événements",
+    "Coordonner le suivi administratif des stages et du tutorat, en lien avec les cadres supérieurs, l'IFPSS NC et les instituts de formation",
+    "Contribuer au suivi de dossiers transversaux et apporter un appui ponctuel selon les arbitrages de la direction"
+  ],
+  "salaryCurrency": null,
+  "securityClearanceRequirement": null,
+  "sensoryRequirement": null,
+  "skills": [
+    "Gérer plusieurs agendas",
+    "Prioriser",
+    "Planifier",
+    "Anticiper les échéances",
+    "Discrétion",
+    "Respect absolu de la confidentialité"
+  ],
+  "specialCommitments": null,
+  "title": "Assistant(e) de direction - DCS",
+  "totalJobOpenings": 4,
+  "validThrough": "2026-12-25",
+  "workHours": "Travail en horaires de journée",
+  "champs_open_data": 13,
+  "employeur_sigle": "CHT",
+  "collectivite": "Centre hospitalier territorial \"Gaston Bourret\"",
+  "direction": "CENTRE HOSPITALIER TERRITORIAL \"GASTON BOURRET\"",
+  "direction_source": "source",
+  "employeur_source": "source",
+  "famille_respnc": "Administration générale",
+  "famille_source": "respnc",
+  "famille_score": 0.888,
+  "dossier": "administration-generale"
+}
