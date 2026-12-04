@@ -1,0 +1,180 @@
+{
+  "additionalType": {
+    "corpsDomaine": "Adjoint administratif",
+    "direction": "ADMINISTRATIVE ET FINANCIERE",
+    "uniteOrganisationnelle": "Service des élections et de l'état-civil",
+    "nbAgentsEncadres": 0,
+    "superieurHierarchique": "Chef de service des élections et de l'état civil et chef de la Cellule de l'état civil",
+    "placeOrganigramme": null,
+    "relationsFonctionnelles": [
+      "Service des ressources humaines et de la rémunération",
+      "Service administratif et comptable",
+      "Service des finances et du budget",
+      "Service des systèmes d'information"
+    ],
+    "informationsLibres": [
+      {
+        "@type": "PropertyValue",
+        "name": "Durée de résidence exigée",
+        "value": "Au moins égale à 10 ans pour le recrutement sans concours des adjoints administratifs"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Caractéristiques particulières de l'emploi",
+        "value": "Ouverture en continu avec une pause de 30 minutes. Présence en poste en dehors des horaires de service sur des périodes spécifiques (inscriptions sur les listes électorales, élections, mariages, etc...)"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Fiche d'emploi générique RESPNC",
+        "value": "https://drhfpnc.gouv.nc/sites/default/files/atoms/files/12955394.PDF"
+      }
+    ]
+  },
+  "alternateName": null,
+  "description": "Deuxième commune de Nouvelle-Calédonie avec ses 36 000 habitants, DUMBEA s'affiche comme une ville d'avenir, dynamique, vivante, et multiculturelle dans laquelle il fait bon vivre. Sa richesse est de réunir à la fois un caractère très urbain au sud et plus rural au nord.",
+  "disambiguatingDescription": null,
+  "identifier": "26-1793",
+  "image": null,
+  "mainEntityOfPage": null,
+  "name": "Gestionnaire état civil polyvalent",
+  "owner": {
+    "@type": "Organization",
+    "name": "Ville de Dumbéa"
+  },
+  "potentialAction": null,
+  "sameAs": null,
+  "subjectOf": null,
+  "url": null,
+  "@context": "https://schema.org",
+  "@type": "JobPosting",
+  "applicantLocationRequirements": {
+    "@type": "Area",
+    "name": "Hôtel de Ville de Dumbéa",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "66 Avenue de la Vallée",
+      "addressLocality": "Dumbéa",
+      "addressRegion": "Province Sud",
+      "addressCountry": "NC",
+      "province": "province Sud"
+    }
+  },
+  "applicationContact": {
+    "@type": "ContactPoint",
+    "telephone": "41.40.00",
+    "email": "olivia.falelavaki@ville-dumbea.nc"
+  },
+  "baseSalary": null,
+  "datePosted": "2026-12-04",
+  "directApply": false,
+  "educationRequirements": {
+    "credentialCategory": null,
+    "competencyRequired": [
+      "Pratique administrative, notamment en matière civile, électorale, et de nationalité",
+      "Maîtrise des techniques de réception et d'accueil",
+      "Connaissance des règles de droit fondamentales en matière d'états civils de droit commun et coutumier",
+      "Techniques rédactionnelles"
+    ]
+  },
+  "eligibilityToWorkRequirement": null,
+  "employerOverview": "Dans l'organigramme général des services de la Ville, la Direction Administrative et Financière regroupe : le service des ressources humaines et de la rémunération, le service administratif et comptable, le service des élections et de l'état-civil, le service des finances et du budget et le service des systèmes d'information.",
+  "employmentType": "FULL_TIME",
+  "employmentUnit": {
+    "@type": "OrganizationalUnit",
+    "name": "Cellule de l'état civil",
+    "url": null,
+    "logo": null
+  },
+  "estimatedSalary": null,
+  "experienceInPlaceOfEducation": null,
+  "experienceRequirements": null,
+  "hiringOrganization": {
+    "@type": "Organization",
+    "name": "Ville de Dumbéa"
+  },
+  "incentiveCompensation": null,
+  "industry": "Service public",
+  "jobBenefits": null,
+  "jobDuration": null,
+  "jobImmediateStart": false,
+  "jobLocation": {
+    "@type": "Place",
+    "name": "Hôtel de Ville de Dumbéa",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "66 Avenue de la Vallée",
+      "addressLocality": "Dumbéa",
+      "addressRegion": "Province Sud",
+      "addressCountry": "NC",
+      "province": "province Sud",
+      "postalCode": "98835"
+    }
+  },
+  "jobLocationType": null,
+  "jobStartDate": "2027-02-01",
+  "occupationalCategory": [
+    "Administration générale",
+    "Population et affaires funéraires"
+  ],
+  "physicalRequirement": null,
+  "qualifications": "Permis B",
+  "relevantOccupation": {
+    "@type": "Occupation",
+    "name": "gestionnaire polyvalent"
+  },
+  "responsibilities": [
+    "Assurer l'accueil physique et téléphonique des usagers",
+    "Réceptionner les déclarations, établir, saisir et enregistrer les actes d'état-civil",
+    "Constituer, enregistrer et suivre les dossiers de mariage",
+    "Assister l'Officier de l'état civil lors des célébrations",
+    "Instruire les demandes d'octroi de concession funéraires",
+    "Assurer la gestion des cimetières communaux, des concessions et des espaces funéraires",
+    "Gérer les demandes d'autorisations de travaux dans les cimetières, en assurer le suivi et la rédaction des arrêtés afférents",
+    "Traiter et enregistrer le courrier de l'état civil",
+    "Assurer le traitement des avis de mention et des livrets de famille",
+    "Tenir à jour les tableaux de bord et les agendas de rendez-vous de la cellule",
+    "Assurer la tenue administrative des registres d'état-civil",
+    "Réaliser la numérisation des actes",
+    "Saisir et mettre en forme les données statistiques",
+    "Instruction liée aux cartes nationales d'identité et aux passeports (réception, saisie des demandes, et délivrance des cartes et passeports)",
+    "Réception des demandes de recensement citoyen",
+    "Réception des demandes d'inscription sur les listes électorales générales et spéciales",
+    "Accueil physique et téléphonique des administrés"
+  ],
+  "salaryCurrency": null,
+  "securityClearanceRequirement": null,
+  "sensoryRequirement": null,
+  "skills": [
+    "Recevoir et renseigner les administrés",
+    "Appliquer des procédures administratives",
+    "Gérer les éventuelles situations conflictuelles",
+    "Maîtriser l'outil informatique",
+    "Maîtriser un logiciel de gestion de l'état civil",
+    "Contrôler la fiabilité et les éléments d'un dossier",
+    "Autonomie sur le poste",
+    "Sens de l'initiative",
+    "Grande polyvalence",
+    "Ponctualité",
+    "Respect des procédures et des échéances",
+    "Rigueur et discrétion",
+    "Sociabilité en toutes circonstances",
+    "Sens du travail en équipe",
+    "Grande disponibilité vis-à-vis des usagers",
+    "Capacité à gérer les situations de tensions dans la relation au public"
+  ],
+  "specialCommitments": null,
+  "title": "Gestionnaire état civil polyvalent",
+  "totalJobOpenings": 4,
+  "validThrough": "2026-12-25",
+  "workHours": "Ouverture en continu avec une pause de 30 minutes",
+  "champs_open_data": 9,
+  "employeur_sigle": "VILLE-DE-DUMBEA",
+  "collectivite": "Ville de Dumbéa",
+  "direction": "ADMINISTRATIVE ET FINANCIERE",
+  "direction_source": "document",
+  "employeur_source": "document",
+  "famille_respnc": "Patrimoine bâti",
+  "famille_source": "respnc",
+  "famille_score": 0.775,
+  "dossier": "patrimoine-bati"
+}
