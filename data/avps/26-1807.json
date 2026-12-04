@@ -1,0 +1,171 @@
+{
+  "additionalType": {
+    "corpsDomaine": "Animateur socio-éducatif",
+    "direction": "DIRECTION DE LA VIE EDUCATIVE ET ASSOCIATIVE -DVEA",
+    "uniteOrganisationnelle": "Cellule création et diffusion artistique et culturelle",
+    "nbAgentsEncadres": 0,
+    "superieurHierarchique": "Chef de cellule",
+    "placeOrganigramme": null,
+    "relationsFonctionnelles": [
+      "Service des cultures et des patrimoines",
+      "Big Up Spot",
+      "Maisons de quartier de Dumbéa",
+      "Services de la DVEA",
+      "Partenaires",
+      "Prestataires"
+    ],
+    "informationsLibres": [
+      {
+        "@type": "PropertyValue",
+        "name": "Durée de résidence exigée pour le recrutement sur titre",
+        "value": "au moins égale à 10 ans"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Caractéristiques particulières de l'emploi",
+        "value": "Horaires atypiques (amplitude variable, travail en soirée, les week-ends, pics d'activités ponctuels), Bonne condition physique, Disponibilité et adaptabilité aux usagers (public, artistes) avec des risques de tension, Conciliation nécessaire entre l'administratif et le travail de terrain"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Fiche d'emploi générique RESPNC",
+        "value": "https://drhfpnc.gouv.nc/sites/default/files/atoms/files/12952078.PDF"
+      }
+    ]
+  },
+  "alternateName": null,
+  "description": "La Direction de la vie éducative et associative est composée de quatre services dont le Service des cultures et des patrimoines au sein duquel est placée la Cellule création et diffusion artistique et culturelle. Les missions principales de la direction sont l'élaboration, la mise en œuvre et la promotion de la politique éducative, associative, sportive et culturelle, ainsi que l'animation de la Ville, tant sur le volet de la vie des quartiers, que de l'évènementiel. Sous l'autorité du chef de cellule, l'agent est impliqué dans la réalisation des projets et des animations relevant de la cellule et du service et plus largement de la DVEA et de la Ville de Dumbéa.",
+  "disambiguatingDescription": "Animateur polyvalent et technique au sein du Big Up Spot et des Maisons de quartier de Dumbéa, assurant la régie technique et l'animation de projets artistiques et culturels.",
+  "identifier": "26-1807",
+  "image": null,
+  "mainEntityOfPage": null,
+  "name": "Animateur polyvalent et technique",
+  "owner": {
+    "@type": "Organization",
+    "name": "Ville de Dumbéa"
+  },
+  "potentialAction": null,
+  "sameAs": null,
+  "subjectOf": null,
+  "url": null,
+  "@context": "https://schema.org",
+  "@type": "JobPosting",
+  "applicantLocationRequirements": {
+    "@type": "AreaServed",
+    "name": "Dumbéa",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": null,
+      "addressLocality": "Dumbéa",
+      "addressRegion": "Province Sud",
+      "addressCountry": "NC",
+      "province": "province Sud"
+    }
+  },
+  "applicationContact": {
+    "@type": "ContactPoint",
+    "telephone": "41.23.07",
+    "email": "emmanuel.aubinais@ville-dumbea.nc"
+  },
+  "baseSalary": null,
+  "datePosted": "2026-12-04",
+  "directApply": false,
+  "educationRequirements": {
+    "credentialCategory": "Diplôme en rapport avec les activités du domaine concerné ou formation de technicien du spectacle vivant",
+    "competencyRequired": [
+      "Méthodes et techniques d'animation",
+      "Maîtrise de la réglementation relative aux ERP",
+      "Bonne connaissance des matériels, logiciels et caractéristiques techniques liées au son, à la lumière, à l'électricité, à l'audiovisuel",
+      "Connaissance des gestes et postures adaptées à la manutention",
+      "Formation SSIAP 1",
+      "Méthodes de diagnostic et de techniques d'inventaire et de stockage"
+    ]
+  },
+  "eligibilityToWorkRequirement": "Durée de résidence exigée pour le recrutement sur titre : au moins égale à 10 ans",
+  "employerOverview": "La Direction de la vie éducative et associative est composée de quatre services dont le Service des cultures et des patrimoines au sein duquel est placée la Cellule création et diffusion artistique et culturelle.",
+  "employmentType": "FULL_TIME",
+  "employmentUnit": {
+    "@type": "OrganizationalUnit",
+    "name": "Big Up Spot et Maisons de quartier de Dumbéa",
+    "url": null,
+    "logo": null
+  },
+  "estimatedSalary": null,
+  "experienceInPlaceOfEducation": null,
+  "experienceRequirements": "Une formation de technicien du spectacle vivant serait appréciée.",
+  "hiringOrganization": {
+    "@type": "Organization",
+    "name": "Ville de Dumbéa"
+  },
+  "incentiveCompensation": null,
+  "industry": "Service public",
+  "jobBenefits": null,
+  "jobDuration": null,
+  "jobImmediateStart": false,
+  "jobLocation": {
+    "@type": "Place",
+    "name": "Big Up Spot et Maisons de quartier de Dumbéa",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "66 avenue de la vallée",
+      "addressLocality": "Dumbéa",
+      "addressRegion": "Province Sud",
+      "addressCountry": "NC",
+      "province": "province Sud",
+      "postalCode": "98835"
+    }
+  },
+  "jobLocationType": null,
+  "jobStartDate": "2027-02-01",
+  "occupationalCategory": [
+    "Animation",
+    "Culture"
+  ],
+  "physicalRequirement": "Bonne condition physique requise pour la manutention et le travail de terrain.",
+  "qualifications": "Permis B obligatoire, Formation SSIAP 1",
+  "relevantOccupation": {
+    "@type": "Occupation",
+    "name": "Animateur"
+  },
+  "responsibilities": [
+    "Participation à la gestion de projets de la Cellule création et diffusion artistique et culturelle notamment en matière de cultures urbaines et des arts de la rue",
+    "Participer à la définition, à la gestion et à l'évaluation des besoins en termes d'actions, de moyens humains et financiers pour assurer le fonctionnement du Big Up Spot",
+    "Assurer la gestion du planning d'ouverture et d'animations du Big Up Spot en collaboration avec les services de la DVEA et des partenaires",
+    "Accueillir et informer les publics et assurer la gestion des inscriptions",
+    "Participation à la conception des projets du Service des cultures et des patrimoines",
+    "Coordination de la technique événementielle sur les actions de la DVEA et plus largement de la Ville (résidences artistiques, évènements et spectacles en décentralisation, cérémonies, mise à disposition, réunions de quartier, etc.)",
+    "Suivi administratif et technique du studio de musique, du Big Up Spot et des équipements de la DVEA (entretien, maintenance, sécurité, gestion des stocks et du matériel)",
+    "Coordination des prestataires pour les interventions techniques sur les manifestations et événements organisés par la municipalité"
+  ],
+  "salaryCurrency": "XPF",
+  "securityClearanceRequirement": null,
+  "sensoryRequirement": null,
+  "skills": [
+    "Définir et ajuster les besoins en matériels et en équipements selon les demandes ou réalités techniques",
+    "Optimiser l'utilisation des équipements et des moyens techniques",
+    "Aménager un plateau et l'espace d'accueil du public",
+    "Appliquer et veiller à l'application des consignes et règles de sécurité",
+    "Maîtrise de l'outil informatique indispensable",
+    "Rigueur, réactivité et sérieux",
+    "Sens de l'intérêt général et du service public",
+    "Respect de la hiérarchie",
+    "Autonomie dans la conduite des activités",
+    "Bon relationnel",
+    "Grande disponibilité",
+    "Aptitude à travailler en flux tendu"
+  ],
+  "specialCommitments": "Astreintes et horaires atypiques liés aux événements (soirées et week-ends).",
+  "title": "Animateur polyvalent et technique",
+  "totalJobOpenings": 4,
+  "validThrough": "2026-12-25",
+  "workHours": "Horaires atypiques avec amplitude variable, travail en soirée et les week-ends",
+  "champs_open_data": 9,
+  "employeur_sigle": "VILLE-DE-DUMBEA",
+  "collectivite": "Ville de Dumbéa",
+  "direction": "DIRECTION DE LA VIE EDUCATIVE ET ASSOCIATIVE -DVEA",
+  "direction_source": "document",
+  "employeur_source": "document",
+  "famille_respnc": "Animation",
+  "famille_source": "respnc",
+  "famille_score": 0.821,
+  "dossier": "animation"
+}
