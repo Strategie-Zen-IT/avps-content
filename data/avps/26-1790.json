@@ -1,0 +1,163 @@
+{
+  "additionalType": {
+    "corpsDomaine": "Manipulateur en électroradiologie",
+    "direction": "CENTRE HOSPITALIER DU NORD",
+    "uniteOrganisationnelle": "Pôle Sanitaire du Nord",
+    "nbAgentsEncadres": 0,
+    "superieurHierarchique": "Coordinatrice des Soins",
+    "placeOrganigramme": null,
+    "relationsFonctionnelles": [
+      "Direction des Ressources Humaines",
+      "Coordinatrice des Soins"
+    ],
+    "informationsLibres": [
+      {
+        "@type": "PropertyValue",
+        "name": "Caractéristiques particulières de l'emploi",
+        "value": "Rythme jour et nuit, travail weekend et jours fériés. Astreinte à domicile en dehors des heures ouvrables. Mobilité occasionnelle possible sur les sites de KOUMAC et POINDIMIÉ"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Fiche d'emploi générique RESPNC",
+        "value": "https://drhfpnc.gouv.nc/sites/default/files/atoms/files/12952056.PDF"
+      }
+    ]
+  },
+  "alternateName": null,
+  "description": "Réaliser des actes relevant de l'imagerie médicale, du scanner et de la télé radiologie qui concourent à la prévention, au dépistage, au diagnostic, au traitement.",
+  "disambiguatingDescription": null,
+  "identifier": "26-1790",
+  "image": null,
+  "mainEntityOfPage": null,
+  "name": "2 Manipulateurs d'electroradiologie médicale",
+  "owner": {
+    "@type": "Organization",
+    "name": "Centre hospitalier du Nord"
+  },
+  "potentialAction": null,
+  "sameAs": null,
+  "subjectOf": null,
+  "url": null,
+  "@context": "https://schema.org",
+  "@type": "JobPosting",
+  "applicantLocationRequirements": {
+    "@type": "Schedule",
+    "name": "Pôle Sanitaire du Nord",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "rue Jimmy WELEPANE derrière la Province Nord à Paiamboué",
+      "addressLocality": "Koné",
+      "addressRegion": "Province Nord",
+      "addressCountry": "NC",
+      "province": "province Nord"
+    }
+  },
+  "applicationContact": {
+    "@type": "ContactPoint",
+    "telephone": "42.65.16",
+    "email": "recrutement@chn.nc"
+  },
+  "baseSalary": null,
+  "datePosted": "2026-12-04",
+  "directApply": false,
+  "educationRequirements": {
+    "credentialCategory": "Diplôme exigé",
+    "competencyRequired": [
+      "Matériel et équipement d'imagerie",
+      "Qualité",
+      "Hygiène hospitalière",
+      "Logiciel dédié en électroradiologie médicale",
+      "Disciplines médicales générales et/ ou scientifiques en fonction du domaine d'activité (radio conventionnelle numérique, scanner)",
+      "Ethique et déontologie médicales",
+      "Radioprotection des patients et du personnel",
+      "FORCOMED (mammographie)",
+      "Communication et relation d'aide"
+    ]
+  },
+  "eligibilityToWorkRequirement": "Durée de résidence exigée pour le recrutement sur titre : au moins égale à 3 ans",
+  "employerOverview": null,
+  "employmentType": "FULL_TIME",
+  "employmentUnit": {
+    "@type": "Organization",
+    "name": "Pôle Sanitaire du Nord",
+    "url": null,
+    "logo": null
+  },
+  "estimatedSalary": null,
+  "experienceInPlaceOfEducation": null,
+  "experienceRequirements": null,
+  "hiringOrganization": {
+    "@type": "Organization",
+    "name": "Centre hospitalier du Nord"
+  },
+  "incentiveCompensation": null,
+  "industry": "Santé",
+  "jobBenefits": null,
+  "jobDuration": null,
+  "jobImmediateStart": false,
+  "jobLocation": {
+    "@type": "Place",
+    "name": "Pôle Sanitaire du Nord",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "rue Jimmy WELEPANE derrière la Province Nord à Paiamboué",
+      "addressLocality": "Koné",
+      "addressRegion": "Province Nord",
+      "addressCountry": "NC",
+      "province": "province Nord",
+      "postalCode": "98860"
+    }
+  },
+  "jobLocationType": null,
+  "jobStartDate": "2027-07-01",
+  "occupationalCategory": [
+    "Santé publique soins"
+  ],
+  "physicalRequirement": null,
+  "qualifications": "FORCOMED (mammographie)",
+  "relevantOccupation": {
+    "@type": "Occupation",
+    "name": "Manipulateur d'électroradiologie médicale"
+  },
+  "responsibilities": [
+    "Réaliser des actes relevant de l'imagerie médicale, du scanner et de la télé radiologie qui concourent à la prévention, au dépistage, au diagnostic, au traitement"
+  ],
+  "salaryCurrency": null,
+  "securityClearanceRequirement": null,
+  "sensoryRequirement": null,
+  "skills": [
+    "Définir et mettre en œuvre les soins et activités thérapeutiques adaptés au patient, relatifs à son domaine de compétence",
+    "Identifier, analyser, évaluer et prévenir les risques relevant de son domaine, définir les actions correctives/préventives",
+    "Travailler en équipe / en réseau",
+    "Adapter et optimiser le fonctionnement des équipements, des installations, des systèmes dans son domaine de compétence",
+    "Définir et pratiquer les actes médicaux les mieux adaptés, relatifs à dans son domaine de compétence",
+    "Créer et développer une relation de confiance et d'aide avec le patient et / ou son entourage",
+    "Évaluer les pratiques professionnelles de soins dans son domaine de compétence",
+    "Utiliser une procédure, un code, un langage, un protocole, une réglementation spécifique à son domaine",
+    "Identifier et diagnostiquer un dysfonctionnement, une panne, le défaut d'un matériel, d'un équipement, une anomalie d'un système, spécifique à son domaine d'activité",
+    "Éduquer, conseiller le patient et son entourage dans le cadre du projet de soins",
+    "Participer à l'encadrement et à l'évaluation des étudiants manipulateurs",
+    "Travail en astreinte",
+    "Adaptabilité",
+    "Autonomie",
+    "Respect",
+    "Sens de l'organisation",
+    "Esprit de synthèse et d'analyse",
+    "Esprit d'équipe"
+  ],
+  "specialCommitments": "Astreinte à domicile en dehors des heures ouvrables",
+  "title": "2 Manipulateurs d'electroradiologie médicale",
+  "totalJobOpenings": 4,
+  "validThrough": "2026-12-25",
+  "workHours": "Rythme jour et nuit, travail weekend et jours fériés",
+  "champs_open_data": 9,
+  "employeur_sigle": "CHN",
+  "collectivite": "Centre hospitalier du Nord",
+  "direction": "CENTRE HOSPITALIER DU NORD",
+  "direction_source": "source",
+  "employeur_source": "source",
+  "famille_respnc": "Santé publique soins",
+  "famille_source": "respnc",
+  "famille_score": 1.0,
+  "dossier": "sante-publique-soins"
+}
