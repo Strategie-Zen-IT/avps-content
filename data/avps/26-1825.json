@@ -1,0 +1,135 @@
+{
+  "additionalType": {
+    "corpsDomaine": "Attaché",
+    "direction": "AUTORITE DE LA CONCURRENCE DE NOUVELLE-CALEDONIE",
+    "uniteOrganisationnelle": null,
+    "nbAgentsEncadres": 0,
+    "superieurHierarchique": "Rapporteure générale",
+    "placeOrganigramme": null,
+    "relationsFonctionnelles": [
+      "Chef du bureau des structures commerciales",
+      "Rapporteurs",
+      "Services administratifs"
+    ],
+    "informationsLibres": [
+      {
+        "@type": "PropertyValue",
+        "name": "Durée de résidence exigée pour le recrutement sur titre",
+        "value": null
+      }
+    ]
+  },
+  "alternateName": null,
+  "description": "L’ACNC est une autorité administrative indépendante, créée par la loi du pays 24 avril 2014 chargée de veiller au libre jeu de la concurrence sur l’ensemble des marchés calédoniens. Elle exerce quatre missions : consultative, préventive, répressive et informative. Les décisions sont prises par un collège composé de cinq membres indépendants, dont le président, membre permanent, et quatre membres non permanents.",
+  "disambiguatingDescription": "L’ACNC recherche un rapporteur au service d’instruction pour un poste à pourvoir le 15 février 2027.",
+  "identifier": "26-1825",
+  "image": null,
+  "mainEntityOfPage": null,
+  "name": "Rapporteur",
+  "owner": {
+    "@type": "Organization",
+    "name": "Autorité de la concurrence de Nouvelle-Calédonie"
+  },
+  "potentialAction": null,
+  "sameAs": null,
+  "subjectOf": null,
+  "url": null,
+  "@context": "https://schema.org",
+  "@type": "JobPosting",
+  "applicantLocationRequirements": null,
+  "applicationContact": {
+    "@type": "ContactPoint",
+    "telephone": "25.14.03",
+    "email": "scharlot@autorite-concurrence.nc"
+  },
+  "baseSalary": null,
+  "datePosted": "2026-12-04",
+  "directApply": false,
+  "educationRequirements": {
+    "credentialCategory": "Bac+5",
+    "competencyRequired": [
+      "Droit (spécialité en droit économique) ou économie (spécialité économie industrielle)",
+      "Droit de la concurrence",
+      "Anglais",
+      "Analyse financière"
+    ]
+  },
+  "eligibilityToWorkRequirement": null,
+  "employerOverview": "L’ACNC est une autorité administrative indépendante, créée par la loi du pays 24 avril 2014 chargée de veiller au libre jeu de la concurrence sur l’ensemble des marchés calédoniens.",
+  "employmentType": "FULL_TIME",
+  "employmentUnit": null,
+  "estimatedSalary": null,
+  "experienceInPlaceOfEducation": null,
+  "experienceRequirements": "Expérience professionnelle significative en matière de droit de la concurrence",
+  "hiringOrganization": {
+    "@type": "Organization",
+    "name": "Autorité de la concurrence de Nouvelle-Calédonie"
+  },
+  "incentiveCompensation": null,
+  "industry": "Service public",
+  "jobBenefits": null,
+  "jobDuration": null,
+  "jobImmediateStart": false,
+  "jobLocation": {
+    "@type": "Place",
+    "name": "Autorité de la concurrence de la Nouvelle-Calédonie",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": null,
+      "addressLocality": "Nouméa",
+      "addressRegion": "Province Sud",
+      "addressCountry": "NC",
+      "province": "province Sud",
+      "postalCode": "98800"
+    }
+  },
+  "jobLocationType": null,
+  "jobStartDate": "2027-02-15",
+  "occupationalCategory": [
+    "Administration générale",
+    "Fiscalité et Trésor / douanes / affaires économiques"
+  ],
+  "physicalRequirement": null,
+  "qualifications": null,
+  "relevantOccupation": null,
+  "responsibilities": [
+    "Instruction des dossiers dont l’Autorité est saisie (pratiques anticoncurrentielles, avis, concentrations, aménagements commerciaux, pratiques restrictives de concurrence)",
+    "Réalisation des actes d’investigation et d’instruction en qualité d’agent assermenté",
+    "Recueil des éléments de preuve et audition des parties et des tiers",
+    "Participation à des opérations de visites et saisies pour des affaires non instruites personnellement",
+    "Gestion d'un portefeuille de dossiers dans le respect du planning d’instruction",
+    "Réalisation des actes d’instruction et d’investigation (évaluations préliminaires, auditions de professionnels, rédaction de rapports, notifications de griefs, propositions de non-lieu)",
+    "Examen des dossiers de concentration et d’opérations liées au commerce de détail comprenant l’évaluation des effets sur le marché et la rédaction du rapport d’instruction",
+    "Recueil de statistiques et recherche de données et informations économiques destinés à l’analyse",
+    "Organisation de la procédure contradictoire (notification de griefs, rapport et phase d’examen approfondi des concentrations)",
+    "Présentation des dossiers en séance"
+  ],
+  "salaryCurrency": null,
+  "securityClearanceRequirement": null,
+  "sensoryRequirement": null,
+  "skills": [
+    "Qualités rédactionnelles et de synthèse",
+    "Capacité à travailler dans des délais très contraints",
+    "Capacité d’adaptation au contexte calédonien",
+    "Polyvalence",
+    "Capacité de dialogue et d’ouverture d’esprit",
+    "Force de proposition et d’innovation",
+    "Respect de la hiérarchie",
+    "Respect des obligations déontologiques d’impartialité et d’objectivité",
+    "Esprit d'équipe"
+  ],
+  "specialCommitments": null,
+  "title": "Rapporteur",
+  "totalJobOpenings": 4,
+  "validThrough": "2026-12-25",
+  "workHours": null,
+  "champs_open_data": 9,
+  "employeur_sigle": "AUTORITE-DE-LA-CONCURRENCE-DE-NOUVELLE-CALEDONIE",
+  "collectivite": "Autorité de la concurrence de Nouvelle-Calédonie",
+  "direction": "AUTORITE DE LA CONCURRENCE DE NOUVELLE-CALEDONIE",
+  "direction_source": "source",
+  "employeur_source": "source",
+  "famille_respnc": "Administration générale",
+  "famille_source": "gemini",
+  "dossier": "administration-generale"
+}
