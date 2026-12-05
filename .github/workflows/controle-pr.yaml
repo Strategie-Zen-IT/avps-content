@@ -1,0 +1,94 @@
+name: Contrôle des PR
+
+# Construit le site COMME EN PRODUCTION sur une pull request, et refuse un build cassé.
+#
+# Jusqu'au 05/12/2026 il n'existait AUCUNE CI sur les PR de ce dépôt : deploy_site.yaml
+# ne tourne que sur `main`. Une montée du thème ou d'une action était donc fusionnée sans
+# le moindre contrôle, et l'on découvrait la casse en production (14/10/2026 : 19 jours
+# sans publication). Ce workflow est le contrôle sur lequel s'appuie la fusion
+# automatique des PR Dependabot (dependabot-fusion.yaml).
+#
+# ⚠️ `paths` : le moteur ouvre et fusionne une PR PAR AVIS, en rafale chaque nuit. Elles
+# ne touchent que content/ et data/ et ne déclenchent PAS ce workflow — sinon chaque
+# rafale lancerait des dizaines de builds complets pour des fiches que le moteur fusionne
+# sans attendre. Seul ce qui peut casser le site TOUT ENTIER est contrôlé ici.
+
+on:
+  pull_request:
+    paths:
+      - '.github/**'
+      - '.gitmodules'
+      - 'themes/**'
+      - 'layouts/**'
+      - 'assets/**'
+      - 'static/**'
+      - 'scripts/**'
+      - 'i18n/**'
+      - 'archetypes/**'
+      - 'hugo.toml'
+
+# Lecture seule : ce workflow exécute le code de la PR (thème, scripts), il ne doit rien
+# pouvoir écrire. C'est dependabot-fusion.yaml, lancé depuis `main`, qui fusionne.
+permissions:
+  contents: read
+
+env:
+  TZ: Pacific/Noumea
+  # Doit rester IDENTIQUE à deploy_site.yaml : on contrôle le build qui partira.
+  HUGO_VERSION: "0.171.0"
+
+concurrency:
+  group: controle-pr-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          submodules: recursive
+          # Historique complet, comme en production : `enableGitInfo` en a besoin.
+          fetch-depth: 0
+
+      - name: Setup Hugo
+        uses: peaceiris/actions-hugo@d1c81a15d4e6dca7086a17b9c2565cb70fd576bf # v3.3.0
+        with:
+          hugo-version: ${{ env.HUGO_VERSION }}
+          extended: true
+
+      # Mêmes commandes que le job `build` de deploy_site.yaml.
+      - name: Build with Hugo
+        run: |
+          mkdir -p data
+          echo "hash: $(git rev-parse --short HEAD)" > data/git_commit.yaml
+          python3 scripts/enrich_descriptions.py
+          python3 scripts/enrich_themes.py
+          hugo --minify
+
+      - name: Contrôle du build
+        run: python3 scripts/controle_build.py public content
+
+      # Liens internes, hors ligne : mêmes arguments que deploy_site.yaml (voir là-bas
+      # pourquoi `--root-dir` et un chemin absolu).
+      - name: Liens internes
+        uses: lycheeverse/lychee-action@e7477775783ea5526144ba13e8db5eec57747ce8 # v2.9.0
+        with:
+          args: >-
+            --offline
+            --root-dir ${{ github.workspace }}/public
+            --exclude-path public/vendor
+            'public/**/*.html'
+          fail: true
+          jobSummary: true
+
+      # Un formateur HTML qui passe sur layouts/ déplace les espaces des actions Go et
+      # casse silencieusement le rendu.
+      - name: Espaces en tête de chaîne Go
+        run: |
+          if grep -rnE '\{\{ *" +[^"]' layouts/; then
+            echo "::error::Une action Go commence par une chaîne à espace initial : un formateur est passé sur layouts/."
+            exit 1
+          fi
+          echo "✅ Aucun espace parasite en tête de chaîne Go."
