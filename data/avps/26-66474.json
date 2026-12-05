@@ -5,7 +5,7 @@
     "uniteOrganisationnelle": "Service de l'industrie",
     "nbAgentsEncadres": 0,
     "superieurHierarchique": "Chef de la section Techniques industrielles",
-    "placeOrganigramme": "Sous l'autorité directe du chef de la section Techniques industrielles",
+    "placeOrganigramme": null,
     "relationsFonctionnelles": [
       "Autorité de Sûreté Nucléaire (ASN)",
       "Institut de Radioprotection et de Sûreté Nucléaire (IRSN)",
@@ -18,12 +18,12 @@
       {
         "@type": "PropertyValue",
         "name": "Durée de résidence exigée",
-        "value": "Au moins égale à 5 ans pour le recrutement sur titre"
+        "value": "Ingénieur 1er et 2ème grade domaine de l'équipement : au moins égale à 5 ans"
       },
       {
         "@type": "PropertyValue",
         "name": "Caractéristiques particulières de l'emploi",
-        "value": "Déplacements fréquents sur l'ensemble du territoire de la Nouvelle-Calédonie, utilisation de matériel spécifique de contrôle, horaires atypiques ponctuels, environnement à risques potentiels et risques de mise en cause de la responsabilité pénale individuelle."
+        "value": "Déplacements fréquents sur l'ensemble du territoire de la Nouvelle-Calédonie à prévoir. Utilisation de matériel spécifique de contrôle, horaires atypiques ponctuels, environnement à risques potentiels et risques de mise en cause de la responsabilité pénale individuelle."
       },
       {
         "@type": "PropertyValue",
@@ -64,7 +64,7 @@
   },
   "alternateName": null,
   "description": "Sous l'autorité directe du chef de la section « Techniques industrielles », l'inspecteur(trice) a pour mission d'assurer la bonne application des politiques publiques et de la réglementation en matière de prévention des risques radiologiques et environnementaux. Il/elle contribue, par son action quotidienne d'instruction et d'inspection sur le terrain, à garantir la sécurité sanitaire de la Nouvelle-Calédonie, tout en sécurisant la responsabilité juridique de l'État vis-à-vis de ses engagements internationaux (Convention de Bâle). Ce poste centralise les compétences pour agir en tant que référent administratif et technique sur ces deux thématiques à forts enjeux.",
-  "disambiguatingDescription": null,
+  "disambiguatingDescription": "Inspecteur de l'industrie et des mines chargé de la radioprotection et du transport transfrontalier de déchets au sein de la DIMENC.",
   "identifier": "26-66474",
   "image": null,
   "mainEntityOfPage": null,
@@ -80,8 +80,8 @@
   "@context": "https://schema.org",
   "@type": "JobPosting",
   "applicantLocationRequirements": {
-    "@type": "AreaServed",
-    "name": "Nouméa",
+    "@type": "Schedule",
+    "name": "DIMENC",
     "address": {
       "@type": "PostalAddress",
       "streetAddress": null,
@@ -132,7 +132,7 @@
   "jobImmediateStart": false,
   "jobLocation": {
     "@type": "Place",
-    "name": "DIMENC",
+    "name": "Nouméa",
     "address": {
       "@type": "PostalAddress",
       "streetAddress": null,
@@ -186,7 +186,7 @@
   "specialCommitments": "Pour la réalisation de ces missions, des déplacements fréquents sur l'ensemble du territoire de la Nouvelle-Calédonie sont à prévoir. L'emploi implique l'utilisation de matériel spécifique de contrôle, des horaires atypiques ponctuels, un environnement à risques potentiels et des risques de mise en cause de la responsabilité pénale individuelle.",
   "title": "Inspecteur de l'industrie et des mines chargé de la radioprotection et du transport transfrontalier de déchets",
   "totalJobOpenings": 2,
-  "validThrough": "2026-11-27",
+  "validThrough": "2026-12-11",
   "workHours": "Horaires atypiques ponctuels",
   "champs_open_data": 29,
   "employeur_sigle": "DIMENC",
