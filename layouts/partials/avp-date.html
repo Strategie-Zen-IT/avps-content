@@ -1,0 +1,28 @@
+{{- /*
+  Date lisible par un candidat : « 18 décembre 2026 » au lieu de « 2026-12-18 ».
+
+  Pourquoi ce partial existe
+  --------------------------
+  La date limite est l'information la plus regardée d'une offre, et elle s'affichait
+  partout telle que le moteur l'écrit, au format technique AAAA-MM-JJ. Le flux RSS la
+  convertissait déjà ; la fiche, les cartes et la liste, non.
+
+  Une seule source pour le format : le changer ici le change partout. Le format ISO
+  reste dans les attributs `datetime` et `data-cloture`, que lisent les scripts et les
+  robots — on ne remplace que ce que lit un humain.
+
+  Entrée  : une date AAAA-MM-JJ (chaîne). Toute autre forme est rendue telle quelle,
+            plutôt que de faire tomber le build sur une valeur inattendue de la source.
+  Sortie  : la chaîne à afficher.
+
+  Usage : {{ partial "avp-date.html" .Params.date_cloture }}
+*/ -}}
+{{- $brut := printf "%v" . }}
+{{- $lisible := $brut }}
+{{- if findRE `^\d{4}-\d{2}-\d{2}$` $brut }}
+  {{- /* `:date_long` suit la langue du site (fr) : « 18 décembre 2026 ». Le « 1 » du
+         premier du mois devient « 1er », comme on l'écrit en français. */ -}}
+  {{- $lisible = time.Format ":date_long" (time.AsTime $brut) }}
+  {{- $lisible = replaceRE `^1 ` "1er " $lisible }}
+{{- end }}
+{{- return $lisible }}

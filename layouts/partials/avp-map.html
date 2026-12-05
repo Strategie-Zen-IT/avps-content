@@ -25,14 +25,38 @@
 <link rel="stylesheet" href="{{ "vendor/leaflet/leaflet.css" | relURL }}">
 <script src="{{ "vendor/leaflet/leaflet.js" | relURL }}" defer></script>
 
-<div id="{{ $id }}" class="avp-map-container avp-single-map" role="application" aria-label="Carte des vacances de poste"></div>
+{{- /* Accessibilité (05/12/2026).
+       - Pas de `role="application"` : il coupe la navigation de lecture des lecteurs
+         d'écran sur toute la zone, pour une carte qui n'a rien d'une application.
+       - Chaque marqueur est un bouton focalisable : sur une page de commune, il fallait
+         en traverser des dizaines au clavier avant la première offre. Le lien « Passer
+         la carte » y remédie ; il n'apparaît qu'au focus.
+       - Les marqueurs reçoivent un nom (voir plus bas). */ -}}
+<a class="avp-passer-carte" href="#apres-{{ $id }}">Passer la carte</a>
+<div id="{{ $id }}" class="avp-map-container avp-single-map" role="region" aria-label="Carte des offres"></div>
 
 {{/* Légende des thèmes présents sur cette carte. */}}
 {{ partial "avp-map-legend.html" $pages }}
+<span id="apres-{{ $id }}" tabindex="-1"></span>
 
 <script>
 (function () {
   document.addEventListener("DOMContentLoaded", function () {
+    // La carte n'est construite qu'à l'approche de l'écran : dessinée d'office, elle
+    // téléchargeait ses tuiles sur chaque page de liste, y compris pour le lecteur qui
+    // ne descend jamais jusqu'à elle.
+    var cadre = document.getElementById("{{ $id }}");
+    if (!cadre) return;
+    if (!('IntersectionObserver' in window)) { construire(); return; }
+    var guet = new IntersectionObserver(function (entrees) {
+      if (!entrees.some(function (e) { return e.isIntersecting; })) return;
+      guet.disconnect();
+      construire();
+    }, { rootMargin: '400px' });
+    guet.observe(cadre);
+  });
+
+  function construire() {
     if (typeof L === "undefined") return;
     L.Icon.Default.imagePath = {{ "vendor/leaflet/images/" | relURL }};
 
@@ -49,7 +73,7 @@
 
     var map = L.map("{{ $id }}").setView([{{ index $center 0 }}, {{ index $center 1 }}], {{ $zoom }});
     L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
-      attribution: '© OpenStreetMap contributors'
+      attribution: '© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'
     }).addTo(map);
 
     // Icône "anneau segmenté" : 1 thème = anneau plein, N = arcs égaux, 0 = gris.
@@ -100,6 +124,15 @@
       titre.appendChild(lien);
       bloc.appendChild(titre);
 
+      // La famille de métier, annoncée par le texte d'accompagnement de la carte : la
+      // couleur du marqueur ne dit que le grand thème.
+      if (avp.families && avp.families.length) {
+        var famille = document.createElement('p');
+        famille.className = 'avp-popup-meta';
+        famille.textContent = avp.families.join(', ');
+        bloc.appendChild(famille);
+      }
+
       var meta = document.createElement('p');
       meta.className = 'avp-popup-meta';
       // Les icônes sont du balisage que NOUS écrivons : les créer en DOM aussi évite de
@@ -132,7 +165,16 @@
       return bloc;
     }
 
-    var markers = {}, fams = {}, bounds = [];
+    // Nom accessible d'un marqueur. Leaflet ne pose `alt` que sur une icône <img> : un
+    // marqueur dessiné en <div> restait un bouton muet. `setIcon` recrée l'élément,
+    // d'où l'appel répété après chaque regroupement.
+    function nommer(m, titres) {
+      var nom = titres.length === 1 ? titres[0] : titres.length + ' offres : ' + titres.join(' ; ');
+      var el = m.getElement();
+      if (el) { el.setAttribute('aria-label', nom); el.setAttribute('title', nom); }
+    }
+
+    var markers = {}, fams = {}, titres = {}, bounds = [];
     points.forEach(function (avp) {
       var key = avp.lat + "_" + avp.lng;
       if (!fams[key]) fams[key] = [];
@@ -148,8 +190,12 @@
         conteneur.appendChild(document.createElement('hr')).className = 'avp-popup-separator';
         conteneur.appendChild(item);
         markers[key].setIcon(ringIcon(fams[key]));
+        titres[key].push(avp.title);
+        nommer(markers[key], titres[key]);
       } else {
-        var m = L.marker([avp.lat, avp.lng], { alt: avp.title, icon: ringIcon(fams[key]) }).addTo(map);
+        var m = L.marker([avp.lat, avp.lng], { icon: ringIcon(fams[key]) }).addTo(map);
+        titres[key] = [avp.title];
+        nommer(m, titres[key]);
         // Leaflet accepte un noeud DOM comme contenu de popup : on lui passe un
         // conteneur, ce qui permet d'y empiler les offres partageant le même point.
         var conteneur = document.createElement('div');
@@ -164,6 +210,6 @@
     if (bounds.length > 1) { map.fitBounds(bounds, { padding: [30, 30], maxZoom: {{ $maxzoom }} }); }
     else if (bounds.length === 1) { map.setView(bounds[0], {{ $maxzoom }}); }
     {{- end }}
-  });
+  }
 })();
 </script>

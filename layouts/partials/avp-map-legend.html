@@ -20,7 +20,7 @@
   {{- end }}
 {{- end }}
 {{- if $famillesParTheme }}
-<div class="avp-map-legend" aria-label="Légende : grands thèmes de métiers">
+<div class="avp-map-legend" role="group" aria-label="Légende : grands thèmes de métiers">
   {{- range $theme, $familles := $famillesParTheme }}
   {{- $col := index $colors $theme | default "#999999" }}
   {{- $href := index $liens $theme }}

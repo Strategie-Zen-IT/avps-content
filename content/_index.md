@@ -35,17 +35,18 @@ n'est pas évident quand on ne vient pas de la fonction publique.
 **[Comprendre les AVP](/comprendre-les-avis/)** l'explique en quelques minutes.
 {{% /notice %}}
 
-### 🔎 Comment chercher
+## 🔎 Comment chercher
 
-👈 **Le menu latéral classe les offres par famille de métier** — les 41 familles du
+**Le menu classe les offres par famille de métier** — les 41 familles du
 référentiel officiel de la fonction publique calédonienne (RESPNC). Cherchez donc
 d'abord ce que vous voulez faire, pas qui recrute.
 
-Vous pouvez ensuite filtrer par **collectivité**, **direction**, **commune**,
+Vous pouvez ensuite filtrer par **employeur**, **direction**, **commune**,
 **province** ou **corps** : chaque offre porte ces étiquettes, et chacune donne accès à
-la liste correspondante.
+la liste correspondante. La page **[Toutes les offres](/offres/)** réunit tous ces
+filtres et une recherche par mot.
 
-### 📄 Postuler
+## 📄 Postuler
 
 Chaque fiche renvoie au **PDF officiel** de l'avis, qui fait seule foi, ainsi qu'aux
 coordonnées de candidature. Les dossiers se déposent auprès de la collectivité qui

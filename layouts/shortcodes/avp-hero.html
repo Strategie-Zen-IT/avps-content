@@ -14,16 +14,18 @@
   <p class="avp-hero__lead">Collectivités, provinces, communes, hôpitaux et établissements publics : leurs offres arrivent ici automatiquement, structurées et illustrées, depuis les données ouvertes du territoire.</p>
   <div class="avp-hero__actions">
     <button type="button" class="avp-hero__btn avp-hero__btn--primary" data-avp-focus-search>
-      <i class="fas fa-search" aria-hidden="true"></i> Rechercher un poste <kbd>Ctrl K</kbd>
+      <i class="fas fa-search" aria-hidden="true"></i> Rechercher un poste <kbd class="avp-hero__kbd">Ctrl K</kbd>
     </button>
     <a class="avp-hero__btn" href="{{ "offres/" | relLangURL }}"><i class="fas fa-sliders-h" aria-hidden="true"></i> Toutes les offres</a>
-    <a class="avp-hero__btn" href="{{ "collectivites/" | relLangURL }}"><i class="fas fa-landmark" aria-hidden="true"></i> Par collectivité</a>
+    <a class="avp-hero__btn" href="{{ "collectivites/" | relLangURL }}"><i class="fas fa-landmark" aria-hidden="true"></i> Par employeur</a>
     <a class="avp-hero__btn" href="{{ "communes/" | relLangURL }}"><i class="fas fa-map-marker-alt" aria-hidden="true"></i> Par commune</a>
-    <a class="avp-hero__btn" href="{{ "index.xml" | relURL }}"><i class="fas fa-rss" aria-hidden="true"></i> S'abonner</a>
+    {{- /* Vers la page qui explique, pas vers le flux : un candidat qui ne connaît pas
+           le RSS tombait sur une page de XML brut. */}}
+    <a class="avp-hero__btn" href="{{ "etre-alerte/" | relLangURL }}"><i class="fas fa-bell" aria-hidden="true"></i> Être alerté</a>
   </div>
   <dl class="avp-hero__kpis">
     <div><dt>{{ len $encours }}</dt><dd>offre{{ if ne (len $encours) 1 }}s{{ end }} en cours</dd></div>
-    <div><dt>{{ len (uniq $collectivites) }}</dt><dd>collectivité{{ if ne (len (uniq $collectivites)) 1 }}s{{ end }} qui recrutent</dd></div>
+    <div><dt>{{ len (uniq $collectivites) }}</dt><dd>employeur{{ if ne (len (uniq $collectivites)) 1 }}s{{ end }} qui recrute{{ if ne (len (uniq $collectivites)) 1 }}nt{{ end }}</dd></div>
     <div><dt>{{ $familles }}</dt><dd>famille{{ if ne $familles 1 }}s{{ end }} de métier</dd></div>
     <div><dt>{{ len $avps }}</dt><dd>avis référencés</dd></div>
   </dl>
@@ -34,7 +36,16 @@
     if (!b) return;
     b.addEventListener("click", function () {
       var s = document.getElementById("R-search-by") || document.querySelector(".search-by input") || document.querySelector("[data-search-input]");
-      if (s) { s.focus(); s.select(); s.scrollIntoView({ block: "center" }); }
+      // Sur téléphone, le champ de recherche vit dans le menu latéral, replié hors de
+      // l'écran : y poser le focus ouvrait le clavier sur un champ invisible. Si le
+      // champ n'est pas à l'écran, on va à « Toutes les offres », qui a le sien.
+      var visible = false;
+      if (s) {
+        var r = s.getBoundingClientRect();
+        visible = r.width > 0 && r.right > 0 && r.left < window.innerWidth;
+      }
+      if (visible) { s.focus(); s.select(); }
+      else { window.location.href = {{ "offres/" | relLangURL }}; }
     });
   });
 </script>
