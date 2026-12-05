@@ -40,4 +40,4 @@
 
 {{ partial "avp-abonnement.html" .Page }}
 
-{{ partial "avp-cards-list.html" $pages }}
+{{ partial "avp-cards-list.html" (dict "pages" $pages "niveau" 2) }}

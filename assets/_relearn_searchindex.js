@@ -26,17 +26,13 @@
      Les pages restent publiées et accessibles : elles ne sont plus proposées ici.
      Restent indexées les taxonomies qui correspondent à une vraie question — famille de
      métier, collectivité, commune, province, corps. */ -}}
-{{- $aujourdhui := now.Format "2006-01-02" }}
 {{- $taxoExclues := slice "tags" "directions" }}
 {{- $pages := slice }}
 {{- range site.Pages }}
   {{- $offreClose := false }}
   {{- if .Params.ref }}
-    {{- if eq .Params.archive true }}{{ $offreClose = true }}{{ end }}
-    {{- with .Params.date_cloture }}
-      {{- $d := string . }}
-      {{- if and (eq (len $d) 10) (lt $d $aujourdhui) }}{{ $offreClose = true }}{{ end }}
-    {{- end }}
+    {{- /* Règle unique : `avp-close.html`. */ -}}
+    {{- $offreClose = partialCached "avp-close.html" . .Path }}
   {{- end }}
   {{- $taxoRedondante := false }}
   {{- if in (slice "term" "taxonomy") .Kind }}

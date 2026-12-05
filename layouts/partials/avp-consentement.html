@@ -14,14 +14,21 @@
   script. C'est l'état par défaut.
 */ -}}
 {{- with site.Params.ga_id }}
-<div id="avp-consent" class="avp-consent" hidden role="dialog" aria-modal="false"
-     aria-labelledby="avp-consent-titre" aria-describedby="avp-consent-texte">
+{{- /* Une <section> nommée, et non `role="dialog"` : la bannière ne capture pas le focus
+       et ne bloque rien, l'annoncer comme une boîte de dialogue était inexact.
+       `tabindex="-1"` sur le titre : c'est lui qui reçoit le focus quand on rouvre la
+       bannière depuis le pied de page, pour que le clavier et le lecteur d'écran y soient.
+
+       Le texte dit ce qui se passe réellement : Google Analytics dépose un cookie qui
+       porte un identifiant. « Anonyme », écrit ici jusqu'au 05/12/2026, était inexact —
+       et un accord obtenu sur une description inexacte ne vaut pas grand-chose. */ -}}
+<section id="avp-consent" class="avp-consent" hidden aria-labelledby="avp-consent-titre">
   <div class="avp-consent__contenu">
-    <p class="avp-consent__titre" id="avp-consent-titre">Mesure d'audience</p>
+    <p class="avp-consent__titre" id="avp-consent-titre" tabindex="-1">Mesure d'audience</p>
     <p class="avp-consent__texte" id="avp-consent-texte">
-      Acceptez-vous une mesure d'audience anonyme (Google Analytics) ? Elle sert
-      uniquement à savoir quelles offres sont consultées, pour améliorer le site.
-      Refuser ne change rien à votre navigation.
+      Acceptez-vous que Google Analytics dépose un cookie pour mesurer la fréquentation
+      du site ? Il sert uniquement à savoir quelles offres sont consultées, pour
+      améliorer le site. Refuser ne change rien à votre navigation.
       <a href="{{ "politique-cookies/" | relLangURL }}">En savoir plus</a>
     </p>
   </div>
@@ -29,7 +36,7 @@
     <button type="button" class="avp-consent__btn avp-consent__btn--oui" id="avp-consent-oui">D'accord</button>
     <button type="button" class="avp-consent__btn" id="avp-consent-non">Non merci</button>
   </div>
-</div>
+</section>
 
 <script>
   (function () {
@@ -45,7 +52,16 @@
 
     var charge = false;
     function chargerAnalytics() {
-      if (charge || !ID) return;
+      if (!ID) return;
+      // Un accord donné après un refus dans la même page : on lève le blocage posé par
+      // `arreterAnalytics`.
+      window['ga-disable-' + ID] = false;
+      if (charge) {
+        if (typeof window.gtag !== 'function') {
+          window.gtag = function () { window.dataLayer.push(arguments); };
+        }
+        return;
+      }
       charge = true;
       var s = document.createElement('script');
       s.async = true;
@@ -60,7 +76,29 @@
       gtag('config', ID, { anonymize_ip: true });
     }
 
+    // Retrait EFFECTIF, tout de suite. Avant le 05/12/2026 un refus donné après un accord
+    // n'écrivait que le choix : la bibliothèque déjà chargée continuait d'envoyer des
+    // événements jusqu'au rechargement, et les cookies restaient.
+    //   - `ga-disable-<ID>` est l'interrupteur officiel de Google : plus rien ne part ;
+    //   - `gtag` est retiré, ce qui rend aussi inerte le relevé de clics d'avp-mesure.html ;
+    //   - les cookies `_ga…` sont expirés, sur le domaine et ses parents.
+    function arreterAnalytics() {
+      if (!ID) return;
+      window['ga-disable-' + ID] = true;
+      try { delete window.gtag; } catch (e) { window.gtag = undefined; }
+      var domaines = [''], hote = window.location.hostname.split('.');
+      for (var i = 0; i < hote.length - 1; i++) domaines.push('.' + hote.slice(i).join('.'));
+      document.cookie.split(';').forEach(function (c) {
+        var nom = c.split('=')[0].trim();
+        if (nom.indexOf('_ga') !== 0) return;
+        domaines.forEach(function (d) {
+          document.cookie = nom + '=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/' + (d ? '; domain=' + d : '');
+        });
+      });
+    }
+
     var banniere = document.getElementById('avp-consent');
+    var titre = document.getElementById('avp-consent-titre');
     function afficher() { if (banniere) banniere.hidden = false; }
     function masquer() { if (banniere) banniere.hidden = true; }
 
@@ -68,7 +106,7 @@
       ecrire(valeur);
       masquer();
       if (valeur === 'accepte') chargerAnalytics();
-      // Un refus ne recharge pas la page : rien n'a été chargé, il n'y a rien à défaire.
+      else arreterAnalytics();
     }
 
     document.addEventListener('DOMContentLoaded', function () {
@@ -84,17 +122,15 @@
     if (non) non.addEventListener('click', function () { repondre('refuse'); });
 
     // Le consentement doit pouvoir être retiré aussi facilement qu'il a été donné :
-    // le lien « Gérer la mesure d'audience » du pied de page efface le choix et
-    // réaffiche la bannière. Un accord déjà donné n'est pas révoqué côté Google, mais
-    // plus rien n'est chargé aux visites suivantes tant qu'un nouvel accord n'est pas
-    // donné — il faut recharger la page pour que l'arrêt soit effectif.
+    // le bouton « Mesure d'audience » du pied de page réaffiche la bannière, et y
+    // amène le focus. Le choix en cours reste valable tant qu'un autre n'est pas fait :
+    // rouvrir la bannière pour la relire ne doit rien changer à lui seul.
     document.addEventListener('click', function (e) {
       var lien = e.target.closest && e.target.closest('[data-avp-consent-rouvrir]');
       if (!lien) return;
       e.preventDefault();
-      try { window.localStorage.removeItem(CLE); } catch (err) { /* ignoré */ }
       afficher();
-      if (banniere) banniere.scrollIntoView({ block: 'nearest' });
+      if (titre) titre.focus();
     });
   })();
 </script>

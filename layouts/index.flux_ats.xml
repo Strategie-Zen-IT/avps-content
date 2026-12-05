@@ -106,33 +106,41 @@
       {{ with .educationRequirements }}{{ with .credentialCategory }}<education>{{ partial "xml-cdata.html" . }}</education>{{ end }}{{ end }}
       {{ with .experienceRequirements }}{{ if reflect.IsSlice . }}<experience>{{ partial "xml-cdata.html" (delimit . " ") }}</experience>{{ else }}<experience>{{ partial "xml-cdata.html" . }}</experience>{{ end }}{{ end }}
 
+      {{/* ⚠️ Le contenu de cette section est du HTML que NOUS écrivons, autour de valeurs
+           qui viennent de la fiche — donc d'un modèle lisant un PDF externe. Chaque valeur
+           est ÉCHAPPÉE avant d'y entrer (`htmlEscape`) : avant le 05/12/2026 elle y entrait
+           telle quelle, si bien qu'une balise présente dans un avis partait active chez
+           les agrégateurs, et qu'un « ]]> » fermait la section et cassait tout le flux.
+           Une fois échappée, la valeur ne peut plus contenir ni « < » ni « ]]> ».
+           L'apostrophe et le guillemet sont rendus tels quels : inoffensifs dans du texte,
+           ils sont mal relus par certains agrégateurs quand ils arrivent en entités. */}}
       <description>{{ "<![CDATA[" | safeHTML }}
         {{ with .description }}
-          <p><strong>Description du poste :</strong><br>{{ . | htmlUnescape | safeHTML }}</p>
+          <p><strong>Description du poste :</strong><br>{{ . | htmlUnescape | htmlEscape | replaceRE "&#39;" "'" | replaceRE "&#34;" "\"" | safeHTML }}</p>
         {{ end }}
 
         {{ with .responsibilities }}
           <p><strong>Missions principales :</strong></p>
           <ul>
-            {{ range . }}<li>{{ . | htmlUnescape | safeHTML }}</li>{{ end }}
+            {{ range . }}<li>{{ . | htmlUnescape | htmlEscape | replaceRE "&#39;" "'" | replaceRE "&#34;" "\"" | safeHTML }}</li>{{ end }}
           </ul>
         {{ end }}
 
         {{ with .skills }}
           <p><strong>Compétences et profil recherché :</strong></p>
           <ul>
-            {{ range . }}<li>{{ . | htmlUnescape | safeHTML }}</li>{{ end }}
+            {{ range . }}<li>{{ . | htmlUnescape | htmlEscape | replaceRE "&#39;" "'" | replaceRE "&#34;" "\"" | safeHTML }}</li>{{ end }}
           </ul>
         {{ end }}
 
         {{ with .qualifications }}
-          <p><strong>Conditions :</strong> {{ . | htmlUnescape | safeHTML }}</p>
+          <p><strong>Conditions :</strong> {{ . | htmlUnescape | htmlEscape | replaceRE "&#39;" "'" | replaceRE "&#34;" "\"" | safeHTML }}</p>
         {{ end }}
 
         {{/* Les agrégateurs vérifient qu'un candidat peut réellement postuler depuis la
              page d'atterrissage : on le dit dans l'annonce, avec l'avis officiel. */}}
         <p><strong>Comment candidater :</strong> la candidature s'adresse directement à
-        {{ $page.Params.collectivite | default $page.Params.direction | default "l'employeur" | htmlUnescape | safeHTML }},
+        {{ $page.Params.collectivite | default $page.Params.direction | default "l'employeur" | htmlUnescape | htmlEscape | replaceRE "&#39;" "'" | replaceRE "&#34;" "\"" | safeHTML }},
         selon les modalités de l'avis de vacance de poste officiel{{ with $page.Params.url_pdf }} (<a href="{{ . }}">télécharger le PDF</a>){{ end }}.
         avps.nc n'enregistre aucune candidature.</p>
       {{ "]]>" | safeHTML }}</description>

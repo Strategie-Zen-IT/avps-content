@@ -1,0 +1,14 @@
+{{- /*
+  La suite des offres OUVERTES que parcourent les boutons « précédent » et « suivant »
+  d'une fiche : rangées par rubrique, puis de la plus récente à la plus ancienne.
+
+  Jusqu'au 05/12/2026 la suite comprenait TOUTES les fiches, donc les 527 archives :
+  depuis une offre ouverte, « suivant » menait le plus souvent à une offre close. Elle
+  était de plus recalculée et retriée pour chacune des 714 fiches, deux fois (un bouton
+  de chaque côté) ; elle l'est maintenant une seule fois pour tout le site.
+
+  Usage : {{ $suite := partialCached "avp-sequence.html" "site" }}
+*/ -}}
+{{- $suite := partial "avp-actives.html" (where site.RegularPages "Params.ref" "!=" nil) }}
+{{- $suite = sort $suite "Date" "desc" }}
+{{- return sort $suite "Section" "asc" }}

@@ -1,0 +1,28 @@
+{{- /*
+  Nombre d'offres OUVERTES par rubrique du menu, calculé au build.
+
+  Pourquoi ce partial existe
+  --------------------------
+  Les compteurs du menu étaient posés par un script qui téléchargeait `/offres.json` sur
+  CHAQUE page du site — 358 Ko, archives comprises, pour afficher une quarantaine de
+  nombres. Sur une connexion lente, c'est le forfait du candidat qui payait. Les nombres
+  étant connus au build, on les écrit dans la page : environ 1 Ko, aucune requête.
+
+  Le compte est exactement celui de la page de rubrique (`avp-offres-famille.html`) :
+  une offre compte sous chacune de ses familles, plus sous son dossier. Les deux ne
+  peuvent donc plus diverger, ce qui arrivait quand le script refaisait le calcul de son
+  côté avec sa propre fabrication de slug.
+
+  Sortie : un dictionnaire { segment d'adresse de la rubrique : nombre }. Les rubriques
+  sans offre ouverte sont absentes — le menu n'affiche pas de « 0 ».
+
+  Usage : {{ partialCached "avp-compteurs.html" "site" }}   (calculé une seule fois)
+*/ -}}
+{{- $comptes := dict }}
+{{- range site.Sections }}
+  {{- if ne .Section "archives" }}
+    {{- $n := len (partial "avp-offres-famille.html" .Title) }}
+    {{- if gt $n 0 }}{{ $comptes = merge $comptes (dict .Section $n) }}{{ end }}
+  {{- end }}
+{{- end }}
+{{- return $comptes }}

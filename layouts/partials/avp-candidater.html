@@ -17,18 +17,23 @@
 {{- $contact := "" }}
 {{- with $jsonld }}{{ $contact = .applicationContact }}{{ end }}
 
+{{- /* `data-cloture` : le script du pied de page s'en sert pour remplacer ce bloc par
+       l'avertissement « Offre clôturée » quand l'échéance est passée depuis le dernier
+       build. Deux libellés distincts : le bloc est rendu deux fois, et deux repères
+       portant le même nom ne se distinguent pas dans un lecteur d'écran. */ -}}
 <aside class="avp-apply{{ if $rappel }} avp-apply--rappel{{ end }}" {{ if not $rappel }}id="candidater"{{ end }}
-       aria-label="Comment candidater à cette offre">
+       {{ with $p.Params.date_cloture }}data-cloture="{{ . }}"{{ end }}
+       aria-label="{{ if $rappel }}Rappel : comment candidater{{ else }}Comment candidater à cette offre{{ end }}">
 
   <div class="avp-apply__main">
     <h2 class="avp-apply__title">{{ if $rappel }}Cette offre vous intéresse ?{{ else }}Candidater{{ end }}</h2>
 
     <p class="avp-apply__deadline">
       {{- with $p.Params.date_cloture }}
-        Candidatures jusqu'au <strong>{{ . }}</strong>
+        Candidatures jusqu'au <strong><time datetime="{{ . }}">{{ partial "avp-date.html" . }}</time></strong>
         <span class="avp-urgency-badge" data-cloture="{{ . }}"></span>
         {{- with $p.Params.date_cloture_initiale }}
-        <span class="avp-apply__prolongee">Date limite reportée par l'employeur, initialement le {{ . }}.</span>
+        <span class="avp-apply__prolongee">Date limite reportée par l'employeur, initialement le {{ partial "avp-date.html" . }}.</span>
         {{- end }}
       {{- else }}Date limite non précisée sur l'avis.{{ end }}
     </p>
@@ -37,6 +42,7 @@
     <a href="{{ . }}" class="avp-apply__btn" target="_blank" rel="noopener"
        data-avp-evt="avp_pdf_officiel" data-avp-detail="avis">
       <i class="fas fa-file-pdf" aria-hidden="true"></i> Lire l'avis officiel (PDF)
+      {{- partial "avp-nouvel-onglet.html" . }}
     </a>
     {{- end }}
 
