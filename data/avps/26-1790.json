@@ -6,11 +6,13 @@
     "nbAgentsEncadres": 0,
     "superieurHierarchique": "Coordinatrice des Soins",
     "placeOrganigramme": null,
-    "relationsFonctionnelles": [
-      "Direction des Ressources Humaines",
-      "Coordinatrice des Soins"
-    ],
+    "relationsFonctionnelles": [],
     "informationsLibres": [
+      {
+        "@type": "PropertyValue",
+        "name": "Durée de résidence exigée pour le recrutement sur titre",
+        "value": "au moins égale à 3 ans"
+      },
       {
         "@type": "PropertyValue",
         "name": "Caractéristiques particulières de l'emploi",
@@ -24,7 +26,7 @@
     ]
   },
   "alternateName": null,
-  "description": "Réaliser des actes relevant de l'imagerie médicale, du scanner et de la télé radiologie qui concourent à la prévention, au dépistage, au diagnostic, au traitement.",
+  "description": "Le Centre Hospitalier du Nord recrute deux Manipulateurs d'Electroradiologie médicale pour le Pôle Sanitaire du Nord à Koohnê. Le poste implique la réalisation d'actes d'imagerie médicale, de scanner et de télé-radiologie, avec des contraintes de rythme jour/nuit, de week-ends et d'astreintes.",
   "disambiguatingDescription": null,
   "identifier": "26-1790",
   "image": null,
@@ -61,7 +63,7 @@
   "datePosted": "2026-12-04",
   "directApply": false,
   "educationRequirements": {
-    "credentialCategory": "Diplôme exigé",
+    "credentialCategory": "Diplôme exigé de manipulateur en électroradiologie médicale",
     "competencyRequired": [
       "Matériel et équipement d'imagerie",
       "Qualité",
@@ -75,10 +77,10 @@
     ]
   },
   "eligibilityToWorkRequirement": "Durée de résidence exigée pour le recrutement sur titre : au moins égale à 3 ans",
-  "employerOverview": null,
+  "employerOverview": "Le Centre Hospitalier du Nord est un établissement public de santé de Nouvelle-Calédonie desservant la Province Nord.",
   "employmentType": "FULL_TIME",
   "employmentUnit": {
-    "@type": "Organization",
+    "@type": "OrganizationalUnit",
     "name": "Pôle Sanitaire du Nord",
     "url": null,
     "logo": null
@@ -91,7 +93,7 @@
     "name": "Centre hospitalier du Nord"
   },
   "incentiveCompensation": null,
-  "industry": "Santé",
+  "industry": "Santé publique",
   "jobBenefits": null,
   "jobDuration": null,
   "jobImmediateStart": false,
@@ -145,7 +147,7 @@
     "Esprit de synthèse et d'analyse",
     "Esprit d'équipe"
   ],
-  "specialCommitments": "Astreinte à domicile en dehors des heures ouvrables",
+  "specialCommitments": "Astreintes à domicile en dehors des heures ouvrables, rythme jour et nuit, weekend et jours fériés",
   "title": "2 Manipulateurs d'electroradiologie médicale",
   "totalJobOpenings": 4,
   "validThrough": "2026-12-25",
