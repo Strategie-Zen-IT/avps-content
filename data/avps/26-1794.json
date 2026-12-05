@@ -7,16 +7,14 @@
     "superieurHierarchique": "Cheffe de service des systèmes d'information",
     "placeOrganigramme": null,
     "relationsFonctionnelles": [
-      "Utilisateurs",
-      "Fournisseurs",
-      "Prestataires",
-      "Partenaires"
+      "Ensemble des directions municipales",
+      "Fournisseurs et prestataires"
     ],
     "informationsLibres": [
       {
         "@type": "PropertyValue",
         "name": "Durée de résidence exigée pour le recrutement sur titre",
-        "value": "au moins égale à 10 ans"
+        "value": "Au moins égale à 10 ans"
       },
       {
         "@type": "PropertyValue",
@@ -30,7 +28,7 @@
       }
     ]
   },
-  "alternateName": "Technicien de maintenance poste de travail et gestionnaire de parc informatique",
+  "alternateName": null,
   "description": "Deuxième commune de Nouvelle-Calédonie avec ses 36 000 habitants, DUMBEA s'affiche comme une ville d'avenir, dynamique, vivante, et multiculturelle dans laquelle il fait bon vivre. Sa richesse est de réunir à la fois un caractère très urbain au sud et plus rural au nord. Dans l'organigramme général des services de la Ville, la Direction Administrative et Financière regroupe : le service des ressources humaines et de la rémunération, le service administratif et comptable, le service des élections et de l'état-civil, le service des finances et du budget et le service des systèmes d'information. Le service des systèmes d'information, composé de 4 agents, assure le support informatique de l'ensemble des directions municipales, intervient sur le parc informatique et les équipements réseau ainsi que sur les applications métiers essentielles au fonctionnement de la collectivité.",
   "disambiguatingDescription": null,
   "identifier": "26-1794",
@@ -48,7 +46,7 @@
   "@context": "https://schema.org",
   "@type": "JobPosting",
   "applicantLocationRequirements": {
-    "@type": "Place",
+    "@type": "AreaServed",
     "name": "Hôtel de ville",
     "address": {
       "@type": "PostalAddress",
@@ -68,7 +66,7 @@
   "datePosted": "2026-12-04",
   "directApply": false,
   "educationRequirements": {
-    "credentialCategory": "Bac à Bac +2",
+    "credentialCategory": "Bac+2",
     "competencyRequired": [
       "Connaissance des environnements Microsoft Windows et Microsoft 365",
       "Connaissance des matériels informatiques, périphériques et outils bureautiques",
@@ -162,7 +160,7 @@
   "title": "Technicien de maintenance poste de travail et gestionnaire de parc informatique",
   "totalJobOpenings": 4,
   "validThrough": "2026-12-25",
-  "workHours": "Interventions ponctuelles en dehors des horaires habituels",
+  "workHours": "Interventions ponctuelles en dehors des horaires habituels de service",
   "champs_open_data": 9,
   "employeur_sigle": "VILLE-DE-DUMBEA",
   "collectivite": "Ville de Dumbéa",
