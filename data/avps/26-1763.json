@@ -6,9 +6,7 @@
     "nbAgentsEncadres": 0,
     "superieurHierarchique": "Cheffe de service de l’état-civil et des élections",
     "placeOrganigramme": "Placé sous l’autorité de la cheffe de service de l’état-civil et des élections",
-    "relationsFonctionnelles": [
-      "Service de l’état-civil et des élections"
-    ],
+    "relationsFonctionnelles": [],
     "informationsLibres": [
       {
         "@type": "PropertyValue",
@@ -17,8 +15,8 @@
       },
       {
         "@type": "PropertyValue",
-        "name": "Caractéristiques particulières de l’emploi",
-        "value": "Port obligatoire d’une tenue de travail et d’un badge d’identification fournis par la Ville, Respect des dispositions prévues par la Charte de l’Accueil, Respect strict de la confidentialité des informations traitées, Amplitude horaire variable en fonction des pics d’activité du service, Polyvalence requise, Travail éventuel les jours fériés, chômés et les week-ends, Déplacements ponctuels"
+        "name": "Caractéristiques particulières de l'emploi",
+        "value": "Port obligatoire d’une tenue de travail et d’un badge d’identification fournis par la Ville, Respect des dispositions prévues par la Charte de l’Accueil, Respect strict de la confidentialité des informations traitées, Amplitude horaire variable en fonction des pics d’activité du service, Polyvalence requise, Travail éventuel les jours fériés, chômés et les week-ends, Déplacements ponctuels."
       },
       {
         "@type": "PropertyValue",
@@ -67,7 +65,7 @@
   "employerOverview": null,
   "employmentType": "FULL_TIME",
   "employmentUnit": {
-    "@type": "Organization",
+    "@type": "OrganizationalUnit",
     "name": "Ville du Mont-Dore",
     "url": null,
     "logo": null
@@ -100,8 +98,7 @@
   "jobLocationType": null,
   "jobStartDate": "2027-01-01",
   "occupationalCategory": [
-    "Administration générale",
-    "Population et affaires funéraires"
+    "Administration générale"
   ],
   "physicalRequirement": null,
   "qualifications": null,
@@ -138,7 +135,7 @@
   "title": "Chargé d'accueil - agent de l'état civil et des élections",
   "totalJobOpenings": 4,
   "validThrough": "2026-12-18",
-  "workHours": "Amplitude horaire variable en fonction des pics d’activité du service, travail éventuel les jours fériés, chômés et les week-ends",
+  "workHours": "Amplitude horaire variable en fonction des pics d’activité du service",
   "champs_open_data": 9,
   "employeur_sigle": "VILLE-DU-MONT-DORE",
   "collectivite": "Ville du Mont-Dore",
