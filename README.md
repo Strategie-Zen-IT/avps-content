@@ -17,7 +17,7 @@ content/
     _index.md                   créé automatiquement à la 1re offre de la famille
     {reference-avp}.md          une fiche par offre
   archives/                     offres clôturées, jamais supprimées
-  _index.md  a-propos.md  developpeurs.md  stats.md  mentions-legales.md  404.md
+  _index.md  a-propos.md  offres.md  stats.md  mentions-legales.md  404.md
 static/logos/{sigle}.png        logos des employeurs — voir le README du dossier
 data/familles_*.yml             GÉNÉRÉS depuis le référentiel du moteur
 data/avps/{reference}.json      fiche JSON-LD de chaque offre (déposée par le moteur)
@@ -73,17 +73,19 @@ publique calédonienne a imposé les changements suivants :
 | Adresse | Pour qui | Contenu |
 |---|---|---|
 | `/index.xml` et 449 flux par section et par terme | lecteurs de flux | nouvelles offres |
-| `/offres.json` | **le site lui-même** | toutes les offres, archives comprises, pour les filtres de « Toutes les offres » et les compteurs du menu |
+| `/offres.json` | réutilisateurs, et la page de recherche du site | toutes les offres, archives comprises, avec un indicateur `ouverte`. Ni « Toutes les offres » (rendue au build) ni les compteurs du menu (injectés au build, voir `layouts/partials/avp-compteurs.html`) ne le lisent |
 | `/app-v1.json` | **l'application mobile** (`avps-app`) | les offres **ouvertes** seulement |
 | `/{famille}/{ref}/index.json` | réutilisateurs | le JSON-LD complet d'une offre |
 | `/flux_ats.xml` | agrégateurs d'emploi | format Indeed élargi |
 | `/jobs-sitemap.xml` | moteurs | sitemap des offres |
 
 ⚠️ **`/offres.json` et `/app-v1.json` ne sont pas redondants**, et fusionner les deux
-serait une régression. `/offres.json` porte **toutes** les offres parce que la
-recherche du site doit retrouver une offre close dont on a la référence, et que les
-archives ne sont jamais supprimées : à 723 octets par offre et 2333 AVP/an, il grossit
-d'environ 1,6 Mo par an. L'application, elle, le retéléchargerait presque chaque jour
+serait une régression. `/offres.json` porte **toutes** les offres, closes comprises,
+pour qu'un réutilisateur dispose du fonds entier, et les archives ne sont jamais
+supprimées : à 723 octets par offre et 2333 AVP/an, il grossit d'environ 1,6 Mo par an.
+C'est pourquoi le site ne le charge plus sur chaque page (05/12/2026) : seule la page de
+recherche le demande. La recherche du site, elle, écarte les offres closes ; on les
+retrouve par leur référence sur la page `/archives/`, qui a son propre champ. L'application, elle, le retéléchargerait presque chaque jour
 sur un forfait calédonien. Son flux est donc limité aux offres ouvertes et reste de
 taille constante — 130 Ko pour 169 offres, mesuré le 21/09/2026.
 

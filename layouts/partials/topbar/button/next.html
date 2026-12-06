@@ -12,27 +12,17 @@
         
         {{- $s := newScratch }}
         
-        {{- /* 🔄 VÉRIFICATION DE L'AVP */}}
+        {{- /* Sur une fiche d'offre : l'offre OUVERTE suivante (voir `avp-sequence.html`).
+               Une fiche close n'est pas dans la suite et ne reçoit donc pas de bouton :
+               elle renvoie déjà vers les offres ouvertes dans son avertissement. */}}
         {{- if $currentPage.Params.ref }}
-            {{- $avpPages := where $currentPage.Site.RegularPages "Params.ref" "!=" nil }}
-            {{- $avpPages = sort $avpPages "Date" "desc" }}
-            {{- $avpPages = sort $avpPages "Section" "asc" }}
-            
+            {{- $avpPages := partialCached "avp-sequence.html" "site" }}
             {{- $len := len $avpPages }}
-            {{- if gt $len 0 }}
-                {{- $currentIndex := -1 }}
-                {{- range $index, $page := $avpPages }}
-                    {{- if eq $page.Path $currentPage.Path }}
-                        {{- $currentIndex = $index }}
-                    {{- end }}
-                {{- end }}
-                
-                {{- if gt $currentIndex -1 }}
-                    {{- $nextIndex := add $currentIndex 1 }}
-                    {{- if ge $nextIndex $len }}
-                        {{- $nextIndex = 0 }}
-                    {{- end }}
-                    {{- $s.Set "next" (index $avpPages $nextIndex) }}
+            {{- range $index, $page := $avpPages }}
+                {{- if eq $page.Path $currentPage.Path }}
+                    {{- $nextIndex := add $index 1 }}
+                    {{- if ge $nextIndex $len }}{{ $nextIndex = 0 }}{{ end }}
+                    {{- if gt $len 1 }}{{ $s.Set "next" (index $avpPages $nextIndex) }}{{ end }}
                 {{- end }}
             {{- end }}
         {{- else }}
@@ -57,53 +47,11 @@
         
         {{- if $href }}
             
-            {{- /* 🎬 1. INJECTION DU BOUTON PLAY */}}
-            {{- if $currentPage.Params.ref }}
-                {{- partial "topbar/func/button.html" (dict
-                    "page" $currentPage
-                    "class" "topbar-button-play"
-                    "href" "#"
-                    "icon" "play"
-                    "onwidths" $onwidths
-                    "onwidthm" $onwidthm
-                    "onwidthl" $onwidthl
-                    "hint" "Lancer le diaporama automatique"
-                )}}
-                
-                <script>
-                  document.addEventListener("DOMContentLoaded", function() {
-                    const playBtn = document.querySelector('.topbar-button-play a, .topbar-button-play button');
-                    if (!playBtn) return;
-                    
-                    const icon = playBtn.querySelector('i');
-                    let isSlideshow = sessionStorage.getItem('avp_slideshow') === 'true';
-                    
-                    if (isSlideshow) {
-                      if (icon) {
-                        icon.classList.remove('fa-play');
-                        icon.classList.add('fa-pause');
-                      }
-                      playBtn.setAttribute('title', 'Arrêter le diaporama');
-                    }
-                    
-                    playBtn.addEventListener('click', function(e) {
-                      e.preventDefault();
-                      isSlideshow = sessionStorage.getItem('avp_slideshow') === 'true';
-                      
-                      if (isSlideshow) {
-                        sessionStorage.setItem('avp_slideshow', 'false');
-                        if (window.avpSlideshowTimeout) clearTimeout(window.avpSlideshowTimeout);
-                        window.location.href = new URL(window.location.href).pathname;
-                      } else {
-                        sessionStorage.setItem('avp_slideshow', 'true');
-                        window.location.href = "{{ $next.RelPermalink }}?slideshow=true";
-                      }
-                    });
-                  });
-                </script>
-            {{- end }}
-
-            {{- /* 🡒 2. RENDU DU BOUTON NEXT NATIF */}}
+            {{- /* Le diaporama automatique (bouton « lecture », changement de page toutes
+                   les 8 secondes, déclenchable par `?slideshow=true` dans un lien) a été
+                   retiré du site public le 05/12/2026 : un appui par erreur ou un lien
+                   partagé faisait défiler les offres sans que le lecteur l'ait demandé. */}}
+            {{- /* Bouton « suivant » natif du thème. */}}
             {{- partial "topbar/func/button.html" (dict
                 "page" $currentPage
                 "class" "topbar-button-next"
@@ -115,25 +63,6 @@
                 "hint" (printf "%s (%s)" $nextTitle ($endarrow | safeHTML))
             )}}
 
-            {{- /* ⏱️ 3. GESTION DU MINUTEUR DE ZAP ET APPLICATION DU LOOK DIAPORAMA */}}
-            <script>
-              (function() {
-                const urlParams = new URLSearchParams(window.location.search);
-                const isSlideshow = urlParams.get('slideshow') === 'true' || sessionStorage.getItem('avp_slideshow') === 'true';
-                
-                // On applique l'état immédiatement avant le chargement complet pour couper la sidebar
-                document.body.classList.toggle('slideshow-active', isSlideshow);
-
-                if (isSlideshow) {
-                  sessionStorage.setItem('avp_slideshow', 'true');
-                  const tempsAffichage = 8000;
-                  
-                  window.avpSlideshowTimeout = setTimeout(() => {
-                    window.location.href = "{{ $next.RelPermalink }}?slideshow=true";
-                  }, tempsAffichage);
-                }
-              })();
-            </script>
         {{- end }}
     {{- end }}
 {{- end }}

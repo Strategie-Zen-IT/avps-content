@@ -16,7 +16,7 @@ conditions de recrutement, aux concours ou à votre situation personnelle, l'int
 est la [DRHFPNC](https://drhfpnc.gouv.nc/) ou la collectivité qui recrute.
 {{% /notice %}}
 
-### Qu'est-ce qu'un avis de vacance de poste ?
+## Qu'est-ce qu'un avis de vacance de poste ?
 
 Un **AVP** est l'annonce officielle qu'un poste est à pourvoir dans une administration
 calédonienne : une collectivité, une province, une commune, un hôpital ou un
@@ -26,7 +26,7 @@ la direction des ressources humaines et de la fonction publique de Nouvelle-Cal�
 Chaque avis porte une **référence** et une **date limite de candidature**. Passée cette
 date, le dossier n'est plus recevable.
 
-### Qui peut postuler ?
+## Qui peut postuler ?
 
 Cela dépend de l'avis, et lui seul le dit. Selon les cas, un poste peut être ouvert aux
 fonctionnaires déjà en poste, aux personnes inscrites sur une liste d'aptitude, ou à des
@@ -36,7 +36,7 @@ l'un et fermé à l'autre.
 **Lisez la rubrique « Ce poste est pour vous si » de chaque fiche**, puis le PDF officiel :
 ce sont les critères que l'employeur a lui-même publiés.
 
-### Le vocabulaire
+## Le vocabulaire
 
 **Corps, grade et domaine d'emploi.** Le *corps* est la catégorie statutaire à laquelle
 appartient un agent public : attaché, rédacteur, technicien, infirmier… Le *grade* est
@@ -64,7 +64,7 @@ la protection de l'emploi local, et elle varie selon les postes. Si l'avis en me
 une, elle figure dans la rubrique « Ce poste est pour vous si ». Pour savoir comment elle
 s'apprécie dans votre situation, adressez-vous à la collectivité ou à la DRHFPNC.
 
-### Comment candidater
+## Comment candidater
 
 Chaque fiche renvoie au **PDF officiel**, qui indique les pièces à fournir et l'adresse de
 dépôt, ainsi qu'aux coordonnées du service recruteur. Les dossiers se déposent auprès de

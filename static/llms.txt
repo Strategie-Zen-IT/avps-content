@@ -10,7 +10,7 @@
 
 ## Données structurées
 
-- [Index JSON des offres ouvertes](https://avps.nc/offres.json) : une entrée par offre, régénéré à chaque publication
+- [Index JSON des offres](https://avps.nc/offres.json) : une entrée par offre, ouverte ou clôturée (champ `ouverte`), régénéré à chaque publication
 - [Flux XML des offres](https://avps.nc/flux_ats.xml) : format Indeed élargi, offres ouvertes uniquement
 - [Flux RSS](https://avps.nc/index.xml) : nouvelles offres
 - [Sitemap des offres](https://avps.nc/jobs-sitemap.xml)
@@ -22,7 +22,7 @@
 - [Comprendre les avis de vacance de poste](https://avps.nc/comprendre-les-avis/)
 - [Employeurs publics](https://avps.nc/employeurs-publics/)
 - [Offres clôturées (archives)](https://avps.nc/archives/)
-- [Pour les développeurs et réutilisateurs](https://avps.nc/developpeurs/)
+- [Pour les développeurs et réutilisateurs](https://avps.nc/a-propos/)
 - [À propos](https://avps.nc/a-propos/)
 - [Mentions légales](https://avps.nc/mentions-legales/)
 

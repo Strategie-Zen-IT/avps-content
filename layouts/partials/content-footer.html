@@ -9,7 +9,7 @@
   {{- /* Le rappel de fin de page n'a de sens que si l'on peut encore candidater : sur
          une offre close, l'avertissement du haut de fiche suffit et se répéter serait
          insistant. */ -}}
-  {{- if not (partial "avp-close.html" .) }}
+  {{- if not (partialCached "avp-close.html" . .Path) }}
   {{- partial "avp-candidater.html" (dict "page" . "avecqr" false "rappel" true) }}
   {{- end }}
 
@@ -21,13 +21,13 @@
     Fiche produite automatiquement à partir de l'avis officiel, avec l'aide d'une
     intelligence artificielle.
     {{- with .Params.url_pdf }}
-    <a href="{{ . }}" target="_blank" rel="noopener">Seul le PDF fait foi</a>.
+    <a href="{{ . }}" target="_blank" rel="noopener">Seul le PDF fait foi{{ partial "avp-nouvel-onglet.html" . }}</a>.
     {{- else }} Seul le PDF officiel fait foi.{{ end }}
   </p>
 
   {{- $axes := slice
       (dict "taxo" "collectivites" "libelle" "Le même employeur")
-      (dict "taxo" "familles"      "libelle" "Le même métier")
+      (dict "taxo" "familles"      "libelle" "La même famille de métier")
       (dict "taxo" "communes"      "libelle" "La même commune")
       (dict "taxo" "provinces"     "libelle" "La même province")
       (dict "taxo" "corps"         "libelle" "Le même corps")
@@ -51,12 +51,14 @@
 {{- end }}
 
 <hr class="avp-footer-hr">
-<section class="avp-page-footer" aria-label="Informations sur le site">
+{{- /* <footer> et non <section> : c'est le pied de page, et un lecteur d'écran y saute
+       par son repère. */ -}}
+<footer class="avp-page-footer" aria-label="Informations sur le site">
 
   {{- with site.Params.reseaux }}
   <div class="avp-footer-social">
     {{- range . }}
-    <a href="{{ .url }}" aria-label="{{ .nom }}" title="{{ .nom }}" target="_blank" rel="noopener">
+    <a href="{{ .url }}" aria-label="{{ .nom }} (nouvel onglet)" title="{{ .nom }}" target="_blank" rel="noopener">
       <i class="{{ .icone }}" aria-hidden="true"></i>
     </a>
     {{- end }}
@@ -66,6 +68,7 @@
   <p class="avp-footer-source">
     <a href="https://data.gouv.nc/explore/dataset/avis-de-vacances-de-poste-avp-drhfpnc" target="_blank" rel="noopener">
       <i class="fas fa-database" aria-hidden="true"></i> Source officielle : data.gouv.nc (DRHFPNC)
+      {{- partial "avp-nouvel-onglet.html" . }}
     </a>
   </p>
 
@@ -74,8 +77,9 @@
       <a href="{{ "mentions-legales/" | relLangURL }}">Mentions légales</a>
       {{- if site.Params.ga_id }}
       <span class="avp-footer-sep">|</span>
-      {{- /* Le consentement doit pouvoir être retiré aussi facilement qu'il est donné. */ -}}
-      <a href="#" data-avp-consent-rouvrir>Mesure d'audience</a>
+      {{- /* Le consentement doit pouvoir être retiré aussi facilement qu'il est donné.
+             Un <button> : il n'emmène nulle part, il rouvre le choix. */ -}}
+      <button type="button" class="avp-lien-bouton" data-avp-consent-rouvrir>Mesure d'audience</button>
       {{- end }}
       <span class="avp-footer-sep">|</span>
       <a href="{{ "politique-cookies/" | relLangURL }}">Cookies</a>
@@ -87,7 +91,7 @@
       {{- end }}
     </p>
     {{- with site.Params.editeur }}
-    <p>© {{ now.Format "2006" }} <a href="{{ .url }}" target="_blank" rel="noopener">{{ .nom }}</a> — Site indépendant, non édité par une collectivité.</p>
+    <p>© {{ now.Format "2006" }} <a href="{{ .url }}" target="_blank" rel="noopener">{{ .nom }}{{ partial "avp-nouvel-onglet.html" . }}</a> — Site indépendant, non édité par une collectivité.</p>
     {{- end }}
     <p class="avp-footer-note">Les avis de vacance de poste restent la propriété de leurs collectivités émettrices ; seul le PDF officiel fait foi.</p>
     <p class="avp-footer-note">Site conçu en tenant compte des critères d'accessibilité (RGAA) ; signalez tout obstacle à l'adresse de contact.</p>
@@ -96,18 +100,20 @@
   <div class="avp-footer-dev">
     <a href="https://github.com/Strategie-Zen-IT/avps-content" target="_blank" rel="noopener">
       <i class="fab fa-github" aria-hidden="true"></i> Code du site
+      {{- partial "avp-nouvel-onglet.html" . }}
     </a>
-    <a href="{{ "index.xml" | relURL }}">
-      <i class="fas fa-rss" aria-hidden="true"></i> RSS
+    <a href="{{ "etre-alerte/" | relLangURL }}">
+      <i class="fas fa-rss" aria-hidden="true"></i> Flux RSS
     </a>
     {{- with site.Params.dataset_url }}
     <a href="{{ . }}" target="_blank" rel="noopener">
       <i class="fas fa-brain" aria-hidden="true"></i> Dataset Hugging Face
+      {{- partial "avp-nouvel-onglet.html" . }}
     </a>
     {{- end }}
   </div>
 
-</section>
+</footer>
 
 {{- /* Révision de l'offre elle-même, à ne pas confondre avec la ligne de build qui
        suit : celle-ci date le CONTENU, celle-là date la fabrication du site.
@@ -122,7 +128,7 @@
        publication est déjà en haut de page et la répéter n'apprend rien. */ -}}
 {{- if and .Params.ref (.Lastmod.After .Date) }}
 <p class="avp-build-info">
-  Fiche mise à jour le {{ .Lastmod.Format "02/01/2006" }}
+  Fiche mise à jour le {{ partial "avp-date.html" (.Lastmod.Format "2006-01-02") }}
 </p>
 {{- end }}
 

@@ -230,8 +230,9 @@ weight = 40
   baseName = "flux_ats"
   isHTML = false
 
-# Index JSON des offres ouvertes, produit au build. Sert à la page « Toutes les offres »
-# (filtres côté client, sans dépendance externe) et aux compteurs du menu.
+# Index JSON de TOUTES les offres (ouvertes et clôturées, champ `ouverte`), produit au
+# build. Sert aux réutilisateurs et à la page de recherche du site. La page « Toutes les
+# offres » et les compteurs du menu ne le lisent pas : ils sont rendus au build.
 [outputFormats.offres]
   mediaType = "application/json"
   baseName = "offres"

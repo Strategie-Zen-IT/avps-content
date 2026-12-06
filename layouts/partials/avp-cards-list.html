@@ -1,17 +1,22 @@
 {{- /*
   Liste d'offres, en grille de cartes.
-  Contexte attendu (.) : une collection de pages d'AVP.
+  Contexte attendu (.) : une collection de pages d'AVP, ou un dict
+    pages   — la collection
+    niveau  — niveau de titre des cartes (défaut 3). Sous le <h1> d'une page de liste, les
+              cartes sont des <h2> : un <h3> directement sous un <h1> saute un niveau, et
+              un lecteur d'écran qui navigue par titres croit qu'il manque une section.
 
   Remplace la liste verticale pleine largeur héritée de la chaîne d'origine. Chaque carte
   porte l'accent de couleur de sa famille de métier, l'employeur avec son emplacement
-  de logo, et
-  l'échéance. Le mini QR code est ajouté ensuite par `custom-footer.html`, qui cible
-  `.avp-list-card` — classe conservée pour cette raison.
+  de logo, et l'échéance.
 */ -}}
+{{- $pages := . }}
+{{- $niveau := 3 }}
+{{- if reflect.IsMap . }}{{ $pages = .pages }}{{ $niveau = .niveau | default 3 }}{{ end }}
 {{- $couleurs := hugo.Data.familles_couleurs.familles }}
 {{- $claires := hugo.Data.familles_couleurs_claires.familles }}
 <div class="avp-cards">
-  {{- range . }}
+  {{- range $pages }}
     {{- $fam := "" }}
     {{- with .Params.familles }}{{ $fam = index . 0 }}{{ end }}
     {{- $couleur := index $couleurs $fam | default "#6B7280" }}
@@ -21,11 +26,13 @@
 
       <div class="avp-card__top">
         {{- with $fam }}<span class="avp-card__famille">{{ . }}</span>{{ end }}
-        <span class="avp-urgency-badge" data-cloture="{{ .Params.date_cloture }}"></span>
-        {{- with .Params.date_cloture_initiale }}<span class="badge badge-warning" title="Date limite reportée, initialement le {{ . }}">Prolongée</span>{{ end }}
+        <span class="avp-urgency-badge" data-cloture="{{ .Params.date_cloture }}" data-archive="{{ if eq .Params.archive true }}oui{{ end }}"></span>
+        {{- with .Params.date_cloture_initiale }}<span class="badge badge-warning" title="Date limite reportée, initialement le {{ partial "avp-date.html" . }}">Prolongée</span>{{ end }}
       </div>
 
-      <h3 class="avp-card__title"><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3>
+      {{- /* Le nom de la balise ne peut pas être une action Go : on écrit la balise
+             entière, à partir d'un entier que nous fixons nous-mêmes. */}}
+      {{ printf `<h%d class="avp-card__title">` $niveau | safeHTML }}<a href="{{ .RelPermalink }}">{{ .Title }}</a>{{ printf `</h%d>` $niveau | safeHTML }}
 
       <p class="avp-card__employeur">
         {{- partial "avp-logo-bloc.html" (dict "page" . "taille" "m") }}
@@ -34,13 +41,15 @@
 
       <p class="avp-card__meta">
         {{- with .Params.ville }}{{ if ne . "Non spécifié" }}<span><i class="fas fa-map-marker-alt" aria-hidden="true"></i> {{ . }}</span>{{ end }}{{ end }}
-        {{- with .Params.date_cloture }}<span><i class="fas fa-calendar-alt" aria-hidden="true"></i> jusqu'au {{ . }}</span>{{ end }}
+        {{- with .Params.date_cloture }}<span><i class="fas fa-calendar-alt" aria-hidden="true"></i> jusqu'au <time datetime="{{ . }}">{{ partial "avp-date.html" . }}</time></span>{{ end }}
       </p>
 
       {{- with .Params.summary }}<p class="avp-card__summary">{{ . }}</p>{{ end }}
 
       <p class="avp-card__more">
-        <a href="{{ .RelPermalink }}">Voir l'offre <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
+        {{- /* Second lien vers la même fiche que le titre : utile à l'œil, redondant au
+               clavier et au lecteur d'écran, qui l'entendaient deux fois par carte. */}}
+        <a href="{{ .RelPermalink }}" aria-hidden="true" tabindex="-1">Voir l'offre <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
       </p>
 
     </article>
