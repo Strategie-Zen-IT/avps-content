@@ -7,7 +7,7 @@
     "superieurHierarchique": "Chef de Service de la Direction des Affaires Financières et Informatiques",
     "placeOrganigramme": null,
     "relationsFonctionnelles": [
-      "Etablissements partenaires"
+      "Établissements partenaires"
     ],
     "informationsLibres": [
       {
@@ -44,7 +44,7 @@
   },
   "alternateName": "RSSI",
   "description": "Le/la Responsable de la sécurité des systèmes d’information (RSSI) est chargé de définir, mettre en œuvre et piloter la politique de sécurité des systèmes d'information. Il assure la gestion des risques numériques, la protection des données et des infrastructures, accompagne les décideurs dans leurs choix de sécurité et coordonne la prévention ainsi que la gestion des incidents. Il contribue également à la coordination des projets informatiques et des enjeux de cybersécurité avec les établissements partenaires.",
-  "disambiguatingDescription": "Responsable de la sécurité des systèmes d'information au sein du Centre Hospitalier Territorial",
+  "disambiguatingDescription": "Responsable de la sécurité des systèmes d'information au Centre Hospitalier Territorial",
   "identifier": "26-1826",
   "image": null,
   "mainEntityOfPage": null,
@@ -60,7 +60,7 @@
   "@context": "https://schema.org",
   "@type": "JobPosting",
   "applicantLocationRequirements": {
-    "@type": "Schedule",
+    "@type": "AreaServed",
     "name": "Médipôle Koutio",
     "address": {
       "@type": "PostalAddress",
@@ -93,25 +93,20 @@
       "Anglais technique"
     ]
   },
-  "eligibilityToWorkRequirement": "Durée de résidence exigée pour le recrutement sur titre au moins égale à 5 ans",
-  "employerOverview": "Le Centre Hospitalier Territorial Gaston-Bourret de Nouvelle-Calédonie.",
+  "eligibilityToWorkRequirement": "Durée de résidence exigée pour le recrutement sur titre : au moins égale à 5 ans",
+  "employerOverview": "Le Centre Hospitalier Territorial Gaston-Bourret est l'établissement de santé de référence en Nouvelle-Calédonie.",
   "employmentType": "FULL_TIME",
-  "employmentUnit": {
-    "@type": "OrganizationalUnit",
-    "name": "Centre Hospitalier Territorial",
-    "url": null,
-    "logo": null
-  },
+  "employmentUnit": null,
   "estimatedSalary": null,
   "experienceInPlaceOfEducation": null,
-  "experienceRequirements": null,
+  "experienceRequirements": "Non spécifié",
   "hiringOrganization": {
     "@type": "Organization",
     "name": "Centre hospitalier territorial \"Gaston Bourret\""
   },
   "incentiveCompensation": "Reprise de l’ancienneté possible selon la réglementation en vigueur. Grilles indiciaires de la fonction publique de Nouvelle-Calédonie.",
   "industry": "Santé",
-  "jobBenefits": "Grille salariale de la santé de Nouvelle Calédonie",
+  "jobBenefits": "Grilles indiciaires de la fonction publique de Nouvelle-Calédonie (Grille salariale de la santé de Nouvelle Calédonie)",
   "jobDuration": null,
   "jobImmediateStart": true,
   "jobLocation": {
@@ -136,7 +131,7 @@
   "qualifications": "Titulaire d’un Bac+3 en informatique, systèmes d'information, réseaux ou cybersécurité.",
   "relevantOccupation": {
     "@type": "Occupation",
-    "name": "Responsable de la sécurité des systèmes d’information (SSI)"
+    "name": "Responsable de la sécurité des systèmes d'information"
   },
   "responsibilities": [
     "Définir et piloter la stratégie de sécurité des systèmes d’information (SSI) en élaborant la politique de sécurité, les plans d’actions, les indicateurs de suivi et les orientations stratégiques de l’établissement",
@@ -189,6 +184,6 @@
   "employeur_source": "source",
   "famille_respnc": "Système d'information",
   "famille_source": "respnc",
-  "famille_score": 0.965,
+  "famille_score": 0.969,
   "dossier": "systeme-d-information"
 }
