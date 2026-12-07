@@ -19,8 +19,8 @@
       },
       {
         "@type": "PropertyValue",
-        "name": "Caractéristiques particulières de l'emploi",
-        "value": "Grande disponibilité vis-à-vis des élus, des services et des partenaires extérieurs. Travail en bureau et sur chantier avec déplacements fréquents. Horaires avec amplitude et rythme variable en fonction des obligations de service public."
+        "name": "Durée de résidence exigée pour le recrutement sur titre",
+        "value": null
       },
       {
         "@type": "PropertyValue",
@@ -77,10 +77,10 @@
   "jobImmediateStart": true,
   "jobLocation": {
     "@type": "Place",
-    "name": "Mairie de l'Ile des Pins",
+    "name": "Mairie de l'ILE DES PINS",
     "address": {
       "@type": "PostalAddress",
-      "streetAddress": "BP 87 Vao",
+      "streetAddress": null,
       "addressLocality": "Île des Pins",
       "addressRegion": "Province Sud",
       "addressCountry": "NC",
@@ -95,11 +95,11 @@
     "Espaces verts",
     "Entretien, surveillance et logistique"
   ],
-  "physicalRequirement": "Être endurant (port de charges)",
-  "qualifications": "Permis B, Permis PL exigé",
+  "physicalRequirement": "Etre endurant (port de charges) et capable de travailler dans différents environnements",
+  "qualifications": "Permis B, Permis PL exigé, SPL apprécié",
   "relevantOccupation": {
     "@type": "Occupation",
-    "name": "Ouvrier polyvalent"
+    "name": "Agent technique polyvalent"
   },
   "responsibilities": [
     "Maintenir en état de fonctionnement et de propreté les surfaces et abords de la collectivité",
@@ -108,7 +108,7 @@
     "Assurer l'entretien courant des machines, des matériels et du local utilisé",
     "Participer à la préparation d'évènements et de manifestations diverses"
   ],
-  "salaryCurrency": null,
+  "salaryCurrency": "XPF",
   "securityClearanceRequirement": null,
   "sensoryRequirement": null,
   "skills": [
@@ -119,20 +119,19 @@
     "Maîtriser les techniques de base d'interventions de différents métiers du bâtiment pour être en capacité de réaliser tous les travaux d'entretien et de maintenance",
     "Savoir manipuler des équipements motorisés dans le respect des règles de sécurité",
     "Réaliser un diagnostic par rapport à un dysfonctionnement ou un besoin particulier pour proposer une solution adaptée",
-    "Être capable de s'adapter à des situations de travail, des matériels et des technologies différentes et d'effectuer le choix des meilleures solutions techniques pour l'intervention",
+    "Etre capable de s'adapter à des situations de travail, des matériels et des technologies différentes et d'effectuer le choix des meilleures solutions techniques pour l'intervention",
     "Savoir planifier et organiser ses interventions en tenant compte des priorités, du temps d'exécution, et des contraintes des utilisateurs",
     "Savoir prendre des initiatives en cas d'intervention urgente",
-    "Être capable de suivre des processus logiques et méthodologiques dans son activité et de respecter des consignes orales ou écrites",
+    "Etre capable de suivre des processus logiques et méthodologiques dans son activité et de respecter les consignes orales ou écrites",
     "Faire preuve d'autonomie dans l'organisation de son travail",
     "Savoir travailler en équipe",
-    "Être endurant et capable de travailler dans différents environnements",
-    "Être en capacité de communiquer fréquemment avec l'utilisateur ou les équipes",
+    "Etre en capacité de communiquer fréquemment avec l'utilisateur ou les équipes",
     "Savoir rendre compte de son intervention, oralement ou par écrit",
-    "Être soigneux, ponctuel et dynamique",
+    "Etre soigneux, ponctuel et dynamique",
     "Faire preuve de discrétion professionnelle, secret professionnel et devoir de réserve",
     "Avoir le sens du service public"
   ],
-  "specialCommitments": null,
+  "specialCommitments": "Grande disponibilité vis-à-vis des élus, des services et des partenaires extérieurs. Travail en bureau et sur chantier avec déplacements fréquents. Horaires avec amplitude et rythme variable en fonction des obligations de service public.",
   "title": "2 Agents techniques polyvalents",
   "totalJobOpenings": 2,
   "validThrough": "2026-12-25",
@@ -145,6 +144,6 @@
   "employeur_source": "document",
   "famille_respnc": "Patrimoine bâti",
   "famille_source": "respnc",
-  "famille_score": 0.747,
+  "famille_score": 0.792,
   "dossier": "patrimoine-bati"
 }
