@@ -30,7 +30,7 @@
     ]
   },
   "alternateName": null,
-  "description": "La DASSPS comprend une direction, des services centraux et décentralisés regroupés en quatre pôles (Administration Générale, Solidarité, Prévention et Promotion de la Santé, Soins), 8 services et 14 bureaux.",
+  "description": "La DASSPS comprend une direction, des services centraux et décentralisés regroupés en quatre (4) pôles (Administration Générale, Solidarité, Prévention et Promotion de la Santé, Soins), 8 services et 14 bureaux.",
   "disambiguatingDescription": null,
   "identifier": "26-1636",
   "image": null,
@@ -39,16 +39,16 @@
   "owner": {
     "@type": "Organization",
     "name": "Province Nord",
-    "url": "www.province-nord.nc"
+    "url": "http://www.province-nord.nc"
   },
   "potentialAction": null,
   "sameAs": null,
   "subjectOf": null,
-  "url": null,
+  "url": "http://www.province-nord.nc",
   "@context": "https://schema.org",
   "@type": "JobPosting",
   "applicantLocationRequirements": {
-    "@type": "Place",
+    "@type": "AreaServed",
     "name": "Province-Nord",
     "address": {
       "@type": "PostalAddress",
@@ -75,7 +75,7 @@
     ]
   },
   "eligibilityToWorkRequirement": "Durée de résidence exigée pour le recrutement sur titre : au moins égale à 10 ans.",
-  "employerOverview": "La DASSPS comprend une direction, des services centraux et décentralisés regroupés en quatre pôles (Administration Générale, Solidarité, Prévention et Promotion de la Santé, Soins), 8 services et 14 bureaux.",
+  "employerOverview": "La DASSPS comprend une direction, des services centraux et décentralisés regroupés en quatre (4) pôles (Administration Générale, Solidarité, Prévention et Promotion de la Santé, Soins), 8 services et 14 bureaux.",
   "employmentType": "FULL_TIME",
   "employmentUnit": {
     "@type": "OrganizationalUnit",
@@ -89,10 +89,10 @@
   "hiringOrganization": {
     "@type": "Organization",
     "name": "Province Nord",
-    "url": "www.province-nord.nc"
+    "url": "http://www.province-nord.nc"
   },
   "incentiveCompensation": null,
-  "industry": "Santé publique",
+  "industry": "Santé publique soins",
   "jobBenefits": null,
   "jobDuration": null,
   "jobImmediateStart": true,
@@ -110,7 +110,7 @@
     }
   },
   "jobLocationType": null,
-  "jobStartDate": "Immédiatement",
+  "jobStartDate": null,
   "occupationalCategory": [
     "Santé publique soins"
   ],
@@ -131,7 +131,7 @@
     "La formation des professionnels de santé des centres médico-sociaux œuvrant dans le domaine de la PMI",
     "La mise en place de prévention précoce en orthophonie"
   ],
-  "salaryCurrency": null,
+  "salaryCurrency": "XPF",
   "securityClearanceRequirement": null,
   "sensoryRequirement": null,
   "skills": [
@@ -143,7 +143,7 @@
   "specialCommitments": "Missions sur un secteur étendu : communes de la Côte Est",
   "title": "Orthophoniste (Poindimié)",
   "totalJobOpenings": 1,
-  "validThrough": "2026-12-04",
+  "validThrough": "2026-12-18",
   "workHours": null,
   "champs_open_data": 7,
   "employeur_sigle": "PVN",
