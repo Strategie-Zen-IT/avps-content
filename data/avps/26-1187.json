@@ -7,19 +7,19 @@
     "superieurHierarchique": "Chef de bureau de proximité des soins",
     "placeOrganigramme": null,
     "relationsFonctionnelles": [
-      "Chef du Bureau de Proximité de Soins",
-      "Pôle Soins"
+      "Chef du Bureau de Proximité de Soins (BPS) du Pôle Soins",
+      "Médecin"
     ],
     "informationsLibres": [
       {
         "@type": "PropertyValue",
         "name": "Durée de résidence exigée pour le recrutement sur titre",
-        "value": "Au moins égale à 5 ans"
+        "value": "au moins égale 5 ans"
       },
       {
         "@type": "PropertyValue",
         "name": "Caractéristiques particulières de l'emploi",
-        "value": "Ce poste est soumis à astreinte de nuit"
+        "value": "Ce poste est soumis à astreinte de nuit."
       },
       {
         "@type": "PropertyValue",
@@ -67,7 +67,7 @@
   "datePosted": "2026-08-07",
   "directApply": false,
   "educationRequirements": {
-    "credentialCategory": "Diplôme d'état",
+    "credentialCategory": "Diplôme d'état infirmier",
     "competencyRequired": [
       "Diplôme d'état infirmier exigé",
       "Expérience du travail en poste isolé",
@@ -75,10 +75,10 @@
     ]
   },
   "eligibilityToWorkRequirement": "Durée de résidence exigée pour le recrutement sur titre : au moins égale 5 ans",
-  "employerOverview": "La Direction des Affaires sanitaires, sociales, de la Prévention et de la Solidarité est organisée en 4 pôles, 8 services et 14 bureaux. La DASSPS comprend 249 agents.",
+  "employerOverview": "La Direction des Affaires sanitaires, sociales, de la Prévention et de la Solidarité est organisée en 4 pôles (administration générale, Solidarité, Prévention et promotion de la santé, Soins), 8 services et 14 bureaux. La DASSPS comprend 249 agents.",
   "employmentType": "FULL_TIME",
   "employmentUnit": {
-    "@type": "OrganizationalUnit",
+    "@type": "Organization",
     "name": "CMS de POUEBO",
     "url": null,
     "logo": null
@@ -92,8 +92,8 @@
     "url": "https://www.province-nord.nc"
   },
   "incentiveCompensation": null,
-  "industry": "Santé publique",
-  "jobBenefits": null,
+  "industry": "Santé publique soins",
+  "jobBenefits": "Astreinte de nuit",
   "jobDuration": null,
   "jobImmediateStart": true,
   "jobLocation": {
@@ -128,7 +128,7 @@
     "Assurer la téléconsultation (en l'absence de médecin en présentiel)",
     "Assurer l'encadrement des stagiaires, notamment les étudiants infirmiers"
   ],
-  "salaryCurrency": null,
+  "salaryCurrency": "XPF",
   "securityClearanceRequirement": null,
   "sensoryRequirement": null,
   "skills": [
@@ -145,7 +145,7 @@
   "specialCommitments": "Astreinte de nuit",
   "title": "2 Infimier(e)s en soins généraux à Pouebo",
   "totalJobOpenings": 2,
-  "validThrough": "2026-12-04",
+  "validThrough": "2026-12-18",
   "workHours": "Astreinte de nuit",
   "champs_open_data": 7,
   "employeur_sigle": "PVN",
