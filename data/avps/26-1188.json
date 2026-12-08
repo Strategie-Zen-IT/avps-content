@@ -7,17 +7,20 @@
     "superieurHierarchique": "Chef(fe) de Bureau Dentaire, et directeur(-trice) adjoint(e) en charge du Pôle Soins",
     "placeOrganigramme": null,
     "relationsFonctionnelles": [
-      "Equipes des CMS",
-      "Spécialistes et partenaires médicaux",
-      "Spécialistes et partenaires sociaux",
-      "Spécialistes et partenaires associatifs",
-      "Spécialistes et partenaires scolaires"
+      "CMS",
+      "Spécialistes et partenaires (médicaux, sociaux, associatifs, scolaire, etc.)",
+      "Agence sanitaire et sociale"
     ],
     "informationsLibres": [
       {
         "@type": "PropertyValue",
         "name": "Durée de résidence exigée pour le recrutement sur titre",
         "value": "Inférieur à 3 ans"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Date de clôture initialement prévue",
+        "value": "04/12/2026 (reportée au 18/12/2026)"
       },
       {
         "@type": "PropertyValue",
@@ -45,7 +48,7 @@
   "@context": "https://schema.org",
   "@type": "JobPosting",
   "applicantLocationRequirements": {
-    "@type": "AreaServed",
+    "@type": "Place",
     "name": "CMS de HIENGHENE",
     "address": {
       "@type": "PostalAddress",
@@ -65,9 +68,11 @@
   "datePosted": "2026-08-07",
   "directApply": false,
   "educationRequirements": {
-    "credentialCategory": "Diplôme d'Etat de chirurgien-dentiste ou de docteur en chirurgie-dentaire",
+    "credentialCategory": "Diplôme d’Etat de chirurgien-dentiste ou de docteur en chirurgie-dentaire",
     "competencyRequired": [
-      "Diplôme d'Etat de chirurgien-dentiste ou de docteur en chirurgie-dentaire"
+      "Diplôme d’Etat de chirurgien-dentiste ou de docteur en chirurgie-dentaire",
+      "Expérience professionnelle en outre-mer appréciée",
+      "Expérience professionnelle d’au moins un an en matière de santé publique et de prévention appréciée"
     ]
   },
   "eligibilityToWorkRequirement": null,
@@ -75,13 +80,13 @@
   "employmentType": "FULL_TIME",
   "employmentUnit": {
     "@type": "OrganizationalUnit",
-    "name": "Province Nord",
-    "url": "www.province-nord.nc",
+    "name": "CMS de HIENGHENE",
+    "url": null,
     "logo": null
   },
   "estimatedSalary": null,
   "experienceInPlaceOfEducation": null,
-  "experienceRequirements": "Une expérience professionnelle en outre-mer serait appréciée ; une expérience professionnelle d'au moins un an en matière de santé publique et de prévention serait appréciée.",
+  "experienceRequirements": "Une expérience professionnelle d’au moins un an en matière de santé publique et de prévention serait appréciée. Une expérience professionnelle en outre-mer serait également appréciée.",
   "hiringOrganization": {
     "@type": "Organization",
     "name": "Province Nord",
@@ -106,7 +111,7 @@
     }
   },
   "jobLocationType": null,
-  "jobStartDate": null,
+  "jobStartDate": "Immédiatement",
   "occupationalCategory": [
     "Santé publique soins"
   ],
@@ -117,18 +122,18 @@
     "name": "Assistante dentaire"
   },
   "responsibilities": [
-    "Réalisation des soins conservateurs et restaurateurs, extractions dentaires, acte de petite chirurgie et de parodontie, prothèse adjointe et conjointe",
-    "Gestion et suivi des soins aux publics cible (RAA/CRC, diabétique, etc...)",
-    "Participation aux actions de dépistage et de prévention propres à la province Nord ou en partenariat avec d'autres organismes",
-    "Entretien, nettoyage et désinfection du mobilier et de l'équipement professionnels",
+    "Réalisation des soins conservateurs et restaurateurs, extractions dentaires, acte de petite chirurgie et de parodontie, prothèse adjointe et conjointe etc.",
+    "Gestion et le suivi des soins aux publics cible (RAA/CRC, diabétique, etc.)",
+    "Participation aux actions de dépistage et de prévention propres à la province Nord ou en partenariat avec d’autres organismes (agence sanitaire et sociale…)",
+    "Entretien, le nettoyage et la désinfection du mobilier et de l’équipement professionnels",
     "Désinfection des instruments et leur stérilisation en autoclave",
-    "Supervision de l'activité de l'assistant(te) dentaire",
-    "Restitution de bilans d'activité et de tableaux de soins aux publics cible sur demande de la direction",
+    "Supervision de l’activité de l’assistant(te) dentaire",
+    "Restitution de bilans d’activité et de tableaux de soins aux publics cible (RAA/CRC, diabétiques, etc.) sur demande de la direction",
     "Enregistrement, la codification (selon la CIM 10) et la cotation des actes sur le logiciel de la province Nord",
-    "Information des patients en matière d'hygiène bucco-dentaire et alimentaire et leur motivation aux gestes d'hygiène",
-    "Intervention sur site lors de certaines manifestations ou journées à thème",
-    "Interventions de prévention ou d'information dans les écoles, collèges, lycées de proximité",
-    "Réalisation des EAE de l'assistant(e) dentaire"
+    "Information des patients en matière d’hygiène bucco-dentaire et alimentaire et leur motivation aux gestes d’hygiène",
+    "Intervention sur site lors de certaines manifestations ou journées à thème (journées provinciales du diabète, journées d’informations en lien avec la santé bucco-dentaire, etc.)",
+    "Interventions de prévention ou d’information dans les écoles, collèges, lycées de proximité",
+    "Réalisation des EAE de l’assistant(e) dentaire"
   ],
   "salaryCurrency": null,
   "securityClearanceRequirement": null,
@@ -136,20 +141,20 @@
   "skills": [
     "Maîtriser des logiciels courants de bureautique, radiologie, gestion des patients",
     "Gérer les urgences et les hiérarchiser",
-    "Travailler en réseau avec les équipes des CMS et les autres spécialistes et partenaires",
+    "Travailler en réseau avec les équipes des CMS et les autres spécialistes et partenaires (médicaux, sociaux, associatifs, scolaire, etc.)",
     "Rédiger des rapports circonstanciés, des tableaux de bord, des registres",
-    "Organiser son activité en fonction des particularités locales",
+    "Organiser son activité en fonction des particularités locales (éloignement des patients, horaires de passage des navettes, etc.)",
     "Rigueur, ponctualité et sens des responsabilités",
-    "Savoir appliquer avec constance et rigueur des règles, des procédures et des protocoles",
+    "Savoir appliquer avec constance et rigueur des règles, des procédures et des protocoles (en matière d’hygiène/stérilisation, d’entretien et de maintenance de l’équipement, etc.)",
     "Goût des relations humaines et disponibilité",
-    "Sens de l'organisation",
-    "Esprit d'initiative, autonomie",
+    "Sens de l’organisation",
+    "Esprit d’initiative, autonomie",
     "Respect de la confidentialité des informations, du secret médical et des règles déontologiques de la profession"
   ],
   "specialCommitments": null,
   "title": "Chirurgien-dentiste à Hienghène",
   "totalJobOpenings": 1,
-  "validThrough": "2026-12-04",
+  "validThrough": "2026-12-18",
   "workHours": null,
   "champs_open_data": 7,
   "employeur_sigle": "PVN",
