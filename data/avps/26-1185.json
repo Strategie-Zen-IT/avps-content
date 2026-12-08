@@ -7,7 +7,9 @@
     "superieurHierarchique": "Chef de bureau de proximité des soins",
     "placeOrganigramme": null,
     "relationsFonctionnelles": [
-      "Chef du Bureau de Proximité de Soins (BPS) du Pôle Soins"
+      "Chef du Bureau de Proximité de Soins",
+      "Étudiants infirmiers",
+      "Stagiaires"
     ],
     "informationsLibres": [
       {
@@ -46,7 +48,7 @@
   "@context": "https://schema.org",
   "@type": "JobPosting",
   "applicantLocationRequirements": {
-    "@type": "Place",
+    "@type": "AreaServed",
     "name": "CMS de CANALA",
     "address": {
       "@type": "PostalAddress",
@@ -66,12 +68,12 @@
   "datePosted": "2026-08-07",
   "directApply": false,
   "educationRequirements": {
-    "credentialCategory": "Diplôme d'état infirmier exigé",
+    "credentialCategory": "Diplôme d'état infirmier",
     "competencyRequired": [
       "Diplôme d'état infirmier exigé",
       "Expérience du travail en poste isolé",
       "Expérience des urgences",
-      "Être titulaire du permis de conduire B"
+      "Permis de conduire B"
     ]
   },
   "eligibilityToWorkRequirement": "Durée de résidence exigée pour le recrutement sur titre : au moins égale 5 ans",
@@ -85,14 +87,14 @@
   },
   "estimatedSalary": null,
   "experienceInPlaceOfEducation": null,
-  "experienceRequirements": "Expérience du travail en poste isolé, Expérience des urgences",
+  "experienceRequirements": "Expérience du travail en poste isolé et expérience des urgences exigées.",
   "hiringOrganization": {
     "@type": "Organization",
     "name": "Province Nord",
     "url": "https://www.province-nord.nc"
   },
   "incentiveCompensation": null,
-  "industry": "Santé",
+  "industry": "Santé publique",
   "jobBenefits": null,
   "jobDuration": null,
   "jobImmediateStart": true,
@@ -122,13 +124,13 @@
   },
   "responsibilities": [
     "Assurer sa fonction en conformité avec les textes régissant la profession et les protocoles organisationnels spécifiques définis institutionnellement et en équipe",
-    "Les actes curatifs (consultations, urgences, soins)",
-    "Les actes préventifs (vaccinations, dépistages, PMI, santé scolaire, médecine du travail, suivi des maladies chroniques...)",
-    "Les actes éducatifs (hygiène de vie, éducation thérapeutique des patients chroniques, santé scolaire…)",
-    "La téléconsultation (en l'absence de médecin en présentiel)",
+    "Prendre en charge les actes curatifs (consultations, urgences, soins)",
+    "Prendre en charge les actes préventifs (vaccinations, dépistages, PMI, santé scolaire, médecine du travail, suivi des maladies chroniques)",
+    "Prendre en charge les actes éducatifs (hygiène de vie, éducation thérapeutique des patients chroniques, santé scolaire)",
+    "Assurer la téléconsultation en l'absence de médecin en présentiel",
     "Assurer l'encadrement des stagiaires, notamment les étudiants infirmiers"
   ],
-  "salaryCurrency": "XPF",
+  "salaryCurrency": null,
   "securityClearanceRequirement": null,
   "sensoryRequirement": null,
   "skills": [
@@ -144,7 +146,7 @@
   "specialCommitments": "Astreinte de nuit",
   "title": "Infirmier(e) en soins généraux à Canala",
   "totalJobOpenings": 1,
-  "validThrough": "2026-12-04",
+  "validThrough": "2026-12-18",
   "workHours": "Astreinte de nuit",
   "champs_open_data": 7,
   "employeur_sigle": "PVN",
