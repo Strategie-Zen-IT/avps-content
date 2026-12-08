@@ -4,15 +4,15 @@
     "direction": "PROVINCE NORD",
     "uniteOrganisationnelle": "Bureau dentaire du Service des Métiers de Soins du Pôle Soins",
     "nbAgentsEncadres": 0,
-    "superieurHierarchique": "Chef(fe) de Bureau Dentaire",
+    "superieurHierarchique": "Chef(fe) de Bureau Dentaire, et directeur(-trice) adjoint(e) en charge du Pôle Soins",
     "placeOrganigramme": null,
     "relationsFonctionnelles": [
       "CMS",
-      "Spécialistes et partenaires médicaux",
-      "Spécialistes et partenaires sociaux",
-      "Spécialistes et partenaires associatifs",
-      "Spécialistes et partenaires scolaires",
-      "Agence sanitaire et sociale"
+      "Services centraux et décentralisés de la DASSPS",
+      "Agence sanitaire et sociale",
+      "Ecoles",
+      "Collèges",
+      "Lycées de proximité"
     ],
     "informationsLibres": [
       {
@@ -22,13 +22,18 @@
       },
       {
         "@type": "PropertyValue",
+        "name": "Contexte du service",
+        "value": "La DASSPS compte 249 agents. Le Bureau dentaire gère les chirurgiens-dentistes et les assistantes dentaires des centres médico-sociaux et compte 20 agents (1 chef de Bureau dentaire, 10 chirurgiens-dentistes, 9 assistants(es) dentaires)."
+      },
+      {
+        "@type": "PropertyValue",
         "name": "Fiche d'emploi générique RESPNC",
         "value": "https://drhfpnc.gouv.nc/sites/default/files/atoms/files/12952030.PDF"
       }
     ]
   },
   "alternateName": null,
-  "description": "La DASSPS compte 249 agents. Elle comprend une direction, des services centraux et décentralisés regroupés en quatre pôles, 8 services et 14 bureaux. Le Bureau dentaire du Service des Métiers de Soins du Pôle Soins gère les chirurgiens-dentistes et les assistantes dentaires des centres médico-sociaux et compte 20 agents.",
+  "description": "La DASSPS compte 249 agents. Elle comprend une direction, des services centraux et décentralisés regroupés en quatre pôles, 8 services et 14 bureaux. Le Bureau dentaire du Service des Métiers de Soins du Pôle Soins gère les chirurgiens-dentistes et les assistantes dentaires des centres médico-sociaux.",
   "disambiguatingDescription": null,
   "identifier": "26-1184",
   "image": null,
@@ -36,15 +41,12 @@
   "name": "Chirurgien-dentiste à Touho",
   "owner": {
     "@type": "Organization",
-    "name": "Province Nord",
-    "url": "www.province-nord.nc"
+    "name": "Province Nord"
   },
   "potentialAction": null,
   "sameAs": null,
   "subjectOf": null,
   "url": null,
-  "@context": "https://schema.org",
-  "@type": "JobPosting",
   "applicantLocationRequirements": null,
   "applicationContact": {
     "@type": "ContactPoint",
@@ -55,10 +57,12 @@
   "datePosted": "2026-08-07",
   "directApply": false,
   "educationRequirements": {
-    "credentialCategory": "Diplôme d'Etat de chirurgien-dentiste ou de docteur en chirurgie-dentaire",
+    "credentialCategory": "Diplôme d’Etat de chirurgien-dentiste ou de docteur en chirurgie-dentaire",
     "competencyRequired": [
-      "Diplôme d'Etat de chirurgien-dentiste ou de docteur en chirurgie-dentaire",
-      "Permis de conduire B"
+      "Diplôme d’Etat de chirurgien-dentiste ou de docteur en chirurgie-dentaire",
+      "Permis de conduire B",
+      "Expérience professionnelle en outre-mer appréciée",
+      "Expérience professionnelle d’au moins un an en matière de santé publique et de prévention appréciée"
     ]
   },
   "eligibilityToWorkRequirement": null,
@@ -67,16 +71,15 @@
   "employmentUnit": {
     "@type": "OrganizationalUnit",
     "name": "Province Nord",
-    "url": "www.province-nord.nc",
+    "url": null,
     "logo": null
   },
   "estimatedSalary": null,
   "experienceInPlaceOfEducation": null,
-  "experienceRequirements": "Une expérience professionnelle en outre-mer serait appréciée. Une expérience professionnelle d'au moins un an en matière de santé publique et de prévention serait appréciée.",
+  "experienceRequirements": "Expérience professionnelle d’au moins un an en matière de santé publique et de prévention appréciée. Expérience en outre-mer appréciée.",
   "hiringOrganization": {
     "@type": "Organization",
-    "name": "Province Nord",
-    "url": "www.province-nord.nc"
+    "name": "Province Nord"
   },
   "incentiveCompensation": null,
   "industry": "Santé",
@@ -108,18 +111,20 @@
     "name": "Chirurgien-Dentiste"
   },
   "responsibilities": [
-    "La réalisation des soins conservateurs et restaurateurs, extractions dentaires, acte de petite chirurgie et de parodontie, prothèse adjointe et conjointe",
-    "La gestion et le suivi des soins aux publics cible (RAA/CRC, diabétique, etc...)",
-    "La participation aux actions de dépistage et de prévention propres à la province Nord ou en partenariat avec d'autres organismes",
-    "L'entretien, le nettoyage et la désinfection du mobilier et de l'équipement professionnels",
-    "La désinfection des instruments et leur stérilisation en autoclave",
-    "La supervision de l'activité de l'assistant(te) dentaire",
-    "La restitution de bilans d'activité et de tableaux de soins aux publics cible sur demande de la direction",
-    "L'enregistrement, la codification (selon la CIM 10) et la cotation des actes sur le logiciel de la province Nord",
-    "L'information des patients en matière d'hygiène bucco-dentaire et alimentaire et leur motivation aux gestes d'hygiène",
-    "L'intervention sur site lors de certaines manifestations ou journées à thème",
-    "D'éventuelles interventions de prévention ou d'information dans les écoles, collèges, lycées de proximité",
-    "La réalisation des EAE de l'assistant(e) dentaire"
+    "Effectuer les actes du champ professionnel du praticien dentaire en veillant à répondre à la mission de santé publique du poste",
+    "Appliquer la politique de santé publique de la province Nord et mettre en œuvre ses programmes de dépistage, de prévention et de promotion de la santé bucco-dentaire",
+    "Réaliser des soins conservateurs et restaurateurs, extractions dentaires, actes de petite chirurgie et de parodontie, prothèses adjointes et conjointes",
+    "Gérer et suivre les soins aux publics cible (RAA/CRC, diabétique, etc.)",
+    "Participer aux actions de dépistage et de prévention propres à la province Nord ou en partenariat avec d’autres organismes",
+    "Entretenir, nettoyer et désinfecter le mobilier et l’équipement professionnels",
+    "Désinfecter les instruments et assurer leur stérilisation en autoclave",
+    "Superviser l’activité de l’assistant(e) dentaire",
+    "Restituer des bilans d’activité et des tableaux de soins aux publics cible sur demande de la direction",
+    "Enregistrer, codifier (selon la CIM 10) et coter les actes sur le logiciel de la province Nord",
+    "Informer les patients en matière d’hygiène bucco-dentaire et alimentaire et les motiver aux gestes d’hygiène",
+    "Intervenir sur site lors de certaines manifestations ou journées à thème",
+    "Mener d’éventuelles interventions de prévention ou d’information dans les écoles, collèges, lycées de proximité",
+    "Réaliser les EAE de l’assistant(e) dentaire"
   ],
   "salaryCurrency": null,
   "securityClearanceRequirement": null,
@@ -133,14 +138,14 @@
     "Rigueur, ponctualité et sens des responsabilités",
     "Savoir appliquer avec constance et rigueur des règles, des procédures et des protocoles",
     "Goût des relations humaines et disponibilité",
-    "Sens de l'organisation",
-    "Esprit d'initiative, autonomie",
+    "Sens de l’organisation",
+    "Esprit d’initiative, autonomie",
     "Respect de la confidentialité des informations, du secret médical et des règles déontologiques de la profession"
   ],
   "specialCommitments": null,
   "title": "Chirurgien-dentiste à Touho",
   "totalJobOpenings": 1,
-  "validThrough": "2026-12-04",
+  "validThrough": "2026-12-18",
   "workHours": null,
   "champs_open_data": 7,
   "employeur_sigle": "PVN",
