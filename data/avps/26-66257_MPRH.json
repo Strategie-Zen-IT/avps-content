@@ -7,11 +7,11 @@
     "superieurHierarchique": "Chef de service de la recette",
     "placeOrganigramme": null,
     "relationsFonctionnelles": [
-      "Service de la recette",
+      "Receveur des services fiscaux",
+      "Cellule enregistrement",
       "Section guichet-comptabilité",
       "Sections dédiées au recouvrement",
-      "Section enquêtes et poursuites",
-      "Cellule enregistrement"
+      "Section enquêtes et poursuites"
     ],
     "informationsLibres": [
       {
@@ -22,7 +22,7 @@
       {
         "@type": "PropertyValue",
         "name": "Modification de la date de clôture",
-        "value": "Initialement prévue le 13/11/2026"
+        "value": "Initialement prévue le 04/12/2026"
       },
       {
         "@type": "PropertyValue",
@@ -63,7 +63,7 @@
   },
   "alternateName": null,
   "description": "Au sein du service de la recette, le chef de section a en charge le management opérationnel de la section de recouvrement. Il gère les dossiers reliquataires et contrôle les états de saisie.",
-  "disambiguatingDescription": "Le service de la recette a pour mission principale l'encaissement et le recouvrement des différents impôts, droits, redevances et taxes relevant de la responsabilité du receveur des services fiscaux.",
+  "disambiguatingDescription": "Au sein du service de la recette, le chef de section a en charge le management opérationnel de la section de recouvrement. Il gère les dossiers reliquataires et contrôle les états de saisie.",
   "identifier": "26-66257/MPRH",
   "image": null,
   "mainEntityOfPage": null,
@@ -101,7 +101,7 @@
   "employmentType": "FULL_TIME",
   "employmentUnit": {
     "@type": "OrganizationalUnit",
-    "name": "Service de la recette",
+    "name": "Nouvelle-Calédonie",
     "url": null,
     "logo": null
   },
@@ -113,13 +113,13 @@
     "name": "Nouvelle-Calédonie"
   },
   "incentiveCompensation": null,
-  "industry": "Fiscalité et Trésor / douanes / affaires économiques",
+  "industry": "Service public",
   "jobBenefits": null,
   "jobDuration": null,
   "jobImmediateStart": false,
   "jobLocation": {
     "@type": "Place",
-    "name": "Direction des services fiscaux",
+    "name": "Service de la recette",
     "address": {
       "@type": "PostalAddress",
       "streetAddress": null,
@@ -133,6 +133,7 @@
   "jobLocationType": null,
   "jobStartDate": "2027-01-01",
   "occupationalCategory": [
+    "Finances et budget",
     "Fiscalité et Trésor / douanes / affaires économiques"
   ],
   "physicalRequirement": null,
@@ -170,7 +171,7 @@
   "specialCommitments": null,
   "title": "Chef de section recouvrement",
   "totalJobOpenings": 3,
-  "validThrough": "2026-11-13",
+  "validThrough": "2026-12-25",
   "workHours": null,
   "champs_open_data": 27,
   "employeur_sigle": "DSF",
