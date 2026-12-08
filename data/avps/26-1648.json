@@ -18,12 +18,12 @@
       {
         "@type": "PropertyValue",
         "name": "Durée de résidence exigée",
-        "value": "au moins égale à 5 ans"
+        "value": "au moins égale à 5 ans pour le recrutement sur titre"
       },
       {
         "@type": "PropertyValue",
-        "name": "Cadre d'emploi",
-        "value": "Ingénieur 1er grade ou ingénieur 2ème grade / Informatique ou Numérique"
+        "name": "Caractéristiques particulières de l'emploi",
+        "value": "Intégrer une équipe dynamique au sein d'une collectivité en pleine transformation numérique, participer à des projets innovants ayant un impact réel sur le service public, bénéficier d'opportunités de formation continue et de développement professionnel"
       },
       {
         "@type": "PropertyValue",
@@ -34,7 +34,7 @@
   },
   "alternateName": null,
   "description": "La province Sud place l'usager au cœur de ses priorités et a pour ambition de mener une véritable stratégie client. Leader en matière d'e-administration sur le territoire, son objectif est de tendre vers une administration 100% numérique afin de moderniser, de simplifier et d'optimiser les procédures administratives et les démarches des usagers. La direction du système d'information et du numérique de la province Sud (DSIN) tient un rôle essentiel dans la transformation opérée par la collectivité, et est responsable de la politique de développement du numérique.",
-  "disambiguatingDescription": "Product Manager au sein de la Direction du Système d'Information et du Numérique de la Province Sud.",
+  "disambiguatingDescription": "Product Manager au sein de la Direction du Système d'Information et du Numérique de la Province Sud, chargé de piloter la transformation des systèmes d'information en véritables produits centrés sur les besoins des utilisateurs.",
   "identifier": "26-1648",
   "image": null,
   "mainEntityOfPage": null,
@@ -42,7 +42,7 @@
   "owner": {
     "@type": "Organization",
     "name": "Province Sud",
-    "url": "http://www.province-sud.nc"
+    "url": "https://www.province-sud.nc"
   },
   "potentialAction": null,
   "sameAs": null,
@@ -55,7 +55,7 @@
     "name": "Province Sud",
     "address": {
       "@type": "PostalAddress",
-      "streetAddress": "6 route des artifices",
+      "streetAddress": null,
       "addressLocality": "Nouméa",
       "addressRegion": "Province Sud",
       "addressCountry": "NC",
@@ -71,7 +71,7 @@
   "datePosted": "2026-11-06",
   "directApply": false,
   "educationRequirements": {
-    "credentialCategory": "Ingénieur",
+    "credentialCategory": "Ingénieur 1er grade ou ingénieur 2ème grade",
     "competencyRequired": [
       "Connaissance approfondie des principes de gestion de produit et de développement agile",
       "Accompagnement et formation des utilisateurs",
@@ -82,7 +82,7 @@
     ]
   },
   "eligibilityToWorkRequirement": ".",
-  "employerOverview": "La province Sud place l'usager au cœur de ses priorités et a pour ambition de mener une véritable stratégie client. Leader en matière d'e-administration sur le territoire, son objectif est de tendre vers une administration 100% numérique afin de moderniser, de simplifier et d'optimiser les procédures administratives et les démarches des usagers.",
+  "employerOverview": "La DSIN est une direction d'une cinquantaine de personnes, regroupées dans 4 services : SIL (Service des Infrastructure et de la Logistique), DEVOPS (Service des Développements et des Opérations), POP (Service de la Performance Opérationnelle) et CDS (Centre De Services).",
   "employmentType": "FULL_TIME",
   "employmentUnit": {
     "@type": "OrganizationalUnit",
@@ -96,11 +96,11 @@
   "hiringOrganization": {
     "@type": "Organization",
     "name": "Province Sud",
-    "url": "http://www.province-sud.nc"
+    "url": "https://www.province-sud.nc"
   },
   "incentiveCompensation": null,
-  "industry": "Service public",
-  "jobBenefits": "Bénéficier d'opportunités de formation continue et de développement professionnel",
+  "industry": "Système d'information",
+  "jobBenefits": null,
   "jobDuration": null,
   "jobImmediateStart": true,
   "jobLocation": {
@@ -117,7 +117,7 @@
     }
   },
   "jobLocationType": null,
-  "jobStartDate": "Immédiatement",
+  "jobStartDate": null,
   "occupationalCategory": [
     "Système d'information"
   ],
@@ -131,14 +131,14 @@
     "Définir la feuille de route des produits numériques en accord avec les objectifs de la DSIN et les besoins des utilisateurs",
     "Collaborer avec les équipes techniques et fonctionnelles pour assurer la livraison des produits dans les délais et les budgets impartis",
     "Analyser les besoins des utilisateurs et traduire ces exigences en spécifications fonctionnelles et techniques",
-    "Évaluer et de prioriser les demandes de fonctionnalités, les améliorations et les corrections",
+    "Évaluer et prioriser les demandes de fonctionnalités, les améliorations et les corrections",
     "Suivre la performance des produits et proposer des optimisations basées sur les retours utilisateurs et les indicateurs clés de performance",
     "Gérer le cycle de vie des produits, de la conception à la mise en production et au support",
     "Rédiger la documentation fonctionnelle et contribuer à la mise à jour de la base de connaissances",
     "Participer aux paramétrages, à la gestion et à l'exploitation des données en phase d'exploitation",
-    "Analyser et de prioriser les tickets de support, en assurant leur résolution dans les délais convenus, ou en faisant le lien avec l'équipe technique pour leur résolution"
+    "Analyser et prioriser les tickets de support, en assurant leur résolution dans les délais convenus, ou en faisant le lien avec l'équipe technique pour leur résolution"
   ],
-  "salaryCurrency": "XPF",
+  "salaryCurrency": null,
   "securityClearanceRequirement": null,
   "sensoryRequirement": null,
   "skills": [
