@@ -17,11 +17,11 @@
       {
         "@type": "PropertyValue",
         "name": "Durée de résidence exigée",
-        "value": "Pour ingénieur 2ème grade domaine informatique ou numérique : au moins égale à 5 ans"
+        "value": "pour le recrutement sur titre pour ingénieur 2ème grade domaine informatique ou numérique : au moins égale à 5 ans"
       },
       {
         "@type": "PropertyValue",
-        "name": "Pourquoi nous rejoindre",
+        "name": "Caractéristiques particulières de l'emploi",
         "value": "Pour intégrer une équipe dynamique au sein d’une collectivité en pleine transformation numérique. Pour participer à des projets innovants ayant un impact réel sur le service public. Pour bénéficier d'opportunités de formation continue et de développement professionnel."
       },
       {
@@ -33,7 +33,7 @@
   },
   "alternateName": null,
   "description": "La province Sud place l'usager au cœur de ses priorités et a pour ambition de mener une véritable stratégie client. Leader en matière d'e-administration sur le territoire, son objectif est de tendre vers une administration 100% numérique afin de moderniser, de simplifier et d'optimiser les procédures administratives et les démarches des usagers. La direction du système d'information et du numérique de la province Sud (DSIN) tient un rôle essentiel dans la transformation opérée par la collectivité, et est responsable de la politique de développement du numérique. Sa nouvelle ambition est de faire de la donnée un axe prioritaire, et d'intégrer l'intelligence artificielle dans ses outils pour améliorer la performance de ses services.",
-  "disambiguatingDescription": "En qualité de chef projet Data, vous jouerez un rôle clé dans la mise en œuvre de la stratégie d’innovation de la collectivité dans sa gestion et son exploitation des données (DATA).",
+  "disambiguatingDescription": null,
   "identifier": "26-1693",
   "image": null,
   "mainEntityOfPage": null,
@@ -49,18 +49,7 @@
   "url": "https://www.province-sud.nc/avpweb/app/avis-vacance-de-poste",
   "@context": "https://schema.org",
   "@type": "JobPosting",
-  "applicantLocationRequirements": {
-    "@type": "Place",
-    "name": "Province Sud",
-    "address": {
-      "@type": "PostalAddress",
-      "streetAddress": "6 route des artifices",
-      "addressLocality": "Nouméa",
-      "addressRegion": "Province Sud",
-      "addressCountry": "NC",
-      "province": "province Sud"
-    }
-  },
+  "applicantLocationRequirements": null,
   "applicationContact": {
     "@type": "ContactPoint",
     "telephone": "20.32.71",
@@ -70,7 +59,7 @@
   "datePosted": "2026-11-06",
   "directApply": false,
   "educationRequirements": {
-    "credentialCategory": "Ingénieur",
+    "credentialCategory": "Ingénieur 2ème grade ou ingénieur 3ème grade",
     "competencyRequired": [
       "Compréhension des enjeux et des opportunités liés à la transformation numérique des services publics",
       "Excellentes connaissances des principes de gestion des données, des méthodologies d'analyse et des outils de business intelligence",
@@ -80,12 +69,12 @@
     ]
   },
   "eligibilityToWorkRequirement": ".",
-  "employerOverview": "La DSIN est une direction d'une cinquantaine de personnes, regroupées dans 4 services : CDS (Centre De Services), SIL (Service des Infrastructures et de la Logistique), DEVOPS (Service des Développements et des Opérations), POP (Service de la Performance Opérationnelle). La direction est composée d'un directeur et d'une directrice adjointe.",
+  "employerOverview": "La DSIN est une direction d'une cinquantaine de personnes, regroupées dans 4 services : CDS (Centre De Services, 10 personnes), SIL (Service des Infrastructures et de la Logistique, 11 personnes), DEVOPS (Service des Développements et des Opérations, 14 personnes), POP (Service de la Performance Opérationnelle, 12 personnes). La direction est composée d'un directeur et d'une directrice adjointe.",
   "employmentType": "FULL_TIME",
   "employmentUnit": {
     "@type": "OrganizationalUnit",
-    "name": "Direction du Système d'Information et du Numérique",
-    "url": null,
+    "name": "Province Sud",
+    "url": "https://www.province-sud.nc",
     "logo": null
   },
   "estimatedSalary": null,
@@ -97,7 +86,7 @@
     "url": "https://www.province-sud.nc"
   },
   "incentiveCompensation": null,
-  "industry": "Système d'information",
+  "industry": "Service public",
   "jobBenefits": null,
   "jobDuration": null,
   "jobImmediateStart": false,
