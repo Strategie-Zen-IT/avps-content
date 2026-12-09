@@ -1,182 +1,172 @@
 {
   "additionalType": {
-    "corpsDomaine": "Emploi fonctionnel",
-    "direction": "PROVINCE NORD",
-    "uniteOrganisationnelle": null,
-    "nbAgentsEncadres": 110,
-    "superieurHierarchique": "Secrétaire général",
-    "placeOrganigramme": "Sous l’autorité du secrétariat général",
+    "corpsDomaine": "Rédacteur",
+    "direction": "CENTRE HOSPITALIER TERRITORIAL \"GASTON BOURRET\"",
+    "uniteOrganisationnelle": "Service de la gestion des ressources humaines – section développement des carrières",
+    "nbAgentsEncadres": 0,
+    "superieurHierarchique": null,
+    "placeOrganigramme": null,
     "relationsFonctionnelles": [
-      "Secrétariat général",
-      "Exécutif provincial",
-      "Partenaires institutionnels",
-      "Partenaires économiques",
-      "Partenaires associatifs",
-      "Partenaires scientifiques"
+      "Directions et services du CHT"
     ],
     "informationsLibres": [
       {
         "@type": "PropertyValue",
-        "name": "Budget annuel de la direction",
-        "value": "Environ 1,3 milliard de F CFP"
+        "name": "Durée de résidence exigée pour le recrutement sur titre",
+        "value": null
       },
       {
         "@type": "PropertyValue",
-        "name": "Structure de la direction",
-        "value": "Neuf services et quatre antennes, organisés en trois pôles : ressources, développement local et services sectoriels"
+        "name": "Service RH de la collectivité",
+        "value": "Direction des Ressources Humaines / Cellule recrutement"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Adresse de dépôt du dossier",
+        "value": "Direction des Ressources Humaines - Cellule recrutement - Médipôle Koutio"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Adresse postale",
+        "value": "BP J5-98849 - Nouméa cedex"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Courriel de la collectivité",
+        "value": "kelly.miloud@cht.nc"
       },
       {
         "@type": "PropertyValue",
         "name": "Fiche d'emploi générique RESPNC",
-        "value": "https://drhfpnc.gouv.nc/sites/default/files/atoms/files/12953806.PDF"
+        "value": "https://drhfpnc.gouv.nc/sites/default/files/atoms/files/12953282.PDF"
       }
     ]
   },
   "alternateName": null,
-  "description": "La Direction du développement économique et de l’environnement (DDEE) accompagne la structuration et le développement de l’économie de la province Nord, tout en assurant la préservation et la valorisation de son environnement. Ses interventions couvrent la diversification économique et le développement local. Elles concernent également la recherche et l’innovation au service du développement, l’économie sociale et solidaire, l’attractivité du territoire, ainsi que les transitions écologique et alimentaire. En matière d’environnement, la direction intervient dans l’adaptation au changement climatique, la maîtrise des impacts des activités humaines, notamment minières, la gestion des déchets et la conservation de la biodiversité et du patrimoine naturel.",
+  "description": "Au sein de la section développement des carrières, vous participez à la gestion et au suivi des parcours professionnels des agents non médicaux du Centre Hospitalier Territorial. En collaboration avec votre binôme, vous contribuez à la mise en œuvre de la politique RH de l'établissement à travers des missions diversifiées en gestion administrative, rémunération, conseil et accompagnement des directions.",
   "disambiguatingDescription": null,
   "identifier": "26-1728",
   "image": null,
   "mainEntityOfPage": null,
-  "name": "Directeur - Développement économique et environnement",
+  "name": "Gestionnaire des ressources humaines - section développement des carrières",
   "owner": {
     "@type": "Organization",
-    "name": "Province Nord",
-    "url": "www.province-nord.nc"
+    "name": "Centre hospitalier territorial \"Gaston Bourret\""
   },
   "potentialAction": null,
   "sameAs": null,
   "subjectOf": null,
-  "url": "www.province-nord.nc",
+  "url": null,
   "@context": "https://schema.org",
   "@type": "JobPosting",
   "applicantLocationRequirements": null,
   "applicationContact": {
     "@type": "ContactPoint",
-    "telephone": "47.71.00",
-    "email": "drh.emplois@province-nord.nc"
+    "telephone": "20.80.00",
+    "email": "recrutement@cht.nc"
   },
   "baseSalary": null,
-  "datePosted": "2026-11-13",
+  "datePosted": "2026-12-04",
   "directApply": false,
   "educationRequirements": {
-    "credentialCategory": "Formation supérieure",
+    "credentialCategory": "Niveau 4",
     "competencyRequired": [
-      "Formation supérieure en management de projets et approches",
-      "Maîtrise du contexte socio-économique de la province Nord",
-      "Maîtrise des enjeux environnementaux et économique de la province Nord, de la Nouvelle-Calédonie et au niveau régional",
-      "Maîtrise en évaluation des politiques publiques",
-      "Maîtrise des techniques de communication et d’animation",
-      "Méthodes et outils d’analyse et de diagnostic",
-      "Maîtrise des réalités socio-culturelles de la province Nord",
-      "Maîtrise des problématiques liées au développement local",
-      "Maîtrise des processus de décision de la province",
-      "Maîtrise des rouages administratifs et financiers",
-      "Maîtrise en gestion des ressources humaines",
-      "Maîtrise et pratique dans le montage, le suivi d’appels à projets"
+      "Statuts de la fonction publique de Nouvelle-Calédonie",
+      "Organismes sociaux",
+      "Réglementation applicable en matière de protection sociale",
+      "Règles de rémunération par statut",
+      "Charges sociales",
+      "Circuits administratifs"
     ]
   },
   "eligibilityToWorkRequirement": null,
-  "employerOverview": "La DDEE rassemble environ 110 agents aux compétences pluridisciplinaires, répartis sur l’ensemble du territoire provincial. Elle comprend neuf services et quatre antennes, organisés en trois pôles : ressources, développement local et services sectoriels. Elle mobilise des dispositifs et un réseau de partenaires dans les domaines de la recherche, du soutien à la production, de l’accompagnement des acteurs économiques et de la gestion de l’environnement. Son budget annuel est d’environ 1,3 milliard de F CFP.",
+  "employerOverview": null,
   "employmentType": "FULL_TIME",
-  "employmentUnit": null,
+  "employmentUnit": {
+    "@type": "OrganizationalUnit",
+    "name": "Centre Hospitalier Territorial",
+    "url": null,
+    "logo": null
+  },
   "estimatedSalary": null,
   "experienceInPlaceOfEducation": null,
   "experienceRequirements": null,
   "hiringOrganization": {
     "@type": "Organization",
-    "name": "Province Nord",
-    "url": "www.province-nord.nc"
+    "name": "Centre hospitalier territorial \"Gaston Bourret\""
   },
   "incentiveCompensation": null,
-  "industry": "Service public",
-  "jobBenefits": null,
+  "industry": "Santé",
+  "jobBenefits": "Grilles indiciaires de la fonction publique de Nouvelle-Calédonie (cadre de l'administration générale)",
   "jobDuration": null,
-  "jobImmediateStart": true,
+  "jobImmediateStart": false,
   "jobLocation": {
     "@type": "Place",
-    "name": "Koné",
+    "name": "Médipôle Koutio",
     "address": {
       "@type": "PostalAddress",
-      "streetAddress": "41 avenue Jimmy Welepane",
-      "addressLocality": "Koné",
-      "addressRegion": "Province Nord",
+      "streetAddress": null,
+      "addressLocality": "Dumbéa",
+      "addressRegion": "Province Sud",
       "addressCountry": "NC",
-      "province": "province Nord",
-      "postalCode": "98860"
+      "province": "province Sud",
+      "postalCode": "98835"
     }
   },
   "jobLocationType": null,
-  "jobStartDate": "Immédiatement",
+  "jobStartDate": "2027-01-01",
   "occupationalCategory": [
-    "Pilotage",
-    "Développement du territoire",
-    "Environnement"
+    "Ressources Humaines"
   ],
   "physicalRequirement": null,
-  "qualifications": "Permis de conduire B",
+  "qualifications": null,
   "relevantOccupation": {
     "@type": "Occupation",
-    "name": "Chargé d'études d'impact environnemental"
+    "name": "Gestionnaire administratif des ressources humaines"
   },
   "responsibilities": [
-    "Proposer et piloter la mise en œuvre des orientations provinciales en matière de développement économique et d’environnement",
-    "Assurer la direction stratégique, administrative, financière et opérationnelle de la DDEE avec l’appui des responsables des services, bureaux et antennes",
-    "Veiller à la cohérence des interventions, à leur adaptation aux réalités territoriales et à l’évaluation de leurs résultats",
-    "Concilier développement et relance économique, préservation de l’environnement et qualité du service rendu",
-    "Conseiller l’exécutif provincial et le secrétariat général, en apportant une expertise, des analyses et des propositions d’aide à la décision",
-    "Traduire les orientations politiques en objectifs opérationnels, plans d’action et projets hiérarchisés",
-    "Élaborer et faire vivre un projet de direction partagé, en assurant l’articulation des interventions économiques, territoriales et environnementales",
-    "Anticiper les évolutions du territoire et proposer les adaptations nécessaires des dispositifs d’intervention",
-    "Manager et coordonner les équipes",
-    "Animer l’équipe d’encadrement et coordonner l’action des services et des antennes",
-    "Favoriser la coopération entre métiers, la circulation de l’information et la transversalité des projets",
-    "Adapter l’organisation et l’affectation des moyens aux priorités de la collectivité",
-    "Accompagner les évolutions des missions et des pratiques professionnelles, développer les compétences et entretenir un dialogue de qualité avec les équipes",
-    "Préparer le budget de la direction, proposer les arbitrages et contrôler son exécution",
-    "Assurer la programmation pluriannuelle des interventions et optimiser l’utilisation des ressources",
-    "Veiller à la régularité administrative et financière des actes, procédures et dispositifs",
-    "Superviser le montage, le suivi et le pilotage des appels à projets",
-    "Coordonner le suivi des opérations relevant du contrat de développement État-province",
-    "Animer les relations avec les partenaires institutionnels, économiques, associatifs et scientifiques",
-    "Conduire les négociations et les concertations nécessaires à la réalisation des projets",
-    "Piloter et suivre les programmes de recherche développement en appui aux politiques provinciales",
-    "Assister les élus dans leurs missions de représentation auprès des organismes extérieurs",
-    "Définir des indicateurs de suivi, évaluer les résultats et les impacts des dispositifs d’intervention et proposer des mesures d’amélioration"
+    "Contribuer à la mise en œuvre de la politique RH du CHT",
+    "Assurer la gestion administrative individuelle et collective des personnels non médicaux",
+    "Participer à la gestion de la rémunération et au suivi des agents",
+    "Préparer les actes et décisions relatifs à la gestion individuelle des agents publics (fonctionnaires et ACDP)",
+    "Contribuer au suivi budgétaire de votre périmètre",
+    "Être l'interlocuteur privilégié des directions et services pour les questions RH relevant de votre domaine d'activité",
+    "Traiter les situations administratives individuelles des agents",
+    "Préparer et assurer le suivi des actes administratifs",
+    "Assurer le suivi des renforts de personnel",
+    "Produire des tableaux de bord, études et analyses RH",
+    "Gérer et mettre à jour les dossiers administratifs des agents",
+    "Accompagner et conseiller les directions ainsi que les managers de proximité",
+    "Participer à la fiabilisation des dépenses de personnel",
+    "Élaborer et contrôler les éléments de paie : collecte et saisie des éléments variables, contrôle des impacts sur la rémunération, calcul des indemnités et soldes de tout compte, information des agents sur les écarts de rémunération",
+    "Mettre en œuvre les campagnes annuelles RH : avancements, promotions, prestations familiales, révisions d'indemnités",
+    "Assurer le suivi des données sociales, des effectifs et des organigrammes",
+    "Contribuer à l'élaboration et à la mise à jour de la cartographie des emplois",
+    "Participer aux opérations mensuelles de traitement et de contrôle de la paie"
   ],
   "salaryCurrency": null,
   "securityClearanceRequirement": null,
   "sensoryRequirement": null,
   "skills": [
-    "Maîtrise de la délibération 424, 398, du cadre budgétaire M52, des outils de planification PPI/PPF - AP/AE et Programme",
-    "Compétences managériales avérées",
-    "Techniques de communication et d’animation",
-    "Outils et méthodes d’évaluation des politiques publiques",
-    "Techniques de négociation et de médiation",
-    "Capacité à manager",
-    "Rigueur et organisation",
-    "Qualités rédactionnelles",
-    "Esprit d’analyse et de synthèse",
-    "Sens de l’anticipation",
-    "Aptitudes à la négociation",
-    "Grande disponibilité",
-    "Capacité d’adaptation et réactivité",
-    "Esprit critique et capacité d’analyse",
-    "Qualités relationnelles et goût du travail en collaboration"
+    "Gestion administrative",
+    "Rémunération",
+    "Conseil",
+    "Accompagnement des directions",
+    "Travail en binôme"
   ],
-  "specialCommitments": "Grande disponibilité",
-  "title": "Directeur - Développement économique et environnement",
-  "totalJobOpenings": 1,
-  "validThrough": "2026-12-18",
-  "workHours": null,
-  "champs_open_data": 7,
-  "employeur_sigle": "PVN",
-  "collectivite": "Province Nord",
-  "direction": "PROVINCE NORD",
+  "specialCommitments": null,
+  "title": "Gestionnaire des ressources humaines - section développement des carrières",
+  "totalJobOpenings": 4,
+  "validThrough": "2026-12-25",
+  "workHours": "Travail en horaires de journée",
+  "champs_open_data": 13,
+  "employeur_sigle": "CHT",
+  "collectivite": "Centre hospitalier territorial \"Gaston Bourret\"",
+  "direction": "CENTRE HOSPITALIER TERRITORIAL \"GASTON BOURRET\"",
   "direction_source": "source",
   "employeur_source": "source",
-  "famille_respnc": "Environnement",
+  "famille_respnc": "Ressources Humaines",
   "famille_source": "respnc",
-  "famille_score": 0.805,
-  "dossier": "environnement"
+  "famille_score": 0.859,
+  "dossier": "ressources-humaines"
 }
