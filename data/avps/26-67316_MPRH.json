@@ -1,0 +1,190 @@
+{
+  "additionalType": {
+    "corpsDomaine": "Emploi fonctionnel",
+    "direction": "DIRECTION DE L'INDUSTRIE, DES MINES ET DE L'ENERGIE",
+    "uniteOrganisationnelle": null,
+    "nbAgentsEncadres": 74,
+    "superieurHierarchique": "Secrétaire général du gouvernement",
+    "placeOrganigramme": null,
+    "relationsFonctionnelles": [
+      "Gouvernement de la Nouvelle-Calédonie",
+      "Province Sud",
+      "Province Nord",
+      "Province des îles Loyauté",
+      "État",
+      "Haut-commissaire",
+      "ENERCAL",
+      "Fonds Nickel",
+      "Agence calédonienne de l'énergie (ACE)",
+      "SCREE"
+    ],
+    "informationsLibres": [
+      {
+        "@type": "PropertyValue",
+        "name": "Fonctions annexes",
+        "value": "Conseiller industriel du haut-commissaire et commissaire du gouvernement au conseil d'administration d'ENERCAL"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Interlocuteur",
+        "value": "M. Léon Wamytan, secrétaire général du gouvernement"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Service RH de la collectivité",
+        "value": "la direction des ressources humaines et de la fonction publique de Nouvelle Calédonie"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Adresse de dépôt du dossier",
+        "value": "Bureaux 106 et 107 - Section recrutement - DRHFPNC - Centre administratif Jacques Iékawé - 1er étage - 18 avenue Paul Doumer - Centre-ville de Nouméa"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Adresse postale",
+        "value": "B.P M2 - 98849 Nouméa cedex"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Courriel de la collectivité",
+        "value": "drhfpnc.recrutement@gouv.nc"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Fiche d'emploi générique RESPNC",
+        "value": "https://drhfpnc.gouv.nc/sites/default/files/atoms/files/12957714.PDF"
+      }
+    ]
+  },
+  "alternateName": null,
+  "description": "Le directeur conduit, anime et coordonne l'action de la DIMENC. Il conseille les autorités compétentes, contribue à l'élaboration des politiques publiques dans les domaines de la direction et pilote leur mise en œuvre et leur évaluation conformément aux orientations arrêtées par ces autorités. Il veille à la cohérence des interventions réalisées pour les différents mandants et au respect des principes de neutralité, de confidentialité et de continuité du service public. Il est appuyé par un directeur adjoint et par les collaborateurs prévus dans l'organisation de la direction.",
+  "disambiguatingDescription": "Poste de direction de la DIMENC, assurant la coordination des interventions auprès de multiples mandants (gouvernement, provinces, État) et le management de 74 agents.",
+  "identifier": "26-67316/MPRH",
+  "image": null,
+  "mainEntityOfPage": null,
+  "name": "Directeur",
+  "owner": {
+    "@type": "Organization",
+    "name": "Nouvelle-Calédonie"
+  },
+  "potentialAction": null,
+  "sameAs": null,
+  "subjectOf": null,
+  "url": null,
+  "@context": "https://schema.org",
+  "@type": "JobPosting",
+  "applicantLocationRequirements": null,
+  "applicationContact": {
+    "@type": "ContactPoint",
+    "telephone": null,
+    "email": "leon.wamytan@gouv.nc"
+  },
+  "baseSalary": null,
+  "datePosted": "2026-12-09",
+  "directApply": false,
+  "educationRequirements": {
+    "credentialCategory": "Bac+5",
+    "competencyRequired": [
+      "Formation technique supérieure (Bac + 5) dans l'un des domaines de la direction et expérience professionnelle significative dans l'énergie, les mines, l'industrie, l'environnement industriel ou la géologie.",
+      "Expérience confirmée de la direction de services administratifs techniques et maîtrise de l'environnement institutionnel, politique et juridique de la Nouvelle-Calédonie.",
+      "Connaissance des politiques publiques, des finances publiques, de la commande publique et des dispositifs de contrôle et de régulation."
+    ]
+  },
+  "eligibilityToWorkRequirement": null,
+  "employerOverview": "La Direction de l'industrie, des mines et de l'énergie de la Nouvelle-Calédonie (DIMENC) est une direction du gouvernement de la Nouvelle-Calédonie. Elle exerce également des missions relevant des compétences de la province Sud, de la province Nord, de la province des îles Loyauté et de l'État, dans le cadre des dispositions et mandats applicables.\n\nCompte tenu de cette pluralité de mandants, son directeur assure la coordination des interventions de la direction dans le respect des compétences, des circuits de décision et des prérogatives de chaque autorité. Selon l'organisation décrite dans le projet initial, la DIMENC compte trois cadres rémunérés et mis à disposition par l'État, dont le directeur. Celui-ci exerce également les fonctions de conseiller industriel du haut-commissaire et de commissaire du gouvernement au conseil d'administration d'ENERCAL, sous réserve de confirmation des modalités applicables.\n\nLa DIMENC contribue au développement industriel durable de la Nouvelle-Calédonie. Elle apporte son expertise aux politiques minières, industrielles et énergétiques, à la gestion des risques et à la connaissance géologique, et assure, dans les champs de compétence qui lui sont confiés, des missions de réglementation, d'instruction, de contrôle, d'inspection en matière minière, énergiétique et d'environnement (ICPE notemment)  et d'aide à la décision.\n\nLa direction compte 74 agents répartis en six services : service administratif et financier, laboratoire, industrie, géologie, énergie, mines et carrières. Elle est principalement implantée à la Vallée du Tir, à Nouméa, et dispose d'une présence à Koné. Elle assure des missions de suivi opérationnel concernant le Fonds Nickel et l'Agence calédonienne de l'énergie (ACE), dans les limites des attributions qui lui sont dévolues.",
+  "employmentType": "FULL_TIME",
+  "employmentUnit": {
+    "@type": "OrganizationalUnit",
+    "name": "Direction de l'industrie, des mines et de l'énergie",
+    "url": null,
+    "logo": null
+  },
+  "estimatedSalary": null,
+  "experienceInPlaceOfEducation": null,
+  "experienceRequirements": "Expérience professionnelle significative dans l'énergie, les mines, l'industrie, l'environnement industriel ou la géologie. Expérience confirmée de la direction de services administratifs techniques et maîtrise de l'environnement institutionnel, politique et juridique de la Nouvelle-Calédonie.",
+  "hiringOrganization": {
+    "@type": "Organization",
+    "name": "Nouvelle-Calédonie"
+  },
+  "incentiveCompensation": null,
+  "industry": "Service public",
+  "jobBenefits": null,
+  "jobDuration": null,
+  "jobImmediateStart": true,
+  "jobLocation": {
+    "@type": "Place",
+    "name": "DIMENC",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Vallée du Tir",
+      "addressLocality": "Nouméa",
+      "addressRegion": "Province Sud",
+      "addressCountry": "NC",
+      "province": "province Sud",
+      "postalCode": "98800"
+    }
+  },
+  "jobLocationType": null,
+  "jobStartDate": null,
+  "occupationalCategory": [
+    "Pilotage",
+    "Ingénierie industrielle minière et énergétique",
+    "Environnement"
+  ],
+  "physicalRequirement": null,
+  "qualifications": null,
+  "relevantOccupation": {
+    "@type": "Occupation",
+    "name": "Directeur"
+  },
+  "responsibilities": [
+    "Préparer et proposer aux autorités compétentes les orientations et options stratégiques relevant des domaines d'intervention de la DIMENC, en explicitant leurs enjeux techniques, financiers, environnementaux et institutionnels.",
+    "Contribuer à l'élaboration des politiques publiques minières, industrielles et énergétiques ; en organiser la mise en œuvre et l'évaluation, conformément aux décisions des autorités compétentes.",
+    "Assurer le management stratégique et opérationnel de la direction, la gestion des ressources, la qualité du service rendu et le pilotage des projets transversaux.",
+    "Apporter une expertise et une aide à la décision sur les enjeux des filières minières et métallurgiques, la situation des installations industrielles et les projets structurants, notamment énergétiques.",
+    "Contribuer à l'élaboration, à la coordination et au pilotage de la mise en œuvre de la stratégie énergétique de la Nouvelle-Calédonie, notamment du Schéma de transition énergétique (STENC), dans le respect des orientations arrêtées par les autorités compétentes.",
+    "Accompagner la diversification du mix énergétique, la sécurité d'approvisionnement, la résilience des réseaux et les trajectoires de décarbonation, en lien avec les industriels, les gestionnaires de réseaux, l'ACE et les autres acteurs concernés, dans le respect de leurs missions respectives.",
+    "Contribuer au suivi des engagements climatiques applicables à la Nouvelle-Calédonie dans les domaines de compétence de la direction, en articulation avec les autorités et services compétents.",
+    "Assurer les missions de suivi et de coordination opérationnelle avec l'ACE et le Fonds Nickel dans les limites des compétences et délégations applicables, sans préjudice des attributions de leurs organes de gouvernance et des autorités de tutelle.",
+    "Entretenir le dialogue technique et administratif avec le gouvernement, les provinces et les services de l'État ; assurer leur représentation uniquement dans le cadre des mandats ou délégations expressément confiés.",
+    "En qualité de conseiller industriel du haut-commissaire, apporter l'expertise sollicitée pour les dossiers relevant de l'État, en distinguant ces missions de celles conduites pour les collectivités calédoniennes.",
+    "Contribuer, dans les domaines de compétence de la direction et en coordination avec les services chargés des relations extérieures, notamment le SCREE, à la mise en œuvre technique de programmes de coopération et de dispositifs de financement, notamment européens, liés à la transition énergétique et au développement industriel durable.",
+    "Veiller à la prévention des conflits de compétences et à la bonne circulation des informations, dans le respect des règles de confidentialité et des circuits de validation propres à chaque autorité.",
+    "Performance administrative et qualité du service rendu :",
+    "Piloter une démarche d'amélioration continue de la qualité du service rendu aux usagers, aux entreprises et aux collectivités, en veillant à la fiabilité, à la lisibilité et à la traçabilité des réponses apportées.",
+    "Établir un diagnostic des circuits d'instruction et des dossiers en attente; définir, avec les chefs de service, un plan de resorption, de maîtrise des délais, adapté aux obligations réglementaires et aux moyens disponibles.",
+    "Mettre en place des indicateurs de suivi des dossiers (volumes, ancienneté, délais de traitement, échéances réglementaires et points de blocage), et rendre compte régulièrement des résultats et des mesures correctrices aux autorités compétentes.",
+    "Simplifier et sécuriser les procédures, renforcer la coordination interservices et développer, lorsque cela est pertinent, la dématérialisation et l'information des demandeurs sur l'avancement de leurs dossiers.",
+    "Anticipation des risques et dialogue territorial :",
+    "Organiser une veille stratégique sur les risques industriels, miniers, énergétiques et environnementaux majeurs; contribuer à l'anticipation des crises et fournir aux autorités compétentes l'expertise technique nécessaire à leurs décisions.",
+    "Veiller, dans le périmètre des missions de la direction, à la qualité de la concertation avec les collectivités, les populations et les acteurs socio-économiques concernés par les projets structurants."
+  ],
+  "salaryCurrency": null,
+  "securityClearanceRequirement": null,
+  "sensoryRequirement": null,
+  "skills": [
+    "Piloter une organisation technique complexe et encadrer des équipes pluridisciplinaires.",
+    "Élaborer des diagnostics, proposer des arbitrages, conduire des projets structurants et évaluer les politiques publiques.",
+    "Conseiller plusieurs autorités mandantes, conduire la concertation et négocier dans des contextes sensibles.",
+    "Gérer les situations de crise et les contraintes budgétaires, organisationnelles et industrielles.",
+    "Conduire une démarche de transformation administrative, optimiser les circuits d'instruction et piloter la performance à l'aide d'indicateurs partagés, sans compromettre la qualité technique et juridique des décisions.",
+    "Rigueur, intégrité, neutralité, loyauté institutionnelle et sens du service public.",
+    "Capacité d'écoute, diplomatie, pédagogie et sens de la concertation.",
+    "Résistance à la pression, réactivité, disponibilité et aptitude à rendre compte."
+  ],
+  "specialCommitments": null,
+  "title": "Directeur",
+  "totalJobOpenings": 1,
+  "validThrough": "2027-01-01",
+  "workHours": null,
+  "champs_open_data": 18,
+  "employeur_sigle": "DIMENC",
+  "collectivite": "Nouvelle-Calédonie",
+  "direction": "DIRECTION DE L'INDUSTRIE, DES MINES ET DE L'ENERGIE",
+  "direction_source": "source",
+  "employeur_source": "source",
+  "famille_respnc": "Pilotage",
+  "famille_source": "respnc",
+  "famille_score": 1.0,
+  "dossier": "pilotage"
+}
