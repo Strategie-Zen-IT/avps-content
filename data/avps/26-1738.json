@@ -5,22 +5,22 @@
     "uniteOrganisationnelle": "Service des finances",
     "nbAgentsEncadres": 3,
     "superieurHierarchique": "Chef de service des finances",
-    "placeOrganigramme": "Adjoint au chef de service",
+    "placeOrganigramme": "Sous l'autorité du chef de service des finances de la direction des affaires financières et de l'informatique (DAFI)",
     "relationsFonctionnelles": [
       "Services et directions fonctionnelles",
       "Direction générale",
-      "Contrôleurs de gestion / ingénieur BI"
+      "Partenaires"
     ],
     "informationsLibres": [
       {
         "@type": "PropertyValue",
-        "name": "Conditions de travail",
-        "value": "Travail en journée"
+        "name": "Durée de résidence exigée pour le recrutement sur titre",
+        "value": null
       },
       {
         "@type": "PropertyValue",
-        "name": "Avantages",
-        "value": "Prime statutaire pour les fonctionnaires, Grilles indiciaires de la fonction publique de Nouvelle-Calédonie"
+        "name": "Conditions de travail",
+        "value": "Travail en journée"
       },
       {
         "@type": "PropertyValue",
@@ -78,13 +78,10 @@
   "educationRequirements": {
     "credentialCategory": "Licence",
     "competencyRequired": [
-      "Comptabilité publique hospitalière (M21)",
-      "Comptabilité analytique",
-      "Finances publiques",
-      "Réglementation budgétaire hospitalière (EPRD, PGFP)",
-      "Conduite de projet",
-      "Systèmes d'information décisionnels",
-      "Organisation et fonctionnement d'un établissement de santé"
+      "Connaissances approfondies en comptabilité publique hospitalière (M21) et en comptabilité analytique",
+      "Connaissances opérationnelles en finances publiques et réglementation budgétaire hospitalière (EPRD, PGFP)",
+      "Connaissances opérationnelles de conduite de projet et systèmes d'information décisionnels",
+      "Organisation et fonctionnement d'un établissement de santé et de son environnement"
     ]
   },
   "eligibilityToWorkRequirement": null,
@@ -98,7 +95,7 @@
   },
   "estimatedSalary": null,
   "experienceInPlaceOfEducation": null,
-  "experienceRequirements": "Niveau 6 minimum (Licence) en contrôle de gestion, finances, comptabilité, un niveau 7 (Master) en contrôle de gestion et pilotage des établissements de santé serait apprécié.",
+  "experienceRequirements": "Niveau 6 minimum (Licence) en contrôle de gestion, finances, comptabilité, un niveau 7 (Master) en contrôle de gestion et pilotage des établissements de santé serait apprécié",
   "hiringOrganization": {
     "@type": "Organization",
     "name": "Centre hospitalier territorial \"Gaston Bourret\""
@@ -139,7 +136,7 @@
     "Contribuer à l'évaluation professionnelle (EAE) des agents, en lien avec le chef de service",
     "Assurer la continuité de la fonction et représenter le contrôle de gestion auprès des directions et partenaires en l'absence du chef de service",
     "Piloter ou co-piloter des projets transversaux (déploiement d'outils décisionnels, harmonisation des procédures, contrôle interne, projets de performance)",
-    "Animer le dialogue de gestion avec les services et directions fonctionnelles, et les accompagner dans le pilotage médico-économique de leur activité. Produire les analyses nécessaires à l'arbitrage de la direction générale",
+    "Anime le dialogue de gestion avec les services et directions fonctionnelles, et les accompagne dans le pilotage médico-économique de leur activité. Il produit les analyses nécessaires à l'arbitrage de la direction générale",
     "Concevoir, produire et faire évoluer les tableaux de bord de suivi de l'activité, des recettes et des dépenses",
     "Préparer, animer et assurer le suivi des dialogues de gestion avec les services",
     "Réaliser des études médico-économiques à visée opérationnelle et stratégique (création, extension ou transformation d'activité)",
@@ -159,10 +156,8 @@
   "skills": [
     "Maîtrise des logiciels métiers (TIARHE, CPAGE...)",
     "Maîtrise avancée des outils bureautiques et BI (Excel, TCD, PowerBI, IA...)",
-    "Capacité d'encadrement",
-    "Sens du collectif et esprit d'équipe",
-    "Analyser des données et des tableaux de bord",
-    "Justifier les résultats de son domaine",
+    "Capacité d'encadrement, sens du collectif et esprit d'équipe",
+    "Analyser des données et des tableaux de bord, et justifier les résultats de son domaine",
     "Concevoir, rédiger et mettre en forme des notes, rapports et communications",
     "Analyser et traduire un besoin utilisateur en études de faisabilité, solutions et outils",
     "Auditer une situation, un système ou une organisation dans son domaine de compétence"
