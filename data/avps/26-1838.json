@@ -1,43 +1,50 @@
 {
   "additionalType": {
-    "corpsDomaine": "Technicien",
-    "direction": "CENTRE HOSPITALIER DU NORD",
-    "uniteOrganisationnelle": "Service technique et biomédical",
+    "corpsDomaine": "Ingénieur",
+    "direction": "OFFICE DES POSTES ET TELECOMMUNICATIONS",
+    "uniteOrganisationnelle": "DSI – Service des Moyens – Section Architecture du SI",
     "nbAgentsEncadres": 0,
-    "superieurHierarchique": "Responsable du service technique et biomédical",
-    "placeOrganigramme": "Sous l'autorité directe du (de la) responsable du service technique et biomédical",
+    "superieurHierarchique": "Chef de section Architecture SI",
+    "placeOrganigramme": "N-5 (par rapport au Directeur général)",
     "relationsFonctionnelles": [
-      "Service technique et biomédical",
-      "Partenaires externes"
+      "Métiers",
+      "Responsables de domaines SI",
+      "Architectes techniques"
     ],
     "informationsLibres": [
       {
         "@type": "PropertyValue",
-        "name": "Durée de résidence exigée",
-        "value": "Pour le recrutement sur titre : au moins égale à 10 ans"
+        "name": "Conditions de travail",
+        "value": "Au bureau avec l’outil informatique"
       },
       {
         "@type": "PropertyValue",
-        "name": "Caractéristiques particulières de l'emploi",
-        "value": "Intervention sur les 3 sites de Koné, Poindimié et Koumac"
+        "name": "Fourniture ou mise à disposition de matériels, biens ou services",
+        "value": "Téléphone fixe d’exploitation, téléphone de sécurité (fixe et mobile)"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Régimes indemnitaires rattachés au poste de travail",
+        "value": null
       },
       {
         "@type": "PropertyValue",
         "name": "Fiche d'emploi générique RESPNC",
-        "value": "https://drhfpnc.gouv.nc/sites/default/files/atoms/files/12957430.PDF"
+        "value": "https://drhfpnc.gouv.nc/sites/default/files/atoms/files/12955520.PDF"
       }
     ]
   },
   "alternateName": null,
-  "description": "Le Centre Hospitalier du Nord est un établissement hospitalier situé en Province Nord de la Nouvelle-Calédonie, il regroupe les sites hospitaliers de Koumac, Poindimié et le pôle sanitaire du Nord - Koonhê. Il dispose d'un parc d'une vingtaine de logements en propriété et en locatif. Au sein du service technique et biomédical, le gestionnaire du parc logement est chargé de la gestion administrative et technique du parc logement du CHN.",
+  "description": "L’architecte SI contribue à la cohérence, à la maîtrise et à l’évolution du système d’information, en assurant son alignement sur les besoins et les orientations stratégiques des métiers et de l’entreprise. Il élabore et maintient les représentations fonctionnelles et applicatives du SI, propose des principes et trajectoires d’urbanisation, identifie les opportunités de simplification et de rationalisation et accompagne les projets dans la prise en compte des orientations d’architecture validées. Il contribue à la maîtrise de la complexité, des dépendances, de l’obsolescence et des coûts du patrimoine applicatif.",
   "disambiguatingDescription": null,
   "identifier": "26-1838",
   "image": null,
   "mainEntityOfPage": null,
-  "name": "Gestionnaire du parc logement du CHN",
+  "name": "DSI - Architecte SI - Service des Moyens",
   "owner": {
     "@type": "Organization",
-    "name": "Centre hospitalier du Nord"
+    "name": "Office des postes et télécommunications",
+    "url": "http://www.opt.nc"
   },
   "potentialAction": null,
   "sameAs": null,
@@ -46,39 +53,43 @@
   "@context": "https://schema.org",
   "@type": "JobPosting",
   "applicantLocationRequirements": {
-    "@type": "AreaServed",
-    "name": "Pôle Sanitaire du Nord",
+    "@type": "Schedule",
+    "name": "Office des Postes et des Télécommunications",
     "address": {
       "@type": "PostalAddress",
-      "streetAddress": "Avenue Jimmy WELEPANE, PAIMBOUE",
-      "addressLocality": "Koné",
-      "addressRegion": "Province Nord",
+      "streetAddress": "2 rue Paul Montchovet, Port Plaisance",
+      "addressLocality": "Nouméa",
+      "addressRegion": "Province Sud",
       "addressCountry": "NC",
-      "province": "province Nord"
+      "province": "province Sud"
     }
   },
   "applicationContact": {
     "@type": "ContactPoint",
-    "telephone": "42.65.09",
-    "email": "recrutement@chn.nc"
+    "telephone": "26.76.00",
+    "email": "DRH-candidature@opt.nc"
   },
   "baseSalary": null,
   "datePosted": "2026-12-04",
   "directApply": false,
   "educationRequirements": {
-    "credentialCategory": "Technicien 1er grade / domaine de l'équipement",
+    "credentialCategory": "Diplôme d’ingénieur en informatique",
     "competencyRequired": [
-      "Technique dans le domaine du bâtiment (1er et 2nd oeuvre) : plomberie, électricité, menuiserie, climatisation, peinture",
-      "Règles de la maintenance des bâtiments",
-      "Disposer des habilitations techniques nécessaires pour certaines interventions, notamment en électricité"
+      "Principes et méthodes d’urbanisation et d’architecture d’entreprise (TOGAF, ArchiMate)",
+      "Modélisation des processus et capacités métiers (BPMN)",
+      "Architecture fonctionnelle et applicative ; intégration, API, SaaS et cloud",
+      "Gestion du patrimoine applicatif, cycle de vie et obsolescence",
+      "Gouvernance des données, référentiels et échanges",
+      "Notions de sécurité, continuité et conformité SI",
+      "Outils de modélisation et de cartographie du SI"
     ]
   },
-  "eligibilityToWorkRequirement": "Durée de résidence exigée pour le recrutement sur titre : au moins égale à 10 ans",
-  "employerOverview": "Le Centre Hospitalier du Nord regroupe les sites hospitaliers de Koumac, Pwêdîî Wîmîân (Poindimié) et le pôle sanitaire du Nord – Koonhê. Il dispose d'un capacitaire de 127 lits et places et emploie en pleine capacité 320 ETP.",
+  "eligibilityToWorkRequirement": "Durée de résidence exigée pour le recrutement sur titre au moins égale à 5 ans",
+  "employerOverview": null,
   "employmentType": "FULL_TIME",
   "employmentUnit": {
     "@type": "OrganizationalUnit",
-    "name": "Service technique et biomédical",
+    "name": "DSI – Service des Moyens – Section Architecture du SI",
     "url": null,
     "logo": null
   },
@@ -87,79 +98,86 @@
   "experienceRequirements": null,
   "hiringOrganization": {
     "@type": "Organization",
-    "name": "Centre hospitalier du Nord"
+    "name": "Office des postes et télécommunications",
+    "url": "http://www.opt.nc"
   },
   "incentiveCompensation": null,
-  "industry": "Santé",
+  "industry": "Postes et télécommunications",
   "jobBenefits": null,
   "jobDuration": null,
-  "jobImmediateStart": true,
+  "jobImmediateStart": null,
   "jobLocation": {
     "@type": "Place",
-    "name": "Pôle Sanitaire du Nord",
+    "name": "Immeuble COPERNIC",
     "address": {
       "@type": "PostalAddress",
-      "streetAddress": "Avenue Jimmy WELEPANE, PAIMBOUE",
-      "addressLocality": "Koné",
-      "addressRegion": "Province Nord",
+      "streetAddress": "59 Rue Georges Clémenceau",
+      "addressLocality": "Nouméa",
+      "addressRegion": "Province Sud",
       "addressCountry": "NC",
-      "province": "province Nord",
-      "postalCode": "98860"
+      "province": "province Sud",
+      "postalCode": "98800"
     }
   },
   "jobLocationType": null,
-  "jobStartDate": "Immédiatement",
+  "jobStartDate": null,
   "occupationalCategory": [
-    "Patrimoine bâti",
-    "Entretien, surveillance et logistique"
+    "Système d'information"
   ],
   "physicalRequirement": null,
-  "qualifications": "Titulaire du permis B obligatoire",
+  "qualifications": "Permis de conduire B",
   "relevantOccupation": {
     "@type": "Occupation",
-    "name": "Gestionnaire de parc de"
+    "name": "Urbaniste du SI"
   },
   "responsibilities": [
-    "Etablir et maintenir à jour la cartographie du parc de logements",
-    "Réaliser les états des lieux d'entrée et de sortie des logements",
-    "Planifier l'entretien préventif et curatif des logements en respectant les délais et les contraintes budgétaires",
-    "Assurer des petites interventions de maintenance, de réparation et d'entretien des logements",
-    "Assurer l'entretien des espaces verts des logements",
-    "Suivre les interventions de maintenance, de réparation et d'entretien réalisées par des partenaires externes",
-    "Tenir à jour l'inventaire des mobiliers, équipements et matériels affectés à chaque logement",
-    "Tenir un tableau du suivi des maintenances, entretien et réparation, en y incluant le coût pour chaque logement",
-    "La personne retenue pourra être amenée à participer aux missions du service selon les besoins"
+    "Cartographier le SI : élaborer, maintenir et diffuser les cartographies fonctionnelles, applicatives et des flux",
+    "Modéliser l’architecture fonctionnelle : représenter les capacités, processus et fonctions métiers et leur couverture par le SI",
+    "Concevoir les architectures cibles : proposer des scénarios d’évolution fonctionnelle et applicative alignés sur les orientations métiers et SI",
+    "Définir les trajectoires d’urbanisation : formaliser les étapes de transformation en tenant compte des priorités, contraintes et dépendances",
+    "Maintenir le cadre d’urbanisation : élaborer et faire évoluer les principes, règles, standards et modèles sous l’autorité du responsable de section",
+    "Contribuer à la rationalisation applicative : identifier les redondances, obsolescences, dépendances critiques et possibilités de mutualisation",
+    "Accompagner les projets : analyser les besoins et leurs impacts, formuler les exigences d’urbanisation et produire les notes correspondantes",
+    "Évaluer la conformité architecturale : identifier les écarts aux architectures cibles et recommander les arbitrages ou dérogations",
+    "Contribuer à la maîtrise des données et des échanges : participer à l’identification des référentiels et à la cohérence des flux inter applicatifs",
+    "Éclairer les décisions du portefeuille SI : analyser impacts, risques, dépendances et opportunités lors des études d’opportunité et cadrages",
+    "Animer la démarche d’urbanisation : collaborer avec les métiers, responsables de domaines SI et architectes techniques",
+    "Assurer une veille méthodologique et technologique sur les pratiques, standards et outils d’architecture d’entreprise"
   ],
   "salaryCurrency": null,
   "securityClearanceRequirement": null,
   "sensoryRequirement": null,
   "skills": [
-    "Elaborer un plan de maintenance et d'entretien des logements",
-    "Calculer une enveloppe financière d'un projet de rénovation ou d'amélioration",
-    "Savoir hiérarchiser et interpréter des demandes de maintenance et de réparation",
-    "Rendre compte à sa hiérarchie",
-    "Tenir à jour les outils de suivi",
-    "Maîtriser les outils bureautiques",
-    "Autonomie dans l'organisation du travail",
-    "Force de proposition",
-    "Sens des responsabilités",
-    "Rigueur et anticipation",
-    "Priorisation des urgences",
-    "Bon relationnel"
+    "Modéliser les architectures fonctionnelles et applicatives",
+    "Construire et maintenir des cartographies SI",
+    "Analyser les impacts et dépendances entre composants",
+    "Identifier les opportunités de rationalisation",
+    "Élaborer des scénarios et trajectoires d’évolution",
+    "Évaluer la cohérence architecturale des projets",
+    "Rédiger des notes d’urbanisation argumentées",
+    "Animer des ateliers métiers et SI",
+    "Esprit d’analyse et de synthèse",
+    "Rigueur et méthode",
+    "Vision globale et systémique",
+    "Anticipation et autonomie",
+    "Communication, pédagogie et écoute",
+    "Capacité à convaincre et à fédérer",
+    "Coopération et diplomatie",
+    "Curiosité et adaptabilité"
   ],
-  "specialCommitments": "Intervention sur les 3 sites de Koné, Poindimié et Koumac",
-  "title": "Gestionnaire du parc logement du CHN",
+  "specialCommitments": null,
+  "title": "DSI - Architecte SI - Service des Moyens",
   "totalJobOpenings": 1,
   "validThrough": "2026-12-25",
   "workHours": null,
   "champs_open_data": 7,
-  "employeur_sigle": "CHN",
-  "collectivite": "Centre hospitalier du Nord",
-  "direction": "CENTRE HOSPITALIER DU NORD",
+  "employeur_sigle": "OPT",
+  "collectivite": "Office des postes et télécommunications",
+  "direction": "OFFICE DES POSTES ET TELECOMMUNICATIONS",
   "direction_source": "source",
   "employeur_source": "source",
-  "famille_respnc": "Ateliers et véhicules",
+  "famille_respnc": "Système d'information",
   "famille_source": "respnc",
-  "famille_score": 0.992,
-  "dossier": "ateliers-et-vehicules"
+  "famille_score": 0.843,
+  "dossier": "systeme-d-information"
 }
