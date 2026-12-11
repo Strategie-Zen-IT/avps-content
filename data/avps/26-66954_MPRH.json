@@ -1,0 +1,183 @@
+{
+  "additionalType": {
+    "corpsDomaine": "Technicien adjoint / technicien",
+    "direction": "COSSNC",
+    "uniteOrganisationnelle": "COSS NC",
+    "nbAgentsEncadres": 0,
+    "superieurHierarchique": "Directeur du COSS Nouvelle-Calédonie",
+    "placeOrganigramme": null,
+    "relationsFonctionnelles": [
+      "FANC",
+      "Haut-commissaire de la République",
+      "Président du gouvernement"
+    ],
+    "informationsLibres": [
+      {
+        "@type": "PropertyValue",
+        "name": "Durée de résidence exigée",
+        "value": "Au moins 10 ans pour le recrutement sur titre"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Cadre d'emploi",
+        "value": "Technicien adjoint / Equipement ou technicien / Equipement"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Interlocuteur",
+        "value": "Théa BLANCHARD, directrice adjointe du COSS NC, correspondante RH"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Service RH de la collectivité",
+        "value": "la direction des ressources humaines et de la fonction publique de Nouvelle Calédonie"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Adresse de dépôt du dossier",
+        "value": "Bureaux 106 et 107 - Section recrutement - DRHFPNC - Centre administratif Jacques Iékawé - 1er étage - 18 avenue Paul Doumer - Centre-ville de Nouméa"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Adresse postale",
+        "value": "B.P M2 - 98849 Nouméa cedex"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Courriel de la collectivité",
+        "value": "drhfpnc.recrutement@gouv.nc"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Fiche d'emploi générique RESPNC",
+        "value": "https://drhfpnc.gouv.nc/sites/default/files/atoms/files/12953324.PDF"
+      }
+    ]
+  },
+  "alternateName": "COSSNC",
+  "description": "Le chef de quart (CdQ) exerce le premier maillon de responsabilité du fonctionnement opérationnel du COSS, sous la responsabilité de l'officier de permanence et coordinateur de la mission de sauvetage. L'équipe de quart, composée du CdQ et de l'opérateur, assure la veille de tous les systèmes de communication et d'alerte du COSS : réseau VHF/ASN, INMARSAT, SARSAT, téléphone et mail.\nQuelle que soit la mission et l'opération considérée, l'équipe collecte et consolide les éléments d'information et d'alerte reçus, rend compte à l'officier de permanence, propose et participe à la mise en œuvre d'un dispositif d'intervention. \nL'opérateur du COSS est d'abord en charge de la mission de surveillance de la navigation maritime. Il assure sous l'appellation « Nouméa Traffic » la mission de supervision de la navigation maritime commerciale.",
+  "disambiguatingDescription": "Poste d'opérateur au sein du Centre Opérationnel de Surveillance et de Sauvetage de Nouvelle-Calédonie.",
+  "identifier": "26-66954/MPRH",
+  "image": null,
+  "mainEntityOfPage": null,
+  "name": "Opérateur au COSS Nouvelle-Calédonie",
+  "owner": {
+    "@type": "Organization",
+    "name": "Nouvelle-Calédonie"
+  },
+  "potentialAction": null,
+  "sameAs": null,
+  "subjectOf": null,
+  "url": null,
+  "@context": "https://schema.org",
+  "@type": "JobPosting",
+  "applicantLocationRequirements": {
+    "@type": "Schedule",
+    "name": "DRHFPNC",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "18 avenue Paul Doumer",
+      "addressLocality": "Nouméa",
+      "addressRegion": "Province Sud",
+      "addressCountry": "NC",
+      "province": "province Sud"
+    }
+  },
+  "applicationContact": {
+    "@type": "ContactPoint",
+    "telephone": "29.20.76",
+    "email": "adjoint@mrcc.nc"
+  },
+  "baseSalary": null,
+  "datePosted": "2026-12-11",
+  "directApply": false,
+  "educationRequirements": {
+    "credentialCategory": "Technicien adjoint 1er grade et technicien 1er grade du domaine de l'équipement",
+    "competencyRequired": [
+      "Emploi nécessitant un solide effort de formation initiale et l'utilisation de systèmes de communication complexes",
+      "Capacité à se former et appréhender des systèmes informatiques nouveaux",
+      "Solides connaissances du milieu maritime et/ou des navires",
+      "Pratique (ou notions) de l'anglais maritime. Aisance à l'oral en anglais."
+    ]
+  },
+  "eligibilityToWorkRequirement": "Technicien adjoint 1er grade et technicien 1er grade du domaine de l'équipement : au moins 10 ans",
+  "employerOverview": "Le Centre Opérationnel de Surveillance et de Sauvetage de Nouvelle-Calédonie (COSS NC) est un acteur essentiel de la sécurité maritime en Nouvelle-Calédonie. Il exerce les missions suivantes :\n\n- coordination des opérations de recherche et sauvetage maritime (SAR),\n- coordination des opérations d'assistance aux navires en difficultés (MAS),\n- surveillance et supervision de la navigation maritime SURNAV,\n- surveillance et lutte contre les pollutions maritimes SURPOL,\n- élaboration et diffusion des renseignements de sécurité maritime RSM.\n\nIl est par ailleurs un centre de réception des alertes « tsunami » pour la Nouvelle-Calédonie et l'élément central du dispositif d'information et de gestion en mer du risque requins.\n\nLe COSS coordonne entre 20 et 30 opérations de secours et d'assistance chaque mois. Il assure une veille permanente (365/24) d'un ensemble de système de communication et d'alerte. Il enregistre en outre près de\n5000 mouvements de navires de commerce chaque année.\nDu fait des transferts de compétence de l'État opérés en 2009 et 2012 au profit de la Nouvelle-Calédonie (en particulier sécurité maritime et sécurité civile), le COSS agit à la fois sous la responsabilité opérationnelle du\nHaut-commissaire de la République (30 % des opérations) et du président du gouvernement (70 % des opérations).\nLe COSS est hébergé par les FANC au sein des locaux de l'état-major interarmées, route des Artifices à Nouméa.\nLes méthodes de travail, la rigueur professionnelle, la culture opérationnelle et le management exercé par une équipe resserrée sont des aspects importants de l'environnement de travail. L'équipe du COSS, composée\nà la fois de personnels à statut militaire mais aussi de fonctionnaires du gouvernement de Nouvelle Calédonie, est dirigée par un administrateur des affaires maritimes.",
+  "employmentType": "FULL_TIME",
+  "employmentUnit": {
+    "@type": "OrganizationalUnit",
+    "name": "COSS NC",
+    "url": null,
+    "logo": null
+  },
+  "estimatedSalary": null,
+  "experienceInPlaceOfEducation": null,
+  "experienceRequirements": "Emploi nécessitant un solide effort de formation initiale et l'utilisation de systèmes de communication complexes",
+  "hiringOrganization": {
+    "@type": "Organization",
+    "name": "Nouvelle-Calédonie"
+  },
+  "incentiveCompensation": null,
+  "industry": "Service public",
+  "jobBenefits": null,
+  "jobDuration": null,
+  "jobImmediateStart": false,
+  "jobLocation": {
+    "@type": "Place",
+    "name": "Locaux de l'état-major interarmées, FANC",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Route des Artifices",
+      "addressLocality": "Nouméa",
+      "addressRegion": "Province Sud",
+      "addressCountry": "NC",
+      "province": "province Sud",
+      "postalCode": "98800"
+    }
+  },
+  "jobLocationType": null,
+  "jobStartDate": "2027-04-01",
+  "occupationalCategory": [
+    "Prévention et sécurité",
+    "Transports terrestres et maritimes"
+  ],
+  "physicalRequirement": null,
+  "qualifications": null,
+  "relevantOccupation": {
+    "@type": "Occupation",
+    "name": "Opérateur au COSS"
+  },
+  "responsibilities": [
+    "En matière de surveillance maritime : recueillir les comptes rendus des navires et assurer une vigilance renforcée du trafic maritime dans le lagon et les eaux territoriales de la Nouvelle-Calédonie.",
+    "En matière de recherche, sauvetage et assistance maritime, les principales actions sont d'assister le chef de quart dans la gestion de l'opération, prise des appels téléphoniques, aide à la saisie de la main courante, etc...",
+    "Assurer le traitement administratif de l'opération (préparation du rapport d'intervention, renseignement des bases de données statistiques...)",
+    "Assurer la diffusion de l'information nautique."
+  ],
+  "salaryCurrency": "XPF",
+  "securityClearanceRequirement": null,
+  "sensoryRequirement": null,
+  "skills": [
+    "Rendre-compte",
+    "Travailler en situation de crise, culture opérationnelle",
+    "Travailler dans une organisation hiérarchisée et un environnement militaire",
+    "Esprit de synthèse",
+    "Sens de la hiérarchie des informations",
+    "Sens de la responsabilité, rigueur professionnelle",
+    "Sérieux et discrétion",
+    "Facilités relationnelles."
+  ],
+  "specialCommitments": "Le service doit fonctionner en 7j7 et 24h/24 - travail en horaires décalés régulier (nuit et week-end).",
+  "title": "Opérateur au COSS Nouvelle-Calédonie",
+  "totalJobOpenings": 3,
+  "validThrough": "2027-01-01",
+  "workHours": "7j7 et 24h/24",
+  "champs_open_data": 23,
+  "employeur_sigle": "NOUVELLE-CALEDONIE",
+  "collectivite": "Nouvelle-Calédonie",
+  "direction": "COSSNC",
+  "direction_source": "source",
+  "employeur_source": "source",
+  "famille_respnc": "Imprimerie",
+  "famille_source": "respnc",
+  "famille_score": 0.79,
+  "dossier": "imprimerie"
+}
