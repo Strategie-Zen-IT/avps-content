@@ -1,0 +1,160 @@
+{
+  "additionalType": {
+    "corpsDomaine": "ACDP-Grille rémunération 2-Diplôme niveau V",
+    "direction": "SERVICE TECHNIQUE",
+    "uniteOrganisationnelle": null,
+    "nbAgentsEncadres": 0,
+    "superieurHierarchique": "Secrétaire générale",
+    "placeOrganigramme": "Sous l'autorité du Maire et sous la hiérarchie directe de la secrétaire générale",
+    "relationsFonctionnelles": [],
+    "informationsLibres": [
+      {
+        "@type": "PropertyValue",
+        "name": "Durée de résidence exigée pour le recrutement sur titre",
+        "value": null
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Fiche d'emploi générique RESPNC",
+        "value": "https://drhfpnc.gouv.nc/sites/default/files/atoms/files/12955394.PDF"
+      }
+    ]
+  },
+  "alternateName": null,
+  "description": "Le Maire de la commune de Poindimié est susceptible de recruter pour les besoins de son service technique un chauffeur polyvalent. Sous l'autorité du Maire et sous la hiérarchie directe de la secrétaire générale, il assurera la conduite et la manipulation d'engins de chantier et de véhicules poids lourds pour les travaux communaux, principalement les réfections et entretiens de voiries. En mission secondaire, il pourra assurer le transport scolaire.",
+  "disambiguatingDescription": null,
+  "identifier": "26-1840",
+  "image": null,
+  "mainEntityOfPage": null,
+  "name": "Chauffeur polyvalent",
+  "owner": {
+    "@type": "Organization",
+    "name": "Commune de Poindimié"
+  },
+  "potentialAction": null,
+  "sameAs": null,
+  "subjectOf": null,
+  "url": null,
+  "@context": "https://schema.org",
+  "@type": "JobPosting",
+  "applicantLocationRequirements": {
+    "@type": "Schedule",
+    "name": "Mairie de POINDIMIÉ",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": null,
+      "addressLocality": "Poindimié",
+      "addressRegion": "Province Nord",
+      "addressCountry": "NC",
+      "province": "province Nord"
+    }
+  },
+  "applicationContact": {
+    "@type": "ContactPoint",
+    "telephone": "42.60.10 / 77 64 36",
+    "email": "secgen@mairie-poindimie.nc"
+  },
+  "baseSalary": null,
+  "datePosted": "2026-12-11",
+  "directApply": false,
+  "educationRequirements": {
+    "credentialCategory": null,
+    "competencyRequired": [
+      "Maîtrise de la conduite d'engins de chantier",
+      "Maîtrise de la conduite de poids lourds",
+      "Connaissance des techniques de réfection de voirie",
+      "Connaissance des règles de sécurité sur chantier",
+      "Connaissance du code de la route et réglementation transport de personnes"
+    ]
+  },
+  "eligibilityToWorkRequirement": null,
+  "employerOverview": null,
+  "employmentType": "TEMPORARY",
+  "employmentUnit": {
+    "@type": "OrganizationalUnit",
+    "name": "Mairie de POINDIMIÉ",
+    "url": null,
+    "logo": null
+  },
+  "estimatedSalary": null,
+  "experienceInPlaceOfEducation": null,
+  "experienceRequirements": null,
+  "hiringOrganization": {
+    "@type": "Organization",
+    "name": "Commune de Poindimié"
+  },
+  "incentiveCompensation": null,
+  "industry": "Service public",
+  "jobBenefits": null,
+  "jobDuration": null,
+  "jobImmediateStart": false,
+  "jobLocation": {
+    "@type": "Place",
+    "name": "Mairie de POINDIMIÉ",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": null,
+      "addressLocality": "Poindimié",
+      "addressRegion": "Province Nord",
+      "addressCountry": "NC",
+      "province": "province Nord",
+      "postalCode": "98822"
+    }
+  },
+  "jobLocationType": null,
+  "jobStartDate": "2027-02-01",
+  "occupationalCategory": [
+    "Ateliers et véhicules",
+    "Infrastructures, réseaux, eaux et assainissements",
+    "Transports terrestres et maritimes"
+  ],
+  "physicalRequirement": null,
+  "qualifications": "Permis B + C, CACES engins de chantier adaptés aux matériels utilisés, Permis D + la carte de qualification de conducteur",
+  "relevantOccupation": {
+    "@type": "Occupation",
+    "name": "Ouvrier polyvalent"
+  },
+  "responsibilities": [
+    "Travaux de voirie et réfection de routes",
+    "Conduire et manœuvrer différents engins de chantier (pelle, chargeuse, compacteur, finisseur, etc.)",
+    "Conduire des camions poids lourds (transport de matériaux, enrobés, gravats)",
+    "Participer aux travaux de : Réfection de chaussées, rebouchage de nids-de-poule, pose d'enrobés, terrassement, curage et entretien des fossés",
+    "Appliquer les règles de sécurité sur chantier",
+    "Veiller à la bonne implantation et sécurisation des zones de travaux",
+    "Participer aux travaux manuels si nécessaire",
+    "Entretien du matériel",
+    "Assurer l'entretien courant des engins et véhicules",
+    "Effectuer les vérifications quotidiennes (niveaux, pression, état général)",
+    "Signaler toute anomalie ou panne",
+    "Maintenir le matériel propre et en état de fonctionnement",
+    "Assurer le transport scolaire ou autres transports organisés par la commune",
+    "Veiller au respect des horaires",
+    "Assurer la vérification du véhicule avant et après service",
+    "Maintenir un comportement exemplaire avec les usagers (enfants)"
+  ],
+  "salaryCurrency": null,
+  "securityClearanceRequirement": null,
+  "sensoryRequirement": null,
+  "skills": [
+    "Sens des responsabilités",
+    "Rigueur et vigilance",
+    "Esprit d'équipe",
+    "Disponibilité",
+    "Bon relationnel avec le public"
+  ],
+  "specialCommitments": null,
+  "title": "Chauffeur polyvalent",
+  "totalJobOpenings": 4,
+  "validThrough": "2027-01-01",
+  "workHours": null,
+  "champs_open_data": 9,
+  "employeur_sigle": "COMMUNE-DE-POINDIMIE",
+  "collectivite": "Commune de Poindimié",
+  "direction": "SERVICE TECHNIQUE",
+  "direction_source": "document",
+  "employeur_source": "document",
+  "famille_respnc": "Patrimoine bâti",
+  "famille_source": "respnc",
+  "famille_score": 0.82,
+  "dossier": "patrimoine-bati"
+}
