@@ -1,0 +1,233 @@
+{
+  "additionalType": {
+    "corpsDomaine": "Médecin de santé publique",
+    "direction": "DIRECTION DES AFFAIRES SANITAIRES ET SOCIALES",
+    "uniteOrganisationnelle": "Service du handicap et de la dépendance",
+    "nbAgentsEncadres": 0,
+    "superieurHierarchique": null,
+    "placeOrganigramme": null,
+    "relationsFonctionnelles": [
+      "Service de la protection sociale",
+      "Commissions médicales des permis de conduire (CMPC)",
+      "Établissements d'accueil et des services de l'emploi"
+    ],
+    "informationsLibres": [
+      {
+        "@type": "PropertyValue",
+        "name": "Durée de résidence exigée pour le recrutement sur titre",
+        "value": "Inférieure à 3 ans"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Caractéristiques particulières de l'emploi",
+        "value": "Déplacements réguliers sur l'ensemble de la Nouvelle-Calédonie"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Service recruteur",
+        "value": "Service du handicap et de la dépendance"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Interlocuteur",
+        "value": "Isabelle LABOMME"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Service RH de la collectivité",
+        "value": "la direction des ressources humaines et de la fonction publique de Nouvelle Calédonie"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Adresse de dépôt du dossier",
+        "value": "Bureaux 106 et 107 - Section recrutement - DRHFPNC - Centre administratif Jacques Iékawé - 1er étage - 18 avenue Paul Doumer - Centre-ville de Nouméa"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Adresse postale",
+        "value": "B.P M2 - 98849 Nouméa cedex"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Courriel de la collectivité",
+        "value": "drhfpnc.recrutement@gouv.nc"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Fiche d'emploi générique RESPNC",
+        "value": "https://drhfpnc.gouv.nc/sites/default/files/atoms/files/12953390.PDF"
+      }
+    ]
+  },
+  "alternateName": null,
+  "description": "Au sein d'une équipe pluridisciplinaire, contribuer au service public de reconnaissance du handicap par l'appréciation médicale des situations et l'élaboration de propositions adaptées.",
+  "disambiguatingDescription": null,
+  "identifier": "26-67154/MPRH",
+  "image": null,
+  "mainEntityOfPage": null,
+  "name": "Médecin évaluateur",
+  "owner": {
+    "@type": "Organization",
+    "name": "Nouvelle-Calédonie"
+  },
+  "potentialAction": null,
+  "sameAs": null,
+  "subjectOf": null,
+  "url": null,
+  "@context": "https://schema.org",
+  "@type": "JobPosting",
+  "applicantLocationRequirements": {
+    "@type": "Place",
+    "name": "Nouméa",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": null,
+      "addressLocality": "Nouméa",
+      "addressRegion": "Province Sud",
+      "addressCountry": "NC",
+      "province": "province Sud"
+    }
+  },
+  "applicationContact": {
+    "@type": "ContactPoint",
+    "telephone": "24.22.11",
+    "email": "isabelle.labomme@gouv.nc"
+  },
+  "baseSalary": null,
+  "datePosted": "2026-12-11",
+  "directApply": false,
+  "educationRequirements": {
+    "credentialCategory": "Doctorat en médecine générale",
+    "competencyRequired": [
+      "Doctorat en médecine générale",
+      "Maîtriser le guide barème pour l'évaluation des déficiences et incapacités des personnes handicapées (Arrêté n° 2009-3023/GNC du 7 juillet 2009)",
+      "Maîtriser la grille AGGIR - Autonomie gérontologie groupes iso-ressources (Arrêté n°2009-3025/GNC du 7 juillet 2009)",
+      "Connaître les orientations de la collectivité en matière d'actions sociales, notamment du régime d'aides handicap et dépendance",
+      "Se repérer dans les institutions compétentes : diagnostics et acteurs de l'aide sociale et de la protection sociale (handicap et dépendance)",
+      "Avoir une approche interculturelle des publics, en particulier des sociétés océaniennes et de leurs représentations",
+      "Appréhender des techniques de communication et d'entretien variées et adaptées (aide à la personne, écoute active, directif ou semi-directif)",
+      "Connaître les principes de gestion de crise",
+      "Procéder à des enquêtes",
+      "Disposer de principes et de méthodes de travail en réseau",
+      "Détenir des notions de pédagogie",
+      "Connaître les mécanismes de l'insertion professionnelle et de l'emploi",
+      "Avoir des compétences bureautiques."
+    ]
+  },
+  "eligibilityToWorkRequirement": "Inférieure à 3 ans.",
+  "employerOverview": "La direction des affaires sanitaires et sociales de la Nouvelle-Calédonie est une des directions techniques du gouvernement de la Nouvelle-Calédonie. Elle est responsable de la mise en œuvre de la politique de la Nouvelle-Calédonie en matière de santé et de protection sociale.\n\nElle comprend un service administration et support et quatre services métiers.\n\nLe service du handicap et de la dépendance est chargé du service public du handicap et de la dépendance (accueil du public, reconnaissances et aides).",
+  "employmentType": "FULL_TIME",
+  "employmentUnit": {
+    "@type": "OrganizationalUnit",
+    "name": "Service du handicap et de la dépendance",
+    "url": null,
+    "logo": null
+  },
+  "estimatedSalary": null,
+  "experienceInPlaceOfEducation": null,
+  "experienceRequirements": null,
+  "hiringOrganization": {
+    "@type": "Organization",
+    "name": "Nouvelle-Calédonie"
+  },
+  "incentiveCompensation": null,
+  "industry": "Santé publique",
+  "jobBenefits": null,
+  "jobDuration": null,
+  "jobImmediateStart": false,
+  "jobLocation": {
+    "@type": "Place",
+    "name": "Service du handicap et de la dépendance",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": null,
+      "addressLocality": "Nouméa",
+      "addressRegion": "Province Sud",
+      "addressCountry": "NC",
+      "province": "province Sud",
+      "postalCode": "98800"
+    }
+  },
+  "jobLocationType": null,
+  "jobStartDate": "2026-08-17",
+  "occupationalCategory": [
+    "Politique de santé publique",
+    "Santé publique soins"
+  ],
+  "physicalRequirement": null,
+  "qualifications": null,
+  "relevantOccupation": {
+    "@type": "Occupation",
+    "name": "Médecin conseil"
+  },
+  "responsibilities": [
+    "Réaliser un bilan médical des déficiences et incapacités de la personne au travers d'un dossier ou par le biais d'entretiens individuels, groupaux ou en équipe multidisciplinaire, en présentiel ou en distanciel",
+    "Prendre l'attache du médecin traitant de la personne ou requérir l'avis d'un médecin spécialiste",
+    "Détecter les capacités et aptitudes préservées ainsi que leur optimisation",
+    "Expliquer, informer, reformuler, conseiller et orienter la personne et/ou son entourage",
+    "Rechercher et synthétiser les informations pour rendre compte des besoins contextualisés, parfois anticipés, de l'individu",
+    "Proposer un taux de handicap (conformément au guide barème des déficiences pour l'évaluation des déficiences et incapacités des personnes handicapées - Arrêté n°2009-3023/GNC du 7 juillet 2009) ou un GIR (conformément à grille AGGIR - Autonomie gérontologie groupes iso-ressources - Arrêté n°2009-3025/GNC du 7 juillet 2009), et les mentions éventuelles (BA, BAP, TV), en articulation avec les préconisations des autres membres de l'équipe technique pluridisciplinaire (psychologue clinicien et travailleur social), conformément au guide des procédures internes, mis à jour autant que de besoin par le chef de service",
+    "Proposer les mesures d'accompagnements appropriées, en articulation avec les préconisations des autres membres de l'équipe technique",
+    "Rédiger des notes cliniques relatives aux observations et aux interventions",
+    "Participer aux commissions et y être rapporteur des situations où le volet médical prime, dans le respect de l'anonymat et de la confidentialité",
+    "Participer à la collecte des indicateurs statistiques.",
+    "Participer aux Commissions médicales des permis de conduire (CMPC) - DASS-NC / Service de la protection sociale",
+    "Participer à l'astreinte médicale DASS",
+    "Se joindre à la réflexion en ce qui concerne la mise en place de solutions adaptées pour la prise en charge des personnes confrontées au handicap et l'amélioration de la qualité du service rendu",
+    "Etre une des personnes ressources sur la composante médicale du handicap, en particulier pour les familles et les professionnels médicaux et paramédicaux des établissements d'accueil et des services de l'emploi",
+    "Participer aux réunions proposées au sein du service."
+  ],
+  "salaryCurrency": null,
+  "securityClearanceRequirement": null,
+  "sensoryRequirement": null,
+  "skills": [
+    "Instruire un dossier en appliquant un dispositif",
+    "Respecter les textes en vigueur dans le domaine du handicap et de la dépendance",
+    "Conduire un entretien clinique",
+    "Poser le diagnostic sur les conséquences des déficiences",
+    "Adapter la pratique professionnelle aux situations rencontrées et en application du guide des procédures de la CRHD-NC",
+    "Accueillir une personne ou un groupe",
+    "Observer, écouter et analyser une situation dans sa globalité (contexte, problématique, complexité, discours, comportement, besoin)",
+    "Adapter sa pratique professionnelle aux situations rencontrées (adaptation du vocabulaire)",
+    "Enquêter, expertiser",
+    "Coordonner, décider et arbitrer",
+    "Argumenter, démontrer, défendre une position et convaincre",
+    "Rendre compte et rédiger des notes cliniques",
+    "Synthétiser des informations, des données, des documents",
+    "Travailler en équipe (secrétaires, travailleurs sociaux, médecins, psychologues)",
+    "Coopérer et travailler en réseau avec les organismes à caractères social et médico-social",
+    "Agir en situation difficile, alerter sur une situation à risque, désamorcer une situation de crise",
+    "Prioriser, s'organiser selon les échéances et maîtriser les délais",
+    "S'exprimer à l'oral, émettre un avis",
+    "Maîtriser les outils de bureautique",
+    "Se tenir informé des évolutions dans son domaine.",
+    "Éthique et déontologie",
+    "Esprit de synthèse et sens de l'analyse",
+    "Esprit d'initiative et curiosité intellectuelle",
+    "Être autonome, persévérant et rigoureux",
+    "Sens critique et des responsabilités",
+    "Avoir l'esprit d'équipe",
+    "Aisance relationnelle, capacités à communiquer, sens de l'écoute, de l'observation, de la pédagogie et dialogue facile",
+    "Être diplomate, faire preuve de patience et d'empathie",
+    "Faire preuve de discrétion, respect du secret professionnel (obligation juridique)",
+    "Neutralité, adaptabilité et réactivité",
+    "Maîtrise de soi et de son domaine d'activité",
+    "Investissement personnel important et prise de recul",
+    "Sens du service public."
+  ],
+  "specialCommitments": "Déplacements réguliers sur l'ensemble de la Nouvelle-Calédonie.",
+  "title": "Médecin évaluateur",
+  "totalJobOpenings": 3,
+  "validThrough": "2027-01-01",
+  "workHours": null,
+  "champs_open_data": 29,
+  "employeur_sigle": "DASS",
+  "collectivite": "Nouvelle-Calédonie",
+  "direction": "DIRECTION DES AFFAIRES SANITAIRES ET SOCIALES",
+  "direction_source": "source",
+  "employeur_source": "source",
+  "famille_respnc": "Politique de santé publique",
+  "famille_source": "respnc",
+  "famille_score": 1.0,
+  "dossier": "politique-de-sante-publique"
+}
