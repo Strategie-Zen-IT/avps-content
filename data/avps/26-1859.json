@@ -1,0 +1,193 @@
+{
+  "additionalType": {
+    "corpsDomaine": "Emploi fonctionnel",
+    "direction": "PROVINCE DES ILES LOYAUTE",
+    "uniteOrganisationnelle": null,
+    "nbAgentsEncadres": 0,
+    "superieurHierarchique": "Directeur de la direction de l'enseignement",
+    "placeOrganigramme": null,
+    "relationsFonctionnelles": [
+      "DGS (Maré, Ouvéa et Nouméa)",
+      "Écoles",
+      "Résidences scolaires",
+      "Service de la coordination administrative et budgétaire"
+    ],
+    "informationsLibres": [
+      {
+        "@type": "PropertyValue",
+        "name": "Durée de résidence exigée pour le recrutement sur titre",
+        "value": null
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Service RH de la collectivité",
+        "value": "la direction de l'administration générale de la province des îles Loyauté, service des RH"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Adresse de dépôt du dossier",
+        "value": "Hôtel de la province des îles Loyauté à Wé - Lifou"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Adresse postale",
+        "value": "BP 50 - 98820 WE LIFOU"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Courriel de la collectivité",
+        "value": "dag-recrutement@loyalty.nc"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Fiche d'emploi générique RESPNC",
+        "value": "https://drhfpnc.gouv.nc/sites/default/files/atoms/files/12957150.PDF"
+      }
+    ]
+  },
+  "alternateName": null,
+  "description": "Dans le cadre des orientations de la mandature 2026-2031, le directeur adjoint appuie le directeur dans l’actualisation et la mise en œuvre du PEPIL et dans l’encadrement de l’enseignement privé sous la responsabilité du directeur de la direction de l’enseignement de la province des îles Loyauté.",
+  "disambiguatingDescription": null,
+  "identifier": "26-1859",
+  "image": null,
+  "mainEntityOfPage": null,
+  "name": "Directeur adjoint de l'enseignement à Lifou",
+  "owner": {
+    "@type": "Organization",
+    "name": "Province des îles Loyauté",
+    "url": "http://www.province-iles.nc"
+  },
+  "potentialAction": null,
+  "sameAs": null,
+  "subjectOf": null,
+  "url": "http://www.province-iles.nc/avp",
+  "@context": "https://schema.org",
+  "@type": "JobPosting",
+  "applicantLocationRequirements": {
+    "@type": "Place",
+    "name": "Hôtel de la province des îles Loyauté",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Wé",
+      "addressLocality": "Lifou",
+      "addressRegion": "Province des îles Loyauté",
+      "addressCountry": "NC",
+      "province": "province des îles Loyauté"
+    }
+  },
+  "applicationContact": {
+    "@type": "ContactPoint",
+    "telephone": "45.51.00",
+    "email": "sec-sg@loyalty.nc"
+  },
+  "baseSalary": null,
+  "datePosted": "2026-12-11",
+  "directApply": false,
+  "educationRequirements": {
+    "credentialCategory": "Diplôme de niveau 6 ou 7",
+    "competencyRequired": [
+      "Bonnes connaissances du système éducatif calédonien",
+      "Bonne connaissance du milieu loyaltien",
+      "Diplôme en science de l’éducation, administration publique, droit public, management des organisations ou gestion des collectivités locales"
+    ]
+  },
+  "eligibilityToWorkRequirement": null,
+  "employerOverview": "L’exécutif provincial a fixé la feuille de route de la mandature 2026-2031 autour du pacte de convergence et du plan stratégique pour socle opérationnel.",
+  "employmentType": "FULL_TIME",
+  "employmentUnit": {
+    "@type": "Organization",
+    "name": "Province des Iles Loyauté",
+    "url": "http://www.province-iles.nc",
+    "logo": null
+  },
+  "estimatedSalary": null,
+  "experienceInPlaceOfEducation": null,
+  "experienceRequirements": "Expérience professionnelle souhaitée dans le domaine du management, de la gestion administrative.",
+  "hiringOrganization": {
+    "@type": "Organization",
+    "name": "Province des îles Loyauté",
+    "url": "http://www.province-iles.nc"
+  },
+  "incentiveCompensation": null,
+  "industry": "Education",
+  "jobBenefits": null,
+  "jobDuration": null,
+  "jobImmediateStart": true,
+  "jobLocation": {
+    "@type": "Place",
+    "name": "Lifou",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Wé",
+      "addressLocality": "Lifou",
+      "addressRegion": "Province des îles Loyauté",
+      "addressCountry": "NC",
+      "province": "province des îles Loyauté",
+      "postalCode": "98820"
+    }
+  },
+  "jobLocationType": null,
+  "jobStartDate": null,
+  "occupationalCategory": [
+    "Education",
+    "Pilotage"
+  ],
+  "physicalRequirement": null,
+  "qualifications": null,
+  "relevantOccupation": {
+    "@type": "Occupation",
+    "name": "directeur adjoint"
+  },
+  "responsibilities": [
+    "Concevoir, assurer la mise en œuvre et contrôler les actions et les programmes de développement en matière d’enseignement du 1er degré (carte scolaire, vie scolaire, gestion administrative des enseignants, formation initiale et continue des enseignants)",
+    "Elaborer et assurer la mise en œuvre des actions du PEPIL",
+    "Contribuer à l’actualisation du PEPIL au regard des orientations de la mandature 2026-2031",
+    "Contribuer à l’encadrement de l’enseignement privé (conventions, contrôle de l’emploi des financements provinciaux)",
+    "Décliner la feuille de route de la mandature 2026-2031 et le plan stratégique dans le projet de direction (objectifs, indicateurs, calendrier) et en rendre compte à l’exécutif",
+    "Contribuer à la mise en place des outils de pilotage",
+    "Coordonner les actions de la direction de l’enseignement avec les DGS (Maré, Ouvéa et Nouméa), les écoles et les résidences scolaires",
+    "Définir et superviser les programmes de fonctionnement et d’investissement des Enseignements privés",
+    "Promouvoir le développement de l’enseignement et de la culture kanak",
+    "Initier et ou accompagner les projets éducatifs de la province",
+    "Assister et formuler des propositions en matière de politique d’enseignement",
+    "Evaluer les politiques publiques en matière d’enseignement",
+    "Rédiger les rapports annuels d’activités",
+    "Rendre compte ponctuellement des activités de la direction",
+    "Représenter la province des îles Loyauté en l’absence du directeur",
+    "Préparer et superviser l’exécution du budget de la direction en concertation avec la direction et le service de la coordination administrative et budgétaire",
+    "Contrôler le suivi financier et administratif des opérations inscrites dans les contrats de développement en concertation avec la direction et le service de la coordination administrative et budgétaire",
+    "Coordonner et superviser les actions administratives et financières des services de la direction",
+    "Manager son personnel",
+    "Définir et proposer les actions de formation pour le personnel en concertation avec les services",
+    "Veiller au respect des procédures administratives, juridiques et financières",
+    "Assurer périodiquement les réunions avec les services afin de garantir la continuité du service public de manière optimale",
+    "Engager les mesures disciplinaires appropriées pour tout écart de conduite des agents placés sous son autorité",
+    "Suppléer le directeur en cas d’absence et d’empêchement"
+  ],
+  "salaryCurrency": null,
+  "securityClearanceRequirement": null,
+  "sensoryRequirement": null,
+  "skills": [
+    "Posséder un sens des relations humaines avec une aptitude naturelle au travail en équipe",
+    "Faire preuve d’assiduité, de disponibilité, de mobilité, de rigueur, d’organisation et d’initiative",
+    "Bonne maîtrise des outils informatiques (traitement de texte, tableur, traitement de bases de données)",
+    "Qualités rédactionnelles, de synthèse et de communication nécessaires",
+    "Qualités relationnelles",
+    "Confidentialité, discrétion"
+  ],
+  "specialCommitments": null,
+  "title": "Directeur adjoint de l'enseignement à Lifou",
+  "totalJobOpenings": 1,
+  "validThrough": "2027-01-01",
+  "workHours": null,
+  "champs_open_data": 11,
+  "employeur_sigle": "PIL",
+  "collectivite": "Province des îles Loyauté",
+  "direction": "PROVINCE DES ILES LOYAUTE",
+  "direction_source": "source",
+  "employeur_source": "source",
+  "famille_respnc": "Administration générale",
+  "famille_source": "respnc",
+  "famille_score": 0.817,
+  "dossier": "administration-generale"
+}
