@@ -1,0 +1,143 @@
+{
+  "additionalType": {
+    "corpsDomaine": "ACDP-Grille rémunération 2-Diplôme niveau V",
+    "direction": "CAISSE DES ECOLES – POLE ACTIONS PERISCOLAIRES",
+    "uniteOrganisationnelle": null,
+    "nbAgentsEncadres": 0,
+    "superieurHierarchique": "Directeur de la Caisse des Écoles, responsable des activités périscolaires et coordinateur d’école",
+    "placeOrganigramme": null,
+    "relationsFonctionnelles": [],
+    "informationsLibres": [
+      {
+        "@type": "PropertyValue",
+        "name": "Caractéristiques particulières de l'emploi",
+        "value": "travail au sein d’une école primaire ou maternelle, horaires réguliers à forte amplitude selon les services périscolaires mis en place, peu d’autonomie, cadre réglementé"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Durée de résidence exigée pour le recrutement sur titre",
+        "value": null
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Fiche d'emploi générique RESPNC",
+        "value": "https://drhfpnc.gouv.nc/sites/default/files/atoms/files/12952090.PDF"
+      }
+    ]
+  },
+  "alternateName": null,
+  "description": "La Caisse des Écoles de la Ville de Dumbéa est un établissement public communal de 205 agents engagé dans une mission de service public dédiée à favoriser la fréquentation des classes des établissements scolaires communaux par la mise en place de services tels que la cantine, la garderie avant et après l’école et l’accompagnement à la scolarité. Le Pôle Actions Périscolaires assure la gestion opérationnelle de ces services sur le terrain.",
+  "disambiguatingDescription": null,
+  "identifier": "26-1844",
+  "image": null,
+  "mainEntityOfPage": null,
+  "name": "10 surveillants animateurs périscolaires",
+  "owner": {
+    "@type": "Organization",
+    "name": "Caisse des Ecoles de Dumbéa"
+  },
+  "potentialAction": null,
+  "sameAs": null,
+  "subjectOf": null,
+  "url": null,
+  "@context": "https://schema.org",
+  "@type": "JobPosting",
+  "applicantLocationRequirements": null,
+  "applicationContact": {
+    "@type": "ContactPoint",
+    "telephone": "41.02.50",
+    "email": "rhcde@ville-dumbea.nc"
+  },
+  "baseSalary": null,
+  "datePosted": "2026-12-11",
+  "directApply": false,
+  "educationRequirements": {
+    "credentialCategory": null,
+    "competencyRequired": [
+      "Notions des techniques d’animations selon les classes d’âges scolaires",
+      "Notions des règles et des procédures de sécurité et d’hygiène",
+      "Notions des attitudes à adopter face aux réactions de l’enfant ou du groupe"
+    ]
+  },
+  "eligibilityToWorkRequirement": null,
+  "employerOverview": null,
+  "employmentType": "FULL_TIME",
+  "employmentUnit": null,
+  "estimatedSalary": null,
+  "experienceInPlaceOfEducation": null,
+  "experienceRequirements": "Expérience souhaitée dans le domaine de l’animation",
+  "hiringOrganization": {
+    "@type": "Organization",
+    "name": "Caisse des Ecoles de Dumbéa"
+  },
+  "incentiveCompensation": null,
+  "industry": "Service public",
+  "jobBenefits": null,
+  "jobDuration": null,
+  "jobImmediateStart": false,
+  "jobLocation": {
+    "@type": "Place",
+    "name": "Écoles communales de Dumbéa",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": null,
+      "addressLocality": "Dumbéa",
+      "addressRegion": "Province Sud",
+      "addressCountry": "NC",
+      "province": "province Sud",
+      "postalCode": "98835"
+    }
+  },
+  "jobLocationType": null,
+  "jobStartDate": "2027-02-11",
+  "occupationalCategory": [
+    "Animation",
+    "Education"
+  ],
+  "physicalRequirement": null,
+  "qualifications": null,
+  "relevantOccupation": {
+    "@type": "Occupation",
+    "name": "surveillant animateur périscolaire"
+  },
+  "responsibilities": [
+    "Accueil, prise en charge des enfants",
+    "Proposer et encadrer des animations diverses, ludiques et adaptées au temps de restauration et aux services périscolaires en fonction du projet d’animations mis en place en début d’année à partir d’un projet pédagogique",
+    "Surveiller, éviter le chahut et favoriser une ambiance conviviale à la cantine"
+  ],
+  "salaryCurrency": null,
+  "securityClearanceRequirement": null,
+  "sensoryRequirement": null,
+  "skills": [
+    "Adapter les interventions en fonction du public, des niveaux et des capacités d’apprentissage dans le cadre du projet mis en place par l’équipe",
+    "Participer et/ou encadrer des activités",
+    "Adopter une tenue et un vocabulaire adaptés et convenables",
+    "Participer à l’accompagnement de l’enfant dans l’apprentissage des règles de vie en collectivité",
+    "Réguler les conflits entre enfants et alerter les services compétents en cas d’accident",
+    "Rendre compte à la hiérarchie",
+    "Renseigner les parents dans la limite des prérogatives",
+    "Vérifier, ranger, nettoyer les matériels et équipements utilisés",
+    "Sens du service public",
+    "Sens du travail en équipe",
+    "Sens du contact avec les enfants",
+    "Respect de la hiérarchie et des horaires (assiduité et ponctualité)",
+    "Rigueur, dynamisme, réactivité",
+    "Sens de la discrétion",
+    "Tenue convenable exigée"
+  ],
+  "specialCommitments": null,
+  "title": "10 surveillants animateurs périscolaires",
+  "totalJobOpenings": 4,
+  "validThrough": "2027-01-01",
+  "workHours": "Horaires réguliers à forte amplitude selon les services périscolaires mis en place",
+  "champs_open_data": 9,
+  "employeur_sigle": "CAISSE-DES-ECOLES-DE-DUMBEA",
+  "collectivite": "Caisse des Ecoles de Dumbéa",
+  "direction": "CAISSE DES ECOLES – POLE ACTIONS PERISCOLAIRES",
+  "direction_source": "document",
+  "employeur_source": "document",
+  "famille_respnc": "Animation",
+  "famille_source": "respnc",
+  "famille_score": 0.917,
+  "dossier": "animation"
+}
