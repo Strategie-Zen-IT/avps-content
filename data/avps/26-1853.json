@@ -1,0 +1,181 @@
+{
+  "additionalType": {
+    "corpsDomaine": "Emploi fonctionnel",
+    "direction": "PROVINCE DES ILES LOYAUTE",
+    "uniteOrganisationnelle": null,
+    "nbAgentsEncadres": 0,
+    "superieurHierarchique": "Secrétaire général de la province des îles Loyauté",
+    "placeOrganigramme": null,
+    "relationsFonctionnelles": [
+      "Mission Tourisme",
+      "DGSM",
+      "DGSO",
+      "Case de l'entreprise",
+      "Laboratoire économique des îles Loyauté",
+      "ADIE"
+    ],
+    "informationsLibres": [
+      {
+        "@type": "PropertyValue",
+        "name": "Durée de résidence exigée pour le recrutement sur titre",
+        "value": null
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Comportement professionnel",
+        "value": "Polyvalence, Disponibilité/Mobilité/Autonomie, Autorité, Déplacements fréquents"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Service RH de la collectivité",
+        "value": "la direction de l'administration générale de la province des îles Loyauté, service des RH"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Adresse de dépôt du dossier",
+        "value": "Hôtel de la province des îles Loyauté à Wé - Lifou"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Adresse postale",
+        "value": "BP 50 - 98820 WE LIFOU"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Courriel de la collectivité",
+        "value": "dag-recrutement@loyalty.nc"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Fiche d'emploi générique RESPNC",
+        "value": "https://drhfpnc.gouv.nc/sites/default/files/atoms/files/12957714.PDF"
+      }
+    ]
+  },
+  "alternateName": null,
+  "description": "Dans le cadre des orientations de la mandature 2026-2031, la direction du développement économique est au cœur de la relance et de la refondation économique des îles. Sous la responsabilité du secrétaire général de la province des îles Loyauté, la personne retenue sera chargée de piloter la politique publique du développement économique.",
+  "disambiguatingDescription": "Poste de Directeur du développement économique pour la Province des îles Loyauté, basé à Lifou.",
+  "identifier": "26-1853",
+  "image": null,
+  "mainEntityOfPage": null,
+  "name": "Directeur du développpement économique à Lifou",
+  "owner": {
+    "@type": "Organization",
+    "name": "Province des îles Loyauté",
+    "url": "www.province-iles.nc/avp"
+  },
+  "potentialAction": null,
+  "sameAs": null,
+  "subjectOf": null,
+  "url": "www.province-iles.nc/avp",
+  "@context": "https://schema.org",
+  "@type": "JobPosting",
+  "applicantLocationRequirements": null,
+  "applicationContact": {
+    "@type": "ContactPoint",
+    "telephone": "45.51.10",
+    "email": "sec-sg@loyalty.nc"
+  },
+  "baseSalary": null,
+  "datePosted": "2026-12-11",
+  "directApply": false,
+  "educationRequirements": {
+    "credentialCategory": "Bac+5",
+    "competencyRequired": [
+      "Expertise dans les domaines du développement économique et rural",
+      "Diplôme de niveau 6 ou 7 dans le domaine de l'agronomie ou de l'agroéconomie recommandé",
+      "Gestion des entreprises et des projets du développement économique et territorial",
+      "Parfaite connaissance de l'organisation et du fonctionnement des institutions de la Nouvelle-Calédonie",
+      "Parfaite connaissance du milieu socio-économique loyaltien et territorial",
+      "Connaissance de l'économie sociale et solidaire et des dispositifs de financement des projets de développement",
+      "Connaissances en management, en gestion comptable et budgétaire et des procédures administratives"
+    ]
+  },
+  "eligibilityToWorkRequirement": null,
+  "employerOverview": "L'exécutif provincial a fixé la feuille de route de la mandature 2026-2031 autour du pacte de convergence et du plan stratégique pour socle opérationnel.",
+  "employmentType": "FULL_TIME",
+  "employmentUnit": {
+    "@type": "OrganizationalUnit",
+    "name": "Province des îles Loyauté",
+    "url": "www.province-iles.nc/avp",
+    "logo": null
+  },
+  "estimatedSalary": null,
+  "experienceInPlaceOfEducation": null,
+  "experienceRequirements": "Cinq années d'expérience dans la province des îles loyauté",
+  "hiringOrganization": {
+    "@type": "Organization",
+    "name": "Province des îles Loyauté",
+    "url": "www.province-iles.nc/avp"
+  },
+  "incentiveCompensation": null,
+  "industry": "Service public",
+  "jobBenefits": null,
+  "jobDuration": null,
+  "jobImmediateStart": true,
+  "jobLocation": {
+    "@type": "Place",
+    "name": "Hôtel de la province des îles Loyauté",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Wé",
+      "addressLocality": "Lifou",
+      "addressRegion": "Province des îles Loyauté",
+      "addressCountry": "NC",
+      "province": "province des îles Loyauté",
+      "postalCode": "98820"
+    }
+  },
+  "jobLocationType": null,
+  "jobStartDate": null,
+  "occupationalCategory": [
+    "Pilotage",
+    "Finances et budget"
+  ],
+  "physicalRequirement": null,
+  "qualifications": "Permis B",
+  "relevantOccupation": {
+    "@type": "Occupation",
+    "name": "Directeur"
+  },
+  "responsibilities": [
+    "Mise en œuvre de la politique publique du développement économique",
+    "Préparation, suivi et évaluation des actions de développement économique définies dans le plan stratégique de la collectivité, gestion des relations avec les organisations professionnelles, les établissements et les administrations du pays et de l'Etat",
+    "Suivi des contrats de plan Etat/Province des îles Loyauté en matière de développement économique",
+    "Gestion de la coordination avec la mission Tourisme, la DGSM et la DGSO dans la mise en œuvre des actions de développement local",
+    "Suivi et contrôle de la gestion administrative et financière de l'ensemble de la direction",
+    "Gestion de la coordination des services dans l'élaboration et la mise en œuvre des actions",
+    "Gestion de l'instruction des demandes d'aides au titre du CODEV préalablement examinées par la case de l'entreprise, laboratoire économique des îles Loyauté ou l'ADIE",
+    "Piloter la relance et la refondation économique des îles, notamment la structuration des filières de production locale et des circuits courts",
+    "Accompagner les territoires d'innovation de la mandature",
+    "Contribuer à la maîtrise des dépenses et à la trajectoire de redressement financier de la collectivité",
+    "Décliner la feuille de route de la mandature 2026-2031 et le plan stratégique dans le projet de direction (objectifs, indicateurs, calendrier) et en rendre compte à l'exécutif",
+    "Suivi, vérification et contrôle des comptes administratifs et des gestions des sociétés dont la Province des îles Loyauté est actionnaire ou d'autres organismes, au regard des objectifs de développement et de redressement fixés par la collectivité"
+  ],
+  "salaryCurrency": null,
+  "securityClearanceRequirement": null,
+  "sensoryRequirement": null,
+  "skills": [
+    "Maîtrise de l'outil informatique",
+    "Capacités managériales et qualités rédactionnelles et de communication",
+    "Qualités relationnelles, d'organisation et de rigueur",
+    "Esprit d'analyse et de synthèse",
+    "Sens des relations humaines et de l'initiative",
+    "Aptitude au travail en équipe"
+  ],
+  "specialCommitments": null,
+  "title": "Directeur du développpement économique à Lifou",
+  "totalJobOpenings": 1,
+  "validThrough": "2027-01-01",
+  "workHours": null,
+  "champs_open_data": 11,
+  "employeur_sigle": "PIL",
+  "collectivite": "Province des îles Loyauté",
+  "direction": "PROVINCE DES ILES LOYAUTE",
+  "direction_source": "source",
+  "employeur_source": "source",
+  "famille_respnc": "Pilotage",
+  "famille_source": "respnc",
+  "famille_score": 1.0,
+  "dossier": "pilotage"
+}
