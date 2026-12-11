@@ -1,0 +1,198 @@
+{
+  "additionalType": {
+    "corpsDomaine": "Cadre socio-éducatif",
+    "direction": "DIRECTION DE LA PROTECTION JUDICIAIRE DE L'ENFANCE ET DE LA JEUNESSE",
+    "uniteOrganisationnelle": "Etablissement de placement éducatif - foyer d'action éducative de Paita",
+    "nbAgentsEncadres": 0,
+    "superieurHierarchique": "Chef de service de l'établissement de placement judiciaire",
+    "placeOrganigramme": null,
+    "relationsFonctionnelles": [
+      "Juridictions"
+    ],
+    "informationsLibres": [
+      {
+        "@type": "PropertyValue",
+        "name": "Durée de résidence exigée pour le recrutement sur titre",
+        "value": "Au moins égale à 10 ans"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Service recruteur",
+        "value": "Etablissement de placement éducatif - foyer d'action éducative de Paita"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Interlocuteur",
+        "value": "René WAETHEANE, chef de service EPE"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Service RH de la collectivité",
+        "value": "la direction des ressources humaines et de la fonction publique de Nouvelle Calédonie"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Adresse de dépôt du dossier",
+        "value": "Bureaux 106 et 107 - Section recrutement - DRHFPNC - Centre administratif Jacques Iékawé - 1er étage - 18 avenue Paul Doumer - Centre-ville de Nouméa"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Adresse postale",
+        "value": "B.P M2 - 98849 Nouméa cedex"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Courriel de la collectivité",
+        "value": "drhfpnc.recrutement@gouv.nc"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Fiche d'emploi générique RESPNC",
+        "value": "https://drhfpnc.gouv.nc/sites/default/files/atoms/files/12953800.PDF"
+      }
+    ]
+  },
+  "alternateName": null,
+  "description": "Sous l'autorité du chef de service de l'établissement de placement judiciaire, le chef de service éducatif est en charge de l'animation pédagogique et administrative de son unité. Il garantit la prise en charge des mineurs faisant l'objet de mesures judiciaires au titre au titre de la justice pénale des mineurs (CJPM) ou de la protection de l'enfance (articles 375 et suivants du Code civil).\n\nLe chef de service éducatif est responsable de la coordination du suivi judiciaire des mineurs pris en charge et de leur contrôle. Il rend compte de l'exécution des missions confiées, de l'utilisation des moyens, et des actions menées. Il est garant de l'action éducative mise en œuvre.",
+  "disambiguatingDescription": null,
+  "identifier": "26-67194/MPRH",
+  "image": null,
+  "mainEntityOfPage": null,
+  "name": "Chef de service éducatif - FAEP",
+  "owner": {
+    "@type": "Organization",
+    "name": "Nouvelle-Calédonie"
+  },
+  "potentialAction": null,
+  "sameAs": null,
+  "subjectOf": null,
+  "url": null,
+  "@context": "https://schema.org",
+  "@type": "JobPosting",
+  "applicantLocationRequirements": {
+    "@type": "Schedule",
+    "name": "Foyer d'action éducative de Paita",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": null,
+      "addressLocality": "Païta",
+      "addressRegion": "Province Sud",
+      "addressCountry": "NC",
+      "province": "province Sud"
+    }
+  },
+  "applicationContact": {
+    "@type": "ContactPoint",
+    "telephone": "44.69.74",
+    "email": "rene.waetheane@gouv.nc"
+  },
+  "baseSalary": null,
+  "datePosted": "2026-12-11",
+  "directApply": false,
+  "educationRequirements": {
+    "credentialCategory": "CAFERUIS et/ou CAFDES et/ou attestation de validation de la formation Responsable d'unité éducative (RUE/CADEC)",
+    "competencyRequired": [
+      "Titulaire du CAFERUIS et/ou du CAFDES et/ou d'une attestation de validation de la formation Responsable d'unité éducative (RUE/CADEC)",
+      "Connaissance de la société néo-calédonienne (spécificités administratives, institutionnelles et culturelles)",
+      "Connaissance du public pris en charge",
+      "Parfaite maîtrise des outils informatiques",
+      "Expérience d'au moins un an sur une fonction de cadre socio-éducatif."
+    ]
+  },
+  "eligibilityToWorkRequirement": "au\nmoins égale à 10 ans.",
+  "employerOverview": "La Direction de la Protection Judiciaire de l'enfance et de la jeunesse a notamment pour mission de prévenir et de lutter contre la délinquance des mineurs. À ce titre, elle met en œuvre les orientations de la Nouvelle-Calédonie en matière de protection judiciaire de l'enfance et de la jeunesse, et veille à répondre aux besoins liés à l'instruction et à l'exécution des décisions judiciaires concernant les mineurs.",
+  "employmentType": "FULL_TIME",
+  "employmentUnit": {
+    "@type": "OrganizationalUnit",
+    "name": "Etablissement de placement éducatif - foyer d'action éducative de Paita",
+    "url": null,
+    "logo": null
+  },
+  "estimatedSalary": null,
+  "experienceInPlaceOfEducation": null,
+  "experienceRequirements": "Expérience d'au moins un an sur une fonction de cadre socio-éducatif souhaitée",
+  "hiringOrganization": {
+    "@type": "Organization",
+    "name": "Nouvelle-Calédonie"
+  },
+  "incentiveCompensation": null,
+  "industry": "Service public",
+  "jobBenefits": null,
+  "jobDuration": null,
+  "jobImmediateStart": true,
+  "jobLocation": {
+    "@type": "Place",
+    "name": "Etablissement de placement éducatif - foyer d'action éducative de Paita",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": null,
+      "addressLocality": "Païta",
+      "addressRegion": "Province Sud",
+      "addressCountry": "NC",
+      "province": "province Sud",
+      "postalCode": "98890"
+    }
+  },
+  "jobLocationType": null,
+  "jobStartDate": null,
+  "occupationalCategory": [
+    "Action sociale"
+  ],
+  "physicalRequirement": null,
+  "qualifications": "Titulaire du permis de conduire B exigé",
+  "relevantOccupation": {
+    "@type": "Occupation",
+    "name": "Responsable socio éducatif"
+  },
+  "responsibilities": [
+    "Sous l'autorité du chef de service :",
+    "il veille à l'accueil, au suivi et à la prise en charge des jeunes confiés",
+    "il veille à la régularité des relations avec les juridictions et au respect des échéances",
+    "il veille à la cohérence du contenu des parcours éducatifs et au respect des prescriptions judiciaires ordonnées",
+    "il veille au maintien ou à la restauration des liens familiaux",
+    "il organise la vie quotidienne des mineurs confiés et s'assure de l'adaptation des conditions matérielles octroyées",
+    "il participe à l'élaboration du projet de service",
+    "il anime et développe le réseau partenarial adapté au profil des mineurs pris en charge et visant leur insertion socio-professionnelle",
+    "il travaille à la programmation et à la mise en œuvre des activités socio-éducatives proposées aux mineurs sous main de justice",
+    "il organise et anime le travail de l'équipe pluridisciplinaire et élabore des outils de pilotage",
+    "il prépare et anime les réunions institutionnelles en lien avec la prise en charge éducative des mineurs confiés",
+    "il est garant de l'action éducative menée et de la qualité de la prise en charge",
+    "il est membre du collège de direction élargi.",
+    "Par délégation, le chef de service éducatif peut représenter la direction de la PJEJ dans les instances identifiées",
+    "Par délégation du chef de service et en cas d'absence de ce dernier, le chef de service éducatif assure la continuité du fonctionnement de la structure et de la prise en charge éducative et pédagogique."
+  ],
+  "salaryCurrency": null,
+  "securityClearanceRequirement": null,
+  "sensoryRequirement": null,
+  "skills": [
+    "Capacité à gérer des situations d'urgence et de tension",
+    "Capacité à animer une équipe pédagogique",
+    "Capacité à faire preuve d'autorité",
+    "Capacités organisationnelles et relationnelles",
+    "Aptitude à l'encadrement et au management d'équipe",
+    "Maîtrise de l'animation de réunion, de la dynamisation et de la motivation du groupe",
+    "Capacités de synthèse et d'écoute active",
+    "Capacités rédactionnelles",
+    "Aptitude à rendre compte à l'oral comme à l'écrit",
+    "Connaissance parfaite du contenu des mesures judiciaires.",
+    "Sens du travail en équipe éducative et pluriprofessionnelle",
+    "Sens de la déontologie et de la discrétion",
+    "Capacité à dynamiser et à mobiliser les équipes",
+    "Disponibilité."
+  ],
+  "specialCommitments": "-Expérience d'au moins un an sur une fonction de cadre socio-éducatif souhaitée ;\n-Titulaire du permis de conduire B exigé.",
+  "title": "Chef de service éducatif - FAEP",
+  "totalJobOpenings": 1,
+  "validThrough": "2027-01-01",
+  "workHours": null,
+  "champs_open_data": 27,
+  "employeur_sigle": "DPJEJ",
+  "collectivite": "Nouvelle-Calédonie",
+  "direction": "DIRECTION DE LA PROTECTION JUDICIAIRE DE L'ENFANCE ET DE LA JEUNESSE",
+  "direction_source": "source",
+  "employeur_source": "source",
+  "famille_respnc": "Action sociale",
+  "famille_source": "respnc",
+  "famille_score": 1.0,
+  "dossier": "action-sociale"
+}
