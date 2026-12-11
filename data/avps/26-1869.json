@@ -1,0 +1,156 @@
+{
+  "additionalType": {
+    "corpsDomaine": "Attaché",
+    "direction": "CONSERVATOIRE DES ARTS",
+    "uniteOrganisationnelle": "Service Administratif et Financier",
+    "nbAgentsEncadres": 0,
+    "superieurHierarchique": "Directeur adjoint du CDA-NC",
+    "placeOrganigramme": null,
+    "relationsFonctionnelles": [
+      "Services de la Trepunc"
+    ],
+    "informationsLibres": [
+      {
+        "@type": "PropertyValue",
+        "name": "Cadre d'emplois",
+        "value": "Attaché du CAG cat. A"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Durée de résidence exigée pour le recrutement sur titre",
+        "value": null
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Caractéristiques particulières de l'emploi",
+        "value": "Temps de travail présentiel de 39h, Horaires irréguliers et amplitudes variables, Pics d'activité selon les périodes de l'année, Sens du service public"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Fiche d'emploi générique RESPNC",
+        "value": "https://drhfpnc.gouv.nc/sites/default/files/atoms/files/12953004.PDF"
+      }
+    ]
+  },
+  "alternateName": null,
+  "description": "Le Conservatoire des Arts de la Nouvelle-Calédonie recrute, pour les besoins de son Service Administratif et Financier, un CHEF(FE) DE SERVICE ADMINISTRATIF ET FINANCIER. Le poste est à pourvoir dans le cadre d'une mission ponctuelle à compter du 19 janvier et pour une durée d'un an, possiblement renouvelable.",
+  "disambiguatingDescription": "Le Conservatoire des Arts de la Nouvelle-Calédonie est un établissement public de la Nouvelle-Calédonie. Ses missions sont à la fois pédagogiques et artistiques.",
+  "identifier": "26-1869",
+  "image": null,
+  "mainEntityOfPage": null,
+  "name": "Chef(fe) de service administratif et financier",
+  "owner": {
+    "@type": "Organization",
+    "name": "Conservatoire des arts"
+  },
+  "potentialAction": null,
+  "sameAs": null,
+  "subjectOf": null,
+  "url": null,
+  "@context": "https://schema.org",
+  "@type": "JobPosting",
+  "applicantLocationRequirements": null,
+  "applicationContact": {
+    "@type": "ContactPoint",
+    "telephone": "24.63.19",
+    "email": "daf@cdanc.nc"
+  },
+  "baseSalary": null,
+  "datePosted": "2026-12-11",
+  "directApply": false,
+  "educationRequirements": {
+    "credentialCategory": "Bac+2",
+    "competencyRequired": [
+      "Diplôme minimum Bac+2 ou 3 souhaité en comptabilité, gestion ou RH",
+      "Maîtrise des techniques de management et de l'outil informatique Word Excel",
+      "Connaissances avérées en comptabilité publique et en technique de paie",
+      "Connaissances en droit public, droit du travail, marchés publics"
+    ]
+  },
+  "eligibilityToWorkRequirement": null,
+  "employerOverview": "Le Conservatoire des Arts de la Nouvelle-Calédonie est un établissement public de la Nouvelle-Calédonie. Ses missions pédagogiques consistent à dispenser l'enseignement de la musique et de la danse sur l'ensemble de la Nouvelle-Calédonie en liaison avec les différentes collectivités publiques. Les missions artistiques consistent à apporter un soutien aux activités pédagogiques de l'établissement.",
+  "employmentType": "TEMPORARY",
+  "employmentUnit": {
+    "@type": "OrganizationalUnit",
+    "name": "Conservatoire des Arts de la Nouvelle-Calédonie",
+    "url": null,
+    "logo": null
+  },
+  "estimatedSalary": null,
+  "experienceInPlaceOfEducation": null,
+  "experienceRequirements": null,
+  "hiringOrganization": {
+    "@type": "Organization",
+    "name": "Conservatoire des arts"
+  },
+  "incentiveCompensation": null,
+  "industry": "Service public",
+  "jobBenefits": null,
+  "jobDuration": "1 an",
+  "jobImmediateStart": false,
+  "jobLocation": {
+    "@type": "Place",
+    "name": "Conservatoire des Arts de la Nouvelle-Calédonie",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "17 avenue des Frères Carcopino",
+      "addressLocality": "Nouméa",
+      "addressRegion": "Province Sud",
+      "addressCountry": "NC",
+      "province": "province Sud",
+      "postalCode": "98800"
+    }
+  },
+  "jobLocationType": null,
+  "jobStartDate": "2027-01-20",
+  "occupationalCategory": [
+    "Administration générale",
+    "Finances et budget",
+    "Ressources Humaines"
+  ],
+  "physicalRequirement": null,
+  "qualifications": null,
+  "relevantOccupation": {
+    "@type": "Occupation",
+    "name": "Contrôleur financier"
+  },
+  "responsibilities": [
+    "Encadrer et Coordonner l'activité du service administratif et financier en lien avec les orientations stratégiques de la direction",
+    "Suivre et contrôler l'exécution du budget (recettes, dépenses), de la comptabilité analytique et de la gestion du personnel",
+    "Fixer les objectifs opérationnels collectifs et individuels",
+    "Mise en place de tableaux de bord et de procédures de contrôle",
+    "Exécution budgétaire",
+    "Mise en place et suivi des procédures comptables applicables aux comptables et régisseurs de l'Etablissement, en relation avec les services de la Trepunc",
+    "Suivi de la comptabilité analytique par la mise en place de comptes rendus analytiques et de procédures de contrôle afin d'assurer la concordance entre les recettes/dépenses et leur inscription analytique",
+    "Suivi de la Gestion des salaires et des carrières",
+    "Suivi des marchés publics"
+  ],
+  "salaryCurrency": null,
+  "securityClearanceRequirement": null,
+  "sensoryRequirement": null,
+  "skills": [
+    "Animer une équipe",
+    "Rédiger des rapports de synthèse",
+    "Aptitude à travailler en équipe",
+    "Très grande rigueur",
+    "Confidentialité",
+    "Discrétion",
+    "Capacité d'adaptation et d'anticipation",
+    "Qualités relationnelles et managériales"
+  ],
+  "specialCommitments": null,
+  "title": "Chef(fe) de service administratif et financier",
+  "totalJobOpenings": 4,
+  "validThrough": "2027-01-01",
+  "workHours": "Temps complet (39h)",
+  "champs_open_data": 9,
+  "employeur_sigle": "CDA-NC",
+  "collectivite": "Conservatoire des arts",
+  "direction": "CONSERVATOIRE DES ARTS",
+  "direction_source": "source",
+  "employeur_source": "source",
+  "famille_respnc": "Finances et budget",
+  "famille_source": "respnc",
+  "famille_score": 0.791,
+  "dossier": "finances-et-budget"
+}
