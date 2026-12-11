@@ -1,0 +1,196 @@
+{
+  "additionalType": {
+    "corpsDomaine": "Adjoint administratif",
+    "direction": "DIRECTION DES INFRASTRUCTURES, DE LA TOPOGRAPHIE ET DES TRANSPORTS TERRESTRES",
+    "uniteOrganisationnelle": "Service des immatriculations",
+    "nbAgentsEncadres": 0,
+    "superieurHierarchique": "Chef de bureau réception et contrôles techniques des véhicules",
+    "placeOrganigramme": null,
+    "relationsFonctionnelles": [
+      "Bureau réception et contrôles techniques des véhicules",
+      "Régie",
+      "Sous-régies",
+      "Comptable public"
+    ],
+    "informationsLibres": [
+      {
+        "@type": "PropertyValue",
+        "name": "Caractéristiques particulières de l'emploi",
+        "value": "Grande disponibilité vis-à-vis des usagers, Risques de tensions dans la relation au public."
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Service recruteur",
+        "value": "Service des immatriculations"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Interlocuteur",
+        "value": "M. Rudy SCHNEIDER, Chef du bureau réception et contrôles techniques des véhicules"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Service RH de la collectivité",
+        "value": "la direction des ressources humaines et de la fonction publique de Nouvelle Calédonie"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Adresse de dépôt du dossier",
+        "value": "Bureaux 106 et 107 - Section recrutement - DRHFPNC - Centre administratif Jacques Iékawé - 1er étage - 18 avenue Paul Doumer - Centre-ville de Nouméa"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Adresse postale",
+        "value": "B.P M2 - 98849 Nouméa cedex"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Courriel de la collectivité",
+        "value": "drhfpnc.recrutement@gouv.nc"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Fiche d'emploi générique RESPNC",
+        "value": "https://drhfpnc.gouv.nc/sites/default/files/atoms/files/12957150.PDF"
+      }
+    ]
+  },
+  "alternateName": null,
+  "description": "Sous l'autorité hiérarchique du chef de bureau réception et contrôles techniques des véhicules l'agent administratif et régisseur de recettes : \n- vérifie la conformité administrative des demandes de réceptions et applique les instructions du bureau,\n- assure le suivi du planning des rendez-vous pour faciliter l'organisation des tâches des techniciens,\n- procède à l'encaissement des recettes de la Nouvelle Calédonie pour le compte du comptable public et tient la comptabilité de ces opérations,\n- vérifie les opérations financières des sous-régies.",
+  "disambiguatingDescription": "Agent administratif et régisseur de recettes au sein du service des immatriculations de la DITTT.",
+  "identifier": "26-66992/MPRH",
+  "image": null,
+  "mainEntityOfPage": null,
+  "name": "Agent administratif et régisseur de recettes",
+  "owner": {
+    "@type": "Organization",
+    "name": "Nouvelle-Calédonie"
+  },
+  "potentialAction": null,
+  "sameAs": null,
+  "subjectOf": null,
+  "url": null,
+  "@context": "https://schema.org",
+  "@type": "JobPosting",
+  "applicantLocationRequirements": {
+    "@type": "Schedule",
+    "name": "Nouméa Rivière Salée",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": null,
+      "addressLocality": "Nouméa",
+      "addressRegion": "Province Sud",
+      "addressCountry": "NC",
+      "province": "province Sud"
+    }
+  },
+  "applicationContact": {
+    "@type": "ContactPoint",
+    "telephone": "41.78.84",
+    "email": "rudy.schneider@gouv.nc"
+  },
+  "baseSalary": null,
+  "datePosted": "2026-12-11",
+  "directApply": false,
+  "educationRequirements": {
+    "credentialCategory": null,
+    "competencyRequired": [
+      "Réglementation relative aux régies de recettes",
+      "Notions de comptabilité publique",
+      "Réglementations pour l'homologation, les visites techniques et les immatriculations",
+      "Organisation et fonctionnement de l'administration."
+    ]
+  },
+  "eligibilityToWorkRequirement": "Pour le recrutement sans concours des adjoints administratifs : au moins égale à 10 ans.",
+  "employerOverview": "La direction des infrastructures, de la topographie et des transports terrestres (DITTT) est une direction du gouvernement de la Nouvelle-Calédonie traitant, sous l'autorité du secrétariat général, de missions principalement techniques. Composée de 134 agents et organisée autour de 7 services fonctionnels, elle agit sous l'animation et le contrôle de plusieurs membres du gouvernement. Les politiques publiques qui y sont mises en œuvre concernent les domaines suivants : aménagement, gestion et entretien du réseau routier territorial, balisage maritime, cadastre, cartographie, topographie, éducation et sécurité routière, autorisation de circuler et de conduire, contrôle technique des véhicules, réglementation du transport routier. \nAu sein de la DITTT, le service des immatriculations (SI) joue un rôle essentiel dans la gestion administrative, la conformité et le contrôle des véhicules circulant sur les voies ouvertes au public. \nAfin de mener à bien ses missions et d'assurer le bon fonctionnement du bureau réception et contrôles techniques des véhicules, la DITTT recherche un agent administratif et régisseur de recettes titulaire basé à Rivière Salée. Cet agent aura un rôle central articulé autour de deux axes : le traitement et le suivi administratif des demandes d'immatriculation et de réceptions techniques, ainsi que la gestion rigoureuse et l'encaissement des recettes pour le compte du comptable public.",
+  "employmentType": "FULL_TIME",
+  "employmentUnit": {
+    "@type": "OrganizationalUnit",
+    "name": "Service des immatriculations",
+    "url": null,
+    "logo": null
+  },
+  "estimatedSalary": null,
+  "experienceInPlaceOfEducation": null,
+  "experienceRequirements": null,
+  "hiringOrganization": {
+    "@type": "Organization",
+    "name": "Nouvelle-Calédonie"
+  },
+  "incentiveCompensation": null,
+  "industry": "Service public",
+  "jobBenefits": null,
+  "jobDuration": null,
+  "jobImmediateStart": true,
+  "jobLocation": {
+    "@type": "Place",
+    "name": "Nouméa Rivière Salée",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": null,
+      "addressLocality": "Nouméa Rivière Salée",
+      "addressRegion": "Province Sud",
+      "addressCountry": "NC"
+    }
+  },
+  "jobLocationType": null,
+  "jobStartDate": null,
+  "occupationalCategory": [
+    "Administration générale",
+    "Finances et budget"
+  ],
+  "physicalRequirement": null,
+  "qualifications": null,
+  "relevantOccupation": {
+    "@type": "Occupation",
+    "name": "Assistant administratif"
+  },
+  "responsibilities": [
+    "Vérification administrative des demandes de réceptions et d'immatriculation",
+    "Instruction des dossiers de certificats d'immatriculation, édition des cartes grises",
+    "Prise de rendez-vous (physique, téléphonique et mail), renseignement et orientation du public",
+    "Enregistrement des demandes de RTI et RPT",
+    "Encaissement des redevances, pointage des opérations en lien avec la régie, relance des impayés",
+    "Gestion administrative de la régie en collaboration avec le suppléant et les mandataires",
+    "Tenue des comptabilités associées aux opérations, suivi des encaissements des sous-régisseurs sur tout le territoire, accompagnement des mandataires",
+    "Vérification des éléments juridiques et comptables nécessaires à l'encaissement des recettes",
+    "Contrôle journalier de la comptabilité, suivi des opérations financières",
+    "Rendu compte auprès du comptable public",
+    "Réservation de billets d'avions.",
+    "Mise à jour du planning des agents en fonction des demandes",
+    "Accompagnement des agents sur les formulaires administratifs",
+    "Participation aux tests et au déploiement de l'outil métier REGIE."
+  ],
+  "salaryCurrency": "XPF",
+  "securityClearanceRequirement": null,
+  "sensoryRequirement": null,
+  "skills": [
+    "Maîtriser les techniques de communication (interne et externe), de réception et d'accueil",
+    "Maîtriser les outils et applications informatiques",
+    "Rédiger des documents administratifs (notes et courriers)",
+    "Savoir suivre une procédure",
+    "Analyser une demande et apporter une réponse appropriée",
+    "Gérer les situations conflictuelles.",
+    "Sens de la communication et de l'accueil, sociabilité",
+    "Grandes qualités relationnelles",
+    "Aptitude à travailler en équipe",
+    "Organisation, méthode et rigueur",
+    "Probité, discrétion professionnelle et confidentialité",
+    "Ponctualité, disponibilité et polyvalence."
+  ],
+  "specialCommitments": "- Grande disponibilité vis-à-vis des usagers,\n- Risques de tensions dans la relation au public.",
+  "title": "Agent administratif et régisseur de recettes",
+  "totalJobOpenings": 1,
+  "validThrough": "2027-01-01",
+  "workHours": null,
+  "champs_open_data": 27,
+  "employeur_sigle": "DITTT",
+  "collectivite": "Nouvelle-Calédonie",
+  "direction": "DIRECTION DES INFRASTRUCTURES, DE LA TOPOGRAPHIE ET DES TRANSPORTS TERRESTRES",
+  "direction_source": "source",
+  "employeur_source": "source",
+  "famille_respnc": "Administration générale",
+  "famille_source": "respnc",
+  "famille_score": 1.0,
+  "dossier": "administration-generale"
+}
