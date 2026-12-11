@@ -1,0 +1,172 @@
+{
+  "additionalType": {
+    "corpsDomaine": "Assistant socio-éducatif",
+    "direction": "PROVINCE SUD",
+    "uniteOrganisationnelle": "Maison maternelle Marcelle JORDA",
+    "nbAgentsEncadres": 0,
+    "superieurHierarchique": "Directeur de la Maison maternelle Marcelle JORDA",
+    "placeOrganigramme": null,
+    "relationsFonctionnelles": [
+      "Service de protection de l'enfance",
+      "Equipe pluridisciplinaire du service de protection de l'enfance"
+    ],
+    "informationsLibres": [
+      {
+        "@type": "PropertyValue",
+        "name": "Durée de résidence exigée",
+        "value": "au moins égale à 5 ans"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Caractéristiques particulières de l'emploi",
+        "value": "Nécessité de travailler en horaires d'internat pour ce poste (journées, soirées, week-ends)"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Fiche d'emploi générique RESPNC",
+        "value": "https://drhfpnc.gouv.nc/sites/default/files/atoms/files/12952226.PDF"
+      }
+    ]
+  },
+  "alternateName": null,
+  "description": "Rattachée au pôle développement et épanouissement de la personne, la direction de l'action sanitaire et sociale de la province Sud (DPASS), exerce son action sur l'ensemble du territoire provincial, au sein de ses services centraux, des unités provinciales d'action sanitaire et sociale (UPASS), des centres médico-sociaux (CMS) et de ses autres sites excentrés. Au sein du pôle enfance-famille, le service de la protection de l'enfance compte plus de 80 agents répartis en 4 bureaux et 3 structures d'accueil collectif. La maison maternelle Marcelle JORDA comprend 10 agents permanents et prend en charge des mères et de jeunes enfants.",
+  "disambiguatingDescription": "Poste d'Educateur de jeunes enfants à la Maison maternelle Marcelle JORDA au sein du service de la protection de l'enfance.",
+  "identifier": "26-1865",
+  "image": null,
+  "mainEntityOfPage": null,
+  "name": "Educateur de jeunes enfants à la maison maternelle Marcelle JORDA (SPE)",
+  "owner": {
+    "@type": "Organization",
+    "name": "Province Sud",
+    "url": "https://www.province-sud.nc"
+  },
+  "potentialAction": null,
+  "sameAs": null,
+  "subjectOf": null,
+  "url": "https://www.province-sud.nc/avpweb/app/avis-vacance-de-poste",
+  "@context": "https://schema.org",
+  "@type": "JobPosting",
+  "applicantLocationRequirements": {
+    "@type": "Place",
+    "name": "Maison maternelle Marcelle JORDA",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": null,
+      "addressLocality": "Mont-Dore",
+      "addressRegion": "Province Sud",
+      "addressCountry": "NC",
+      "province": "province Sud"
+    }
+  },
+  "applicationContact": {
+    "@type": "ContactPoint",
+    "telephone": "20.33.07",
+    "email": "cyril.giner@province-sud.nc"
+  },
+  "baseSalary": null,
+  "datePosted": "2026-12-11",
+  "directApply": false,
+  "educationRequirements": {
+    "credentialCategory": "Diplôme d'Etat d'Educateur de Jeunes Enfants (DEEJE)",
+    "competencyRequired": [
+      "Connaissances du développement du jeune enfant, de ses besoins fondamentaux et des étapes de son développement psychomoteur, affectif, cognitif et social",
+      "Connaissances des pratiques de soutien à la parentalité, des interactions précoces et de la relation mère-enfant",
+      "Connaissances en matière d'éveil, de jeu, de prévention précoce et de protection de l'enfance",
+      "Connaissances des règles d'hygiène et de sécurité applicables à l'accueil des jeunes enfants",
+      "Maîtrise des outils bureautiques",
+      "Connaissances des cultures du Pacifique"
+    ]
+  },
+  "eligibilityToWorkRequirement": "Durée de résidence exigée pour le recrutement sur titre au moins égale à 5 ans",
+  "employerOverview": "La direction de l'action sanitaire et sociale de la province Sud (DPASS) contribue dans une dynamique de synergie médico-sociale à offrir des prestations de santé publique, à mener des actions de prévention et de promotion de la santé, à permettre l'accès aux soins, à répondre aux difficultés sociales, à soutenir et à accompagner les établissements médico-sociaux, et à prendre en charge les difficultés intrafamiliales.",
+  "employmentType": "FULL_TIME",
+  "employmentUnit": {
+    "@type": "OrganizationalUnit",
+    "name": "Maison maternelle Marcelle JORDA",
+    "url": null,
+    "logo": null
+  },
+  "estimatedSalary": null,
+  "experienceInPlaceOfEducation": null,
+  "experienceRequirements": "Diplôme d'Etat d'Educateur de Jeunes Enfants (DEEJE) exigé",
+  "hiringOrganization": {
+    "@type": "Organization",
+    "name": "Province Sud",
+    "url": "https://www.province-sud.nc"
+  },
+  "incentiveCompensation": null,
+  "industry": "Action sociale",
+  "jobBenefits": null,
+  "jobDuration": null,
+  "jobImmediateStart": false,
+  "jobLocation": {
+    "@type": "Place",
+    "name": "Boulari",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": null,
+      "addressLocality": "Mont-Dore",
+      "addressRegion": "Province Sud",
+      "addressCountry": "NC",
+      "province": "province Sud",
+      "postalCode": "98809"
+    }
+  },
+  "jobLocationType": null,
+  "jobStartDate": "2027-03-01",
+  "occupationalCategory": [
+    "Action sociale"
+  ],
+  "physicalRequirement": null,
+  "qualifications": "Permis de conduire de catégorie B exigé",
+  "relevantOccupation": {
+    "@type": "Occupation",
+    "name": "Éducateur spécialisé"
+  },
+  "responsibilities": [
+    "Accompagner les mères dans l'exercice de leur parentalité, en favorisant la compréhension des besoins de leur enfant, la qualité des interactions précoces et le développement de leurs compétences parentales",
+    "Favoriser le développement et l'épanouissement du jeune enfant, par l'observation de ses besoins, la mise en oeuvre d'activités d'éveil adaptées et la création d'un environnement sécurisant et stimulant",
+    "Contribuer à l'analyse pluridisciplinaire des situations et à l'accompagnement individualisé des dyades mère-enfant, en apportant son expertise sur le développement du jeune enfant et la relation parent-enfant",
+    "Participer à des entretiens à visée psychoéducative auprès des mères, selon les besoins identifiés, en lien avec le psychologue de l'établissement",
+    "Apporter un appui spécialisé aux mesures de placement éducatif à domicile (PEAD), en contribuant à la prise en compte des besoins et du développement de l'enfant ainsi qu'au soutien de la relation parent-enfant, en coordination avec les professionnels référents",
+    "Participer au suivi des accompagnements et à la dynamique collective de l'établissement, par la rédaction des écrits professionnels nécessaires, le travail partenarial et la contribution à l'évolution du projet d'établissement"
+  ],
+  "salaryCurrency": null,
+  "securityClearanceRequirement": null,
+  "sensoryRequirement": null,
+  "skills": [
+    "Observer le développement du jeune enfant, ses comportements, ses besoins et ses interactions avec sa mère et partager ses observations avec l'équipe",
+    "Proposer et co-animer des activités d'éveil adaptées à l'âge et aux capacités des enfants",
+    "Co-accompagner les mères dans les gestes du quotidien",
+    "Soutenir les interactions mère-enfant en aidant les mères à repérer les besoins de leur enfant",
+    "Concevoir et mettre en oeuvre des temps individuels ou collectifs autour du développement de l'enfant et de la parentalité",
+    "Aménager des espaces et proposer des supports éducatifs adaptés, sécurisants et stimulants",
+    "Repérer les difficultés de développement ou les situations préoccupantes et alerter les professionnels concernés",
+    "Contribuer aux accompagnements PEAD lorsque les besoins de l'enfant ou de la relation parent-enfant le nécessitent",
+    "Rédiger des observations et des écrits professionnels utiles au suivi des enfants",
+    "Travailler en équipe pluridisciplinaire et mobiliser les partenaires",
+    "Faire preuve d'écoute, de patience et de disponibilité",
+    "Adopter une posture bienveillante, respectueuse et non-jugeante",
+    "Savoir observer, prendre du recul et adapter ses propositions",
+    "Faire preuve de créativité et d'initiative",
+    "Savoir accompagner sans faire à la place, soutenir sans culpabiliser",
+    "Faire preuve de rigueur et de vigilance concernant la sécurité physique et affective des enfants",
+    "Respecter le secret professionnel, la confidentialité et les procédures applicables",
+    "S'inscrire dans une dynamique de travail collectif, rendre compte de son activité"
+  ],
+  "specialCommitments": "Horaires d'internat (journées, soirées, week-ends)",
+  "title": "Educateur de jeunes enfants à la maison maternelle Marcelle JORDA (SPE)",
+  "totalJobOpenings": 4,
+  "validThrough": "2027-01-01",
+  "workHours": "Horaires d'internat",
+  "champs_open_data": 9,
+  "employeur_sigle": "PVS",
+  "collectivite": "Province Sud",
+  "direction": "PROVINCE SUD",
+  "direction_source": "source",
+  "employeur_source": "source",
+  "famille_respnc": "Action sociale",
+  "famille_source": "respnc",
+  "famille_score": 0.984,
+  "dossier": "action-sociale"
+}
