@@ -1,0 +1,163 @@
+{
+  "additionalType": {
+    "corpsDomaine": "ACDP-Grille rémunération 1-Sans diplôme",
+    "direction": "",
+    "uniteOrganisationnelle": "Service Technique",
+    "nbAgentsEncadres": 0,
+    "superieurHierarchique": "Responsable du Service Technique et Chef d'équipe",
+    "placeOrganigramme": null,
+    "relationsFonctionnelles": [],
+    "informationsLibres": [
+      {
+        "@type": "PropertyValue",
+        "name": "Grille de rémunération",
+        "value": "Grille de rémunération 1"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Conditions d'exercice",
+        "value": "Travail principalement en extérieur, Déplacements fréquents sur l'ensemble du territoire communal, Port de charges, Utilisation quotidienne de véhicules et de matériels motorisés, Participation aux astreintes, Horaires pouvant être adaptés en fonction des nécessités de service, Interventions possibles en dehors des horaires habituels lors d'évènements exceptionnels"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Fiche d'emploi générique RESPNC",
+        "value": "https://drhfpnc.gouv.nc/sites/default/files/atoms/files/12955394.PDF"
+      }
+    ]
+  },
+  "alternateName": null,
+  "description": "Placé sous l'autorité du Responsable du Service Technique et du Chef d'équipe, l'agent participe à l'entretien, à l'aménagement et à la valorisation du patrimoine communal. Il intervient principalement sur les travaux d'entretien des espaces verts tout en apportant un appui pour les travaux routiers, de maçonnerie, l'entretien des bâtiments et des équipements communaux selon les besoins du service.",
+  "disambiguatingDescription": null,
+  "identifier": "26-1843",
+  "image": null,
+  "mainEntityOfPage": null,
+  "name": "Ouvrier polyvalent",
+  "owner": {
+    "@type": "Organization",
+    "name": "Commune de Pouembout"
+  },
+  "potentialAction": null,
+  "sameAs": null,
+  "subjectOf": null,
+  "url": null,
+  "@context": "https://schema.org",
+  "@type": "JobPosting",
+  "applicantLocationRequirements": null,
+  "applicationContact": {
+    "@type": "ContactPoint",
+    "telephone": "47 70 00 / 76 01 08",
+    "email": "secretaire-generale@ville-pouembout.nc"
+  },
+  "baseSalary": null,
+  "datePosted": "2026-12-11",
+  "directApply": false,
+  "educationRequirements": {
+    "credentialCategory": null,
+    "competencyRequired": [
+      "Connaissance des techniques d'entretien des espaces verts",
+      "Connaissance des techniques de conduite d'un poids lourd",
+      "Notions de maçonnerie et de maintenance des bâtiments",
+      "Connaissance des règles d'hygiène et de sécurité",
+      "Connaissance des gestes et postures au travail"
+    ]
+  },
+  "eligibilityToWorkRequirement": null,
+  "employerOverview": null,
+  "employmentType": "FULL_TIME",
+  "employmentUnit": {
+    "@type": "OrganizationalUnit",
+    "name": "Commune de POUEMBOUT",
+    "url": null,
+    "logo": null
+  },
+  "estimatedSalary": null,
+  "experienceInPlaceOfEducation": null,
+  "experienceRequirements": null,
+  "hiringOrganization": {
+    "@type": "Organization",
+    "name": "Commune de Pouembout"
+  },
+  "incentiveCompensation": null,
+  "industry": "Service public",
+  "jobBenefits": null,
+  "jobDuration": null,
+  "jobImmediateStart": false,
+  "jobLocation": {
+    "@type": "Place",
+    "name": "Mairie de Pouembout",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "302, Avenue de Pouembout",
+      "addressLocality": "Pouembout",
+      "addressRegion": "Province Nord",
+      "addressCountry": "NC",
+      "province": "province Nord",
+      "postalCode": "98825"
+    }
+  },
+  "jobLocationType": null,
+  "jobStartDate": "2027-02-01",
+  "occupationalCategory": [
+    "Espaces verts",
+    "Patrimoine bâti",
+    "Infrastructures, réseaux, eaux et assainissements"
+  ],
+  "physicalRequirement": "Port de charges",
+  "qualifications": "Permis B, C et E exigés",
+  "relevantOccupation": {
+    "@type": "Occupation",
+    "name": "Ouvrier polyvalent"
+  },
+  "responsibilities": [
+    "Réaliser l'entretien courant des espaces verts communaux",
+    "Effectuer la tonte, le débroussaillage et le fauchage",
+    "Tailler les haies, arbustes et arbres d'ornement",
+    "Elaguer",
+    "Assurer le désherbage manuel ou mécanique",
+    "Curer et nettoyer les ouvrages hydrauliques",
+    "Entretenir les équipements et le matériel utilisés",
+    "Chauffeur poids lourds : conduire les poids lourds affectés au service technique dans le cadre de travaux routiers ou de toute autre activité liée au service",
+    "Maçonnerie : assister le maçon dans les travaux de maçonnerie (ferraillage, coffrage, confection des bétons / mortiers et réparations diverses)",
+    "Entretien des bâtiments communaux : réaliser des travaux courants de maintenance, effectuer de petites réparations, participer à l'entretien des équipements communaux",
+    "Entretien du patrimoine communal : participer à l'entretien des voiries, espaces publics et équipements communaux, installer ou déposer le mobilier urbain, participer à la préparation et au montage des manifestations communales, assurer le nettoyage des chantiers après intervention",
+    "Participer aux interventions d'urgence (intempéries, catastrophes naturelles, accidents)",
+    "Assurer la mise en sécurité de voies publiques",
+    "Participer aux astreintes ou interventions exceptionnelles lorsque le service le nécessite"
+  ],
+  "salaryCurrency": null,
+  "securityClearanceRequirement": null,
+  "sensoryRequirement": null,
+  "skills": [
+    "Utiliser les outils d'entretien des espaces verts",
+    "Utiliser les matériels électroportatifs",
+    "Conduite et entretien de poids lourds",
+    "Lire et appliquer des consignes techniques",
+    "Organiser son travail et assurer sa propreté",
+    "Utiliser les équipements en respectant les consignes de sécurité",
+    "Travailler en autonomie comme en équipe",
+    "Respect des consignes et de la hiérarchie",
+    "Sens du service public",
+    "Rigueur",
+    "Esprit d'équipe",
+    "Sens des responsabilités",
+    "Polyvalence",
+    "Réactivité",
+    "Prudence",
+    "Respect des règles de sécurité"
+  ],
+  "specialCommitments": "Participation aux astreintes",
+  "title": "Ouvrier polyvalent",
+  "totalJobOpenings": 4,
+  "validThrough": "2027-01-01",
+  "workHours": "Horaires pouvant être adaptés en fonction des nécessités de service",
+  "champs_open_data": 9,
+  "employeur_sigle": "COMMUNE-DE-POUEMBOUT",
+  "collectivite": "Commune de Pouembout",
+  "direction": "",
+  "direction_source": "absente",
+  "employeur_source": "document",
+  "famille_respnc": "Patrimoine bâti",
+  "famille_source": "respnc",
+  "famille_score": 1.0,
+  "dossier": "patrimoine-bati"
+}
