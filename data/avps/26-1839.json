@@ -1,0 +1,156 @@
+{
+  "additionalType": {
+    "corpsDomaine": "Agent du patrimoine",
+    "direction": "DIRECTION DE LA VIE EDUCATIVE ET ASSOCIATIVE - DVEA",
+    "uniteOrganisationnelle": "Médiathèque de Dumbéa",
+    "nbAgentsEncadres": 0,
+    "superieurHierarchique": "Responsable de la Médiathèque et de la Micro-Folie",
+    "placeOrganigramme": null,
+    "relationsFonctionnelles": [
+      "Service des cultures et des patrimoines",
+      "Cellule conservation et valorisation des patrimoines",
+      "Micro-Folie",
+      "DVEA",
+      "Ville de Dumbéa"
+    ],
+    "informationsLibres": [
+      {
+        "@type": "PropertyValue",
+        "name": "Caractéristiques particulières de l'emploi",
+        "value": "Travail du mardi au samedi, correspondant aux jours d'ouverture au public. Travail parfois en soirée et certains week-ends. Déplacements."
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Durée de résidence exigée pour le recrutement sur titre",
+        "value": "Sans objet"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Fiche d'emploi générique RESPNC",
+        "value": "https://drhfpnc.gouv.nc/sites/default/files/atoms/files/12952106.PDF"
+      }
+    ]
+  },
+  "alternateName": null,
+  "description": "La Direction de la vie éducative et associative est composée de quatre services dont le Service des cultures et des patrimoines au sein duquel est placée la Cellule conservation et valorisation des patrimoines qui gère la Médiathèque de Dumbéa. Sous l'autorité de la responsable de la Médiathèque et de la Micro-Folie, l'agent assure en équipe les tâches de traitement documentaire, de développement et de valorisation des collections, d'animation. Il collabore activement aux divers projets d'expositions, de valorisation artistique et patrimoniale, participe à la vie de la médiathèque et aux projets culturels en transversalité.",
+  "disambiguatingDescription": "Poste de Médiathécaire au sein de la Médiathèque de la Ville de Dumbéa, rattaché à la Direction de la vie éducative et associative.",
+  "identifier": "26-1839",
+  "image": null,
+  "mainEntityOfPage": null,
+  "name": "Médiathécaire",
+  "owner": {
+    "@type": "Organization",
+    "name": "Ville de Dumbéa"
+  },
+  "potentialAction": null,
+  "sameAs": null,
+  "subjectOf": null,
+  "url": null,
+  "@context": "https://schema.org",
+  "@type": "JobPosting",
+  "applicantLocationRequirements": null,
+  "applicationContact": {
+    "@type": "ContactPoint",
+    "telephone": "41.43.10",
+    "email": "marie-yvonne.rague@ville-dumbea.nc"
+  },
+  "baseSalary": null,
+  "datePosted": "2026-12-11",
+  "directApply": false,
+  "educationRequirements": {
+    "credentialCategory": null,
+    "competencyRequired": [
+      "Expérience professionnelle en bibliothèque de lecture publique appréciée",
+      "Bonne culture générale",
+      "Appétence pour la littérature et l'actualité éditoriale",
+      "Intérêt pour le numérique, les réseaux sociaux, les nouvelles technologies"
+    ]
+  },
+  "eligibilityToWorkRequirement": null,
+  "employerOverview": "La Médiathèque de Dumbéa est l'une des structures opérationnelles qui participe au développement et à la mise en œuvre de la politique culturelle en matière de lecture publique. L'établissement abrite également la Micro-Folie, entité réunissant un musée numérique, un FabLab et un dispositif de réalité virtuelle.",
+  "employmentType": "FULL_TIME",
+  "employmentUnit": {
+    "@type": "OrganizationalUnit",
+    "name": "Médiathèque de Dumbéa",
+    "url": null,
+    "logo": null
+  },
+  "estimatedSalary": null,
+  "experienceInPlaceOfEducation": null,
+  "experienceRequirements": "Expérience professionnelle en bibliothèque de lecture publique appréciée.",
+  "hiringOrganization": {
+    "@type": "Organization",
+    "name": "Ville de Dumbéa"
+  },
+  "incentiveCompensation": null,
+  "industry": "Culture",
+  "jobBenefits": null,
+  "jobDuration": null,
+  "jobImmediateStart": false,
+  "jobLocation": {
+    "@type": "Place",
+    "name": "Médiathèque de Dumbéa",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "66 avenue de la Vallée",
+      "addressLocality": "Dumbéa",
+      "addressRegion": "Province Sud",
+      "addressCountry": "NC",
+      "province": "province Sud",
+      "postalCode": "98835"
+    }
+  },
+  "jobLocationType": null,
+  "jobStartDate": "2027-02-01",
+  "occupationalCategory": [
+    "Culture"
+  ],
+  "physicalRequirement": null,
+  "qualifications": "Permis B souhaité",
+  "relevantOccupation": {
+    "@type": "Occupation",
+    "name": "Médiathécaire"
+  },
+  "responsibilities": [
+    "Traitement documentaire et gestion des fonds",
+    "Animation",
+    "Participation à l'élaboration et à la mise en œuvre de la programmation d'activités de la Médiathèque et de la Micro-Folie",
+    "Participation à l'enrichissement des collections éphémères et permanentes du musée numérique",
+    "Accueil et orientation du public, gestion des prêts et retours, classement et rangement des documents",
+    "Sélection, acquisition, catalogage et indexation RAMEAU des documents tous supports",
+    "Traitement matériel des documents : entretien physique des collections (préparation, équipement, renforcement, réparations des documents)",
+    "Réalisation de médiations proposées à la Micro-Folie sous la responsabilité du médiateur culturel de la Micro-Folie",
+    "Élaboration, suivi et mise en œuvre de la programmation de la Médiathèque et de la Micro-Folie en collaboration avec l'équipe de l'établissement",
+    "Réalisation de post sur les pages Facebook de la Médiathèque et de la Micro-Folie",
+    "Assister aux réunions professionnelles et tous types de manifestations dans les secteurs du livre et de la lecture, des musées",
+    "Participer à la préparation de la programmation et au suivi technique des opérations majeures de la Médiathèque (Go Manga, Halloween...)"
+  ],
+  "salaryCurrency": null,
+  "securityClearanceRequirement": null,
+  "sensoryRequirement": null,
+  "skills": [
+    "Pratique d'un logiciel documentaire",
+    "Maîtrise de l'outil informatique, des logiciels Word et Excel, de l'Internet",
+    "Expérience dans la conception de projets d'animations à visée pédagogique",
+    "Technique d'animations",
+    "Esprit d'équipe",
+    "Sens de l'accueil et du service public",
+    "Sens de l'organisation",
+    "Capacités d'adaptation, curiosité, créativité"
+  ],
+  "specialCommitments": null,
+  "title": "Médiathécaire",
+  "totalJobOpenings": 4,
+  "validThrough": "2027-01-01",
+  "workHours": "Travail du mardi au samedi, en soirée et certains week-ends",
+  "champs_open_data": 9,
+  "employeur_sigle": "VILLE-DE-DUMBEA",
+  "collectivite": "Ville de Dumbéa",
+  "direction": "DIRECTION DE LA VIE EDUCATIVE ET ASSOCIATIVE - DVEA",
+  "direction_source": "document",
+  "employeur_source": "document",
+  "famille_respnc": "Culture",
+  "famille_source": "respnc",
+  "famille_score": 0.749,
+  "dossier": "culture"
+}
