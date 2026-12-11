@@ -1,0 +1,182 @@
+{
+  "additionalType": {
+    "corpsDomaine": "Emploi fonctionnel",
+    "direction": "PROVINCE DES ILES LOYAUTE",
+    "uniteOrganisationnelle": "Service de Développement de Lifou",
+    "nbAgentsEncadres": 0,
+    "superieurHierarchique": "Directeur du développement économique",
+    "placeOrganigramme": null,
+    "relationsFonctionnelles": [
+      "DGSO",
+      "DGSM",
+      "LABECO",
+      "ADIE"
+    ],
+    "informationsLibres": [
+      {
+        "@type": "PropertyValue",
+        "name": "Durée de résidence exigée pour le recrutement sur titre",
+        "value": null
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Service RH de la collectivité",
+        "value": "la direction de l'administration générale de la province des îles Loyauté, service des RH"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Adresse de dépôt du dossier",
+        "value": "Hôtel de la province des îles Loyauté à Wé - Lifou"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Adresse postale",
+        "value": "BP 50 - 98820 WE LIFOU"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Courriel de la collectivité",
+        "value": "dag-recrutement@loyalty.nc"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Fiche d'emploi générique RESPNC",
+        "value": "https://drhfpnc.gouv.nc/sites/default/files/atoms/files/12957150.PDF"
+      }
+    ]
+  },
+  "alternateName": null,
+  "description": "Dans le cadre des orientations de la mandature 2026-2031, le directeur adjoint appuie le directeur dans la relance et la refondation économique des îles.",
+  "disambiguatingDescription": "Directeur adjoint au sein de la direction du développement économique de la Province des îles Loyauté.",
+  "identifier": "26-1846",
+  "image": null,
+  "mainEntityOfPage": null,
+  "name": "Directeur adjoint du développement économique à Lifou",
+  "owner": {
+    "@type": "Organization",
+    "name": "Province des îles Loyauté",
+    "url": "http://www.province-iles.nc"
+  },
+  "potentialAction": null,
+  "sameAs": null,
+  "subjectOf": null,
+  "url": "http://www.province-iles.nc/avp",
+  "@context": "https://schema.org",
+  "@type": "JobPosting",
+  "applicantLocationRequirements": null,
+  "applicationContact": {
+    "@type": "ContactPoint",
+    "telephone": "45.51.10",
+    "email": "sec-sg@loyalty.nc"
+  },
+  "baseSalary": null,
+  "datePosted": "2026-12-11",
+  "directApply": false,
+  "educationRequirements": {
+    "credentialCategory": "Diplôme de niveau 6 ou 7",
+    "competencyRequired": [
+      "Développement économique et rural",
+      "Bonne connaissance du milieu loyaltien et territorial",
+      "Expertise technique dans le domaine du développement",
+      "Maîtrise des différents dispositifs d'aides en matière de développement rurale"
+    ]
+  },
+  "eligibilityToWorkRequirement": null,
+  "employerOverview": "L'exécutif provincial a fixé la feuille de route de la mandature 2026-2031 autour du pacte de convergence et du plan stratégique pour socle opérationnel.",
+  "employmentType": "FULL_TIME",
+  "employmentUnit": {
+    "@type": "OrganizationalUnit",
+    "name": "Province des îles Loyauté",
+    "url": null,
+    "logo": null
+  },
+  "estimatedSalary": null,
+  "experienceInPlaceOfEducation": null,
+  "experienceRequirements": "Expérience professionnelle souhaitée dans le domaine du management, de la gestion administrative et dans la conception et conduite d'opérations de développement économique.",
+  "hiringOrganization": {
+    "@type": "Organization",
+    "name": "Province des îles Loyauté",
+    "url": "http://www.province-iles.nc"
+  },
+  "incentiveCompensation": null,
+  "industry": "Service public",
+  "jobBenefits": null,
+  "jobDuration": null,
+  "jobImmediateStart": true,
+  "jobLocation": {
+    "@type": "Place",
+    "name": "Lifou",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": null,
+      "addressLocality": "Lifou",
+      "addressRegion": "Province des îles Loyauté",
+      "addressCountry": "NC",
+      "province": "province des îles Loyauté",
+      "postalCode": "98820"
+    }
+  },
+  "jobLocationType": null,
+  "jobStartDate": null,
+  "occupationalCategory": [
+    "Administration générale",
+    "Pilotage"
+  ],
+  "physicalRequirement": null,
+  "qualifications": "Permis B",
+  "relevantOccupation": {
+    "@type": "Occupation",
+    "name": "directeur adjoint"
+  },
+  "responsibilities": [
+    "D'assister le Directeur dans l'organisation, la coordination et le contrôle des activités de la direction",
+    "Gérer le personnel du Service de Développement de Lifou",
+    "Animation et coordination des actions de la direction",
+    "Suivi des opérations liées au contrat de développement Etat/Province",
+    "Contrôle et élaboration du budget des secteurs",
+    "Contrôle et évaluation des actions des services",
+    "Mise en œuvre et suivi des plans d'actions et projets",
+    "Contribuer à la relance des filières de production locale et au développement des circuits courts",
+    "Accompagner les projets portés dans les territoires d'innovation de la mandature",
+    "Décliner la feuille de route de la mandature 2026-2031 et le plan stratégique dans le projet de direction (objectifs, indicateurs, calendrier) et en rendre compte à l'exécutif",
+    "Collaborer avec la DGSO et la DGSM pour la coordination des actions relevant de la direction",
+    "Animation et accompagnement des entreprises des îles Loyauté en lien avec la case de l'entreprise LABECO et l'ADIE pour l'instruction des projets au titre du code économique provincial",
+    "Représentation des élus dans leur mission de représentation de la province auprès des organismes extérieurs",
+    "Représentation du directeur en cas d'absences et d'empêchement",
+    "D'assister le Directeur dans la gestion et le management des services de la direction"
+  ],
+  "salaryCurrency": null,
+  "securityClearanceRequirement": null,
+  "sensoryRequirement": null,
+  "skills": [
+    "Esprit d'analyse et de synthèse",
+    "Capacités managériales",
+    "Qualités rédactionnelles",
+    "Qualités de synthèse et de communication",
+    "Sens des relations humaines",
+    "Sens de l'initiative",
+    "Aptitude au travail en équipe",
+    "Maîtrise des outils informatiques",
+    "Polyvalence",
+    "Assiduité",
+    "Disponibilité",
+    "Mobilité",
+    "Autonomie",
+    "Rigueur"
+  ],
+  "specialCommitments": null,
+  "title": "Directeur adjoint du développement économique à Lifou",
+  "totalJobOpenings": 1,
+  "validThrough": "2027-01-01",
+  "workHours": null,
+  "champs_open_data": 11,
+  "employeur_sigle": "PIL",
+  "collectivite": "Province des îles Loyauté",
+  "direction": "PROVINCE DES ILES LOYAUTE",
+  "direction_source": "source",
+  "employeur_source": "source",
+  "famille_respnc": "Administration générale",
+  "famille_source": "respnc",
+  "famille_score": 0.817,
+  "dossier": "administration-generale"
+}
