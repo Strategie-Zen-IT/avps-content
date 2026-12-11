@@ -1,0 +1,170 @@
+{
+  "additionalType": {
+    "corpsDomaine": "Emploi fonctionnel",
+    "direction": "PROVINCE DES ILES LOYAUTE",
+    "uniteOrganisationnelle": null,
+    "nbAgentsEncadres": 0,
+    "superieurHierarchique": "Secrétaire général",
+    "placeOrganigramme": "Collaborateur principal du secrétaire général",
+    "relationsFonctionnelles": [
+      "Directions provinciales"
+    ],
+    "informationsLibres": [
+      {
+        "@type": "PropertyValue",
+        "name": "Durée de résidence exigée pour le recrutement sur titre",
+        "value": null
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Caractéristiques particulières de l'emploi",
+        "value": "Poste d'encadrement supérieur, disponibilité requise en fonction des exigences institutionnelles"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Service RH de la collectivité",
+        "value": "la direction de l'administration générale de la province des îles Loyauté, service des RH"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Adresse de dépôt du dossier",
+        "value": "Hôtel de la province des îles Loyauté à Wé - Lifou"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Adresse postale",
+        "value": "BP 50 - 98820 WE LIFOU"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Courriel de la collectivité",
+        "value": "dag-recrutement@loyalty.nc"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Fiche d'emploi générique RESPNC",
+        "value": "https://drhfpnc.gouv.nc/sites/default/files/atoms/files/12957368.PDF"
+      }
+    ]
+  },
+  "alternateName": null,
+  "description": "Collaborateur principal du secrétaire général, la personne retenue aura notamment pour missions de contribuer à la préparation et à la mise en œuvre des orientations stratégiques de la collectivité, de seconder le secrétaire général dans la coordination administrative et opérationnelle, et de participer au pilotage des dossiers budgétaires et financiers.",
+  "disambiguatingDescription": "Poste d'encadrement supérieur de Secrétaire général adjoint au sein de la Province des Iles Loyauté.",
+  "identifier": "26-1863",
+  "image": null,
+  "mainEntityOfPage": null,
+  "name": "Secrétaire général adjoint",
+  "owner": {
+    "@type": "Organization",
+    "name": "Province des îles Loyauté",
+    "url": "www.province-iles.nc/avp"
+  },
+  "potentialAction": null,
+  "sameAs": null,
+  "subjectOf": null,
+  "url": "www.province-iles.nc/avp",
+  "@context": "https://schema.org",
+  "@type": "JobPosting",
+  "applicantLocationRequirements": null,
+  "applicationContact": {
+    "@type": "ContactPoint",
+    "telephone": "45.51.38",
+    "email": "ma-elia@loyalty.nc"
+  },
+  "baseSalary": null,
+  "datePosted": "2026-12-11",
+  "directApply": false,
+  "educationRequirements": {
+    "credentialCategory": "Diplôme de niveau 6 ou 7",
+    "competencyRequired": [
+      "Expérience sur un poste similaire ou à enjeux très forts",
+      "Diplôme de niveau 6 ou 7 dans les domaines de : droit public, administration publique, management public ou équivalent",
+      "Très bonnes connaissances du contexte institutionnel et des collectivités publiques",
+      "Maîtrise de la réglementation administrative et juridique",
+      "Maîtrise du cadre juridiques et financier de l'action publique (finances publiques, commande public, droit public)"
+    ]
+  },
+  "eligibilityToWorkRequirement": null,
+  "employerOverview": null,
+  "employmentType": "FULL_TIME",
+  "employmentUnit": null,
+  "estimatedSalary": null,
+  "experienceInPlaceOfEducation": null,
+  "experienceRequirements": "Expérience sur un poste similaire ou à enjeux très forts exigée.",
+  "hiringOrganization": {
+    "@type": "Organization",
+    "name": "Province des îles Loyauté",
+    "url": "www.province-iles.nc/avp"
+  },
+  "incentiveCompensation": null,
+  "industry": "Service public",
+  "jobBenefits": null,
+  "jobDuration": null,
+  "jobImmediateStart": true,
+  "jobLocation": {
+    "@type": "Place",
+    "name": "Hôtel de la province des îles Loyauté",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Wé",
+      "addressLocality": "Lifou",
+      "addressRegion": "Province des îles Loyauté",
+      "addressCountry": "NC",
+      "province": "province des îles Loyauté",
+      "postalCode": "98820"
+    }
+  },
+  "jobLocationType": null,
+  "jobStartDate": "Immédiatement",
+  "occupationalCategory": [
+    "Administration générale",
+    "Pilotage"
+  ],
+  "physicalRequirement": null,
+  "qualifications": null,
+  "relevantOccupation": {
+    "@type": "Occupation",
+    "name": "Secrétaire général adjoint"
+  },
+  "responsibilities": [
+    "Il contribue à la préparation et à la mise en œuvre des orientations stratégiques de la collectivité définies par l'exécutif provincial",
+    "Il seconde le secrétaire général dans la coordination administrative et opérationnelle des directions provinciales",
+    "Il participe au pilotage des dossiers budgétaires et financiers ainsi qu'au suivi du redressement financier de la collectivité",
+    "Il veille à l'adéquation des actions des directions avec les politiques publiques de la collectivité",
+    "Il participe à la mise en œuvre des projets stratégiques provinciaux",
+    "Il met en œuvre la transversalité et la mutualisation entre les directions provinciales",
+    "Il concourt à la définition des instruments de pilotage et de contrôle, ainsi qu'à l'évaluation des résultats et de l'efficacité des moyens mis en œuvre, dans une démarche de modernisation et de performance de l'administration",
+    "Il participe à l'animation d'un dialogue social constructif",
+    "En cas d'absence ou d'empêchement du titulaire, il assure l'intérim des missions du secrétaire général"
+  ],
+  "salaryCurrency": null,
+  "securityClearanceRequirement": null,
+  "sensoryRequirement": null,
+  "skills": [
+    "Capacité à traduire une vision stratégique et à conduire des projets complexes et transversaux",
+    "Connaissance des enjeux du numérique, de l'aménagement et de la gestion des moyens",
+    "Capacités à assurer la transversalité et le travail en mode projet",
+    "Capacités de dialogue social et de négociation",
+    "Sens de l'intérêt général",
+    "Capacité d'écoute, diplomatie et sens des relations avec les élus",
+    "Rigueur, discrétion",
+    "Esprit de synthèse et d'analyse",
+    "Très grande disponibilité et réactivité",
+    "Qualités rédactionnelles et relationnelles"
+  ],
+  "specialCommitments": null,
+  "title": "Secrétaire général adjoint",
+  "totalJobOpenings": 1,
+  "validThrough": "2027-01-01",
+  "workHours": "Disponibilité requise en fonction des exigences institutionnelles",
+  "champs_open_data": 11,
+  "employeur_sigle": "PIL",
+  "collectivite": "Province des îles Loyauté",
+  "direction": "PROVINCE DES ILES LOYAUTE",
+  "direction_source": "source",
+  "employeur_source": "source",
+  "famille_respnc": "Administration générale",
+  "famille_source": "respnc",
+  "famille_score": 0.845,
+  "dossier": "administration-generale"
+}
