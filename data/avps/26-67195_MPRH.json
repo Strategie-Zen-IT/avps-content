@@ -1,0 +1,160 @@
+{
+  "additionalType": {
+    "corpsDomaine": "Rédacteur",
+    "direction": "CONSEIL COUTUMIER HOOT MA WHAAP",
+    "uniteOrganisationnelle": "Conseil coutumier Hoot Ma Whaap",
+    "nbAgentsEncadres": 0,
+    "superieurHierarchique": "Président du conseil coutumier et secrétaire général",
+    "placeOrganigramme": null,
+    "relationsFonctionnelles": [
+      "Chefferies de l'aire Hoot Ma Whaap",
+      "Autorités coutumières"
+    ],
+    "informationsLibres": [
+      {
+        "@type": "PropertyValue",
+        "name": "Caractéristiques particulières de l'emploi",
+        "value": "Poste à horaires atypiques - demande une grande disponibilité."
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Interlocuteur",
+        "value": "Conseil coutumier Hoot Ma Whaap"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Service RH de la collectivité",
+        "value": "la direction des ressources humaines et de la fonction publique de Nouvelle Calédonie"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Adresse de dépôt du dossier",
+        "value": "Bureaux 106 et 107 - Section recrutement - DRHFPNC - Centre administratif Jacques Iékawé - 1er étage - 18 avenue Paul Doumer - Centre-ville de Nouméa"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Adresse postale",
+        "value": "B.P M2 - 98849 Nouméa cedex"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Courriel de la collectivité",
+        "value": "drhfpnc.recrutement@gouv.nc"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Fiche d'emploi générique RESPNC",
+        "value": "https://drhfpnc.gouv.nc/sites/default/files/atoms/files/12957150.PDF"
+      }
+    ]
+  },
+  "alternateName": null,
+  "description": "Rattaché(e) au président du conseil coutumier et au secrétaire général, vous assurez le lien opérationnel entre l'institution et les chefferies de l'aire.",
+  "disambiguatingDescription": null,
+  "identifier": "26-67195/MPRH",
+  "image": null,
+  "mainEntityOfPage": null,
+  "name": "Chargé de mission",
+  "owner": {
+    "@type": "Organization",
+    "name": "Conseil des aires coutumières"
+  },
+  "potentialAction": null,
+  "sameAs": null,
+  "subjectOf": null,
+  "url": null,
+  "@context": "https://schema.org",
+  "@type": "JobPosting",
+  "applicantLocationRequirements": null,
+  "applicationContact": {
+    "@type": "ContactPoint",
+    "telephone": "47.53.26",
+    "email": "contact@hoot-ma-whaap.nc"
+  },
+  "baseSalary": null,
+  "datePosted": "2026-12-11",
+  "directApply": false,
+  "educationRequirements": {
+    "credentialCategory": null,
+    "competencyRequired": [
+      "Connaître les acteurs et les pratiques coutumières de l'aire Hoot Ma Whaap",
+      "Utiliser les différents outils informatiques et bureautiques",
+      "Avoir de connaissances en management de projet"
+    ]
+  },
+  "eligibilityToWorkRequirement": null,
+  "employerOverview": "L'aire coutumière Hoot Ma Whaap couvre l'extrémité de la province Nord. Son conseil coutumier s'appuie sur un bureau composé des représentants des 14 chefferies et districts qui la constituent, désignés pour un mandat de trois ans.\nSiégeant à Voh, l'institution détermine ses orientations et ses actions selon deux axes majeurs :\n- La représentation des chefferies: porter la représentation et la légitimité des chefferies de l'aire Hoot Ma Whaap.\n- La consultation sur l'identité kanak : en vertu de l'article 1.2.2 de l'Accord de Nouméa, le conseil rend des avis sur l'ensemble des sujets touchant au patrimoine et à l'identité kanak.\n- Le soutien aux structures coutumières : il assure une fonction d'appui, de conseil et de service auprès des chefferies de l'aire (conciliation, tenue du registre des autorités coutumières ...).",
+  "employmentType": "FULL_TIME",
+  "employmentUnit": {
+    "@type": "OrganizationalUnit",
+    "name": "Conseil coutumier Hoot Ma Whaap",
+    "url": null,
+    "logo": null
+  },
+  "estimatedSalary": null,
+  "experienceInPlaceOfEducation": null,
+  "experienceRequirements": "Une solide expérience de terrain, d'excellentes qualités relationnelles et une grande rigueur rédactionnelle.",
+  "hiringOrganization": {
+    "@type": "Organization",
+    "name": "Conseil des aires coutumières"
+  },
+  "incentiveCompensation": null,
+  "industry": "Service public",
+  "jobBenefits": null,
+  "jobDuration": null,
+  "jobImmediateStart": false,
+  "jobLocation": {
+    "@type": "Place",
+    "name": "Conseil coutumier Hoot Ma Whaap",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": null,
+      "addressLocality": "Voh",
+      "addressRegion": "Province Nord",
+      "addressCountry": "NC",
+      "province": "province Nord",
+      "postalCode": "98833"
+    }
+  },
+  "jobLocationType": null,
+  "jobStartDate": "2027-03-17",
+  "occupationalCategory": [
+    "Administration générale",
+    "Développement du territoire"
+  ],
+  "physicalRequirement": null,
+  "qualifications": "Permis B (exigé)",
+  "relevantOccupation": {
+    "@type": "Occupation",
+    "name": "Assistant administratif"
+  },
+  "responsibilities": [
+    "Relations avec les chefferies et travail de terrain : en charge du lien avec les autorités coutumières, l'agent effectue de fréquents déplacements sur le terrain -- y compris le week-end et en horaires décalés -- afin d'instruire les dossiers de saisine et de mener des entrevues (règlement de litiges, suivi de projets, mise à jour du registre des autorités coutumières, etc.).",
+    "Représentation & accueil : représenter l'institution en l'absence des membres du bureau ou du secrétaire général, et informer le public."
+  ],
+  "salaryCurrency": null,
+  "securityClearanceRequirement": null,
+  "sensoryRequirement": null,
+  "skills": [
+    "Travailler en équipe",
+    "Rédiger, synthétiser",
+    "Planifier et conduire une réunion",
+    "Piloter un projet.",
+    "Une solide expérience de terrain, d'excellentes qualités relationnelles et une grande rigueur rédactionnelle."
+  ],
+  "specialCommitments": "- Être titulaire du permis B (exigé).\n- Poste à horaires atypiques - demande une grande disponibilité.",
+  "title": "Chargé de mission",
+  "totalJobOpenings": 4,
+  "validThrough": "2027-01-01",
+  "workHours": "Horaires atypiques",
+  "champs_open_data": 27,
+  "employeur_sigle": "CONSEIL-DES-AIRES-COUTUMIERES",
+  "collectivite": "Conseil des aires coutumières",
+  "direction": "CONSEIL COUTUMIER HOOT MA WHAAP",
+  "direction_source": "source",
+  "employeur_source": "source",
+  "famille_respnc": "Administration générale",
+  "famille_source": "respnc",
+  "famille_score": 1.0,
+  "dossier": "administration-generale"
+}
