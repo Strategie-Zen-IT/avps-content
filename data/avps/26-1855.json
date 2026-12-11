@@ -1,0 +1,207 @@
+{
+  "additionalType": {
+    "corpsDomaine": "Emploi fonctionnel",
+    "direction": "PROVINCE DES ILES LOYAUTE",
+    "uniteOrganisationnelle": null,
+    "nbAgentsEncadres": 0,
+    "superieurHierarchique": "Secrétaire général de la province des îles Loyauté",
+    "placeOrganigramme": null,
+    "relationsFonctionnelles": [
+      "Secrétariat Général",
+      "Exécutif Provincial",
+      "Services de l’Etat",
+      "DASS",
+      "IFPSS",
+      "ASSNC",
+      "CAFAT",
+      "CES",
+      "CHD",
+      "DPASS Sud",
+      "DPASS PS Nord"
+    ],
+    "informationsLibres": [
+      {
+        "@type": "PropertyValue",
+        "name": "Durée de résidence exigée pour le recrutement",
+        "value": "Sur titre"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Service RH de la collectivité",
+        "value": "la direction de l'administration générale de la province des îles Loyauté, service des RH"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Adresse de dépôt du dossier",
+        "value": "Hôtel de la province des îles Loyauté à Wé - Lifou"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Adresse postale",
+        "value": "BP 50 - 98820 WE LIFOU"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Courriel de la collectivité",
+        "value": "dag-recrutement@loyalty.nc"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Fiche d'emploi générique RESPNC",
+        "value": "https://drhfpnc.gouv.nc/sites/default/files/atoms/files/12957714.PDF"
+      }
+    ]
+  },
+  "alternateName": null,
+  "description": "L’exécutif provincial a fixé la feuille de route de la mandature 2026-2031 autour du pacte de convergence et du plan stratégique pour socle opérationnel. Dans ce cadre, la direction de l’action communautaire et de l’action sanitaire porte la construction de l’écosystème de santé de la province et les actions de rééquilibrage de l’accès aux soins et aux droits sociaux.",
+  "disambiguatingDescription": null,
+  "identifier": "26-1855",
+  "image": null,
+  "mainEntityOfPage": null,
+  "name": "Directeur de l'action communaitaire et de l'action sanitaire à Lifou",
+  "owner": {
+    "@type": "Organization",
+    "name": "Province des îles Loyauté",
+    "url": "http://www.province-iles.nc"
+  },
+  "potentialAction": null,
+  "sameAs": null,
+  "subjectOf": null,
+  "url": "http://www.province-iles.nc/avp",
+  "@context": "https://schema.org",
+  "@type": "JobPosting",
+  "applicantLocationRequirements": null,
+  "applicationContact": {
+    "@type": "ContactPoint",
+    "telephone": "45.51.10",
+    "email": "sec-sg@loyalty.nc"
+  },
+  "baseSalary": null,
+  "datePosted": "2026-12-11",
+  "directApply": false,
+  "educationRequirements": {
+    "credentialCategory": "Diplôme de niveau 6 ou 7",
+    "competencyRequired": [
+      "Bonne connaissance des systèmes de santé et de la législation calédonienne (administrative, sanitaire, sociale, …)",
+      "Diplôme de niveau 6 ou 7 en : santé publique, management des établissements sanitaires et médico-social, en administration publique, …",
+      "Connaissance en droit administratif, financier, et droit du travail",
+      "Connaissance en épidémiologie",
+      "Connaissance des dispositifs de prévention et de réduction des inégalités sociales et territoriales de santé"
+    ]
+  },
+  "eligibilityToWorkRequirement": null,
+  "employerOverview": null,
+  "employmentType": "FULL_TIME",
+  "employmentUnit": {
+    "@type": "OrganizationalUnit",
+    "name": "Province des îles Loyauté",
+    "url": "http://www.province-iles.nc",
+    "logo": null
+  },
+  "estimatedSalary": null,
+  "experienceInPlaceOfEducation": null,
+  "experienceRequirements": null,
+  "hiringOrganization": {
+    "@type": "Organization",
+    "name": "Province des îles Loyauté",
+    "url": "http://www.province-iles.nc"
+  },
+  "incentiveCompensation": null,
+  "industry": "Service public",
+  "jobBenefits": null,
+  "jobDuration": null,
+  "jobImmediateStart": true,
+  "jobLocation": {
+    "@type": "Place",
+    "name": "Hôtel de la province des îles Loyauté à Wé",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "BP 50",
+      "addressLocality": "Lifou",
+      "addressRegion": "Province des îles Loyauté",
+      "addressCountry": "NC",
+      "province": "province des îles Loyauté",
+      "postalCode": "98820"
+    }
+  },
+  "jobLocationType": null,
+  "jobStartDate": null,
+  "occupationalCategory": [
+    "Pilotage",
+    "Politique de santé publique"
+  ],
+  "physicalRequirement": null,
+  "qualifications": null,
+  "relevantOccupation": {
+    "@type": "Occupation",
+    "name": "Directeur"
+  },
+  "responsibilities": [
+    "Mettre en œuvre la politique sanitaire et sociale voulue par l'Exécutif Provincial",
+    "Elaborer le budget de la direction et assurer son ordonnancement",
+    "Assurer la gestion administrative et financière",
+    "Collaborer à l’exécution technique et financière des contrats de plan en collaboration avec les services de l’Etat",
+    "Représenter l’Exécutif auprès des organismes institutionnels",
+    "Piloter la construction de l’écosystème de santé de la province (diagnostic, feuille de route, coordination des acteurs)",
+    "Porter les actions de rééquilibrage et de réduction des inégalités d’accès aux soins et aux droits sociaux entre les îles et avec la Grande Terre",
+    "Coordonner les actions de solidarité en faveur des personnes vulnérables",
+    "Contribuer à la maîtrise des dépenses et à la trajectoire de redressement financier de la collectivité",
+    "Décliner la feuille de route de la mandature 2026-2031 et le plan stratégique dans le projet de direction (objectifs, indicateurs, calendrier) et en rendre compte à l’exécutif",
+    "Gérer les ressources humaines",
+    "Élaborer et porter les projets de service sanitaire et social répondant aux directives provinciales",
+    "Collaborer dans la réflexion systémique relative au fonctionnement de la direction et de ses Services",
+    "Rédiger les projets de délibérations",
+    "Animer les réunions de direction",
+    "Préparer les commissions (santé et affaires sociales) et collaborer à la préparation des commissions de finance, de la femme, du développement durable, des sports et de l’habitat et de l’enseignement",
+    "Assurer une prospective et une évaluation des actions visant à optimiser les choix stratégiques de l’Exécutif",
+    "Rédiger des notes de synthèse à l’attention du Secrétariat Général",
+    "Préparer les budgets (BP, BS, DM, CA) et les DOB",
+    "Exécuter le budget (de l’engagement à l’ordonnancement)",
+    "Assurer le suivi conventionnel",
+    "Initier des méthodes de contrôles des dépenses",
+    "Gérer et manager le personnel d’encadrement",
+    "Superviser la gestion des ressources humaines (prospection, recrutement, déclarations d’embauchage, et de débauchage, définition des fiches de poste, entretiens annuels d’échanges, les droits aux congés, la gestion des conflits, le paiement des indemnités)",
+    "Rédiger le rapport annuel d’activités",
+    "Mettre en œuvre le suivi administratif, technique et financier des opérations inscrites aux contrats de développement (CD, FED, Fonds Exceptionnel d’Investissement, …) et leur évaluation",
+    "Développer l’infrastructure sanitaire",
+    "Assurer des missions de représentations (DASS, IFPSS, ASSNC, CAFAT, CES, CHD, …)",
+    "Dans la réflexion systémique relative au fonctionnement de la direction et de ses services",
+    "Dynamiser des projets de service",
+    "Rédiger des notes de synthèse",
+    "Animer les réunions de service",
+    "Collaborer à la préparation des commissions ad hoc (sanitaire, social, habitat, infrastructures,)",
+    "Réaliser les PV de commission",
+    "Assurer des missions de représentations (DASS, IFPSS, ASS NC, DPASS Sud, DPASS PS Nord, CAFAT, ...)",
+    "Participer à l'élaboration de la réglementation provinciale et de la Nouvelle Calédonie"
+  ],
+  "salaryCurrency": null,
+  "securityClearanceRequirement": null,
+  "sensoryRequirement": null,
+  "skills": [
+    "Bases en anthropologie et en sociologie",
+    "Aptitude aux fonctions d’encadrement",
+    "Sens des relations humaines",
+    "Capacités rédactionnelle et de communication",
+    "Maîtrise de l’outil informatique",
+    "Esprit d’analyse et de synthèse",
+    "Sens de l’organisation",
+    "Aptitude au travail en équipe",
+    "Disponibilité",
+    "Esprit d’initiative"
+  ],
+  "specialCommitments": null,
+  "title": "Directeur de l'action communaitaire et de l'action sanitaire à Lifou",
+  "totalJobOpenings": 1,
+  "validThrough": "2027-01-01",
+  "workHours": null,
+  "champs_open_data": 11,
+  "employeur_sigle": "PIL",
+  "collectivite": "Province des îles Loyauté",
+  "direction": "PROVINCE DES ILES LOYAUTE",
+  "direction_source": "source",
+  "employeur_source": "source",
+  "famille_respnc": "Pilotage",
+  "famille_source": "respnc",
+  "famille_score": 1.0,
+  "dossier": "pilotage"
+}
