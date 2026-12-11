@@ -1,0 +1,181 @@
+{
+  "additionalType": {
+    "corpsDomaine": "Adjoint administratif",
+    "direction": "VICE-RECTORAT",
+    "uniteOrganisationnelle": "Lycée Michel Rocard de Pouembout",
+    "nbAgentsEncadres": 0,
+    "superieurHierarchique": "Secrétaire général du Lycée Michel Rocard",
+    "placeOrganigramme": null,
+    "relationsFonctionnelles": [
+      "CPE",
+      "Adjoints d'éducation"
+    ],
+    "informationsLibres": [
+      {
+        "@type": "PropertyValue",
+        "name": "Durée de résidence exigée pour le recrutement",
+        "value": "au moins égale à 10 ans"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Caractéristiques particulières de l'emploi",
+        "value": null
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Fiche d'emploi générique RESPNC",
+        "value": "https://drhfpnc.gouv.nc/sites/default/files/atoms/files/12957150.PDF"
+      }
+    ]
+  },
+  "alternateName": "Secrétaire vie scolaire",
+  "description": "Le(a) secrétaire vie scolaire du Lycée Michel Rocard de Pouembout exerce les tâches administratives d'exécution comportant la connaissance et l'application des règlements administratifs.",
+  "disambiguatingDescription": null,
+  "identifier": "26-1873",
+  "image": null,
+  "mainEntityOfPage": null,
+  "name": "Secrétaire vie scolaire",
+  "owner": {
+    "@type": "Organization",
+    "name": "Vice-rectorat"
+  },
+  "potentialAction": null,
+  "sameAs": null,
+  "subjectOf": null,
+  "url": null,
+  "@context": "https://schema.org",
+  "@type": "JobPosting",
+  "applicantLocationRequirements": {
+    "@type": "Place",
+    "name": "Lycée Michel Rocard de Pouembout",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": null,
+      "addressLocality": "Pouembout",
+      "addressRegion": "Province Nord",
+      "addressCountry": "NC",
+      "province": "province Nord"
+    }
+  },
+  "applicationContact": {
+    "@type": "ContactPoint",
+    "telephone": null,
+    "email": "ce.dpae@ac-noumea.nc"
+  },
+  "baseSalary": null,
+  "datePosted": "2026-12-11",
+  "directApply": false,
+  "educationRequirements": {
+    "credentialCategory": null,
+    "competencyRequired": [
+      "Connaissances de l'organisation et du fonctionnement du système éducatif de la Nouvelle-Calédonie et ses enjeux",
+      "Maîtrise des réglementations en lien avec le mode fonctionnement des administrations publiques",
+      "Notions de base des techniques de communication écrite et orale",
+      "Connaissance générale des techniques de secrétariat",
+      "Connaissance de l'utilisation des applications métiers spécifiques (Pronote, SIECLE-BEE), et de traitement de texte (Pack Office)"
+    ]
+  },
+  "eligibilityToWorkRequirement": "Durée de résidence exigée pour le recrutement : au moins égale à 10 ans",
+  "employerOverview": null,
+  "employmentType": "FULL_TIME",
+  "employmentUnit": {
+    "@type": "OrganizationalUnit",
+    "name": "Lycée Michel Rocard de Pouembout",
+    "url": null,
+    "logo": null
+  },
+  "estimatedSalary": null,
+  "experienceInPlaceOfEducation": null,
+  "experienceRequirements": null,
+  "hiringOrganization": {
+    "@type": "Organization",
+    "name": "Vice-rectorat"
+  },
+  "incentiveCompensation": null,
+  "industry": "Education",
+  "jobBenefits": null,
+  "jobDuration": null,
+  "jobImmediateStart": true,
+  "jobLocation": {
+    "@type": "Place",
+    "name": "Lycée Michel Rocard de Pouembout",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": null,
+      "addressLocality": "Pouembout",
+      "addressRegion": "Province Nord",
+      "addressCountry": "NC",
+      "province": "province Nord",
+      "postalCode": "98825"
+    }
+  },
+  "jobLocationType": null,
+  "jobStartDate": "2026-12-11",
+  "occupationalCategory": [
+    "Administration générale",
+    "Education"
+  ],
+  "physicalRequirement": null,
+  "qualifications": null,
+  "relevantOccupation": {
+    "@type": "Occupation",
+    "name": "assistant administratif"
+  },
+  "responsibilities": [
+    "Accueil général du public physique et téléphonique afin de diriger la personne vers le service concerné et suivi de la demande",
+    "Lien avec les CPE et les adjoints d'éducation",
+    "Traitement du courrier, diffusion par voie d'affichage et via les boîtes mails académiques",
+    "Établir les convocations aux différentes instances en lien avec la vie scolaire et la pédagogie et préparer les documents",
+    "Tenir et mettre à jour la base élèves ARENA, suivre les remontées",
+    "Gérer les inscriptions",
+    "Utilisation pronote",
+    "Gestion trombinoscopes des classes",
+    "Suivi du régime des élèves",
+    "Impression des bulletins et des certificats de scolarité",
+    "Classer, archiver, dématérialiser les dossiers élèves",
+    "Gérer des sorties pédagogiques",
+    "Participer à l'organisation des élections des représentants des parents d'élèves",
+    "Organiser les procédures disciplinaires (conseil de discipline et d'éducation), commissions éducatives : rédaction des convocations et des procès-verbaux",
+    "Etablir les conventions de stage",
+    "Gérer les déclarations des accidents scolaires",
+    "Classer et archiver les informations, les dossiers, le courrier",
+    "Répondre aux différentes sollicitations et demandes des usagers, des partenaires",
+    "Gestion des bourses des élèves",
+    "Gestion des cartes et analyse de turbo self",
+    "Mandataire de la régisseuse pendant les inscriptions et réinscriptions des élèves"
+  ],
+  "salaryCurrency": null,
+  "securityClearanceRequirement": null,
+  "sensoryRequirement": null,
+  "skills": [
+    "Maîtrise des outils informatiques",
+    "Accueillir, filtrer et orienter les appels et les demandes téléphoniques ainsi que les personnes",
+    "Identifier les informations communicables à autrui en respectant le secret professionnel",
+    "Renseigner les interlocuteurs",
+    "Savoir s'exprimer aisément",
+    "Elaborer, adapter et optimiser le planning de travail",
+    "Rédiger et mettre en forme un document de façon autonome (courriers, notes, procès-verbal, comptes rendus, dossier)",
+    "Rigueur (discipline et respect de l'autorité)",
+    "Ponctualité et assiduité",
+    "Savoir travailler en équipe",
+    "Communiquer, savoir rendre compte",
+    "Avoir une conscience professionnelle",
+    "Sens du service public",
+    "Respecter les délais"
+  ],
+  "specialCommitments": null,
+  "title": "Secrétaire vie scolaire",
+  "totalJobOpenings": 1,
+  "validThrough": "2027-01-01",
+  "workHours": null,
+  "champs_open_data": 7,
+  "employeur_sigle": "VR",
+  "collectivite": "Vice-rectorat",
+  "direction": "VICE-RECTORAT",
+  "direction_source": "source",
+  "employeur_source": "source",
+  "famille_respnc": "Administration générale",
+  "famille_source": "respnc",
+  "famille_score": 0.992,
+  "dossier": "administration-generale"
+}
