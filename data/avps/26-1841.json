@@ -1,0 +1,163 @@
+{
+  "additionalType": {
+    "corpsDomaine": "Sergent / lieutenant",
+    "direction": "SERVICE GENERAL",
+    "uniteOrganisationnelle": "Centre de secours et d'incendie de Poindimié",
+    "nbAgentsEncadres": 0,
+    "superieurHierarchique": "Secrétaire générale",
+    "placeOrganigramme": "Placé sous l'autorité de la secrétaire générale",
+    "relationsFonctionnelles": [
+      "Direction",
+      "Élus",
+      "Réserves coutumières de sécurité civile"
+    ],
+    "informationsLibres": [
+      {
+        "@type": "PropertyValue",
+        "name": "Durée de résidence exigée pour le recrutement sur titre",
+        "value": null
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Caractéristiques particulières de l'emploi",
+        "value": "Déplacements fréquents, Aptitude physique et médicale définie réglementairement, Horaires irréguliers en fonction de l'organisation, de l'activité opérationnelle et des obligations de service public"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Fiche d'emploi générique RESPNC",
+        "value": "https://drhfpnc.gouv.nc/sites/default/files/atoms/files/12957656.PDF"
+      }
+    ]
+  },
+  "alternateName": "CIS",
+  "description": "Le chef de centre assure le bon fonctionnement du centre de secours. Placé sous l'autorité de la secrétaire générale. Il contribue ainsi à la mise en œuvre de la politique intercommunale d'incendie et de secours en appliquant les orientations stratégiques. Il gère les ressources, anime les équipes et veille au maintien opérationnel de l'ensemble des moyens d'intervention du centre.",
+  "disambiguatingDescription": "Chef de centre d'incendie et de secours pour la Mairie de Poindimié",
+  "identifier": "26-1841",
+  "image": null,
+  "mainEntityOfPage": null,
+  "name": "Chef de centre d'incendie et de secours (CIS)",
+  "owner": {
+    "@type": "Organization",
+    "name": "Commune de Poindimié"
+  },
+  "potentialAction": null,
+  "sameAs": null,
+  "subjectOf": null,
+  "url": null,
+  "@context": "https://schema.org",
+  "@type": "JobPosting",
+  "applicantLocationRequirements": null,
+  "applicationContact": {
+    "@type": "ContactPoint",
+    "telephone": "42.60.10",
+    "email": "secgen@mairie-poindimie.nc"
+  },
+  "baseSalary": null,
+  "datePosted": "2026-12-11",
+  "directApply": false,
+  "educationRequirements": {
+    "credentialCategory": "Formation GOC2 et FDF3 minimum",
+    "competencyRequired": [
+      "Textes réglementaires, normes en matière d'incendie et de secours",
+      "Plan communal de sauvegarde communale",
+      "Très bonne connaissance de la géographie de la commune",
+      "Hygiène, sécurité et formation",
+      "Techniques de management et de gestion de crise",
+      "Procédures administratives et connaissance des institutions civiles",
+      "Connaissance approfondie des institutions coutumières et des chefferies",
+      "Connaissance approfondie du fonctionnement des réserves coutumières de sécurité civile et de leur articulation avec la commune",
+      "Une connaissance d'une des deux langues est souhaitée"
+    ]
+  },
+  "eligibilityToWorkRequirement": null,
+  "employerOverview": null,
+  "employmentType": "FULL_TIME",
+  "employmentUnit": {
+    "@type": "OrganizationalUnit",
+    "name": "Mairie de POINDIMIÉ",
+    "url": null,
+    "logo": null
+  },
+  "estimatedSalary": null,
+  "experienceInPlaceOfEducation": null,
+  "experienceRequirements": null,
+  "hiringOrganization": {
+    "@type": "Organization",
+    "name": "Commune de Poindimié"
+  },
+  "incentiveCompensation": null,
+  "industry": "Service public",
+  "jobBenefits": null,
+  "jobDuration": null,
+  "jobImmediateStart": false,
+  "jobLocation": {
+    "@type": "Place",
+    "name": "Centre de secours et d'incendie de POINDIMIÉ",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": null,
+      "addressLocality": "Poindimié",
+      "addressRegion": "Province Nord",
+      "addressCountry": "NC",
+      "province": "province Nord",
+      "postalCode": "98822"
+    }
+  },
+  "jobLocationType": null,
+  "jobStartDate": "2027-02-01",
+  "occupationalCategory": [
+    "Incendie et secours"
+  ],
+  "physicalRequirement": "Aptitude physique et médicale définie réglementairement",
+  "qualifications": "Formation GOC2 et FDF3 minimum",
+  "relevantOccupation": {
+    "@type": "Occupation",
+    "name": "Chef de centre d'incendie et de secours"
+  },
+  "responsibilities": [
+    "Assistance et conseil à la direction et aux élus",
+    "Gestion administrative et financière",
+    "Participation à la préparation et à la gestion des crises",
+    "Prise de commandement des opérations relevant d'une ampleur plus importante - que d'ordinaire et/ou ayant un caractère exceptionnel",
+    "Organisation de formations et d'exercices opérationnels",
+    "Participer à la gestion et au suivi des formations réglementaires des agents",
+    "Participer à la gestion et au suivi des aptitudes médicales des agents"
+  ],
+  "salaryCurrency": "XPF",
+  "securityClearanceRequirement": null,
+  "sensoryRequirement": null,
+  "skills": [
+    "Conseiller et alerter les instances et les responsables sur un risque technique et matériel particulier",
+    "Réaliser un diagnostic de la conformité des équipements et des matériels",
+    "Encadrer et animer les équipes, notamment dans les actions de formation",
+    "Elaborer des procédures et veiller à leurs applications",
+    "Proposer des améliorations pour le fonctionnement du centre",
+    "Planifier et contrôler la réalisation des tâches à accomplir",
+    "Établir la permanence opérationnelle, reporter fidèlement le suivi des vacations pour contrôle hiérarchique",
+    "Veiller à l'opérationnalité des locaux, du matériel et du personnel",
+    "Participer à l'analyse des risques et au contrôle des établissements recevant du public (ERP) et des établissements à risques",
+    "Etablir des bilans et des rapports relatifs à l'activité du centre",
+    "Maintenir le lien entre les réserves coutumières de sécurité civile et le centre de secours",
+    "Bon relationnel",
+    "Autonomie",
+    "Sens des responsabilités",
+    "Disponibilité",
+    "Esprit d'analyse et de synthèse",
+    "Sens aigu de la discipline"
+  ],
+  "specialCommitments": "Astreintes et permanence opérationnelle",
+  "title": "Chef de centre d'incendie et de secours (CIS)",
+  "totalJobOpenings": 4,
+  "validThrough": "2027-01-01",
+  "workHours": "Horaires irréguliers",
+  "champs_open_data": 9,
+  "employeur_sigle": "COMMUNE-DE-POINDIMIE",
+  "collectivite": "Commune de Poindimié",
+  "direction": "SERVICE GENERAL",
+  "direction_source": "document",
+  "employeur_source": "document",
+  "famille_respnc": "Incendie et secours",
+  "famille_source": "respnc",
+  "famille_score": 0.914,
+  "dossier": "incendie-et-secours"
+}
