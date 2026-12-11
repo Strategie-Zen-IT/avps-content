@@ -1,0 +1,146 @@
+{
+  "additionalType": {
+    "corpsDomaine": "ACDP-Grille rémunération 1-Sans diplôme",
+    "direction": "CAISSE DES ECOLES – POLE ACTIONS PERISCOLAIRES",
+    "uniteOrganisationnelle": null,
+    "nbAgentsEncadres": 0,
+    "superieurHierarchique": "Responsable d'office",
+    "placeOrganigramme": null,
+    "relationsFonctionnelles": [
+      "Caisse des écoles",
+      "Pôle Actions Périscolaires"
+    ],
+    "informationsLibres": [
+      {
+        "@type": "PropertyValue",
+        "name": "Caractéristiques particulières de l'emploi",
+        "value": "Manutention de charges, station debout prolongée, horaires liés aux services des repas, exposition aux nuisances sonores."
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Fiche d'emploi générique RESPNC",
+        "value": "https://drhfpnc.gouv.nc/sites/default/files/atoms/files/12954576.PDF"
+      }
+    ]
+  },
+  "alternateName": null,
+  "description": "La Caisse des Écoles de la Ville de Dumbéa est un établissement public communal de 205 agents engagé dans une mission de service public dédiée à favoriser la fréquentation des classes des établissements scolaires communaux par la mise en place de services tels que la cantine, la garderie avant et après l'école et l'accompagnement à la scolarité. Le Pôle Actions Périscolaires assure la gestion opérationnelle de ces services sur le terrain.",
+  "disambiguatingDescription": null,
+  "identifier": "26-1845",
+  "image": null,
+  "mainEntityOfPage": null,
+  "name": "10 agents d'office",
+  "owner": {
+    "@type": "Organization",
+    "name": "Caisse des Ecoles de Dumbéa"
+  },
+  "potentialAction": null,
+  "sameAs": null,
+  "subjectOf": null,
+  "url": null,
+  "@context": "https://schema.org",
+  "@type": "JobPosting",
+  "applicantLocationRequirements": null,
+  "applicationContact": {
+    "@type": "ContactPoint",
+    "telephone": "41.02.50",
+    "email": "rhcde@ville-dumbea.nc"
+  },
+  "baseSalary": null,
+  "datePosted": "2026-12-11",
+  "directApply": false,
+  "educationRequirements": {
+    "credentialCategory": null,
+    "competencyRequired": [
+      "Connaissances des règles d'hygiène HAACP",
+      "Connaissances des principes de nettoyage et de désinfection",
+      "Connaissances des techniques de manutention",
+      "Connaissances des règles d'accueil",
+      "Connaissances des techniques culinaires de base"
+    ]
+  },
+  "eligibilityToWorkRequirement": null,
+  "employerOverview": "La Caisse des Écoles de la Ville de Dumbéa est un établissement public communal de 205 agents engagé dans une mission de service public dédiée à favoriser la fréquentation des classes des établissements scolaires communaux par la mise en place de services tels que la cantine, la garderie avant et après l'école et l'accompagnement à la scolarité.",
+  "employmentType": "FULL_TIME",
+  "employmentUnit": {
+    "@type": "Organization",
+    "name": "Caisse des Ecoles de Dumbéa",
+    "url": null,
+    "logo": null
+  },
+  "estimatedSalary": null,
+  "experienceInPlaceOfEducation": null,
+  "experienceRequirements": null,
+  "hiringOrganization": {
+    "@type": "Organization",
+    "name": "Caisse des Ecoles de Dumbéa"
+  },
+  "incentiveCompensation": null,
+  "industry": "Restauration collective / hôtellerie",
+  "jobBenefits": null,
+  "jobDuration": null,
+  "jobImmediateStart": false,
+  "jobLocation": {
+    "@type": "Place",
+    "name": "Écoles communales de Dumbéa",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": null,
+      "addressLocality": "Dumbéa",
+      "addressRegion": "Province Sud",
+      "addressCountry": "NC",
+      "province": "province Sud",
+      "postalCode": "98835"
+    }
+  },
+  "jobLocationType": null,
+  "jobStartDate": "2027-02-11",
+  "occupationalCategory": [
+    "Restauration collective / hôtellerie"
+  ],
+  "physicalRequirement": "Manutention de charges, station debout prolongée",
+  "qualifications": null,
+  "relevantOccupation": {
+    "@type": "Occupation",
+    "name": "Agent d'office"
+  },
+  "responsibilities": [
+    "Assurer la distribution et le service des repas, éventuellement la mise en place du service",
+    "Accueillir les enfants mangeant en cantine",
+    "Assurer la réalisation et le contrôle de la maintenance et de l'hygiène des locaux et du matériel"
+  ],
+  "salaryCurrency": null,
+  "securityClearanceRequirement": null,
+  "sensoryRequirement": "Exposition aux nuisances sonores",
+  "skills": [
+    "Assurer le service des repas dans le respect des règles d'hygiène (plateau témoin, contrôle, maintien des températures, tenue obligatoire, application et surveillance du respect des procédures d'entretien des locaux et du matériel)",
+    "Réaliser des préparations sur place (entrées, desserts)",
+    "Compléter les fiches suiveuses et les modifications éventuelles (changement de menu)",
+    "Repérer les dysfonctionnements et les signaler à la hiérarchie",
+    "Appliquer les règles d'accueil",
+    "Employer un langage correspondant à la mission éducative propre à l'emploi",
+    "Sens du service public",
+    "Adopter une attitude éducative",
+    "Dynamisme et réactivité",
+    "Rigueur, disponibilité, assiduité",
+    "Sens de la discrétion et de la confidentialité",
+    "Sens du travail en équipe",
+    "Sens du contact avec les enfants",
+    "Tenue convenable exigée"
+  ],
+  "specialCommitments": null,
+  "title": "10 agents d'office",
+  "totalJobOpenings": 4,
+  "validThrough": "2027-01-01",
+  "workHours": "Horaires liés aux services des repas",
+  "champs_open_data": 9,
+  "employeur_sigle": "CAISSE-DES-ECOLES-DE-DUMBEA",
+  "collectivite": "Caisse des Ecoles de Dumbéa",
+  "direction": "CAISSE DES ECOLES – POLE ACTIONS PERISCOLAIRES",
+  "direction_source": "document",
+  "employeur_source": "document",
+  "famille_respnc": "Restauration collective / hôtellerie",
+  "famille_source": "respnc",
+  "famille_score": 1.0,
+  "dossier": "restauration-collective-hotellerie"
+}
