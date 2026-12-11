@@ -1,0 +1,215 @@
+{
+  "additionalType": {
+    "corpsDomaine": "Emploi fonctionnel",
+    "direction": "PROVINCE DES ILES LOYAUTE",
+    "uniteOrganisationnelle": null,
+    "nbAgentsEncadres": 0,
+    "superieurHierarchique": "Secrétaire générale",
+    "placeOrganigramme": null,
+    "relationsFonctionnelles": [
+      "Secrétariat général",
+      "Directions Générales de Service"
+    ],
+    "informationsLibres": [
+      {
+        "@type": "PropertyValue",
+        "name": "Durée de résidence exigée pour le recrutement sur titre",
+        "value": null
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Contexte - orientations de la mandature 2026-2031",
+        "value": "L'exécutif provincial a fixé la feuille de route de la mandature 2026-2031 autour du pacte de convergence et du plan stratégique pour socle opérationnel."
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Service RH de la collectivité",
+        "value": "la direction de l'administration générale de la province des îles Loyauté, service des RH"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Adresse de dépôt du dossier",
+        "value": "Hôtel de la province des îles Loyauté à Wé - Lifou"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Adresse postale",
+        "value": "BP 50 - 98820 WE LIFOU"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Courriel de la collectivité",
+        "value": "dag-recrutement@loyalty.nc"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Fiche d'emploi générique RESPNC",
+        "value": "https://drhfpnc.gouv.nc/sites/default/files/atoms/files/12957714.PDF"
+      }
+    ]
+  },
+  "alternateName": null,
+  "description": "La direction de l'enseignement est une direction support dont les actions poursuivent l'atteinte de l'objectif stratégique Favoriser l'épanouissement des hommes. En 2022, la collectivité a voté son projet éducatif (PEPIL) issu des états des lieux du système éducatif loyaltien engagés en 2020. Ce projet répond au plan stratégique de résilience de la collectivité ainsi qu'au projet éducatif de la Nouvelle-Calédonie. Le directeur supervise la gestion de l'enseignement, contribue à la mise en œuvre du plan stratégique de la collectivité, ainsi qu'à la définition du projet de direction. Il pilote et met en œuvre le projet éducatif de la PIL. Il supervise, arbitre et organise les moyens et les ressources affectées à la direction. Il apporte au manager stratégique et à l'exécutif des éléments d'aide à la décision.",
+  "disambiguatingDescription": null,
+  "identifier": "26-1858",
+  "image": null,
+  "mainEntityOfPage": null,
+  "name": "Directeur de l'enseignement à Lifou",
+  "owner": {
+    "@type": "Organization",
+    "name": "Province des îles Loyauté",
+    "url": "http://www.province-iles.nc"
+  },
+  "potentialAction": null,
+  "sameAs": null,
+  "subjectOf": null,
+  "url": "http://www.province-iles.nc/avp",
+  "@context": "https://schema.org",
+  "@type": "JobPosting",
+  "applicantLocationRequirements": {
+    "@type": "Place",
+    "name": "Hôtel de la province des îles Loyauté",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "BP 50, Wé",
+      "addressLocality": "Lifou",
+      "addressRegion": "Province des îles Loyauté",
+      "addressCountry": "NC",
+      "province": "province des îles Loyauté"
+    }
+  },
+  "applicationContact": {
+    "@type": "ContactPoint",
+    "telephone": "45.51.00",
+    "email": "sec-sg@loyalty.nc"
+  },
+  "baseSalary": null,
+  "datePosted": "2026-12-11",
+  "directApply": false,
+  "educationRequirements": {
+    "credentialCategory": "Bac+5",
+    "competencyRequired": [
+      "Solides connaissances de la gestion des collectivités locales",
+      "Solides connaissances de l'environnement institutionnel, public et privés",
+      "Bonnes connaissances de la réglementation applicable en matière d'administration générale",
+      "Bonnes connaissances du système éducatif calédonien",
+      "Maîtriser les instances, processus et circuits décisionnels de la collectivité",
+      "Connaissances de l'organisation administrative et politique de la Nouvelle-Calédonie",
+      "Maîtriser l'outil informatique et les techniques d'élaboration de tableaux de bord et bilans d'activité",
+      "Diplôme de niveau 6 ou 7 en sciences de l'éducation, administration publique ou droit public, management des organisations, gestion des collectivités locales"
+    ]
+  },
+  "eligibilityToWorkRequirement": null,
+  "employerOverview": "La direction de l'enseignement est une direction support dont les actions poursuivent l'atteinte de l'objectif stratégique Favoriser l'épanouissement des hommes.",
+  "employmentType": "FULL_TIME",
+  "employmentUnit": {
+    "@type": "OrganizationalUnit",
+    "name": "Direction de l'enseignement",
+    "url": null,
+    "logo": null
+  },
+  "estimatedSalary": null,
+  "experienceInPlaceOfEducation": null,
+  "experienceRequirements": "Expérience souhaitée dans le domaine de plus de 5 ans en management. Expérience dans la gestion du changement souhaitée.",
+  "hiringOrganization": {
+    "@type": "Organization",
+    "name": "Province des îles Loyauté",
+    "url": "http://www.province-iles.nc"
+  },
+  "incentiveCompensation": null,
+  "industry": "Education",
+  "jobBenefits": null,
+  "jobDuration": null,
+  "jobImmediateStart": true,
+  "jobLocation": {
+    "@type": "Place",
+    "name": "Direction de l'enseignement",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": null,
+      "addressLocality": "Lifou",
+      "addressRegion": "Province des îles Loyauté",
+      "addressCountry": "NC",
+      "province": "province des îles Loyauté",
+      "postalCode": "98820"
+    }
+  },
+  "jobLocationType": null,
+  "jobStartDate": "Immédiatement",
+  "occupationalCategory": [
+    "Education",
+    "Pilotage"
+  ],
+  "physicalRequirement": null,
+  "qualifications": null,
+  "relevantOccupation": {
+    "@type": "Occupation",
+    "name": "directeur"
+  },
+  "responsibilities": [
+    "Piloter la mise en œuvre du PEPIL",
+    "Actualiser le PEPIL au regard des orientations de la mandature 2026-2031",
+    "Assurer, avec le Secrétariat général, l'encadrement de l'enseignement privé (conventionnement, contrôle de l'emploi des financements provinciaux)",
+    "Réduire les inégalités de réussite scolaire entre les îles et avec la Grande Terre",
+    "Contribuer à la maîtrise des dépenses et à la trajectoire de redressement financier de la collectivité",
+    "Décliner la feuille de route de la mandature 2026-2031 et le plan stratégique dans le projet de direction (objectifs, indicateurs, calendrier) et en rendre compte à l'exécutif",
+    "Assurer l'accompagnement des équipes dans les écoles et résidences scolaires dans la mise en œuvre des actions spécifiques à chaque secteur du PEPIL",
+    "Suivre les opérations du PEPIL en lien avec le plan stratégique à travers un tableau de bord",
+    "Concevoir, assurer la mise en œuvre et contrôler les actions et les programmes de développement en matière d'enseignement du 1er degré (carte scolaire, vie scolaire, gestion administrative des enseignants)",
+    "Élaborer et assurer la mise en œuvre des programmes de fonctionnement et d'investissement des internats provinciaux",
+    "Définir et superviser les programmes de fonctionnement et d'investissements des enseignements privés",
+    "Promouvoir le développement de l'enseignement et de la culture Kanak",
+    "Initier et/ou accompagner les projets pédagogiques et d'accompagnement éducatif de la province",
+    "Évaluer les politiques en matière d'enseignement",
+    "Rédiger les rapports annuels d'activités",
+    "Rendre compte ponctuellement des activités de la direction",
+    "Préparer et superviser l'exécution du budget de la direction",
+    "Contrôler et assurer le suivi financier et administratif des opérations inscrites dans les contrats",
+    "Élaborer et assurer la mise en œuvre des procédures dans son champ d'intervention",
+    "Représenter la province des îles Loyauté",
+    "Coordonner et superviser les actions administratives et financières des services de la direction",
+    "Manager son personnel",
+    "Définir et proposer les actions de formation pour le personnel en concertation avec les services",
+    "Veiller au respect des procédures administratives, juridiques et financières",
+    "Assurer périodiquement des réunions avec les services placés sous son autorité afin de garantir la continuité du service public de manière optimale",
+    "Assurer la coordination avec les Directions Générales de Service dans le domaine de l'enseignement"
+  ],
+  "salaryCurrency": null,
+  "securityClearanceRequirement": null,
+  "sensoryRequirement": null,
+  "skills": [
+    "Animer une réunion",
+    "Déléguer et responsabiliser",
+    "Conseiller et soutenir ses collaborateurs",
+    "Optimiser les moyens pour améliorer la performance et la qualité des services et pour le public",
+    "Capacité rédactionnelle",
+    "Grande capacité de travail",
+    "Sens du service public et des responsabilités",
+    "Capacité de gérer l'urgence et les priorités",
+    "Autonomie et esprit d'initiative",
+    "Goût des relations humaines et des capacités relationnelles",
+    "Ecoute, diplomatie et pédagogie",
+    "Initiative et force de proposition",
+    "Efficacité, rigueur et réactivité",
+    "Sens de l'écoute et de la communication",
+    "Respect de la confidentialité",
+    "Capacité à rendre compte",
+    "Sens de l'humilité, de l'objectivité et de la remise en question",
+    "Respect de la hiérarchie"
+  ],
+  "specialCommitments": null,
+  "title": "Directeur de l'enseignement à Lifou",
+  "totalJobOpenings": 1,
+  "validThrough": "2027-01-01",
+  "workHours": null,
+  "champs_open_data": 11,
+  "employeur_sigle": "PIL",
+  "collectivite": "Province des îles Loyauté",
+  "direction": "PROVINCE DES ILES LOYAUTE",
+  "direction_source": "source",
+  "employeur_source": "source",
+  "famille_respnc": "Pilotage",
+  "famille_source": "respnc",
+  "famille_score": 0.902,
+  "dossier": "pilotage"
+}
