@@ -1,0 +1,190 @@
+{
+  "additionalType": {
+    "corpsDomaine": "Attaché",
+    "direction": "DIRECTION DU TRAVAIL, DE L'EMPLOI ET DE LA FORMATION PROFESSIONNELLE",
+    "uniteOrganisationnelle": "Service des affaires juridiques",
+    "nbAgentsEncadres": 0,
+    "superieurHierarchique": "Directeur de la DTEFP",
+    "placeOrganigramme": null,
+    "relationsFonctionnelles": [
+      "Services de la DTEFP",
+      "Gouvernement de la Nouvelle-Calédonie",
+      "Organisation internationale du Travail (OIT)",
+      "Instances législatives et consultatives (CDS, CESE, Conseil d'Etat, Congrès...)",
+      "Instances paritaires (CDS, CCT)"
+    ],
+    "informationsLibres": [
+      {
+        "@type": "PropertyValue",
+        "name": "Caractéristiques particulières de l'emploi",
+        "value": "Poste en open-space et éligible au télétravail"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Service recruteur",
+        "value": "SERVICE DES AFFAIRES JURIDIQUES"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Interlocuteur",
+        "value": "M. Philippe MARTIN, directeur"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Service RH de la collectivité",
+        "value": "la direction des ressources humaines et de la fonction publique de Nouvelle Calédonie"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Adresse de dépôt du dossier",
+        "value": "Bureaux 106 et 107 - Section recrutement - DRHFPNC - Centre administratif Jacques Iékawé - 1er étage - 18 avenue Paul Doumer - Centre-ville de Nouméa"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Adresse postale",
+        "value": "B.P M2 - 98849 Nouméa cedex"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Courriel de la collectivité",
+        "value": "drhfpnc.recrutement@gouv.nc"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Fiche d'emploi générique RESPNC",
+        "value": "https://drhfpnc.gouv.nc/sites/default/files/atoms/files/12953462.PDF"
+      }
+    ]
+  },
+  "alternateName": null,
+  "description": "Au sein du service des affaires juridiques, le juriste est notamment chargé de : \n- Participer à l'analyse, à l'élaboration et à la mise à jour des normes du droit du travail et de la formation professionnelle ; \n- Contribuer à la défense des intérêts de la direction et plus généralement, du gouvernement, par la gestion des précontentieux et contentieux ;\n- Apporter une expertise juridique auprès des services et de la direction ;\n- Accompagner la mise en œuvre du dialogue social et de la représentativité ;\n- Participer à l'accessibilité et à la diffusion du droit du travail et de la formation professionnelle en Nouvelle-Calédonie.",
+  "disambiguatingDescription": "Poste de juriste au sein du service des affaires juridiques de la DTEFP, chargé de l'analyse, de l'élaboration des normes juridiques, de la gestion du contentieux et du conseil juridique.",
+  "identifier": "26-67146/MPRH",
+  "image": null,
+  "mainEntityOfPage": null,
+  "name": "Juriste",
+  "owner": {
+    "@type": "Organization",
+    "name": "Nouvelle-Calédonie"
+  },
+  "potentialAction": null,
+  "sameAs": null,
+  "subjectOf": null,
+  "url": null,
+  "@context": "https://schema.org",
+  "@type": "JobPosting",
+  "applicantLocationRequirements": {
+    "@type": "Schedule",
+    "name": "Nouméa",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": null,
+      "addressLocality": "Nouméa",
+      "addressRegion": "Province Sud",
+      "addressCountry": "NC",
+      "province": "province Sud"
+    }
+  },
+  "applicationContact": {
+    "@type": "ContactPoint",
+    "telephone": "27.55.72",
+    "email": "philippe.martin@gouv.nc"
+  },
+  "baseSalary": null,
+  "datePosted": "2026-12-11",
+  "directApply": false,
+  "educationRequirements": {
+    "credentialCategory": "Diplôme en droit",
+    "competencyRequired": [
+      "Connaissance du droit du travail et du droit social de la Nouvelle-Calédonie",
+      "Maîtrise de l'organisation et du fonctionnement institutionnel de la Nouvelle-Calédonie",
+      "Maîtrise de la hiérarchie des normes et du principe de la spécialité législative."
+    ]
+  },
+  "eligibilityToWorkRequirement": null,
+  "employerOverview": "La direction du travail, de l'emploi et de la formation professionnelle (DTEFP) a pour mission, sous l'autorité du secrétaire général du gouvernement, de mettre en œuvre les politiques publiques de la collectivité relatives au travail, à l'emploi, à la formation et à la certification professionnelles. Elle est organisée en 5 services : \"emploi et formation \", \"inspection et relations de travail \", \"affaires juridiques\" , \"réseau information, insertion, formation et emploi (RIIFE)-observatoire de l'emploi et de la formation\" et \"appui\". \nLe service des affaires juridiques assure notamment :\n- la rédaction et la présentation des rapports annuels à l'organisation internationale du travail ainsi que le traitement et le suivi des questions et saisines directes ;\n- l'analyse, l'élaboration et l'adaptation des normes juridiques relatives à l'emploi, au travail et à la formation professionnelle ;\n- les études, les analyses juridiques ;\n- le traitement et le suivi du contentieux et du précontentieux ;\n- la mise en œuvre des procédures d'extension ou d'élargissement des accords collectifs et du contrôle de leur légalité...",
+  "employmentType": "FULL_TIME",
+  "employmentUnit": {
+    "@type": "OrganizationalUnit",
+    "name": "Service des affaires juridiques",
+    "url": null,
+    "logo": null
+  },
+  "estimatedSalary": null,
+  "experienceInPlaceOfEducation": null,
+  "experienceRequirements": null,
+  "hiringOrganization": {
+    "@type": "Organization",
+    "name": "Nouvelle-Calédonie"
+  },
+  "incentiveCompensation": null,
+  "industry": "Service public",
+  "jobBenefits": null,
+  "jobDuration": null,
+  "jobImmediateStart": true,
+  "jobLocation": {
+    "@type": "Place",
+    "name": "DTEFP - Service des affaires juridiques",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": null,
+      "addressLocality": "Nouméa",
+      "addressRegion": "Province Sud",
+      "addressCountry": "NC",
+      "province": "province Sud",
+      "postalCode": "98800"
+    }
+  },
+  "jobLocationType": null,
+  "jobStartDate": "Immédiatement",
+  "occupationalCategory": [
+    "Ingénierie juridique"
+  ],
+  "physicalRequirement": null,
+  "qualifications": null,
+  "relevantOccupation": {
+    "@type": "Occupation",
+    "name": "Chargé d'études juridiques"
+  },
+  "responsibilities": [
+    "Production normative : rédaction de projets de lois du pays, délibérations, arrêtés, conventions et suivi jusqu'à leur adoption",
+    "Gestion du contentieux : rédaction des écritures contentieuses et précontentieuses de la direction, suivi des procédures devant les juridictions administratives ou judiciaires et représentation du gouvernement aux audiences",
+    "Expertise : élaboration de notes et études juridiques, réponses aux diverses sollicitations d'ordre juridique et veille juridique",
+    "Relations internationales : élaboration des rapports annuels destinés à l'Organisation internationale du Travail (OIT)",
+    "Dialogue social : mise en œuvre de la mesure de la représentativité syndicale et de la procédure d'extension des accords et avenants issus de la négociation collective",
+    "Diffusion du droit : consolidation continue de la réglementation en ligne (code du travail numérique et conventions de branche), conception et mise à jour de supports de diffusion et de simplification du droit du travail destinés au grand public.",
+    "Participation aux travaux des différentes instances consultées ou associées au processus législatif (CDS, CESE, Conseil d'Etat, Congrès...)",
+    "Suivi de la composition des instances paritaires (notamment CDS et  CCT) et secrétariat de la CCT",
+    "Animation de causeries, ateliers, conférences sur le droit du travail."
+  ],
+  "salaryCurrency": "XPF",
+  "securityClearanceRequirement": null,
+  "sensoryRequirement": null,
+  "skills": [
+    "Qualité rédactionnelle",
+    "Aptitude à traduire des orientations de fond en textes juridiques",
+    "Force de proposition et recherche de solutions juridiques innovantes",
+    "Notions de légistique",
+    "Respect des délais procéduraux",
+    "Capacité de recherche et d'analyse approfondie",
+    "Aisance avec les outils bureautiques.",
+    "Grande rigueur, sens de l'organisation et de la priorisation",
+    "Réactivité et gestion des urgences",
+    "Esprit d'équipe et sens du contact."
+  ],
+  "specialCommitments": "Poste en open-space et éligible au télétravail",
+  "title": "Juriste",
+  "totalJobOpenings": 1,
+  "validThrough": "2027-01-01",
+  "workHours": null,
+  "champs_open_data": 26,
+  "employeur_sigle": "DTEFP",
+  "collectivite": "Nouvelle-Calédonie",
+  "direction": "DIRECTION DU TRAVAIL, DE L'EMPLOI ET DE LA FORMATION PROFESSIONNELLE",
+  "direction_source": "source",
+  "employeur_source": "source",
+  "famille_respnc": "Ingénierie juridique",
+  "famille_source": "respnc",
+  "famille_score": 1.0,
+  "dossier": "ingenierie-juridique"
+}
