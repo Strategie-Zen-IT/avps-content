@@ -4,10 +4,11 @@
     "direction": "VICE-RECTORAT",
     "uniteOrganisationnelle": "Collège Paï-Kaleone-Hienghène",
     "nbAgentsEncadres": 0,
-    "superieurHierarchique": "Madame Marie LELEU, coordinatrice infirmière au vice-rectorat de la Nouvelle-Calédonie",
+    "superieurHierarchique": null,
     "placeOrganigramme": null,
     "relationsFonctionnelles": [
-      "Membres de la communauté éducative"
+      "Membres de la communauté éducative",
+      "Secteur de la santé"
     ],
     "informationsLibres": [
       {
@@ -32,9 +33,9 @@
       }
     ]
   },
-  "alternateName": "Infirmier(e) scolaire",
-  "description": "L'infirmier(e), dans le cadre de son rôle relationnel, technique et éducatif, accueille tout élève qui le sollicite pour quelque motif que ce soit y compris d'ordre relationnel ou psychologique, dès lors qu'il y a une incidence sur sa santé ou sa scolarité.",
-  "disambiguatingDescription": "Poste d'infirmier(e) scolaire au Collège Paï-Kaleone-Hienghène sous l'autorité du Vice-rectorat de la Nouvelle-Calédonie.",
+  "alternateName": null,
+  "description": "L'infirmier(e) scolaire, dans le cadre de son rôle relationnel, technique et éducatif, accueille tout élève qui le sollicite pour quelque motif que ce soit y compris d'ordre relationnel ou psychologique, dès lors qu'il y a une incidence sur sa santé ou sa scolarité.",
+  "disambiguatingDescription": null,
   "identifier": "26-1703",
   "image": null,
   "mainEntityOfPage": null,
@@ -51,14 +52,14 @@
   "@type": "JobPosting",
   "applicantLocationRequirements": {
     "@type": "AreaServed",
-    "name": "Vice-rectorat de la Nouvelle-Calédonie",
+    "name": "Collège Paï-Kaleone-Hienghène",
     "address": {
       "@type": "PostalAddress",
-      "streetAddress": "22 rue Dézarnaulds",
-      "addressLocality": "Nouméa",
-      "addressRegion": "Province Sud",
+      "streetAddress": null,
+      "addressLocality": "Hienghène",
+      "addressRegion": "Province Nord",
       "addressCountry": "NC",
-      "province": "province Sud"
+      "province": "province Nord"
     }
   },
   "applicationContact": {
@@ -82,7 +83,7 @@
     ]
   },
   "eligibilityToWorkRequirement": "Durée de résidence exigée pour le recrutement sur titre au moins égale à 5 ans",
-  "employerOverview": "Vice-rectorat de la Nouvelle-Calédonie - Direction générale des enseignements (DGE)",
+  "employerOverview": null,
   "employmentType": "FULL_TIME",
   "employmentUnit": {
     "@type": "OrganizationalUnit",
@@ -92,13 +93,13 @@
   },
   "estimatedSalary": null,
   "experienceInPlaceOfEducation": null,
-  "experienceRequirements": "Non spécifié",
+  "experienceRequirements": null,
   "hiringOrganization": {
     "@type": "Organization",
     "name": "Vice-rectorat"
   },
   "incentiveCompensation": null,
-  "industry": "Santé publique soins",
+  "industry": "Éducation",
   "jobBenefits": null,
   "jobDuration": null,
   "jobImmediateStart": false,
@@ -107,7 +108,7 @@
     "name": "Collège Paï-Kaleone-Hienghène",
     "address": {
       "@type": "PostalAddress",
-      "streetAddress": "Hienghène",
+      "streetAddress": null,
       "addressLocality": "Hienghène",
       "addressRegion": "Province Nord",
       "addressCountry": "NC",
@@ -118,10 +119,11 @@
   "jobLocationType": null,
   "jobStartDate": "2027-02-12",
   "occupationalCategory": [
-    "Santé publique soins"
+    "Santé publique soins",
+    "Education"
   ],
   "physicalRequirement": null,
-  "qualifications": "Permis B obligatoire, Formation PSC1 requise ou engagement à l'être dans l'année du recrutement",
+  "qualifications": "Permis B obligatoire, Formation PSC1 requise",
   "relevantOccupation": {
     "@type": "Occupation",
     "name": "Personnels paramédicaux"
@@ -137,7 +139,7 @@
     "Exerce son activité en partenariat avec tous les membres de la communauté éducative",
     "Favorise les apprentissages, le projet personnel et la réussite scolaire de l'élève et veille à son bien-être et à son épanouissement"
   ],
-  "salaryCurrency": "XPF",
+  "salaryCurrency": null,
   "securityClearanceRequirement": null,
   "sensoryRequirement": null,
   "skills": [
@@ -159,7 +161,7 @@
   "specialCommitments": null,
   "title": "Infimier(e) scolaire au collège Paï-Kaleone",
   "totalJobOpenings": 4,
-  "validThrough": "2026-12-04",
+  "validThrough": "2027-01-08",
   "workHours": null,
   "champs_open_data": 9,
   "employeur_sigle": "VR",
