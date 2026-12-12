@@ -1,0 +1,175 @@
+{
+  "additionalType": {
+    "corpsDomaine": "Emploi fonctionnel",
+    "direction": "NOUVELLE-CALEDONIE",
+    "uniteOrganisationnelle": null,
+    "nbAgentsEncadres": 0,
+    "superieurHierarchique": "Président de l'Autorité",
+    "placeOrganigramme": null,
+    "relationsFonctionnelles": [
+      "Service d'instruction de l'ACNC",
+      "Rapporteure générale",
+      "Haute Autorité pour la transparence de la vie publique"
+    ],
+    "informationsLibres": [
+      {
+        "@type": "PropertyValue",
+        "name": "Autorité de nomination",
+        "value": "Gouvernement de la Nouvelle-Calédonie"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Conditions de nomination",
+        "value": "Nommés pour un mandat de 5 ans par arrêté du gouvernement après une audition publique des candidats proposés par le gouvernement et approuvé par le congrès dans le cadre d'un avis adopté à la majorité des 3/5 des suffrages exprimés. Mandat renouvelable une seule fois."
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Incompatibilités",
+        "value": "Incompatible avec tout mandat électif et toute détention, directe ou indirecte, d'intérêts dans une entreprise du secteur dont ladite autorité assure la régulation. Incompatible avec l'exercice de tout autre emploi public de la Nouvelle-Calédonie, des provinces et des communes de la Nouvelle-Calédonie ainsi que de leurs établissements publics."
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Obligations déclaratives",
+        "value": "Déclaration de situation patrimoniale et déclaration d'intérêts à adresser au président de la Haute Autorité pour la transparence de la vie publique dans les deux mois qui suivent l'entrée en fonctions."
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Service RH de la collectivité",
+        "value": "la direction des ressources humaines et de la fonction publique de Nouvelle Calédonie"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Adresse de dépôt du dossier",
+        "value": "Bureaux 106 et 107 - Section recrutement - DRHFPNC - Centre administratif Jacques Iékawé - 1er étage - 18 avenue Paul Doumer - Centre-ville de Nouméa"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Adresse postale",
+        "value": "B.P M2 - 98849 Nouméa cedex"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Courriel de la collectivité",
+        "value": "drhfpnc.recrutement@gouv.nc"
+      }
+    ]
+  },
+  "alternateName": "Membre du collège de l'ACNC",
+  "description": "L'ACNC est une autorité administrative indépendante, créée par la loi du pays du 24 avril 2014 chargée de veiller au libre jeu de la concurrence sur l'ensemble des marchés calédoniens. Les membres non-permanents participent aux séances collégiales de l'ACNC qui se déroulent, en moyenne, 1 à 2 fois par mois. Ils préparent les séances en prenant connaissance du dossier transmis par le service de la procédure, apportent leur expertise au cours de la séance pour aboutir à une décision collégiale et contribuent à l'amélioration de la rédaction des avis et décisions.",
+  "disambiguatingDescription": "Recrutement d'un membre non permanent pour le collège de l'Autorité de la concurrence de la Nouvelle-Calédonie pour un mandat de 5 ans.",
+  "identifier": "26-1889",
+  "image": null,
+  "mainEntityOfPage": null,
+  "name": "Membre non permanent de l'Autorité de la concurrence de la Nouvelle-Calédonie (ACNC)",
+  "owner": {
+    "@type": "Organization",
+    "name": "Nouvelle-Calédonie"
+  },
+  "potentialAction": null,
+  "sameAs": null,
+  "subjectOf": null,
+  "url": null,
+  "@context": "https://schema.org",
+  "@type": "JobPosting",
+  "applicantLocationRequirements": {
+    "@type": "Schedule",
+    "name": "Nouméa",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": null,
+      "addressLocality": "Nouméa",
+      "addressRegion": "Province Sud",
+      "addressCountry": "NC",
+      "province": "province Sud"
+    }
+  },
+  "applicationContact": {
+    "@type": "ContactPoint",
+    "telephone": "25.14.03",
+    "email": "wchaiehloudj@autorite-concurrence.nc"
+  },
+  "baseSalary": null,
+  "datePosted": "2026-12-11",
+  "directApply": false,
+  "educationRequirements": {
+    "credentialCategory": "Expérience significative en matière juridique ou économique",
+    "competencyRequired": [
+      "Expertise juridique",
+      "Expertise économique",
+      "Régulation de la concurrence"
+    ]
+  },
+  "eligibilityToWorkRequirement": "Incompatibilité avec tout mandat électif et tout emploi public en Nouvelle-Calédonie",
+  "employerOverview": "L'ACNC est une autorité administrative indépendante chargée de veiller au libre jeu de la concurrence sur l'ensemble des marchés calédoniens à travers des missions consultatives, préventives, répressives et informatives.",
+  "employmentType": "PART_TIME",
+  "employmentUnit": {
+    "@type": "OrganizationalUnit",
+    "name": "Collège de l'ACNC",
+    "url": null,
+    "logo": null
+  },
+  "estimatedSalary": null,
+  "experienceInPlaceOfEducation": true,
+  "experienceRequirements": "Expérience significative en matière juridique ou économique.",
+  "hiringOrganization": {
+    "@type": "Organization",
+    "name": "Nouvelle-Calédonie"
+  },
+  "incentiveCompensation": "Chaque participation à une séance de l'ACNC ouvre droit à une indemnité de vacation dans les conditions fixées par la réglementation en vigueur.",
+  "industry": "Service public",
+  "jobBenefits": "Indemnités de vacation par séance",
+  "jobDuration": "Mandat de 5 ans",
+  "jobImmediateStart": true,
+  "jobLocation": {
+    "@type": "Place",
+    "name": "Collège de l'ACNC",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "18 avenue Paul Doumer",
+      "addressLocality": "Nouméa",
+      "addressRegion": "Province Sud",
+      "addressCountry": "NC",
+      "province": "province Sud",
+      "postalCode": "98800"
+    }
+  },
+  "jobLocationType": null,
+  "jobStartDate": "Immédiatement",
+  "occupationalCategory": [
+    "Administration générale",
+    "Ingénierie juridique"
+  ],
+  "physicalRequirement": null,
+  "qualifications": null,
+  "relevantOccupation": null,
+  "responsibilities": [
+    "Participer aux séances collégiales de l'ACNC qui se déroulent en moyenne 1 à 2 fois par mois",
+    "Préparer les séances en prenant connaissance du dossier transmis par le service de la procédure",
+    "Apporter son expertise au cours de la séance pour aboutir à une décision collégiale",
+    "Contribuer à l'amélioration de la rédaction des avis et décisions de l'ACNC préparés par le président de l'Autorité"
+  ],
+  "salaryCurrency": "XPF",
+  "securityClearanceRequirement": null,
+  "sensoryRequirement": null,
+  "skills": [
+    "Analyser des dossiers juridiques et économiques complexes",
+    "Travailler en collège et de manière consensuelle",
+    "Rédiger des avis et décisions",
+    "Faire preuve d'indépendance et d'impartialité",
+    "Respecter la déontologie et la confidentialité des débats"
+  ],
+  "specialCommitments": "Soumis à des obligations déclaratives de situation patrimoniale et d'intérêts auprès de la HATVP",
+  "title": "Membre non permanent de l'Autorité de la concurrence de la Nouvelle-Calédonie (ACNC)",
+  "totalJobOpenings": 1,
+  "validThrough": "2027-01-01",
+  "workHours": "Séances collégiales 1 à 2 fois par mois",
+  "champs_open_data": 11,
+  "employeur_sigle": "NC",
+  "collectivite": "Nouvelle-Calédonie",
+  "direction": "NOUVELLE-CALEDONIE",
+  "direction_source": "source",
+  "employeur_source": "source",
+  "famille_respnc": "Administration générale",
+  "famille_source": "gemini",
+  "dossier": "administration-generale"
+}
