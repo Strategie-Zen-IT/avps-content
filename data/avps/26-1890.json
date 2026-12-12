@@ -1,0 +1,175 @@
+{
+  "additionalType": {
+    "corpsDomaine": "Attaché / ACDP-Grille rémunération 4-Diplôme niveau II",
+    "direction": "CABINET DU MAIRE",
+    "uniteOrganisationnelle": null,
+    "nbAgentsEncadres": 0,
+    "superieurHierarchique": "Maire",
+    "placeOrganigramme": "Placé sous l'autorité directe du Maire",
+    "relationsFonctionnelles": [
+      "Secrétaire général",
+      "Adjoints",
+      "Conseillers municipaux",
+      "Autorités coutumières",
+      "Institutions",
+      "Partenaires"
+    ],
+    "informationsLibres": [
+      {
+        "@type": "PropertyValue",
+        "name": "Catégorie",
+        "value": "Catégorie A"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Statut du poste",
+        "value": "Agent contractuel de droit public (ACDP)"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Durée de l'engagement",
+        "value": "Engagement en qualité d'ACDP pour une durée de 3 ans, renouvelable dans la limite de 6 ans, sans pouvoir excéder la fin du mandat du Maire en exercice."
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Grille de rémunération",
+        "value": "Grille de rémunération 4 – délibération n° 182 du 4 novembre 2021"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Fiche d'emploi générique RESPNC",
+        "value": "https://drhfpnc.gouv.nc/sites/default/files/atoms/files/12957714.PDF"
+      }
+    ]
+  },
+  "alternateName": null,
+  "description": "Placé sous l'autorité directe du Maire, il assiste et conseille le Maire dans l'exercice de ses fonctions. Il prépare ses décisions, ses interventions et ses déplacements, et suit la mise en œuvre du programme de mandat. Il travaille en étroite collaboration avec le secrétaire général. Il n'exerce aucune autorité hiérarchique sur les services municipaux, qui relèvent du secrétariat général.",
+  "disambiguatingDescription": "Emploi de cabinet créé par la délibération n° 95/12/2026 du 9 décembre 2026.",
+  "identifier": "26-1890",
+  "image": null,
+  "mainEntityOfPage": null,
+  "name": "Directeur du cabinet du maire",
+  "owner": {
+    "@type": "Organization",
+    "name": "Commune de Canala"
+  },
+  "potentialAction": null,
+  "sameAs": null,
+  "subjectOf": null,
+  "url": null,
+  "@context": "https://schema.org",
+  "@type": "JobPosting",
+  "applicantLocationRequirements": null,
+  "applicationContact": {
+    "@type": "ContactPoint",
+    "telephone": "42.31.09",
+    "email": "accueil@mairie-canala.nc"
+  },
+  "baseSalary": null,
+  "datePosted": "2026-12-11",
+  "directApply": false,
+  "educationRequirements": {
+    "credentialCategory": "Bac+3",
+    "competencyRequired": [
+      "Bonne connaissance des instances et réseaux coutumiers de Canala",
+      "Maîtrise de la langue xârâcùù",
+      "Bonne connaissance du fonctionnement des communes de Nouvelle-Calédonie et du code des communes",
+      "Bonne connaissance de l'organisation institutionnelle de la Nouvelle-Calédonie et de l'organisation coutumière",
+      "Connaissance des processus de décision administratifs et politiques",
+      "Connaissance des techniques de communication, des relations avec la presse et des règles du protocole"
+    ]
+  },
+  "eligibilityToWorkRequirement": null,
+  "employerOverview": null,
+  "employmentType": "TEMPORARY",
+  "employmentUnit": {
+    "@type": "OrganizationalUnit",
+    "name": "COMMUNE DE CANALA",
+    "url": null,
+    "logo": null
+  },
+  "estimatedSalary": null,
+  "experienceInPlaceOfEducation": true,
+  "experienceRequirements": "Expérience significative de direction ou d'encadrement exigé à défaut de diplôme de niveau Bac + 3 minimum.",
+  "hiringOrganization": {
+    "@type": "Organization",
+    "name": "Commune de Canala"
+  },
+  "incentiveCompensation": null,
+  "industry": "Service public",
+  "jobBenefits": "Rémunération selon les fonctions, la qualification et l'expérience (grille de rémunération 4 – délibération n° 182 du 4 novembre 2021).",
+  "jobDuration": "3 ans renouvelable dans la limite de 6 ans",
+  "jobImmediateStart": true,
+  "jobLocation": {
+    "@type": "Place",
+    "name": "MAIRIE DE CANALA",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "1, rue Marcel NONNARO",
+      "addressLocality": "Canala",
+      "addressRegion": "Province Nord",
+      "addressCountry": "NC",
+      "province": "province Nord",
+      "postalCode": "98813"
+    }
+  },
+  "jobLocationType": null,
+  "jobStartDate": "Immédiatement",
+  "occupationalCategory": [
+    "Administration générale",
+    "Pilotage",
+    "Communication"
+  ],
+  "physicalRequirement": null,
+  "qualifications": "Permis B obligatoire.",
+  "relevantOccupation": {
+    "@type": "Occupation",
+    "name": "Directeur de cabinet du Maire"
+  },
+  "responsibilities": [
+    "Conseil au Maire sur les dossiers stratégiques, sensibles et à enjeux ; alerte et proposition de réponses",
+    "Préparation des décisions, notes, interventions, rendez-vous et déplacements du Maire",
+    "Suivi de la mise en œuvre du programme de mandat : traduction en plan d'actions, suivi de l'avancement, préparation des bilans et points d'étape",
+    "Organisation de points réguliers avec le secrétaire général pour le suivi des dossiers",
+    "Organisation de l'interface entre le Maire, les adjoints et les conseillers municipaux",
+    "Organisation de l'accueil et du traitement des demandes des administrés adressées au Maire",
+    "Entretien des relations avec les autorités coutumières, les institutions et les partenaires",
+    "Représentation du Maire, à sa demande, dans certaines réunions",
+    "Gestion de l'agenda et du courrier du Maire, en lien avec son secrétariat",
+    "Organisation du protocole, des cérémonies, des réceptions et des déplacements officiels",
+    "Coordination de la communication du Maire : discours, interventions publiques, relations avec la presse"
+  ],
+  "salaryCurrency": "XPF",
+  "securityClearanceRequirement": null,
+  "sensoryRequirement": null,
+  "skills": [
+    "Conseiller, aider à la décision et identifier les situations à enjeux",
+    "Rédiger notes, discours et courriers",
+    "S'exprimer en public",
+    "Organiser cérémonies, réceptions et événements",
+    "Gérer les priorités et les urgences",
+    "Maîtriser les outils bureautiques et numériques",
+    "Travailler en transversalité",
+    "Sens politique, loyauté et discrétion absolue",
+    "Sens relationnel, diplomatie et capacité d'écoute",
+    "Autonomie, réactivité et grande disponibilité",
+    "Organisation et rigueur",
+    "Sens du service public",
+    "Capacité d'anticipation"
+  ],
+  "specialCommitments": "Respect strict de la confidentialité et discrétion absolue sur les dossiers traités.",
+  "title": "Directeur du cabinet du maire",
+  "totalJobOpenings": 1,
+  "validThrough": "2027-01-08",
+  "workHours": "Horaires variables liés à l'agenda du Maire : réunions et manifestations en soirée, les week-ends et jours fériés ; déplacements dans la commune et en Nouvelle-Calédonie.",
+  "champs_open_data": 7,
+  "employeur_sigle": "COMMUNE-DE-CANALA",
+  "collectivite": "Commune de Canala",
+  "direction": "CABINET DU MAIRE",
+  "direction_source": "document",
+  "employeur_source": "document",
+  "famille_respnc": "Pilotage",
+  "famille_source": "respnc",
+  "famille_score": 0.815,
+  "dossier": "pilotage"
+}
