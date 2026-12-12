@@ -1,0 +1,172 @@
+{
+  "additionalType": {
+    "corpsDomaine": "Emploi fonctionnel",
+    "direction": "PROVINCE DES ILES LOYAUTE",
+    "uniteOrganisationnelle": null,
+    "nbAgentsEncadres": 0,
+    "superieurHierarchique": "Directeur de la direction de l’équipement et de l’aménagement",
+    "placeOrganigramme": null,
+    "relationsFonctionnelles": [],
+    "informationsLibres": [
+      {
+        "@type": "PropertyValue",
+        "name": "Durée de résidence exigée pour le recrutement sur titre",
+        "value": null
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Service RH de la collectivité",
+        "value": "la direction de l'administration générale de la province des îles Loyauté, service des RH"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Adresse de dépôt du dossier",
+        "value": "Hôtel de la province des îles Loyauté à Wé - Lifou"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Adresse postale",
+        "value": "BP 50 - 98820 WE LIFOU"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Courriel de la collectivité",
+        "value": "dag-recrutement@loyalty.nc"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Fiche d'emploi générique RESPNC",
+        "value": "https://drhfpnc.gouv.nc/sites/default/files/atoms/files/12957714.PDF"
+      }
+    ]
+  },
+  "alternateName": null,
+  "description": "L’exécutif provincial a fixé la feuille de route de la mandature 2026-2031 autour du pacte de convergence et du plan stratégique pour socle opérationnel. Dans ce cadre, la direction de l’aménagement et de l’équipement contribue directement aux infrastructures de mobilité inter-îles et à une programmation des investissements soutenables.",
+  "disambiguatingDescription": null,
+  "identifier": "26-1856",
+  "image": null,
+  "mainEntityOfPage": null,
+  "name": "Directeur adjoint de l'aménagement et l'équipement à Lifou",
+  "owner": {
+    "@type": "Organization",
+    "name": "Province des îles Loyauté",
+    "url": "http://www.province-iles.nc"
+  },
+  "potentialAction": null,
+  "sameAs": null,
+  "subjectOf": null,
+  "url": "http://www.province-iles.nc/avp",
+  "@context": "https://schema.org",
+  "@type": "JobPosting",
+  "applicantLocationRequirements": null,
+  "applicationContact": {
+    "@type": "ContactPoint",
+    "telephone": "45.51.10",
+    "email": "sec-sg@loyalty.nc"
+  },
+  "baseSalary": null,
+  "datePosted": "2026-12-11",
+  "directApply": false,
+  "educationRequirements": {
+    "credentialCategory": null,
+    "competencyRequired": [
+      "Connaissance des finances publiques et de la M52",
+      "Maîtrise de la réglementation des marchés publics en Nouvelle-Calédonie",
+      "Aptitude aux fonctions d’encadrement et de management des ressources humaines"
+    ]
+  },
+  "eligibilityToWorkRequirement": null,
+  "employerOverview": null,
+  "employmentType": "FULL_TIME",
+  "employmentUnit": null,
+  "estimatedSalary": null,
+  "experienceInPlaceOfEducation": null,
+  "experienceRequirements": null,
+  "hiringOrganization": {
+    "@type": "Organization",
+    "name": "Province des îles Loyauté",
+    "url": "http://www.province-iles.nc"
+  },
+  "incentiveCompensation": null,
+  "industry": "Service public",
+  "jobBenefits": null,
+  "jobDuration": null,
+  "jobImmediateStart": true,
+  "jobLocation": {
+    "@type": "Place",
+    "name": "Hôtel de la province des îles Loyauté",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "BP 50, Wé",
+      "addressLocality": "Lifou",
+      "addressRegion": "Province des îles Loyauté",
+      "addressCountry": "NC",
+      "province": "province des îles Loyauté",
+      "postalCode": "98820"
+    }
+  },
+  "jobLocationType": null,
+  "jobStartDate": null,
+  "occupationalCategory": [
+    "Pilotage",
+    "Infrastructures, réseaux, eaux et assainissements"
+  ],
+  "physicalRequirement": null,
+  "qualifications": null,
+  "relevantOccupation": {
+    "@type": "Occupation",
+    "name": "Directeur Adjoint"
+  },
+  "responsibilities": [
+    "Assister le directeur dans l’organisation générale de la direction",
+    "Coordonner les actions des différents services et mobiliser les responsables pour le traitement et le suivi des dossiers",
+    "Assurer le suivi de certains dossiers et plus particulièrement la gestion des effectifs, l’organisation générale des services et la mise à jour des organigrammes",
+    "Assurer le suivi financier des opérations",
+    "Contribuer à la programmation et au suivi des infrastructures de mobilité inter-îles (ports, quais, aérodromes)",
+    "Veiller à la compatibilité de la programmation des investissements avec la trajectoire de redressement financier de la collectivité",
+    "Décliner la feuille de route de la mandature 2026-2031 et le plan stratégique dans le projet de direction (objectifs, indicateurs, calendrier) et en rendre compte à l’exécutif",
+    "Assurer périodiquement les réunions avec les services afin de garantir la continuité du service public de manière optimale",
+    "Engager les mesures disciplinaires appropriées pour tout écart de conduite des agents placés sous son autorité",
+    "Suppléer le directeur en cas d’absence et d’empêchement",
+    "Coordonner et superviser les actions administratives et financières des services de la direction",
+    "Veiller au respect des procédures administratives et financières auxquelles est soumise La collectivité provinciale",
+    "Préparer, suivre financier et administratif des opérations inscrites dans les contrats de Développement",
+    "Manager le personnel du service",
+    "Mettre à jour les outils de pilotage et de communications de la direction",
+    "Rendre compte régulièrement au directeur les activités du service",
+    "Représenter la direction dans les réunions internes pour ce qui relève des affaires Financières"
+  ],
+  "salaryCurrency": null,
+  "securityClearanceRequirement": null,
+  "sensoryRequirement": null,
+  "skills": [
+    "Animer une réunion",
+    "Optimiser les moyens pour améliorer la performance et la qualité des services et pour le public",
+    "Capacité rédactionnelle",
+    "Grande capacité de travail",
+    "Sens du service public et des responsabilités",
+    "Capacité de gérer l’urgence et les priorités",
+    "Autonomie et esprit d’initiative",
+    "Goût des relations humaines et des capacités relationnelles",
+    "Efficacité, rigueur et réactivité",
+    "Sens de l’écoute et de la communication",
+    "Respect de la confidentialité",
+    "Capacité à rendre compte",
+    "Respect de la hiérarchie"
+  ],
+  "specialCommitments": null,
+  "title": "Directeur adjoint de l'aménagement et l'équipement à Lifou",
+  "totalJobOpenings": 1,
+  "validThrough": "2027-01-01",
+  "workHours": null,
+  "champs_open_data": 11,
+  "employeur_sigle": "PIL",
+  "collectivite": "Province des îles Loyauté",
+  "direction": "PROVINCE DES ILES LOYAUTE",
+  "direction_source": "source",
+  "employeur_source": "source",
+  "famille_respnc": "Pilotage",
+  "famille_source": "respnc",
+  "famille_score": 0.874,
+  "dossier": "pilotage"
+}
