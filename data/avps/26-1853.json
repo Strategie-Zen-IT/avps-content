@@ -17,11 +17,6 @@
     "informationsLibres": [
       {
         "@type": "PropertyValue",
-        "name": "Durée de résidence exigée pour le recrutement sur titre",
-        "value": null
-      },
-      {
-        "@type": "PropertyValue",
         "name": "Comportement professionnel",
         "value": "Polyvalence, Disponibilité/Mobilité/Autonomie, Autorité, Déplacements fréquents"
       },
@@ -53,8 +48,8 @@
     ]
   },
   "alternateName": null,
-  "description": "Dans le cadre des orientations de la mandature 2026-2031, la direction du développement économique est au cœur de la relance et de la refondation économique des îles. Sous la responsabilité du secrétaire général de la province des îles Loyauté, la personne retenue sera chargée de piloter la politique publique du développement économique.",
-  "disambiguatingDescription": "Poste de Directeur du développement économique pour la Province des îles Loyauté, basé à Lifou.",
+  "description": "Dans le cadre de la mandature 2026-2031, la direction du développement économique est au cœur de la relance et de la refondation économique des îles Loyauté. Sous la responsabilité du secrétaire général, le directeur sera chargé de mettre en œuvre la politique publique de développement économique et de piloter la relance et la refondation économique des îles.",
+  "disambiguatingDescription": "Poste de Directeur du développement économique au sein de la Province des îles Loyauté.",
   "identifier": "26-1853",
   "image": null,
   "mainEntityOfPage": null,
@@ -127,10 +122,11 @@
     }
   },
   "jobLocationType": null,
-  "jobStartDate": null,
+  "jobStartDate": "Immédiatement",
   "occupationalCategory": [
     "Pilotage",
-    "Finances et budget"
+    "Finances et budget",
+    "Agriculture et mer"
   ],
   "physicalRequirement": null,
   "qualifications": "Permis B",
