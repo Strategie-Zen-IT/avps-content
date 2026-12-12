@@ -46,8 +46,8 @@
     ]
   },
   "alternateName": null,
-  "description": "Dans le cadre des orientations de la mandature 2026-2031, le directeur adjoint appuie le directeur dans la relance et la refondation économique des îles.",
-  "disambiguatingDescription": "Directeur adjoint au sein de la direction du développement économique de la Province des îles Loyauté.",
+  "description": "Dans le cadre des orientations de la mandature 2026-2031, le directeur adjoint appuie le directeur dans la relance et la refondation économique des îles Loyauté.",
+  "disambiguatingDescription": "Poste de directeur adjoint au sein de la direction du développement économique de la province des îles Loyauté.",
   "identifier": "26-1846",
   "image": null,
   "mainEntityOfPage": null,
@@ -55,12 +55,12 @@
   "owner": {
     "@type": "Organization",
     "name": "Province des îles Loyauté",
-    "url": "http://www.province-iles.nc"
+    "url": "www.province-iles.nc"
   },
   "potentialAction": null,
   "sameAs": null,
   "subjectOf": null,
-  "url": "http://www.province-iles.nc/avp",
+  "url": "www.province-iles.nc/avp",
   "@context": "https://schema.org",
   "@type": "JobPosting",
   "applicantLocationRequirements": null,
@@ -96,7 +96,7 @@
   "hiringOrganization": {
     "@type": "Organization",
     "name": "Province des îles Loyauté",
-    "url": "http://www.province-iles.nc"
+    "url": "www.province-iles.nc"
   },
   "incentiveCompensation": null,
   "industry": "Service public",
@@ -105,10 +105,10 @@
   "jobImmediateStart": true,
   "jobLocation": {
     "@type": "Place",
-    "name": "Lifou",
+    "name": "Hôtel de la province des îles Loyauté",
     "address": {
       "@type": "PostalAddress",
-      "streetAddress": null,
+      "streetAddress": "BP 50",
       "addressLocality": "Lifou",
       "addressRegion": "Province des îles Loyauté",
       "addressCountry": "NC",
@@ -117,10 +117,11 @@
     }
   },
   "jobLocationType": null,
-  "jobStartDate": null,
+  "jobStartDate": "Immédiatement",
   "occupationalCategory": [
     "Administration générale",
-    "Pilotage"
+    "Développement du territoire",
+    "Finances et budget"
   ],
   "physicalRequirement": null,
   "qualifications": "Permis B",
@@ -152,7 +153,8 @@
     "Esprit d'analyse et de synthèse",
     "Capacités managériales",
     "Qualités rédactionnelles",
-    "Qualités de synthèse et de communication",
+    "Qualités de synthèse",
+    "Qualités de communication",
     "Sens des relations humaines",
     "Sens de l'initiative",
     "Aptitude au travail en équipe",
