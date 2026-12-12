@@ -1,0 +1,180 @@
+{
+  "additionalType": {
+    "corpsDomaine": "Attaché",
+    "direction": "DIRECTION DES ENTREPRISES, DE LA CONSOMMATION, DE L'ATTRACTIVITE ET DES TELECOMMUNICATIONS",
+    "uniteOrganisationnelle": "Service des activités réglementées",
+    "nbAgentsEncadres": 0,
+    "superieurHierarchique": null,
+    "placeOrganigramme": null,
+    "relationsFonctionnelles": [
+      "DECAT",
+      "Autres directions",
+      "Acteurs économiques"
+    ],
+    "informationsLibres": [
+      {
+        "@type": "PropertyValue",
+        "name": "Poste à pourvoir",
+        "value": "Vacant à partir du 01/04/2027"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Informations salaire",
+        "value": "https://drhfpnc.gouv.nc/sites/default/files/atoms/files/cag.pdf"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Service RH de la collectivité",
+        "value": "la direction des ressources humaines et de la fonction publique de Nouvelle Calédonie"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Adresse de dépôt du dossier",
+        "value": "Bureaux 106 et 107 - Section recrutement - DRHFPNC - Centre administratif Jacques Iékawé - 1er étage - 18 avenue Paul Doumer - Centre-ville de Nouméa"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Adresse postale",
+        "value": "B.P M2 - 98849 Nouméa cedex"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Courriel de la collectivité",
+        "value": "drhfpnc.recrutement@gouv.nc"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Fiche d'emploi générique RESPNC",
+        "value": "https://drhfpnc.gouv.nc/sites/default/files/atoms/files/12953412.PDF"
+      }
+    ]
+  },
+  "alternateName": null,
+  "description": "Le service des activités réglementées assure notamment :\n- l'élaboration et l'application de la réglementation relative aux professions commerciales soumises à autorisation;\n- l'instruction des demandes relatives aux agréments des entreprises et des intermédiaires d'assurance;\n- l'instruction des demandes relatives aux agréments des professions commerciales soumises à autorisation;\n- l'instruction des demandes relatives aux agréments relevant de l'économie sociale et solidaire;\n- l'instruction des demandes relatives à la validation des diplômes et expériences professionnelles conformément au répertoire de la construction concernant l'accès à l'activité professionnelle du secteur du bâtiment;\n- les inspections et le contrôle de l'ensemble des professions commerciales soumises à autorisation;\n- l'accueil et l'information des professionnels;\n- le secrétariat de la commission de tarification en assurance automobile (CTAA); \n- l'instruction des dossiers qui lui sont confiés.",
+  "disambiguatingDescription": "Inspecteur des affaires économiques au Service des activités réglementées",
+  "identifier": "26-66893/MPRH",
+  "image": null,
+  "mainEntityOfPage": null,
+  "name": "Inspecteur des affaires économiques au Service des activités réglementées",
+  "owner": {
+    "@type": "Organization",
+    "name": "Nouvelle-Calédonie"
+  },
+  "potentialAction": null,
+  "sameAs": null,
+  "subjectOf": null,
+  "url": null,
+  "@context": "https://schema.org",
+  "@type": "JobPosting",
+  "applicantLocationRequirements": null,
+  "applicationContact": {
+    "@type": "ContactPoint",
+    "telephone": null,
+    "email": "drhfpnc.recrutement@gouv.nc"
+  },
+  "baseSalary": null,
+  "datePosted": "2026-12-11",
+  "directApply": false,
+  "educationRequirements": {
+    "credentialCategory": "Bac+5",
+    "competencyRequired": [
+      "Formation supérieure en droit, économie ou sciences politiques ; un diplôme de niveau 7 (Bac +5 ou équivalent) serait apprécié",
+      "Connaissance du fonctionnement des institutions publiques, du cadre réglementaire et des procédures administratives",
+      "Capacités d'analyse juridique et d'élaboration de textes réglementaires."
+    ]
+  },
+  "eligibilityToWorkRequirement": null,
+  "employerOverview": "La direction des entreprises, de la consommation, de l'attractivité et des télécommunications est responsable de la mise en œuvre de la politique économique du gouvernement de la Nouvelle-Calédonie en matière de commerce intérieur, d'économie numérique et d'attractivité, sous réserve des attributions exercées par d'autres directions et services.\n\nElle concourt notamment à la protection de l'ordre public économique et à la dynamisation du marché intérieur par des actions de soutien, de veille et de régulation au bénéfice de l'ensemble des acteurs économiques et notamment du numérique, afin de constituer un environnement favorable au développement économique et à l'attractivité du territoire.\n\nElle a pour missions principales: la protection physique et économique des consommateurs, la régulation et le développement du marché intérieur, l'enregistrement des entreprises commerciales et des sociétés, le développement de l'économie numérique et des filières d'avenir, et l'amélioration de l'attractivité du territoire.",
+  "employmentType": "FULL_TIME",
+  "employmentUnit": {
+    "@type": "OrganizationalUnit",
+    "name": "Service des activités réglementées",
+    "url": null,
+    "logo": null
+  },
+  "estimatedSalary": null,
+  "experienceInPlaceOfEducation": null,
+  "experienceRequirements": null,
+  "hiringOrganization": {
+    "@type": "Organization",
+    "name": "Nouvelle-Calédonie"
+  },
+  "incentiveCompensation": null,
+  "industry": "Service public",
+  "jobBenefits": null,
+  "jobDuration": null,
+  "jobImmediateStart": false,
+  "jobLocation": {
+    "@type": "Place",
+    "name": "Nouméa",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": null,
+      "addressLocality": "Nouméa",
+      "addressRegion": "Province Sud",
+      "addressCountry": "NC",
+      "province": "province Sud",
+      "postalCode": "98800"
+    }
+  },
+  "jobLocationType": null,
+  "jobStartDate": "2027-04-01",
+  "occupationalCategory": [
+    "Administration générale",
+    "Fiscalité et Trésor / douanes / affaires économiques"
+  ],
+  "physicalRequirement": null,
+  "qualifications": null,
+  "relevantOccupation": {
+    "@type": "Occupation",
+    "name": "Inspecteur des affaires sanitaires et sociales"
+  },
+  "responsibilities": [
+    "Analyser les besoins, les enjeux et les évolutions des secteurs relevant du périmètre d'intervention du service",
+    "Procéder à des enquêtes et inspections dans le périmètre d'intervention du service",
+    "Participer à l'élaboration et/ou à la modification des textes législatifs et réglementaires",
+    "Traduire les orientations politiques en projets rédigés et en actes juridiques et réglementaires",
+    "Coordonner et superviser, le cas échéant, les actions de contrôle",
+    "Assurer une veille économique, réglementaire et sectorielle des professions réglementées",
+    "Assurer l'instruction de tout dossier relevant du champ de compétence du service et confié par la hiérarchie.",
+    "Participer au dialogue entre la DECAT, les autres directions et les acteurs économiques",
+    "Suivre les évolutions réglementaires susceptibles d'impacter l'activité du service",
+    "Représenter le service lors de réunions et instances partenariales externes."
+  ],
+  "salaryCurrency": "XPF",
+  "securityClearanceRequirement": null,
+  "sensoryRequirement": null,
+  "skills": [
+    "Analyser et identifier des problématiques",
+    "Conduire des études, enquêtes et travaux d'analyse",
+    "Rédiger des notes, rapports et actes administratifs",
+    "Adapter sa communication écrite et orale à différents interlocuteurs",
+    "Maîtriser les techniques de rédaction administrative",
+    "Respecter les délais et gérer les priorités.",
+    "Sens du service public",
+    "Organisation et rigueur",
+    "Autonomie",
+    "Capacité d'analyse et de synthèse",
+    "Polyvalence et adaptabilité",
+    "Prise d'initiative et force de propositions",
+    "Neutralité",
+    "Capacité de représentation",
+    "Bon relationnel et sens de l'écoute",
+    "Sens du reporting."
+  ],
+  "specialCommitments": null,
+  "title": "Inspecteur des affaires économiques au Service des activités réglementées",
+  "totalJobOpenings": 3,
+  "validThrough": "2027-01-01",
+  "workHours": null,
+  "champs_open_data": 22,
+  "employeur_sigle": "NOUVELLE-CALEDONIE",
+  "collectivite": "Nouvelle-Calédonie",
+  "direction": "DIRECTION DES ENTREPRISES, DE LA CONSOMMATION, DE L'ATTRACTIVITE ET DES TELECOMMUNICATIONS",
+  "direction_source": "source",
+  "employeur_source": "source",
+  "famille_respnc": "Santé publique inspection et contrôle",
+  "famille_source": "respnc",
+  "famille_score": 0.848,
+  "dossier": "sante-publique-inspection-et-controle"
+}
