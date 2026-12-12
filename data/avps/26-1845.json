@@ -6,15 +6,12 @@
     "nbAgentsEncadres": 0,
     "superieurHierarchique": "Responsable d'office",
     "placeOrganigramme": null,
-    "relationsFonctionnelles": [
-      "Caisse des écoles",
-      "Pôle Actions Périscolaires"
-    ],
+    "relationsFonctionnelles": [],
     "informationsLibres": [
       {
         "@type": "PropertyValue",
         "name": "Caractéristiques particulières de l'emploi",
-        "value": "Manutention de charges, station debout prolongée, horaires liés aux services des repas, exposition aux nuisances sonores."
+        "value": "Manutention de charges, station debout prolongée, horaires liés aux services des repas, exposition aux nuisances sonores"
       },
       {
         "@type": "PropertyValue",
@@ -60,14 +57,9 @@
     ]
   },
   "eligibilityToWorkRequirement": null,
-  "employerOverview": "La Caisse des Écoles de la Ville de Dumbéa est un établissement public communal de 205 agents engagé dans une mission de service public dédiée à favoriser la fréquentation des classes des établissements scolaires communaux par la mise en place de services tels que la cantine, la garderie avant et après l'école et l'accompagnement à la scolarité.",
+  "employerOverview": null,
   "employmentType": "FULL_TIME",
-  "employmentUnit": {
-    "@type": "Organization",
-    "name": "Caisse des Ecoles de Dumbéa",
-    "url": null,
-    "logo": null
-  },
+  "employmentUnit": null,
   "estimatedSalary": null,
   "experienceInPlaceOfEducation": null,
   "experienceRequirements": null,
@@ -76,7 +68,7 @@
     "name": "Caisse des Ecoles de Dumbéa"
   },
   "incentiveCompensation": null,
-  "industry": "Restauration collective / hôtellerie",
+  "industry": "Service public",
   "jobBenefits": null,
   "jobDuration": null,
   "jobImmediateStart": false,
