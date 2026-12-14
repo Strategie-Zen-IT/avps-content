@@ -14,6 +14,11 @@
     "informationsLibres": [
       {
         "@type": "PropertyValue",
+        "name": "Durée de résidence exigée pour le recrutement sur titre",
+        "value": "au moins égale à 10 ans"
+      },
+      {
+        "@type": "PropertyValue",
         "name": "Conditions de travail",
         "value": "Déplacements et télétravail possibles selon les missions occupées"
       },
@@ -38,8 +43,7 @@
   "name": "Cadre expert en comptabilité bancaire et contrôle comptable - Centre Production Bancaire",
   "owner": {
     "@type": "Organization",
-    "name": "Office des postes et télécommunications",
-    "url": "http://www.opt.nc"
+    "name": "Office des postes et télécommunications"
   },
   "potentialAction": null,
   "sameAs": null,
@@ -68,7 +72,7 @@
   "employmentType": "FULL_TIME",
   "employmentUnit": {
     "@type": "OrganizationalUnit",
-    "name": "Office des Postes et des Télécommunications",
+    "name": "Centre de Production Bancaire",
     "url": null,
     "logo": null
   },
@@ -77,8 +81,7 @@
   "experienceRequirements": "Expérience confirmée en comptabilité bancaire, idéalement d'au moins cinq ans, acquise au sein d'un établissement bancaire ou de paiement, ou en cabinet sur des missions significatives de comptabilité bancaire. Une pratique opérationnelle des rapprochements, de la justification des comptes et des arrêtés est attendue. Expérience d'une migration de système bancaire, d'une remise à niveau comptable ou d'une recette fonctionnelle serait un plus.",
   "hiringOrganization": {
     "@type": "Organization",
-    "name": "Office des postes et télécommunications",
-    "url": "http://www.opt.nc"
+    "name": "Office des postes et télécommunications"
   },
   "incentiveCompensation": null,
   "industry": "Service public",
@@ -99,7 +102,7 @@
     }
   },
   "jobLocationType": null,
-  "jobStartDate": null,
+  "jobStartDate": "Dès que possible",
   "occupationalCategory": [
     "Finances et budget"
   ],
@@ -111,29 +114,29 @@
   },
   "responsibilities": [
     "Fiabiliser les comptes et les écritures du périmètre bancaire, de l'opération d'origine à sa justification comptable",
-    "Analyser les anomalies complexes, leurs causes et leurs impacts ; proposer et suivre les régularisations nécessaires",
+    "Analyser les anomalies complexes, leurs causes et leurs impacts, proposer et suivre les régularisations nécessaires",
     "Structurer les contrôles comptables, les procédures et les outils de suivi de la section",
     "Apporter un appui expert aux agents et aux responsables, et contribuer à la sécurisation des évolutions du système bancaire",
     "Réaliser et coordonner techniquement les rapprochements, lettrages et états de développement des soldes des comptes internes, de transit, de compensation et des comptes de correspondants bancaires, notamment le compte Nostro",
     "Justifier les encours des comptes courants postaux (CCP) et de la Caisse nationale d'épargne (CNE), et analyser les écarts",
-    "Reconstituer les schémas comptables des chèques, virements, prélèvements, opérations monétiques et opérations sur guichets automatiques bancaires (GAB) ; vérifier leur cohérence et leur bonne exécution",
-    "Examiner les comptes de position de change et de contrevaleur dans le périmètre confié ; identifier et expliquer les écarts",
-    "Recenser et qualifier les suspens par origine, montant, ancienneté et risque ; proposer les priorités d'apurement et suivre leur résolution avec les services concernés",
+    "Reconstituer les schémas comptables des chèques, virements, prélèvements, opérations monétiques et opérations sur guichets automatiques bancaires (GAB), vérifier leur cohérence et leur bonne exécution",
+    "Examiner les comptes de position de change et de contrevaleur dans le périmètre confié, identifier et expliquer les écarts",
+    "Recenser et qualifier les suspens par origine, montant, ancienneté et risque, proposer les priorités d'apurement et suivre leur résolution avec les services concernés",
     "Investiguer les anomalies de compensation, de monétique, de GAB et de traitement comptable, en retraçant les flux et en distinguant les causes fonctionnelles, techniques et organisationnelles",
     "Préparer les écritures correctrices et les dossiers justificatifs, obtenir les validations requises et vérifier la résolution effective des écarts. Assurer la traçabilité et l'archivage des travaux",
-    "Alerter sans délai la hiérarchie sur les écarts significatifs, les contrôles non réalisés ou les situations présentant un risque comptable ou financier ; proposer des mesures de sécurisation",
+    "Alerter sans délai la hiérarchie sur les écarts significatifs, les contrôles non réalisés ou les situations présentant un risque comptable ou financier, proposer des mesures de sécurisation",
     "Préparer et fiabiliser les travaux d'arrêté mensuel et de clôture annuelle relevant du CPB, selon le calendrier défini avec l'agence comptable",
-    "Contrôler l'exhaustivité, l'exactitude et la correcte imputation des frais, commissions, intérêts et autres produits bancaires ; rapprocher les données de facturation et de comptabilité",
-    "Analyser les variations et les produits attendus non comptabilisés ; documenter les écarts et proposer les corrections dans le respect des règles de validation",
+    "Contrôler l'exhaustivité, l'exactitude et la correcte imputation des frais, commissions, intérêts et autres produits bancaires, rapprocher les données de facturation et de comptabilité",
+    "Analyser les variations et les produits attendus non comptabilisés, documenter les écarts et proposer les corrections dans le respect des règles de validation",
     "Constituer les dossiers de justification et contribuer aux réponses aux demandes de l'agence comptable, des auditeurs et des commissaires aux comptes",
     "Contribuer à la définition et à l'actualisation du plan de surveillance des comptes : contrôles, périodicité, responsabilités, seuils d'alerte et preuves à conserver",
-    "Réaliser les contrôles confiés en respectant la séparation entre préparation, validation et contrôle ; identifier les faiblesses du dispositif et suivre les actions correctrices",
-    "Rédiger, actualiser et tester les procédures et modes opératoires ; vérifier leur appropriation et leur application par l'équipe",
+    "Réaliser les contrôles confiés en respectant la séparation entre préparation, validation et contrôle, identifier les faiblesses du dispositif et suivre les actions correctrices",
+    "Rédiger, actualiser et tester les procédures et modes opératoires, vérifier leur appropriation et leur application par l'équipe",
     "Documenter les traitements manuels et les solutions de contournement, définir les contrôles associés et contribuer à leur suppression lorsqu'une solution pérenne est disponible",
-    "Traduire les besoins comptables en exigences fonctionnelles ; participer à la définition des schémas comptables et à la recette des correctifs, interfaces et nouvelles fonctionnalités",
-    "Construire les contrôles de cohérence des extractions et des états ; contribuer à l'automatisation des rapprochements et à la fiabilisation de la piste d'audit",
+    "Traduire les besoins comptables en exigences fonctionnelles, participer à la définition des schémas comptables et à la recette des correctifs, interfaces et nouvelles fonctionnalités",
+    "Construire les contrôles de cohérence des extractions et des états, contribuer à l'automatisation des rapprochements et à la fiabilisation de la piste d'audit",
     "Produire des indicateurs utiles au pilotage : comptes justifiés, suspens en nombre et montant, ancienneté des écarts, respect des échéances et réalisation des contrôles",
-    "Former et accompagner les agents sur les cas complexes ; organiser la capitalisation des connaissances et les relais techniques. Coordonner les travaux avec les appuis externes éventuellement mobilisés",
+    "Former et accompagner les agents sur les cas complexes, organiser la capitalisation des connaissances et les relais techniques. Coordonner les travaux avec les appuis externes éventuellement mobilisés",
     "Participer aux groupes de travail et comités liés au périmètre comptable",
     "Seconder le chef de section et assurer son intérim sur désignation, dans les limites des délégations accordées"
   ],
@@ -149,7 +152,7 @@
     "Capacité à rédiger des procédures applicables, à expliquer les risques et à transmettre des méthodes de travail",
     "Rigueur",
     "Intégrité et confidentialité",
-    "Autonomie et discernement",
+    "Autonomie et discernment",
     "Capacité d'analyse et de synthèse",
     "Aptitude à prioriser selon les risques et les échéances",
     "Pédagogie et coopération",
