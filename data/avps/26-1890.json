@@ -22,7 +22,7 @@
       },
       {
         "@type": "PropertyValue",
-        "name": "Statut du poste",
+        "name": "Statut",
         "value": "Agent contractuel de droit public (ACDP)"
       },
       {
@@ -44,7 +44,7 @@
   },
   "alternateName": null,
   "description": "Placé sous l'autorité directe du Maire, il assiste et conseille le Maire dans l'exercice de ses fonctions. Il prépare ses décisions, ses interventions et ses déplacements, et suit la mise en œuvre du programme de mandat. Il travaille en étroite collaboration avec le secrétaire général. Il n'exerce aucune autorité hiérarchique sur les services municipaux, qui relèvent du secrétariat général.",
-  "disambiguatingDescription": "Emploi de cabinet créé par la délibération n° 95/12/2026 du 9 décembre 2026.",
+  "disambiguatingDescription": null,
   "identifier": "26-1890",
   "image": null,
   "mainEntityOfPage": null,
@@ -82,12 +82,7 @@
   "eligibilityToWorkRequirement": null,
   "employerOverview": null,
   "employmentType": "TEMPORARY",
-  "employmentUnit": {
-    "@type": "OrganizationalUnit",
-    "name": "COMMUNE DE CANALA",
-    "url": null,
-    "logo": null
-  },
+  "employmentUnit": null,
   "estimatedSalary": null,
   "experienceInPlaceOfEducation": true,
   "experienceRequirements": "Expérience significative de direction ou d'encadrement exigé à défaut de diplôme de niveau Bac + 3 minimum.",
@@ -149,7 +144,7 @@
     "Organiser cérémonies, réceptions et événements",
     "Gérer les priorités et les urgences",
     "Maîtriser les outils bureautiques et numériques",
-    "Travailler en transversalité",
+    "Travailler en transversalité avec le secrétariat général, les services et les partenaires institutionnels",
     "Sens politique, loyauté et discrétion absolue",
     "Sens relationnel, diplomatie et capacité d'écoute",
     "Autonomie, réactivité et grande disponibilité",
