@@ -5,7 +5,7 @@
     "uniteOrganisationnelle": null,
     "nbAgentsEncadres": 14,
     "superieurHierarchique": "Chef de service",
-    "placeOrganigramme": null,
+    "placeOrganigramme": "Chef de service adjoint",
     "relationsFonctionnelles": [
       "Commission territoriale de sécurité et d'accessibilité",
       "Secours",
@@ -16,7 +16,7 @@
       {
         "@type": "PropertyValue",
         "name": "Durée de résidence exigée pour le recrutement sur titre",
-        "value": "au moins égale à 5 ans"
+        "value": "au moins égale à 10 ans"
       },
       {
         "@type": "PropertyValue",
@@ -51,8 +51,8 @@
     ]
   },
   "alternateName": "Responsable Sûreté et Anti-Malveillance",
-  "description": "Direction commune au CHT et au CHS, la direction technique et biomédicale assure la maintenance, la sécurité et la performance des installations et équipements hospitaliers. A ce titre, et dans le cadre d’une coopération entre ces deux établissements, vous intervenez en tant qu’expert en matière de prévention et référent sûreté et anti-malveillance pour les sites du CHS.",
-  "disambiguatingDescription": "Le chef de service adjoint encadre 14 agents répartis sur l’ensemble des sites du CHT.",
+  "description": "Direction commune au CHT et au CHS, la direction technique et biomédicale assure la maintenance, la sécurité et la performance des installations et équipements hospitaliers. A ce titre, et dans le cadre d'une coopération entre ces deux établissements, vous intervenez en tant qu'expert en matière de prévention et référent sûreté et anti-malveillance pour les sites du CHS.",
+  "disambiguatingDescription": "Le chef de service adjoint encadre 14 agents répartis sur l'ensemble des sites du CHT.",
   "identifier": "26-1880",
   "image": null,
   "mainEntityOfPage": null,
@@ -88,13 +88,13 @@
   "datePosted": "2026-12-11",
   "directApply": false,
   "educationRequirements": {
-    "credentialCategory": "Bac+3 ou équivalent",
+    "credentialCategory": "Bac+3 ou Bac+4 (niveau 6)",
     "competencyRequired": [
-      "Diplôme de niveau 6 dans le domaine de l’hygiène, de la sécurité ou de l’environnement",
-      "SSIAP 3 en cours de validité ou qualification supérieure type PRV2"
+      "Diplôme de niveau 6 dans le domaine de l'hygiène, de la sécurité ou de l'environnement",
+      "SSIAP 3 en cours de validité ou qualification équivalente ou supérieure type PRV2"
     ]
   },
-  "eligibilityToWorkRequirement": "Durée de résidence exigée pour le recrutement sur titre au moins égale à 5 ans",
+  "eligibilityToWorkRequirement": "Durée de résidence exigée pour le recrutement sur titre au moins égale à 10 ans",
   "employerOverview": "Direction commune au CHT et au CHS, la direction technique et biomédicale assure la maintenance, la sécurité et la performance des installations et équipements hospitaliers.",
   "employmentType": "FULL_TIME",
   "employmentUnit": {
@@ -105,14 +105,14 @@
   },
   "estimatedSalary": null,
   "experienceInPlaceOfEducation": null,
-  "experienceRequirements": "Une expérience d’au moins 5 ans dans un poste similaire en ERP est vivement souhaitée. Une expérience en tant que pompier serait appréciée.",
+  "experienceRequirements": "Une expérience d'au moins 5 ans dans un poste similaire en ERP est vivement souhaitée. Une expérience en tant que pompier serait appréciée.",
   "hiringOrganization": {
     "@type": "Organization",
     "name": "Centre hospitalier territorial \"Gaston Bourret\""
   },
   "incentiveCompensation": "Grilles indiciaires de la fonction publique de Nouvelle-Calédonie",
   "industry": "Santé",
-  "jobBenefits": null,
+  "jobBenefits": "Grilles indiciaires de la fonction publique de Nouvelle-Calédonie",
   "jobDuration": null,
   "jobImmediateStart": false,
   "jobLocation": {
@@ -135,7 +135,7 @@
     "Patrimoine bâti"
   ],
   "physicalRequirement": null,
-  "qualifications": "Permis B indispensable",
+  "qualifications": "Permis B indispensable, SSIAP 3 en cours de validité ou PRV2",
   "relevantOccupation": {
     "@type": "Occupation",
     "name": "Chargé de sécurité"
@@ -153,22 +153,29 @@
     "Mettre en place, appliquer et faire évoluer le Plan d'Organisation Interne des Secours",
     "Tenir à jour le Plan de sécurité de l'établissement",
     "Gérer l'hélistation en tant qu'informateur aéronautique (autorisations de vol des drones, etc.)",
-    "Assurer la suppléance du service en l’absence du chef de service",
-    "Gérer et affecter l’ensemble des clés de l’établissement",
-    "Assurer l’entretien et l’optimisation de la signalisation (verticale et horizontale)",
-    "Prendre en charge les missions d’aménagements extérieurs (ralentisseurs, accessibilité PMR, prévention du stationnement non autorisé, etc.)"
+    "Assurer la suppléance du service en l'absence du chef de service",
+    "Gérer et affecter l'ensemble des clés de l'établissement",
+    "Assurer l'entretien et l'optimisation de la signalisation (verticale et horizontale)",
+    "Prendre en charge les missions d'aménagements extérieurs (ralentisseurs, accessibilité PMR, prévention du stationnement non autorisé, etc.)"
   ],
   "salaryCurrency": "XPF",
   "securityClearanceRequirement": null,
   "sensoryRequirement": null,
   "skills": [
+    "Manager",
+    "Piloter",
+    "Planifier",
+    "Coordonner",
+    "Rédiger",
+    "Conseiller",
+    "Former",
+    "Qualités relationnelles",
+    "Communication",
     "Rigueur",
     "Professionnalisme",
-    "Capacité à travailler en réseau",
-    "Qualités relationnelles",
-    "Communication"
+    "Travail en réseau"
   ],
-  "specialCommitments": "Travail tournant permettant d’assurer une surveillance 24h/24 et 7jrs/7. Des interventions peuvent nécessiter une présence en dehors des jours ou heures ouvrables.",
+  "specialCommitments": "Travail tournant permettant d'assurer une surveillance 24h/24 et 7jrs/7. Des interventions peuvent nécessiter une présence en dehors des jours ou heures ouvrables. Déplacements nécessaires sur et/ou hors du Territoire.",
   "title": "Chef de service adjoint - chargé de sécurité",
   "totalJobOpenings": 4,
   "validThrough": "2027-01-01",
