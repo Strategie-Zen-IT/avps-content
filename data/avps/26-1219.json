@@ -18,7 +18,7 @@
       {
         "@type": "PropertyValue",
         "name": "Caractéristiques particulières de l'emploi",
-        "value": "Poste soumis à astreintes."
+        "value": "Poste soumis à astreintes"
       },
       {
         "@type": "PropertyValue",
@@ -37,7 +37,7 @@
   "owner": {
     "@type": "Organization",
     "name": "Province Nord",
-    "url": "www.province-nord.nc"
+    "url": "http://www.province-nord.nc"
   },
   "potentialAction": null,
   "sameAs": null,
@@ -55,7 +55,7 @@
   "datePosted": "2026-08-14",
   "directApply": false,
   "educationRequirements": {
-    "credentialCategory": "Médecin",
+    "credentialCategory": "Diplôme d'Etat de Docteur en Médecine",
     "competencyRequired": [
       "Maîtrise de la médecine générale et de l'urgence (CAMU souhaité)",
       "Connaissance en santé publique",
@@ -68,7 +68,7 @@
   "employmentUnit": {
     "@type": "OrganizationalUnit",
     "name": "PROVINCE NORD",
-    "url": "www.province-nord.nc",
+    "url": "http://www.province-nord.nc",
     "logo": null
   },
   "estimatedSalary": null,
@@ -77,10 +77,10 @@
   "hiringOrganization": {
     "@type": "Organization",
     "name": "Province Nord",
-    "url": "www.province-nord.nc"
+    "url": "http://www.province-nord.nc"
   },
   "incentiveCompensation": null,
-  "industry": "Service public",
+  "industry": "Santé",
   "jobBenefits": null,
   "jobDuration": null,
   "jobImmediateStart": true,
@@ -98,21 +98,22 @@
     }
   },
   "jobLocationType": null,
-  "jobStartDate": null,
+  "jobStartDate": "Immédiatement",
   "occupationalCategory": [
-    "Santé publique soins"
+    "Santé publique soins",
+    "Politique de santé publique"
   ],
   "physicalRequirement": null,
-  "qualifications": "Être titulaire du permis de conduire B.",
+  "qualifications": "Être titulaire du permis de conduire B",
   "relevantOccupation": {
     "@type": "Occupation",
     "name": "Médecin"
   },
   "responsibilities": [
     "Assurer la continuité de l'offre de soin au sein du centre médico-social",
-    "Médecine curative : consultations, urgences, visites en tribu",
-    "Médecine préventive : santé scolaire, PMI, dépistage tuberculose, médecin du travail et du sport, éducation pour la santé, hygiène publique",
-    "Les activités administratives : gestion des moyens en personnel et matériel, rapports, etc.",
+    "La médecine curative : consultations, urgences, visites en tribu",
+    "La médecine préventive : santé scolaire, PMI, dépistage tuberculose, médecin du travail et du sport, éducation pour la santé, hygiène publique",
+    "Les activités administratives : gestion des moyens en personnel et matériel, rapports",
     "La veille sanitaire et sociale",
     "L'établissement de partenariats extérieurs",
     "La gestion de la pharmacie de la structure",
@@ -130,11 +131,11 @@
     "Capacité d'écoute",
     "Goût du travail en équipe"
   ],
-  "specialCommitments": "Poste soumis à astreintes.",
+  "specialCommitments": "Poste soumis à astreintes",
   "title": "Médecin à Houailou",
   "totalJobOpenings": 1,
-  "validThrough": "2026-12-11",
-  "workHours": null,
+  "validThrough": "2026-12-25",
+  "workHours": "Astreintes",
   "champs_open_data": 7,
   "employeur_sigle": "PVN",
   "collectivite": "Province Nord",
