@@ -39,16 +39,16 @@
   "owner": {
     "@type": "Organization",
     "name": "Province Nord",
-    "url": "http://www.province-nord.nc"
+    "url": "www.province-nord.nc"
   },
   "potentialAction": null,
   "sameAs": null,
   "subjectOf": null,
-  "url": "http://www.province-nord.nc",
+  "url": "www.province-nord.nc",
   "@context": "https://schema.org",
   "@type": "JobPosting",
   "applicantLocationRequirements": {
-    "@type": "Area",
+    "@type": "AreaServed",
     "name": "Province-Nord",
     "address": {
       "@type": "PostalAddress",
@@ -70,6 +70,7 @@
   "educationRequirements": {
     "credentialCategory": "Capacité en orthophonie",
     "competencyRequired": [
+      "Être titulaire d'une capacité en orthophonie",
       "Connaissance de la réglementation relative à la protection sociale et des professions sanitaires",
       "Connaissance des réalités locales"
     ]
@@ -89,16 +90,16 @@
   "hiringOrganization": {
     "@type": "Organization",
     "name": "Province Nord",
-    "url": "http://www.province-nord.nc"
+    "url": "www.province-nord.nc"
   },
   "incentiveCompensation": null,
-  "industry": "Santé",
+  "industry": "Santé publique soins",
   "jobBenefits": null,
   "jobDuration": null,
   "jobImmediateStart": true,
   "jobLocation": {
     "@type": "Place",
-    "name": "Koumac",
+    "name": "Centre Mère Enfant",
     "address": {
       "@type": "PostalAddress",
       "streetAddress": null,
@@ -110,7 +111,7 @@
     }
   },
   "jobLocationType": null,
-  "jobStartDate": "Immédiatement",
+  "jobStartDate": null,
   "occupationalCategory": [
     "Santé publique soins"
   ],
@@ -143,7 +144,7 @@
   "specialCommitments": "Missions sur un secteur étendu : communes de la Côte Ouest",
   "title": "Orthophoniste (Koumac)",
   "totalJobOpenings": 1,
-  "validThrough": "2026-12-11",
+  "validThrough": "2026-12-25",
   "workHours": null,
   "champs_open_data": 7,
   "employeur_sigle": "PVN",
