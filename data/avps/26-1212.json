@@ -7,7 +7,8 @@
     "superieurHierarchique": "Directeur(trice) adjoint(e) des Affaires Sanitaires et Sociales, de la Prévention et de la Solidarité",
     "placeOrganigramme": null,
     "relationsFonctionnelles": [
-      "CMS limitrophes"
+      "CMS limitrophes",
+      "Partenariats extérieurs"
     ],
     "informationsLibres": [
       {
@@ -18,7 +19,7 @@
       {
         "@type": "PropertyValue",
         "name": "Caractéristiques particulières de l'emploi",
-        "value": "Poste soumis à astreintes."
+        "value": "Poste soumis à astreintes"
       },
       {
         "@type": "PropertyValue",
@@ -55,7 +56,7 @@
   "datePosted": "2026-08-14",
   "directApply": false,
   "educationRequirements": {
-    "credentialCategory": "Médecin",
+    "credentialCategory": "Diplôme d'Etat de docteur en médecine",
     "competencyRequired": [
       "Maîtrise de la médecine générale et de l'urgence (CAMU souhaité)",
       "Connaissance en santé publique",
@@ -82,7 +83,7 @@
   "incentiveCompensation": null,
   "industry": "Santé",
   "jobBenefits": null,
-  "jobDuration": "inférieure à 3 ans",
+  "jobDuration": null,
   "jobImmediateStart": true,
   "jobLocation": {
     "@type": "Place",
@@ -104,22 +105,22 @@
     "Santé publique soins"
   ],
   "physicalRequirement": null,
-  "qualifications": "Permis de conduire B",
+  "qualifications": "Être titulaire du permis de conduire B",
   "relevantOccupation": {
     "@type": "Occupation",
     "name": "Médecin"
   },
   "responsibilities": [
     "Assurer la continuité de l'offre de soin au sein du centre médico-social",
-    "Médecine curative : consultations, urgences, visites en tribu",
-    "Médecine préventive : santé scolaire, PMI, dépistage tuberculose, médecin du travail et du sport, éducation pour la santé, hygiène publique",
-    "Activités administratives : gestion des moyens en personnel et matériel, rapports",
-    "Veille sanitaire et sociale",
-    "Établissement de partenariats extérieurs",
-    "Gestion de la pharmacie de la structure",
-    "Participation aux actions de formation et d'animation de sécurité civile",
-    "Renfort aux CMS limitrophes essentiellement en cas de nécessité",
-    "Établir un bilan d'activité annuel"
+    "La médecine curative : consultations, urgences, visites en tribu",
+    "La médecine préventive : santé scolaire, PMI, dépistage tuberculose, médecin du travail et du sport, éducation pour la santé, hygiène publique",
+    "Les activités administratives : gestion des moyens en personnel et matériel, rapports",
+    "La veille sanitaire et sociale",
+    "L'établissement de partenariats extérieurs",
+    "La gestion de la pharmacie de la structure",
+    "La participation aux actions de formation et d'animation de sécurité civile",
+    "Le renfort aux CMS limitrophes essentiellement en cas de nécessité",
+    "Etablir un bilan d'activité annuel"
   ],
   "salaryCurrency": null,
   "securityClearanceRequirement": null,
@@ -134,8 +135,8 @@
   "specialCommitments": "Poste soumis à astreintes",
   "title": "Médecin à Touho",
   "totalJobOpenings": 1,
-  "validThrough": "2026-12-11",
-  "workHours": null,
+  "validThrough": "2026-12-25",
+  "workHours": "Astreintes",
   "champs_open_data": 7,
   "employeur_sigle": "PVN",
   "collectivite": "Province Nord",
