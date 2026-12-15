@@ -22,7 +22,12 @@
       {
         "@type": "PropertyValue",
         "name": "Régime indemnitaire",
-        "value": "Régime indemnitaire de 48 points d'INM"
+        "value": "48 points d'INM"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Durée de résidence exigée pour le recrutement sur titre",
+        "value": "Cadre socio-éducatif : au moins égale à 10 ans"
       },
       {
         "@type": "PropertyValue",
@@ -33,7 +38,7 @@
   },
   "alternateName": "Responsable de la MISU",
   "description": "Sous la responsabilité du secrétaire général, l'agent retenu anime la Mission d'Ingénierie Sociale et Urbaine (MISU) qui constitue une structure opérationnelle d'ingénierie et d'appui à la conduite de projets. Dans ce cadre, son responsable est chargé d'assurer la mise en œuvre technique et la cohérence opérationnelle des politiques publiques communales validées par l'exécutif. Il veille à la bonne coordination des projets mis en œuvre par les services de la commune et constitue un appui à la conduite des projets. Le responsable de la MISU assure également la coordination administrative et opérationnelle des instances du Conseil Local de Sécurité et de Prévention de la Délinquance (CLSPD) et des Comités Consultatifs de la commune, en lien permanent avec le secrétariat fédéral et le cabinet du maire.",
-  "disambiguatingDescription": "Responsable de la Mission d'Ingénierie Sociale Et Urbaine (MISU) - catégorie A au sein de la Mairie de Païta.",
+  "disambiguatingDescription": "Responsable de la Mission d'Ingénierie Sociale Et Urbaine (MISU) - catégorie A à la Mairie de Païta",
   "identifier": "26-1729",
   "image": null,
   "mainEntityOfPage": null,
@@ -80,7 +85,7 @@
       "Expérience avérée en gestion de projets"
     ]
   },
-  "eligibilityToWorkRequirement": "Durée de résidence exigée pour le recrutement sur titre pour le cadre socio-éducatif : au moins égale à 10 ans",
+  "eligibilityToWorkRequirement": "Durée de résidence exigée pour le recrutement sur titre : cadre socio-éducatif : au moins égale à 10 ans",
   "employerOverview": null,
   "employmentType": "FULL_TIME",
   "employmentUnit": {
@@ -96,9 +101,9 @@
     "@type": "Organization",
     "name": "Ville de Païta"
   },
-  "incentiveCompensation": "Régime indemnitaire de 48 points d'INM",
+  "incentiveCompensation": null,
   "industry": "Service public",
-  "jobBenefits": null,
+  "jobBenefits": "Régime indemnitaire de 48 points d'INM",
   "jobDuration": null,
   "jobImmediateStart": true,
   "jobLocation": {
@@ -145,7 +150,7 @@
     "Assurer une veille juridique dans les domaines précités",
     "Elaborer des outils de suivi, de pilotage et d'évaluation pour le CLSPD",
     "Contribuer à la mise en œuvre d'actions d'informations, de sensibilisations et de communication en matière de politique de prévention",
-    "Assurer l'organisation matérielle et administrative des réunions des comités consultatifs de la commune",
+    "Assurer l'organisation matérielle et administrative des réunions des comités consultatifs",
     "Assurer la fluidité des transmissions techniques opérationnelles entre les comités, le Cabinet du maire, le secrétariat général et les services communaux et faciliter la circulation d'information entre eux",
     "Accompagner le développement de la participation citoyenne et les démarches de concertation portées par la commune"
   ],
@@ -167,7 +172,7 @@
   "specialCommitments": "Grande disponibilité",
   "title": "Responsable de la mission d'ingenierie sociale et Urbaine (MISU)",
   "totalJobOpenings": 1,
-  "validThrough": "2026-12-11",
+  "validThrough": "2026-12-25",
   "workHours": null,
   "champs_open_data": 7,
   "employeur_sigle": "VILLE-DE-PAITA",
