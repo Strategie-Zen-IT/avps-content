@@ -8,20 +8,18 @@
     "placeOrganigramme": null,
     "relationsFonctionnelles": [
       "Service des infrastructures numériques (SIN)",
-      "Usagers internes",
-      "Usagers externes",
-      "Entreprises"
+      "Gouvernement de la Nouvelle-Calédonie (GNC)"
     ],
     "informationsLibres": [
       {
         "@type": "PropertyValue",
-        "name": "Durée de résidence exigée",
+        "name": "Durée de résidence exigée pour le recrutement sur titre",
         "value": "Ingénieur 1er et 2ème grade domaine informatique : au moins égale à 5 ans. Technicien 2ème grade domaine informatique : au moins égale à 10 ans."
       },
       {
         "@type": "PropertyValue",
-        "name": "Caractéristiques particulières de l'emploi",
-        "value": "Poste susceptible d'avoir une plage d'horaires étendus. Déplacement possible sur site pour intervention."
+        "name": "Modification de la date de clôture",
+        "value": "Modification de la date de clôture initialement prévue le 04/12/2026"
       },
       {
         "@type": "PropertyValue",
@@ -60,9 +58,9 @@
       }
     ]
   },
-  "alternateName": null,
+  "alternateName": "Administrateur systèmes et réseaux",
   "description": "L'administrateur réseau est responsable du maintien en condition opérationnelle du réseau informatique et de la téléphonie IP du GNC. Il assure la gestion et l'administration des équipements relatifs à ces domaines. Il contribue à l'évolution, à l'amélioration et à la sécurisation de l'infrastructure réseau.",
-  "disambiguatingDescription": null,
+  "disambiguatingDescription": "L'administrateur réseau est responsable du maintien en condition opérationnelle du réseau informatique et de la téléphonie IP du GNC. Il assure la gestion et l'administration des équipements relatifs à ces domaines. Il contribue à l'évolution, à l'amélioration et à la sécurisation de l'infrastructure réseau.",
   "identifier": "26-66405/MPRH",
   "image": null,
   "mainEntityOfPage": null,
@@ -77,7 +75,18 @@
   "url": null,
   "@context": "https://schema.org",
   "@type": "JobPosting",
-  "applicantLocationRequirements": null,
+  "applicantLocationRequirements": {
+    "@type": "Place",
+    "name": "DINUM - Ouemo",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Ouemo",
+      "addressLocality": "Nouméa",
+      "addressRegion": "Province Sud",
+      "addressCountry": "NC",
+      "province": "province Sud"
+    }
+  },
   "applicationContact": {
     "@type": "ContactPoint",
     "telephone": "27.58.88",
@@ -114,20 +123,20 @@
   "employmentType": "FULL_TIME",
   "employmentUnit": {
     "@type": "OrganizationalUnit",
-    "name": "Service infrastructures",
+    "name": "Nouvelle-Calédonie",
     "url": null,
     "logo": null
   },
   "estimatedSalary": null,
   "experienceInPlaceOfEducation": null,
-  "experienceRequirements": "Durée de résidence de 5 ans minimum pour le grade d'ingénieur ou 10 ans pour le grade de technicien.",
+  "experienceRequirements": "Expérience requise selon le grade et la durée de résidence exigée (5 ans pour Ingénieur, 10 ans pour Technicien).",
   "hiringOrganization": {
     "@type": "Organization",
     "name": "Nouvelle-Calédonie"
   },
   "incentiveCompensation": null,
   "industry": "Système d'information",
-  "jobBenefits": "Informations salaire disponibles sur le lien de la DRHFPNC",
+  "jobBenefits": null,
   "jobDuration": null,
   "jobImmediateStart": true,
   "jobLocation": {
@@ -219,7 +228,7 @@
   "title": "Administrateur Réseaux",
   "totalJobOpenings": 1,
   "validThrough": "2026-12-18",
-  "workHours": "Plage d'horaires étendus possible",
+  "workHours": "Poste susceptible d'avoir une plage d'horaires étendus",
   "champs_open_data": 27,
   "employeur_sigle": "DINUM",
   "collectivite": "Nouvelle-Calédonie",
