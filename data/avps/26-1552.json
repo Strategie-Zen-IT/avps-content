@@ -9,18 +9,25 @@
     "relationsFonctionnelles": [
       "Professionnels médicaux",
       "Professionnels paramédicaux",
-      "Professionnels éducatifs"
+      "Professionnels éducatifs",
+      "Établissements scolaires",
+      "Acteurs sanitaires et sociaux du territoire"
     ],
     "informationsLibres": [
       {
         "@type": "PropertyValue",
-        "name": "Programme",
-        "value": "Prévention en addictologie"
+        "name": "Durée de résidence exigée pour le recrutement sur titre",
+        "value": "Au moins égale à 5 ans"
       },
       {
         "@type": "PropertyValue",
         "name": "Caractéristiques particulières de l'emploi",
-        "value": "Déplacements fréquents sur l'ensemble de la Nouvelle-Calédonie (principalement en province Nord) ; Véhicule de service mis à disposition."
+        "value": "Déplacements fréquents sur l'ensemble de la Nouvelle-Calédonie (principalement en province Nord) ; Véhicule de service mis à disposition"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Programme",
+        "value": "Prévention en addictologie"
       },
       {
         "@type": "PropertyValue",
@@ -30,8 +37,8 @@
     ]
   },
   "alternateName": null,
-  "description": "Le psychologue aura pour mission la mise en œuvre des consultations DECLIC en province Nord au sein d'une équipe pluridisciplinaire et en transversalité. La consultation DECLIC du programme de prévention en addictologie offre, gratuitement et anonymement, aux jeunes consommateurs (mineurs ou majeurs jusqu'à 25 ans) et à leur entourage la possibilité d'effectuer un bilan de leurs consommations, d'obtenir information et conseil et, le cas échéant, une aide à l'arrêt de la consommation. Si nécessaire, peut être également proposé une prise en charge brève ou une orientation vers une structure spécialisée.",
-  "disambiguatingDescription": null,
+  "description": "L'agence sanitaire et sociale de la Nouvelle-Calédonie met en œuvre les programmes prioritaires de prévention et de promotion de la santé décidés par la Nouvelle-Calédonie. La consultation DECLIC du programme de prévention en addictologie offre, gratuitement et anonymement, aux jeunes consommateurs et à leur entourage la possibilité d'effectuer un bilan de leurs consommations, d'obtenir information et conseil et, le cas échéant, une aide à l'arrêt de la consommation.",
+  "disambiguatingDescription": "Psychologue itinérant pour la mise en œuvre des consultations DECLIC en province Nord au sein d'une équipe pluridisciplinaire et en transversalité.",
   "identifier": "26-1552",
   "image": null,
   "mainEntityOfPage": null,
@@ -80,20 +87,20 @@
   "employmentType": "FULL_TIME",
   "employmentUnit": {
     "@type": "OrganizationalUnit",
-    "name": "Agence sanitaire et sociale de la Nouvelle-Calédonie (ASSNC)",
+    "name": "Agence sanitaire et sociale de la Nouvelle-Calédonie",
     "url": null,
     "logo": null
   },
   "estimatedSalary": null,
   "experienceInPlaceOfEducation": null,
-  "experienceRequirements": "Expérience en addictologie souhaitable, ou expérience en éducation pour la santé, thérapie systémique familiale ou thérapies cognitives comportementales.",
+  "experienceRequirements": "Expérience en addictologie, en éducation pour la santé, en thérapie systémique familiale ou en thérapies cognitives comportementales souhaitable.",
   "hiringOrganization": {
     "@type": "Organization",
     "name": "Agence sanitaire et sociale"
   },
   "incentiveCompensation": null,
   "industry": "Santé publique",
-  "jobBenefits": null,
+  "jobBenefits": "Véhicule de service mis à disposition",
   "jobDuration": null,
   "jobImmediateStart": true,
   "jobLocation": {
@@ -102,13 +109,15 @@
     "address": {
       "@type": "PostalAddress",
       "streetAddress": null,
-      "addressLocality": null,
+      "addressLocality": "Koné",
       "addressRegion": "Province Nord",
-      "addressCountry": "NC"
+      "addressCountry": "NC",
+      "province": "province Nord",
+      "postalCode": "98860"
     }
   },
   "jobLocationType": null,
-  "jobStartDate": null,
+  "jobStartDate": "Immédiatement",
   "occupationalCategory": [
     "Santé publique soins",
     "Politique de santé publique"
@@ -131,9 +140,9 @@
     "Contribution à des activités visant à la promotion du dispositif",
     "Participation à des sensibilisations de professionnels notamment sur la thématique",
     "Encadrement et tutorat des stagiaires",
-    "Intervenir en point écoute au sein de certains établissements scolaires en collège et lycée auprès d'élèves de 6e et de seconde sur deux demi-journées par semaine"
+    "Intervention en point écoute sur deux demi-journées par semaine auprès d'élèves de 6e et de seconde"
   ],
-  "salaryCurrency": null,
+  "salaryCurrency": "XPF",
   "securityClearanceRequirement": null,
   "sensoryRequirement": null,
   "skills": [
@@ -156,7 +165,7 @@
     "Discrétion",
     "Rigueur"
   ],
-  "specialCommitments": null,
+  "specialCommitments": "Déplacements fréquents sur l'ensemble de la Nouvelle-Calédonie",
   "title": "Psychologue itinérant",
   "totalJobOpenings": 1,
   "validThrough": "2026-12-18",
