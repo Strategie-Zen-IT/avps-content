@@ -4,22 +4,13 @@
     "direction": "CONSERVATOIRE DES ARTS",
     "uniteOrganisationnelle": "Service Administratif et Financier",
     "nbAgentsEncadres": 0,
-    "superieurHierarchique": "Directeur adjoint du CDA-NC",
+    "superieurHierarchique": "Directeur adjoint administratif et financier",
     "placeOrganigramme": null,
     "relationsFonctionnelles": [
-      "Services de la Trepunc"
+      "TREPUNC",
+      "DBAF"
     ],
     "informationsLibres": [
-      {
-        "@type": "PropertyValue",
-        "name": "Cadre d'emplois",
-        "value": "Attaché du CAG cat. A"
-      },
-      {
-        "@type": "PropertyValue",
-        "name": "Durée de résidence exigée pour le recrutement sur titre",
-        "value": null
-      },
       {
         "@type": "PropertyValue",
         "name": "Caractéristiques particulières de l'emploi",
@@ -33,8 +24,8 @@
     ]
   },
   "alternateName": null,
-  "description": "Le Conservatoire des Arts de la Nouvelle-Calédonie recrute, pour les besoins de son Service Administratif et Financier, un CHEF(FE) DE SERVICE ADMINISTRATIF ET FINANCIER. Le poste est à pourvoir dans le cadre d'une mission ponctuelle à compter du 19 janvier et pour une durée d'un an, possiblement renouvelable.",
-  "disambiguatingDescription": "Le Conservatoire des Arts de la Nouvelle-Calédonie est un établissement public de la Nouvelle-Calédonie. Ses missions sont à la fois pédagogiques et artistiques.",
+  "description": "Le Conservatoire des Arts de la Nouvelle-Calédonie recrute, pour les besoins de son Service Administratif et Financier, un/une CHEF DE SERVICE ADMINISTRATIF ET FINANCIER. Le poste est à pourvoir dans le cadre d'une mission ponctuelle pour une durée d'un an.",
+  "disambiguatingDescription": "Mission ponctuelle d'un an au Conservatoire des Arts de la Nouvelle-Calédonie",
   "identifier": "26-1869",
   "image": null,
   "mainEntityOfPage": null,
@@ -59,16 +50,19 @@
   "datePosted": "2026-12-11",
   "directApply": false,
   "educationRequirements": {
-    "credentialCategory": "Bac+2",
+    "credentialCategory": "Bac+2 ou 3",
     "competencyRequired": [
-      "Diplôme minimum Bac+2 ou 3 souhaité en comptabilité, gestion ou RH",
-      "Maîtrise des techniques de management et de l'outil informatique Word Excel",
-      "Connaissances avérées en comptabilité publique et en technique de paie",
-      "Connaissances en droit public, droit du travail, marchés publics"
+      "Expérience avérée sur un poste similaire",
+      "Connaissances avérées en comptabilité publique et en techniques de paie",
+      "Connaissances en droit public, droit du travail, marchés publics",
+      "Bonnes capacités managériales",
+      "Maîtrise des outils informatiques et du pack office",
+      "Connaissance approfondie des logiciels de comptabilité (ASTRE GF) et de gestion RH (TIARHE)",
+      "Aisance rédactionnelle"
     ]
   },
   "eligibilityToWorkRequirement": null,
-  "employerOverview": "Le Conservatoire des Arts de la Nouvelle-Calédonie est un établissement public de la Nouvelle-Calédonie. Ses missions pédagogiques consistent à dispenser l'enseignement de la musique et de la danse sur l'ensemble de la Nouvelle-Calédonie en liaison avec les différentes collectivités publiques. Les missions artistiques consistent à apporter un soutien aux activités pédagogiques de l'établissement.",
+  "employerOverview": "Le Conservatoire des Arts de la Nouvelle-Calédonie est un établissement public de la Nouvelle-Calédonie. Ses missions sont à la fois pédagogiques et artistiques. Les missions pédagogiques consistent à dispenser l'enseignement de la musique et de la danse sur l'ensemble de la Nouvelle-Calédonie en liaison avec les différentes collectivités publiques. Les missions artistiques consistent à apporter un soutien aux activités pédagogiques de l'établissement.",
   "employmentType": "TEMPORARY",
   "employmentUnit": {
     "@type": "OrganizationalUnit",
@@ -78,7 +72,7 @@
   },
   "estimatedSalary": null,
   "experienceInPlaceOfEducation": null,
-  "experienceRequirements": null,
+  "experienceRequirements": "Expérience avérée sur un poste similaire",
   "hiringOrganization": {
     "@type": "Organization",
     "name": "Conservatoire des arts"
@@ -104,9 +98,9 @@
   "jobLocationType": null,
   "jobStartDate": "2027-01-20",
   "occupationalCategory": [
-    "Administration générale",
     "Finances et budget",
-    "Ressources Humaines"
+    "Ressources Humaines",
+    "Administration générale"
   ],
   "physicalRequirement": null,
   "qualifications": null,
@@ -115,34 +109,39 @@
     "name": "Contrôleur financier"
   },
   "responsibilities": [
-    "Encadrer et Coordonner l'activité du service administratif et financier en lien avec les orientations stratégiques de la direction",
-    "Suivre et contrôler l'exécution du budget (recettes, dépenses), de la comptabilité analytique et de la gestion du personnel",
+    "Encadrer et coordonner l'activité du service administratif et financier en lien avec les orientations stratégiques de la direction",
     "Fixer les objectifs opérationnels collectifs et individuels",
     "Mise en place de tableaux de bord et de procédures de contrôle",
-    "Exécution budgétaire",
-    "Mise en place et suivi des procédures comptables applicables aux comptables et régisseurs de l'Etablissement, en relation avec les services de la Trepunc",
-    "Suivi de la comptabilité analytique par la mise en place de comptes rendus analytiques et de procédures de contrôle afin d'assurer la concordance entre les recettes/dépenses et leur inscription analytique",
-    "Suivi de la Gestion des salaires et des carrières",
-    "Suivi des marchés publics"
+    "Suivre et superviser l'exécution du budget (dépenses, recettes) : mise en place de procédures comptables applicables aux comptables et régisseurs de l'Établissement, en relation avec les services de la TREPUNC",
+    "Suivre et superviser l'exécution de la comptabilité analytique : mise en place de comptes rendus analytiques et de procédures de contrôle afin d'assurer la concordance entre les dépenses et les recettes",
+    "Suivre et superviser l'exécution de la gestion des ressources humaines (traitement des salaires, suivi des carrières ...)",
+    "Suivre et superviser l'exécution des marchés publics",
+    "Établir des documents de synthèse de l'activité comptable, soit annuellement, soit sur demande de sa hiérarchie",
+    "Maintenir la cohésion entre les agents du service et les relations avec les services extérieurs à l'établissement, notamment les services de la TREPUNC et de la DBAF",
+    "Suppléer ponctuellement aux absences des agents du SAF, notamment en ce qui concerne les activités comptables et RH",
+    "Seconder au quotidien le directeur adjoint administratif et financier dans l'exercice de ses fonctions"
   ],
   "salaryCurrency": null,
   "securityClearanceRequirement": null,
   "sensoryRequirement": null,
   "skills": [
-    "Animer une équipe",
-    "Rédiger des rapports de synthèse",
-    "Aptitude à travailler en équipe",
+    "Bonne aptitude relationnelle",
+    "Adaptable",
+    "Pluridisciplinaire",
+    "Sens de l'organisation",
+    "Anticipation",
+    "Capacité d'analyse",
+    "Esprit d'initiative",
+    "Autonomie",
     "Très grande rigueur",
     "Confidentialité",
-    "Discrétion",
-    "Capacité d'adaptation et d'anticipation",
-    "Qualités relationnelles et managériales"
+    "Discrétion"
   ],
   "specialCommitments": null,
   "title": "Chef(fe) de service administratif et financier",
   "totalJobOpenings": 4,
   "validThrough": "2027-01-01",
-  "workHours": "Temps complet (39h)",
+  "workHours": "39h",
   "champs_open_data": 9,
   "employeur_sigle": "CDA-NC",
   "collectivite": "Conservatoire des arts",
