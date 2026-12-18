@@ -1,0 +1,200 @@
+{
+  "additionalType": {
+    "corpsDomaine": "Ingénieur / attaché",
+    "direction": "DIRECTION DES ENTREPRISES, DE LA CONSOMMATION, DE L'ATTRACTIVITE ET DES TELECOMMUNICATIONS",
+    "uniteOrganisationnelle": null,
+    "nbAgentsEncadres": 0,
+    "superieurHierarchique": "Directeur de la DECAT",
+    "placeOrganigramme": null,
+    "relationsFonctionnelles": [
+      "Gouvernement de la Nouvelle-Calédonie",
+      "Office des Postes et Télécommunications de Nouvelle-Calédonie (OPT-NC)",
+      "Opérateurs de télécommunications"
+    ],
+    "informationsLibres": [
+      {
+        "@type": "PropertyValue",
+        "name": "Durée de résidence exigée",
+        "value": "Au moins égale à 10 ans pour le recrutement sur titre d'ingénieur 1er et 2eme grade, domaine numérique et sic."
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Interlocuteur",
+        "value": "Bruno FERRANDIS"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Service RH de la collectivité",
+        "value": "la direction des ressources humaines et de la fonction publique de Nouvelle Calédonie"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Adresse de dépôt du dossier",
+        "value": "Bureaux 106 et 107 - Section recrutement - DRHFPNC - Centre administratif Jacques Iékawé - 1er étage - 18 avenue Paul Doumer - Centre-ville de Nouméa"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Adresse postale",
+        "value": "B.P M2 - 98849 Nouméa cedex"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Courriel de la collectivité",
+        "value": "drhfpnc.recrutement@gouv.nc"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Fiche d'emploi générique RESPNC",
+        "value": "https://drhfpnc.gouv.nc/sites/default/files/atoms/files/12957156.PDF"
+      }
+    ]
+  },
+  "alternateName": null,
+  "description": "Le secteur des télécommunications en Nouvelle-Calédonie s'inscrit dans une nouvelle dynamique de modernisation, marquée notamment par une nouvelle convention d'objectifs et de moyens entre et le gouvernement et l'Office des Postes et Télécommunications de Nouvelle-Calédonie (OPT-NC), la mise en œuvre de la loi du pays « pour une meilleure connectivité en Nouvelle-Calédonie », la préfiguration d'un dispositif de régulation du secteur et le déploiement des actions du Plan Stratégique pour l'Economie Numérique (PSEN) relatives à l'aménagement numérique du territoire.\nRattaché(e) à la direction de la DECAT, le ou la chargé(e) de mission assure le pilotage et la coordination de ces chantiers structurants, instruit les dossiers qui lui sont confiés et apporte à la direction son expertise en matière de télécommunications.",
+  "disambiguatingDescription": "Poste de chargé(e) de mission au sein de la DECAT pour assurer le pilotage et la coordination des chantiers structurants du secteur des télécommunications en Nouvelle-Calédonie.",
+  "identifier": "26-67213/MPRH",
+  "image": null,
+  "mainEntityOfPage": null,
+  "name": "Chargé(e) de mission",
+  "owner": {
+    "@type": "Organization",
+    "name": "Nouvelle-Calédonie"
+  },
+  "potentialAction": null,
+  "sameAs": null,
+  "subjectOf": null,
+  "url": null,
+  "@context": "https://schema.org",
+  "@type": "JobPosting",
+  "applicantLocationRequirements": {
+    "@type": "Place",
+    "name": "Nouméa",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": null,
+      "addressLocality": "Nouméa",
+      "addressRegion": "Province Sud",
+      "addressCountry": "NC",
+      "province": "province Sud"
+    }
+  },
+  "applicationContact": {
+    "@type": "ContactPoint",
+    "telephone": "23.22.50",
+    "email": "bruno.ferrandis@gouv.nc"
+  },
+  "baseSalary": null,
+  "datePosted": "2026-12-18",
+  "directApply": false,
+  "educationRequirements": {
+    "credentialCategory": "Ingénieur",
+    "competencyRequired": [
+      "Connaissance du secteur des télécommunications et de ses enjeux techniques, économiques et réglementaires",
+      "Connaissance des principes de régulation sectorielle et du fonctionnement des marchés",
+      "Connaissance du cadre juridique et institutionnel de la Nouvelle-Calédonie",
+      "Connaissance du contexte socio-économique calédonien",
+      "Maîtrise des méthodes d'analyse économique et financière",
+      "Maîtrise de l'anglais technique."
+    ]
+  },
+  "eligibilityToWorkRequirement": "Ingénieur 1er et 2eme grade, domaine numérique et sic, au moins égale à 10 ans.",
+  "employerOverview": "La direction des entreprises, de la consommation, de l'attractivité et des télécommunications est responsable de la mise en œuvre de la politique économique du gouvernement de la Nouvelle-Calédonie en matière de commerce intérieur, d'économie numérique et d'attractivité, sous réserve des attributions exercées par d'autres directions et services.\n\nElle concourt notamment à la protection de l'ordre public économique et à la dynamisation du marché intérieur par des actions de soutien, de veille et de régulation au bénéfice de l'ensemble des acteurs économiques et notamment du numérique, afin de constituer un environnement favorable au développement économique et à l'attractivité du territoire.\n\nElle a pour missions principales: la protection physique et économique des consommateurs, la régulation et le développement du marché intérieur, l'enregistrement des entreprises commerciales et des sociétés, le développement de l'économie numérique et des filières d'avenir, et l'amélioration de l'attractivité du territoire.",
+  "employmentType": "FULL_TIME",
+  "employmentUnit": {
+    "@type": "OrganizationalUnit",
+    "name": "Direction des entreprises, de la consommation, de l'attractivité et des télécommunications",
+    "url": null,
+    "logo": null
+  },
+  "estimatedSalary": null,
+  "experienceInPlaceOfEducation": null,
+  "experienceRequirements": null,
+  "hiringOrganization": {
+    "@type": "Organization",
+    "name": "Nouvelle-Calédonie"
+  },
+  "incentiveCompensation": null,
+  "industry": "Service public",
+  "jobBenefits": null,
+  "jobDuration": null,
+  "jobImmediateStart": true,
+  "jobLocation": {
+    "@type": "Place",
+    "name": "Nouméa",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": null,
+      "addressLocality": "Nouméa",
+      "addressRegion": "Province Sud",
+      "addressCountry": "NC",
+      "province": "province Sud",
+      "postalCode": "98800"
+    }
+  },
+  "jobLocationType": null,
+  "jobStartDate": "Immédiatement",
+  "occupationalCategory": [
+    "Postes et télécommunications",
+    "Pilotage"
+  ],
+  "physicalRequirement": null,
+  "qualifications": null,
+  "relevantOccupation": {
+    "@type": "Occupation",
+    "name": "Chargé des aides"
+  },
+  "responsibilities": [
+    "1. Piloter les projets d'aménagement numérique du territoire inscrits dans le PSEN",
+    "Organiser les assises des télécommunications",
+    "Actualiser la stratégie sectorielle des télécommunications et coordonner la réalisation des actions qui en découlent, notamment celles visant à améliorer les services de télécommunications aux entreprises.",
+    "2. Suivre la convention d'objectifs et de moyens entre le gouvernement et l'OPT-NC",
+    "Coordonner la mise en œuvre de la convention en lien avec l'OPT-NC",
+    "Définir les indicateurs de suivi et évaluer l'atteinte des objectifs fixés",
+    "Préparer les éléments de bilan permettant à la direction de rendre compte au gouvernement de l'exécution de la convention.",
+    "3. Instruire les dossiers relatifs au secteur des télécommunications",
+    "Instruire les demandes relatives à la gestion du spectre radioélectrique relevant de la compétence de la Nouvelle-Calédonie",
+    "Mettre en œuvre la loi du pays « pour une meilleure connectivité en Nouvelle-Calédonie », notamment à travers le traitement des déclarations préalables, l'instruction des demandes d'autorisation d'utilisation des fréquences radioélectriques et le suivi des obligations des opérateurs.",
+    "4. Préfigurer un dispositif de régulation du marché des télécommunications",
+    "Définir les missions, l'organisation et les modalités de fonctionnement d'un dispositif transitoire de régulation au sein de la direction",
+    "Identifier ses priorités d'intervention au regard des enjeux du territoire et des besoins des acteurs du secteur",
+    "Coordonner la mise en place du dispositif",
+    "Elaborer les outils nécessaires à l'évaluation de son fonctionnement et de ses résultats, afin d'apprécier ses perspectives d'évolution.",
+    "Mettre en place des indicateurs de suivi de ses activités",
+    "Assurer une veille juridique, économique et technologique",
+    "Contribuer, en appui, à d'autres projets de la direction."
+  ],
+  "salaryCurrency": "XPF",
+  "securityClearanceRequirement": null,
+  "sensoryRequirement": null,
+  "skills": [
+    "Piloter des projets multi-partenariaux et animer des réunions",
+    "Élaborer des indicateurs de suivi et des outils d'évaluation",
+    "Réaliser un diagnostic financier et analyser un modèle économique",
+    "Instruire des dossiers techniques et réglementaires",
+    "Rédiger des notes, textes et documents techniques",
+    "Formuler des propositions et des recommandations en vue d'éclairer les arbitrages",
+    "Organiser et prioriser ses activités et en rendre compte.",
+    "Rigueur",
+    "Esprit de synthèse",
+    "Autonomie",
+    "Sens du dialogue et de la négociation",
+    "Confidentialité",
+    "Sens du reporting",
+    "Sens du service public."
+  ],
+  "specialCommitments": null,
+  "title": "Chargé(e) de mission",
+  "totalJobOpenings": 1,
+  "validThrough": "2027-01-08",
+  "workHours": null,
+  "champs_open_data": 24,
+  "employeur_sigle": "NOUVELLE-CALEDONIE",
+  "collectivite": "Nouvelle-Calédonie",
+  "direction": "DIRECTION DES ENTREPRISES, DE LA CONSOMMATION, DE L'ATTRACTIVITE ET DES TELECOMMUNICATIONS",
+  "direction_source": "source",
+  "employeur_source": "source",
+  "famille_respnc": "Administration générale",
+  "famille_source": "respnc",
+  "famille_score": 0.842,
+  "dossier": "administration-generale"
+}
