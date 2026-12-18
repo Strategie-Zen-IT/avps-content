@@ -2,11 +2,12 @@
   "additionalType": {
     "corpsDomaine": "Assistant socio-éducatif",
     "direction": "PROVINCE SUD",
-    "uniteOrganisationnelle": "Maison maternelle Marcelle JORDA",
+    "uniteOrganisationnelle": "Maison Maternelle Marcelle JORDA",
     "nbAgentsEncadres": 0,
     "superieurHierarchique": "Directeur de la Maison maternelle Marcelle JORDA",
     "placeOrganigramme": null,
     "relationsFonctionnelles": [
+      "Pôle développement et épanouissement de la personne",
       "Pôle enfance-famille",
       "Service de la protection de l'enfance",
       "Équipe pluridisciplinaire",
@@ -15,13 +16,13 @@
     "informationsLibres": [
       {
         "@type": "PropertyValue",
-        "name": "Durée de résidence exigée pour le recrutement sur titre",
-        "value": "Au moins égale à 5 ans"
+        "name": "Caractéristiques particulières de l'emploi",
+        "value": "Respect du secret professionnel, de la confidentialité et des procédures applicables en matière de protection de l'enfance. Accompagnement de mères (mineures ou majeures) et de leurs jeunes enfants, confrontés à des situations de vulnérabilité sociale et familiale. Intervention au sein de la structure d'hébergement et, pour certaines familles, à domicile dans le cadre d'un placement éducatif à domicile (PEAD) de l'enfant. Nécessité d'assurer une continuité de l'accompagnement entre l'hébergement et le retour dans l'environnement familial, en lien avec les professionnels et partenaires concernés. Déplacements possibles auprès des familles et des partenaires. Horaires d'internat pouvant comprendre des interventions en soirée et le week-end, selon les nécessités du service."
       },
       {
         "@type": "PropertyValue",
-        "name": "Caractéristiques particulières de l'emploi",
-        "value": "Respect du secret professionnel, de la confidentialité et des procédures applicables en matière de protection de l'enfance. Accompagnement de mères (mineures ou majeures) et de leurs jeunes enfants, confrontés à des situations de vulnérabilité sociale et familiale. Intervention au sein de la structure d'hébergement et, pour certaines familles, à domicile dans le cadre d'un placement éducatif à domicile (PEAD) de l'enfant. Nécessité d'assurer une continuité de l'accompagnement entre l'hébergement et le retour dans l'environnement familial, en lien avec les professionnels et partenaires concernés. Déplacements possibles auprès des familles et des partenaires. Horaires d'internat pouvant comprendre des interventions en soirée et le week-end, selon les nécessités du service."
+        "name": "Durée de résidence exigée pour le recrutement sur titre",
+        "value": "Au moins égale à 5 ans"
       },
       {
         "@type": "PropertyValue",
@@ -31,7 +32,7 @@
     ]
   },
   "alternateName": null,
-  "description": "Rattachée au pôle développement et épanouissement de la personne, la direction de l'action sanitaire et sociale de la province Sud (DPASS) offre des prestations de santé publique au sein de ses centres médico-sociaux (CMS), permet l'accès aux soins grâce à son service d'aide médicale, mène des actions de prévention et de promotion de la santé (SPPS), soutient et accompagne les structures privées et associatives (SAOMS), répond aux difficultés sociales au travers de son réseau d'assistantes sociales (SAS), et prend en charge les difficultés intrafamiliales, notamment grâce à son service de protection de l'enfance (SPE, STVCI). Au sein du pôle enfance-famille, le service de la protection de l'enfance (SPE) compte plus de 80 agents répartis en 4 bureaux et 3 structures d'accueil collectif et est en charge de la mise en œuvre de l'ensemble des actions de prévention et de protection de l'enfance. La maison maternelle Marcelle JORDA comprend 10 agents permanents et prend en charge des mères et de jeunes enfants.",
+  "description": "La direction de l'action sanitaire et sociale de la province Sud (DPASS) offre des prestations de santé publique au sein de ses centres médico-sociaux (CMS), permet l'accès aux soins grâce à son service d'aide médicale, mène des actions de prévention et de promotion de la santé (SPPS), soutient et accompagne les structures privées et associatives (SAOMS), répond aux difficultés sociales au travers de son réseau d'assistantes sociales (SAS), et prend en charge les difficultés intrafamiliales, notamment grâce à son service de protection de l'enfance (SPE, STVCI). Au sein du pôle enfance-famille, le service de la protection de l'enfance (SPE) compte plus de 80 agents répartis en 4 bureaux et 3 structures d'accueil collectif et est en charge de la mise en œuvre de l'ensemble des actions de prévention et de protection de l'enfance. La maison maternelle Marcelle JORDA comprend 10 agents permanents et prend en charge des mères et de jeunes enfants.",
   "disambiguatingDescription": null,
   "identifier": "26-1760",
   "image": null,
@@ -49,8 +50,8 @@
   "@context": "https://schema.org",
   "@type": "JobPosting",
   "applicantLocationRequirements": {
-    "@type": "AreaServed",
-    "name": "Province Sud",
+    "@type": "LandmarksOrHistoricalBuildings",
+    "name": "Maison Maternelle Marcelle JORDA",
     "address": {
       "@type": "PostalAddress",
       "streetAddress": null,
@@ -63,16 +64,14 @@
   "applicationContact": {
     "@type": "ContactPoint",
     "telephone": "20.33.07",
-    "email": "drh.candidatures@province-sud.nc"
+    "email": "cyril.giner@province-sud.nc"
   },
   "baseSalary": null,
   "datePosted": "2026-11-27",
   "directApply": false,
   "educationRequirements": {
-    "credentialCategory": "Diplôme d'Etat",
+    "credentialCategory": "Diplôme d'État de conseiller en économie sociale familiale (DECESF) ou Diplôme d'État d'éducateur spécialisé (DEES)",
     "competencyRequired": [
-      "Diplôme d'État de conseiller en économie sociale familiale - DECESF souhaité",
-      "Diplôme d'État d'éducateur spécialisé - DEES accepté",
       "Connaissances des dispositifs d'action sociale, d'accès aux droits, d'insertion, de logement et d'accompagnement à l'autonomie, notamment budgétaire",
       "Connaissances des problématiques liées à la parentalité et à la protection de l'enfance",
       "Connaissances des cultures du Pacifique",
@@ -84,7 +83,7 @@
   "employmentType": "FULL_TIME",
   "employmentUnit": {
     "@type": "OrganizationalUnit",
-    "name": "Maison maternelle Marcelle JORDA",
+    "name": "Maison Maternelle Marcelle JORDA",
     "url": null,
     "logo": null
   },
@@ -103,10 +102,10 @@
   "jobImmediateStart": true,
   "jobLocation": {
     "@type": "Place",
-    "name": "Maison maternelle Marcelle JORDA",
+    "name": "Maison Maternelle Marcelle JORDA",
     "address": {
       "@type": "PostalAddress",
-      "streetAddress": "Boulari",
+      "streetAddress": null,
       "addressLocality": "Mont-Dore",
       "addressRegion": "Province Sud",
       "addressCountry": "NC",
@@ -140,15 +139,26 @@
     "Accompagner les démarches administratives, budgétaires, sociales et d'insertion professionnelle",
     "Évaluer les besoins, les ressources et les freins à l'autonomie",
     "Construire et conduire un accompagnement individualisé",
-    "Adapter son intervention aux besoins de mères jeunes ou en situation de vulnérabilité et assurer la continuité de l'accompagnement jusqu'au domicile",
+    "Adapter son intervention aux besoins de mères jeunes ou en situation de vulnérabilité",
+    "Assurer la continuité de l'accompagnement jusqu'au domicile",
     "Mobiliser les dispositifs et coordonner les interventions des partenaires institutionnels et associatifs",
     "Rédiger des écrits professionnels précis et structurés",
     "Travailler en équipe pluridisciplinaire et en réseau",
-    "Qualités relationnelles, écoute, dialogue et capacité à instaurer une relation de confiance, sans jugement",
-    "Rigueur, méthode, organisation et autonomie dans le respect du cadre fixé par la direction",
-    "Disponibilité et capacité d'adaptation aux contraintes du service",
-    "Respect des personnes accompagnées, de leurs choix, du secret professionnel et des règles de confidentialité",
-    "Capacité à prendre du recul, à rendre compte de son activité et à contribuer au travail collectif"
+    "Qualités relationnelles",
+    "Écoute",
+    "Dialogue",
+    "Capacité à instaurer une relation de confiance sans jugement",
+    "Rigueur",
+    "Méthode",
+    "Organisation",
+    "Autonomie",
+    "Disponibilité",
+    "Capacité d'adaptation aux contraintes du service",
+    "Respect des personnes accompagnées et de leurs choix",
+    "Respect du secret professionnel et des règles de confidentialité",
+    "Capacité à prendre du recul",
+    "Rendre compte de son activité",
+    "Contribuer au travail collectif"
   ],
   "specialCommitments": "Horaires d'internat pouvant comprendre des interventions en soirée et le week-end",
   "title": "Travailleur social - Maison Maternelle Marcelle JORDA (SPE)",
