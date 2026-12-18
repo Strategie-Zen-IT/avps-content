@@ -1,0 +1,26 @@
+{{- /*
+  Corps d'une page. Le thème se contente ici de `{{ .Content }}` ; cette surcharge n'y
+  ajoute qu'une chose, pour les offres CLOSES.
+
+  Le corps d'une fiche est écrit par le moteur, et se termine par une section « Contact
+  et modalités de candidature » : « merci de transmettre votre dossier à… », e-mail,
+  téléphone. Sur une offre close, l'en-tête annonce « Offre clôturée » et retire le bouton
+  — mais cette section restait dans le corps, et invitait donc à déposer un dossier pour
+  un poste qui n'en accepte plus. On la retire au rendu, sans toucher à la fiche : elle
+  reste entière dans le dépôt, dans le PDF officiel et dans l'export Markdown.
+
+  La section va de son titre de niveau 2 jusqu'au titre de niveau 2 suivant (ou la fin).
+  On la reconnaît à l'identifiant de son titre, qui contient « contact ».
+
+  ⚠️ Surcharge d'un gabarit du thème (une ligne à l'origine) : à comparer lors d'une
+  montée de version de Relearn.
+*/ -}}
+{{- $contenu := .Content }}
+{{- if and .Params.ref (partialCached "avp-close.html" . .Path) }}
+  {{- $garde := slice }}
+  {{- range split (string $contenu) "<h2 " }}
+    {{- if not (findRE `^id="[^"]*contact` . 1) }}{{ $garde = $garde | append . }}{{ end }}
+  {{- end }}
+  {{- $contenu = delimit $garde "<h2 " | safeHTML }}
+{{- end }}
+{{ $contenu }}

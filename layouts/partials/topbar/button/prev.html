@@ -12,30 +12,15 @@
         
         {{- $s := newScratch }}
         
-        {{- /* 🔄 VÉRIFICATION DE L'ADN DE L'AVP */}}
+        {{- /* Sur une fiche d'offre : l'offre OUVERTE précédente (voir `avp-sequence.html`). */}}
         {{- if $currentPage.Params.ref }}
-            {{- /* 1. On extrait les fiches */}}
-            {{- $avpPages := where $currentPage.Site.RegularPages "Params.ref" "!=" nil }}
-            
-            {{- /* 2. 🎯 LE DOUBLE TRI MAGIQUE : Chronologique, puis groupé par Catégorie */}}
-            {{- $avpPages = sort $avpPages "Date" "desc" }}
-            {{- $avpPages = sort $avpPages "Section" "asc" }}
-            
+            {{- $avpPages := partialCached "avp-sequence.html" "site" }}
             {{- $len := len $avpPages }}
-            {{- if gt $len 0 }}
-                {{- $currentIndex := -1 }}
-                {{- range $index, $page := $avpPages }}
-                    {{- if eq $page.Path $currentPage.Path }}
-                        {{- $currentIndex = $index }}
-                    {{- end }}
-                {{- end }}
-                
-                {{- if gt $currentIndex -1 }}
-                    {{- $prevIndex := sub $currentIndex 1 }}
-                    {{- if lt $prevIndex 0 }}
-                        {{- $prevIndex = sub $len 1 }}
-                    {{- end }}
-                    {{- $s.Set "prev" (index $avpPages $prevIndex) }}
+            {{- range $index, $page := $avpPages }}
+                {{- if eq $page.Path $currentPage.Path }}
+                    {{- $prevIndex := sub $index 1 }}
+                    {{- if lt $prevIndex 0 }}{{ $prevIndex = sub $len 1 }}{{ end }}
+                    {{- if gt $len 1 }}{{ $s.Set "prev" (index $avpPages $prevIndex) }}{{ end }}
                 {{- end }}
             {{- end }}
         {{- else }}

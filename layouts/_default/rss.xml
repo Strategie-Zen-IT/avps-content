@@ -119,7 +119,7 @@
         {{- $titre := .Title }}
         {{- $illustration := "" }}
         {{- with .Params.featured_image }}
-          {{- $illustration = printf "<p><img src=%q alt=%q /></p>" (. | absURL) $titre }}
+          {{- $illustration = printf `<p><img src="%s" alt="%s" /></p>` (. | absURL | htmlEscape) ($titre | htmlEscape) }}
         {{- end }}
         {{/* 🏷️ Les faits saillants, EN TÊTE du contenu.
 
@@ -132,27 +132,31 @@
              endroit où ces informations peuvent voyager est le contenu lui-même. Les
              agrégateurs qui veulent du structuré lisent `/flux_ats.xml`, qui existe pour
              eux ; ce flux-ci s'adresse à des humains. */}}
+        {{/* ⚠️ Chaque valeur est ÉCHAPPÉE (`htmlEscape`) avant d'entrer dans le HTML que
+             nous assemblons : elles viennent de la fiche, donc d'un modèle lisant un PDF
+             externe, et l'ensemble part ensuite en `safeHTML`. Sans cela, une balise
+             présente dans un intitulé partait active dans les lecteurs de flux. */}}
         {{- $faits := slice }}
-        {{- with .Params.collectivite }}{{ $faits = $faits | append (printf "<li><strong>Employeur :</strong> %s</li>" .) }}{{ end }}
+        {{- with .Params.collectivite }}{{ $faits = $faits | append (printf "<li><strong>Employeur :</strong> %s</li>" (htmlEscape .)) }}{{ end }}
         {{/* La direction ne vaut d'être citée que si elle DIFFÈRE de la collectivité :
              la source la renseigne souvent à l'identique, et en capitales. */}}
         {{- $coll := .Params.collectivite | default "" }}
-        {{- with .Params.direction }}{{ if ne (lower .) (lower $coll) }}{{ $faits = $faits | append (printf "<li><strong>Direction :</strong> %s</li>" .) }}{{ end }}{{ end }}
-        {{- with .Params.ville }}{{ $faits = $faits | append (printf "<li><strong>Lieu de travail :</strong> %s</li>" .) }}{{ end }}
-        {{- with .Params.corps_grade }}{{ if ne . "Non spécifié" }}{{ $faits = $faits | append (printf "<li><strong>Corps ou grade :</strong> %s</li>" .) }}{{ end }}{{ end }}
+        {{- with .Params.direction }}{{ if ne (lower .) (lower $coll) }}{{ $faits = $faits | append (printf "<li><strong>Direction :</strong> %s</li>" (htmlEscape .)) }}{{ end }}{{ end }}
+        {{- with .Params.ville }}{{ $faits = $faits | append (printf "<li><strong>Lieu de travail :</strong> %s</li>" (htmlEscape .)) }}{{ end }}
+        {{- with .Params.corps_grade }}{{ if ne . "Non spécifié" }}{{ $faits = $faits | append (printf "<li><strong>Corps ou grade :</strong> %s</li>" (htmlEscape .)) }}{{ end }}{{ end }}
         {{/* `familles` (la taxonomie du site) et non `famille` (le métier de référence
              RESPNC) : c'est `familles` qui s'affiche sur la fiche, et le flux doit dire
              la même chose que la page. Les deux diffèrent réellement — « Santé publique
              soins » d'un côté, « Politique de santé publique » de l'autre. */}}
-        {{- with .Params.familles }}{{ $faits = $faits | append (printf "<li><strong>Famille de métier :</strong> %s</li>" (delimit . ", ")) }}{{ end }}
+        {{- with .Params.familles }}{{ $faits = $faits | append (printf "<li><strong>Famille de métier :</strong> %s</li>" (htmlEscape (delimit . ", "))) }}{{ end }}
         {{/* En clair, pas en ISO : le flux se lit tel quel dans un agrégateur. */}}
         {{- with .Params.date_cloture }}
           {{- $cloture := . }}
-          {{- if findRE `^\d{4}-\d{2}-\d{2}$` (printf "%v" .) }}{{ $cloture = (time.AsTime .).Format "02/01/2006" }}{{ end }}
-          {{- $faits = $faits | append (printf "<li><strong>Candidatures jusqu'au :</strong> %s</li>" $cloture) }}
+          {{- $cloture = partial "avp-date.html" . }}
+          {{- $faits = $faits | append (printf "<li><strong>Candidatures jusqu'au :</strong> %s</li>" (htmlEscape $cloture)) }}
         {{- end }}
-        {{- with .Params.ref }}{{ $faits = $faits | append (printf "<li><strong>Référence :</strong> %s</li>" .) }}{{ end }}
-        {{- with .Params.url_pdf }}{{ $faits = $faits | append (printf "<li><a href=%q>Avis officiel au format PDF</a></li>" .) }}{{ end }}
+        {{- with .Params.ref }}{{ $faits = $faits | append (printf "<li><strong>Référence :</strong> %s</li>" (htmlEscape .)) }}{{ end }}
+        {{- with .Params.url_pdf }}{{ $faits = $faits | append (printf `<li><a href="%s">Avis officiel au format PDF</a></li>` (htmlEscape .)) }}{{ end }}
         {{- $entete := "" }}
         {{- if $faits }}{{ $entete = printf "<ul>%s</ul>" (delimit $faits "") }}{{ end }}
         {{- $complet := printf "%s%s%s" $illustration $entete $corps }}
@@ -165,7 +169,7 @@
           <enclosure url="{{ . | absURL }}" type="image/png" length="0" />
           
           {{/* 2. Balise enrichie Yahoo/Media RSS pour les agrégateurs modernes */}}
-          <media:content url="{{ . | absURL }}" medium="image" type="image/png" width="1200" height="675" />
+          <media:content url="{{ . | absURL }}" medium="image" type="image/png" width="1376" height="768" />
         {{ end }}
       </item>
       {{ end }}

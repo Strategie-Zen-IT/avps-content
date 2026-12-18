@@ -5,6 +5,9 @@
   présentes dans la page. Sans JavaScript, la liste reste donc entièrement consultable et
   indexable ; avec, elle devient un outil de tri. Aucune dépendance externe, aucun appel
   réseau : les valeurs des menus déroulants sont construites ici, à partir des offres.
+
+  Sans JavaScript, le formulaire ne ferait rien : il est donc rendu masqué (`hidden`) et
+  c'est le script qui le révèle. La liste, elle, est toujours là.
 */ -}}
 {{- $offres := partial "avp-actives.html" (where site.RegularPages "Params.ref" "!=" nil) }}
 {{- $offres = sort $offres "Params.date_cloture" "asc" }}
@@ -26,21 +29,21 @@
 {{- end }}
 
 {{- $axes := slice
-    (dict "cle" "famille"      "libelle" "Famille de métier"  "valeurs" (sort (uniq $familles)))
-    (dict "cle" "collectivite" "libelle" "Collectivité"       "valeurs" (sort (uniq $collectivites)))
-    (dict "cle" "commune"      "libelle" "Commune"            "valeurs" (sort (uniq $communes)))
-    (dict "cle" "province"     "libelle" "Province"           "valeurs" (sort (uniq $provinces)))
-    (dict "cle" "corps"        "libelle" "Corps ou grade"     "valeurs" (sort (uniq $corps)))
-    (dict "cle" "dispo"        "libelle" "Poste à pourvoir"   "valeurs" (sort (uniq $dispos)))
-    (dict "cle" "metier"       "libelle" "Métier de référence" "valeurs" (sort (uniq $metiers)))
+    (dict "cle" "famille"      "libelle" "Famille de métier"  "tout" "Toutes" "valeurs" (sort (uniq $familles)))
+    (dict "cle" "collectivite" "libelle" "Employeur"          "tout" "Tous"   "valeurs" (sort (uniq $collectivites)))
+    (dict "cle" "commune"      "libelle" "Commune"            "tout" "Toutes" "valeurs" (sort (uniq $communes)))
+    (dict "cle" "province"     "libelle" "Province"           "tout" "Toutes" "valeurs" (sort (uniq $provinces)))
+    (dict "cle" "corps"        "libelle" "Corps ou grade"     "tout" "Tous"   "valeurs" (sort (uniq $corps)))
+    (dict "cle" "dispo"        "libelle" "Poste à pourvoir"   "tout" "Tous"   "valeurs" (sort (uniq $dispos)))
+    (dict "cle" "metier"       "libelle" "Métier de référence" "tout" "Tous"  "valeurs" (sort (uniq $metiers)))
 }}
 
 <div class="avp-toutes" data-total="{{ len $offres }}">
 
-  <form class="avp-filtres" role="search" aria-label="Filtrer les offres">
+  <form class="avp-filtres" role="search" aria-label="Filtrer les offres" hidden>
     <div class="avp-filtres__ligne">
       <label class="avp-filtres__recherche">
-        <span class="sr-only">Rechercher dans les intitulés</span>
+        <span class="sr-only">Rechercher par intitulé, référence ou employeur</span>
         <i class="fas fa-search" aria-hidden="true"></i>
         <input type="search" id="avp-f-texte" placeholder="Intitulé, référence, employeur…" autocomplete="off">
       </label>
@@ -50,17 +53,22 @@
           <option value="cloture">échéance la plus proche</option>
           <option value="cloture-desc">échéance la plus lointaine</option>
           <option value="titre">intitulé (A→Z)</option>
-          <option value="collectivite">collectivité (A→Z)</option>
+          <option value="collectivite">employeur (A→Z)</option>
         </select>
       </label>
     </div>
 
+    {{- /* Sept listes déroulantes avant le premier résultat : sur téléphone, il fallait
+           faire défiler tout un écran pour voir une offre. Elles sont repliées derrière
+           « Filtrer » ; le script les déplie sur grand écran, et dès qu'un filtre est actif. */}}
+    <details class="avp-filtres__plus">
+    <summary><i class="fas fa-sliders-h" aria-hidden="true"></i> Filtrer</summary>
     <div class="avp-filtres__grille">
       {{- range $axes }}
       <label>
         <span>{{ .libelle }}</span>
         <select data-filtre="{{ .cle }}">
-          <option value="">Toutes</option>
+          <option value="">{{ .tout }}</option>
           {{- /* Le mécanisme de libellé distinct de la valeur ne servait qu'au code
                  ROME, retiré le 01/10/2026 : tous les axes restants affichent la valeur
                  elle-même, qui est déjà lisible. */ -}}
@@ -71,9 +79,14 @@
       </label>
       {{- end }}
     </div>
+    </details>
 
+    {{- /* `role="status"` : le nombre de résultats change à chaque frappe sans que rien
+           ne bouge sous le focus ; sans annonce, un lecteur d'écran ne sait pas que la
+           liste vient de changer, ni qu'elle est vide. La phrase entière est réécrite
+           par le script, pour que l'accord (« 1 offre affichée ») reste juste. */}}
     <p class="avp-filtres__etat">
-      <span id="avp-f-compte">{{ len $offres }}</span> offre{{ if ne (len $offres) 1 }}s{{ end }} affichée{{ if ne (len $offres) 1 }}s{{ end }}
+      <span id="avp-f-etat" role="status">{{ len $offres }} offre{{ if ne (len $offres) 1 }}s{{ end }} affichée{{ if ne (len $offres) 1 }}s{{ end }}</span>
       <button type="button" id="avp-f-reset" hidden>Effacer les filtres</button>
     </p>
   </form>
@@ -97,6 +110,9 @@
       <div class="avp-ligne__principal">
         <a class="avp-ligne__titre" href="{{ .RelPermalink }}">{{ .Title }}</a>
         <p class="avp-ligne__meta">
+          {{- /* La famille, en toutes lettres : elle n'était portée que par la couleur
+                 du liseré de la ligne. */}}
+          {{- with $fam }}<span class="avp-ligne__famille">{{ . }}</span>{{ end }}
           {{- with .Params.collectivite }}<span>{{ . }}</span>{{ end }}
           {{- with .Params.ville }}{{ if ne . "Non spécifié" }}<span><i class="fas fa-map-marker-alt" aria-hidden="true"></i> {{ . }}</span>{{ end }}{{ end }}
           {{- with .Params.corps_grade }}{{ if ne . "Non spécifié" }}<span>{{ . }}</span>{{ end }}{{ end }}
@@ -104,13 +120,13 @@
       </div>
       <div class="avp-ligne__echeance">
         <span class="avp-urgency-badge" data-cloture="{{ .Params.date_cloture }}"></span>
-        <time datetime="{{ .Params.date_cloture }}">{{ .Params.date_cloture }}</time>
+        <time datetime="{{ .Params.date_cloture }}">{{ partial "avp-date.html" .Params.date_cloture }}</time>
       </div>
     </li>
     {{- end }}
   </ol>
 
-  <p class="avp-toutes__vide" id="avp-toutes-vide" hidden>
+  <p class="avp-toutes__vide" id="avp-toutes-vide" role="status" hidden>
     Aucune offre ne correspond à ces critères. <button type="button" id="avp-f-reset2">Effacer les filtres</button>
   </p>
 </div>
@@ -124,7 +140,22 @@
     var selects = Array.prototype.slice.call(racine.querySelectorAll('select[data-filtre]'));
     var texte = document.getElementById('avp-f-texte');
     var tri = document.getElementById('avp-f-tri');
-    var compte = document.getElementById('avp-f-compte');
+    var etat = document.getElementById('avp-f-etat');
+    var formulaire = racine.querySelector('.avp-filtres');
+    var plus = racine.querySelector('.avp-filtres__plus');
+    formulaire.hidden = false;                       // rendu masqué pour le sans-JavaScript
+
+    // Recherche insensible aux accents et à la casse : « noumea », « educateur » ou
+    // « ingenieur », tapés au téléphone, ne trouvaient rien alors que les offres existent.
+    function plat(t) {
+      return (t || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+    }
+    lignes.forEach(function (ligne) {
+      ligne._foin = plat([
+        ligne.dataset.titre, ligne.dataset.ref, ligne.dataset.collectivite,
+        ligne.dataset.commune, ligne.dataset.metier, ligne.dataset.famille
+      ].join(' '));
+    });
     var vide = document.getElementById('avp-toutes-vide');
     var reset = document.getElementById('avp-f-reset');
     var reset2 = document.getElementById('avp-f-reset2');
@@ -137,27 +168,22 @@
     }
 
     function appliquer() {
-      var q = (texte.value || '').trim().toLowerCase();
+      var saisie = (texte.value || '').trim();
+      var q = plat(saisie);
       var visibles = 0;
       lignes.forEach(function (ligne) {
         var ok = selects.every(function (s) { return correspond(ligne, s.dataset.filtre, s.value); });
-        if (ok && q) {
-          var foin = [
-            ligne.dataset.titre, ligne.dataset.ref, ligne.dataset.collectivite,
-            ligne.dataset.commune, ligne.dataset.metier
-          ].join(' ').toLowerCase();
-          ok = foin.indexOf(q) !== -1;
-        }
+        if (ok && q) ok = ligne._foin.indexOf(q) !== -1;
         ligne.hidden = !ok;
         if (ok) visibles++;
       });
-      compte.textContent = visibles;
+      etat.textContent = visibles + ' offre' + (visibles > 1 ? 's' : '') + ' affichée' + (visibles > 1 ? 's' : '');
       vide.hidden = visibles !== 0;
       var actif = q !== '' || selects.some(function (s) { return s.value !== ''; });
       reset.hidden = !actif;
       // L'adresse reflète les filtres : un résultat filtré reste partageable.
       var params = new URLSearchParams();
-      if (q) params.set('q', q);
+      if (saisie) params.set('q', saisie);
       selects.forEach(function (s) { if (s.value) params.set(s.dataset.filtre, s.value); });
       if (tri.value !== 'cloture') params.set('tri', tri.value);
       var url = params.toString() ? '?' + params.toString() : window.location.pathname;
@@ -184,16 +210,26 @@
     // Rétablit l'état depuis l'adresse : un lien filtré partagé rouvre la même vue.
     var initial = new URLSearchParams(window.location.search);
     if (initial.get('q')) texte.value = initial.get('q');
+    var filtreActif = false;
     selects.forEach(function (s) {
       var v = initial.get(s.dataset.filtre);
-      if (v) s.value = v;
+      if (!v) return;
+      s.value = v;
+      // Une valeur qui n'existe plus (l'offre visée a fermé depuis le partage du lien)
+      // est ignorée par le navigateur : `value` reste vide, et le filtre aussi.
+      if (s.value === v) filtreActif = true;
     });
+    // Dépliés sur grand écran, et sur téléphone dès qu'un filtre est déjà posé.
+    if (plus && (filtreActif || window.matchMedia('(min-width: 621px)').matches)) plus.open = true;
     if (initial.get('tri')) tri.value = initial.get('tri');
 
     selects.forEach(function (s) { s.addEventListener('change', appliquer); });
     texte.addEventListener('input', appliquer);
     tri.addEventListener('change', function () { trier(); appliquer(); });
     reset.addEventListener('click', effacer);
+    // Entrée dans le champ : les filtres s'appliquent déjà à la frappe, il n'y a rien
+    // à envoyer — et l'envoi rechargeait la page en perdant les filtres.
+    formulaire.addEventListener('submit', function (e) { e.preventDefault(); });
     if (reset2) reset2.addEventListener('click', effacer);
 
     trier();

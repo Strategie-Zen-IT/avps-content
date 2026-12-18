@@ -1,20 +1,86 @@
 {{- /*
-  Liste des AVP archivés, du plus récemment clôturé au plus ancien.
+  Liste des offres clôturées, de la plus récemment close à la plus ancienne.
 
   Volontairement SANS carte : la cartographie sert à situer les offres auxquelles on
   peut postuler. Ici on est dans un fonds documentaire, la valeur est chronologique.
 
   Le tri porte sur `date_cloture` et non sur `date` (publication) : ce qui intéresse
   le lecteur d'une archive, c'est quand l'offre a fermé.
+
+  Refondue le 05/12/2026. La page affichait 527 cartes d'un seul tenant, chacune avec son
+  QR code, sans aucun moyen d'y retrouver une offre — alors que la recherche du site
+  écarte justement les offres closes. On vient ici avec une référence ou un intitulé en
+  tête : la liste est donc compacte (une ligne par offre, comme « Toutes les offres ») et
+  précédée d'un champ qui la filtre. Sans JavaScript, la liste entière reste lisible.
 */ -}}
 {{- $archives := where .Page.Pages "Params.archive" true }}
 {{- $archives = sort $archives "Params.date_cloture" "desc" }}
+{{- $n := len $archives }}
 
 {{- if $archives }}
-<p style="font-style: italic; opacity: 0.75;">
-  {{ len $archives }} offre(s) clôturée(s).
-</p>
-{{ partial "avp-cards-list.html" $archives }}
+<div class="avp-toutes avp-archives">
+  <form class="avp-filtres" role="search" aria-label="Chercher dans les offres clôturées" hidden>
+    <div class="avp-filtres__ligne">
+      <label class="avp-filtres__recherche">
+        <span class="sr-only">Chercher par référence, intitulé ou employeur</span>
+        <i class="fas fa-search" aria-hidden="true"></i>
+        <input type="search" id="avp-a-texte" placeholder="Référence, intitulé, employeur…" autocomplete="off">
+      </label>
+    </div>
+    <p class="avp-filtres__etat">
+      <span id="avp-a-etat" role="status">{{ $n }} offre{{ if ne $n 1 }}s{{ end }} clôturée{{ if ne $n 1 }}s{{ end }}</span>
+    </p>
+  </form>
+  <noscript><p class="avp-stats-note">{{ $n }} offre{{ if ne $n 1 }}s{{ end }} clôturée{{ if ne $n 1 }}s{{ end }}.</p></noscript>
+
+  <ol class="avp-toutes__liste" id="avp-archives-liste">
+    {{- range $archives }}
+    <li class="avp-ligne avp-ligne--close" data-foin="{{ .Params.ref }} {{ .Title }} {{ .Params.collectivite }} {{ .Params.ville }}">
+      <div class="avp-ligne__principal">
+        <a class="avp-ligne__titre" href="{{ .RelPermalink }}">{{ .Title }}</a>
+        <p class="avp-ligne__meta">
+          <span><code>{{ .Params.ref }}</code></span>
+          {{- with .Params.collectivite }}<span>{{ . }}</span>{{ end }}
+          {{- with .Params.ville }}{{ if ne . "Non spécifié" }}<span><i class="fas fa-map-marker-alt" aria-hidden="true"></i> {{ . }}</span>{{ end }}{{ end }}
+        </p>
+      </div>
+      <div class="avp-ligne__echeance">
+        <span class="badge badge-expired">Clôturée</span>
+        {{- with .Params.date_cloture }}<time datetime="{{ . }}">{{ partial "avp-date.html" . }}</time>{{ end }}
+      </div>
+    </li>
+    {{- end }}
+  </ol>
+  <p class="avp-toutes__vide" id="avp-archives-vide" role="status" hidden>Aucune offre clôturée ne correspond à cette recherche.</p>
+</div>
+
+<script>
+  document.addEventListener("DOMContentLoaded", function () {
+    var champ = document.getElementById('avp-a-texte');
+    var liste = document.getElementById('avp-archives-liste');
+    if (!champ || !liste) return;
+    champ.closest('form').hidden = false;
+    var etat = document.getElementById('avp-a-etat');
+    var vide = document.getElementById('avp-archives-vide');
+    var lignes = Array.prototype.slice.call(liste.children);
+    function plat(t) {
+      return (t || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+    }
+    lignes.forEach(function (l) { l._foin = plat(l.getAttribute('data-foin')); });
+    champ.closest('form').addEventListener('submit', function (e) { e.preventDefault(); });
+    champ.addEventListener('input', function () {
+      var q = plat(champ.value.trim());
+      var n = 0;
+      lignes.forEach(function (l) {
+        var ok = !q || l._foin.indexOf(q) !== -1;
+        l.hidden = !ok;
+        if (ok) n++;
+      });
+      etat.textContent = n + ' offre' + (n > 1 ? 's' : '') + ' clôturée' + (n > 1 ? 's' : '');
+      vide.hidden = n !== 0;
+    });
+  });
+</script>
 {{- else }}
-<p style="font-style: italic; opacity: 0.75;">Aucune offre archivée pour le moment.</p>
+<p class="avp-stats-note">Aucune offre clôturée pour le moment.</p>
 {{- end }}

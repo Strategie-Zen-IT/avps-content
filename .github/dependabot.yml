@@ -1,9 +1,25 @@
+# Dependabot : ce qu'il sait suivre dans ce dépôt — les actions des workflows et le
+# thème (sous-module git). Chaque PR est construite et contrôlée par controle-pr.yaml,
+# puis fusionnée AUTOMATIQUEMENT si tout est vert (dependabot-fusion.yaml).
+#
+# CE QU'IL NE SAIT PAS FAIRE AVANCER, et qui reste donc à la main :
+#   - la version de Hugo (`HUGO_VERSION` dans deploy_site.yaml et controle-pr.yaml) ;
+#   - les bibliothèques copiées dans static/vendor (Chart.js, Leaflet, EasyQRCode) :
+#     aucun manifeste ne les déclare.
 version: 2
 updates:
   - package-ecosystem: "github-actions"
     directory: "/"
     schedule:
       interval: "weekly"
+    groups:
+      actions:
+        patterns: ["*"]
+
+  # Le thème Relearn. ⚠️ Le site surcharge une quinzaine de ses fichiers internes
+  # (layouts/partials/_relearn/, baseof.html, topbar/…) : une montée peut casser le
+  # rendu sans casser le build. controle-pr.yaml vérifie ce qui est vérifiable par une
+  # machine (pages, flux, éléments d'une fiche, liens) — pas l'apparence.
   - package-ecosystem: "gitsubmodule"
     directory: "/"
     schedule:

@@ -13,7 +13,7 @@ heures après leur parution en données ouvertes, sans que vous ayez rien à fai
 que rien ne vous soit demandé. **Cette page ne parle pas de cela** : elle parle de la
 façon dont votre collectivité y apparaît.
 
-### 🔎 Ce que vos offres gagnent déjà, sans rien payer
+## 🔎 Ce que vos offres gagnent déjà, sans rien payer
 
 Un avis publié en PDF sur un site institutionnel n'est vu que par ceux qui pensent à y
 aller. Sur avps.nc, chaque offre devient une page web structurée, et c'est ce qui la rend
@@ -34,7 +34,7 @@ aller. Sur avps.nc, chaque offre devient une page web structurée, et c'est ce q
 Tout cela est gratuit et vaut pour tous les employeurs. C'est le cœur du service, et il
 ne se négocie pas.
 
-### 🏛️ Votre logo : gratuit, sur simple accord
+## 🏛️ Votre logo : gratuit, sur simple accord
 
 Par défaut, chaque offre affiche à la place de votre logo un symbole neutre, le même pour
 tout le monde. Ce n'est pas un oubli, c'est un choix : republier des avis publiés en
@@ -51,7 +51,7 @@ votre logo, et il apparaît à la publication suivante du site :
 C'est gratuit, quel que soit votre nombre d'avis, et ça le restera. Vous pouvez retirer
 votre accord à tout moment par courriel : le logo disparaît à la publication suivante.
 
-### 🎨 L'abonnement : vos offres illustrées à vos couleurs
+## 🎨 L'abonnement : vos offres illustrées à vos couleurs
 
 Chaque offre est accompagnée d'une illustration générée par une intelligence
 artificielle, à partir du contenu de l'avis (le poste, ses missions). Par défaut, elle
@@ -77,7 +77,7 @@ officiel, le PDF fait toujours foi, et l'ordre d'affichage des offres ne se nég
 cherche un poste d'infirmier voit toutes les offres d'infirmier, dans le même ordre, que
 l'employeur soit abonné ou non.
 
-### 💶 Ce que cet abonnement finance
+## 💶 Ce que cet abonnement finance
 
 avps.nc n'affiche **aucune publicité**, ne vend **aucune donnée** et ne dépose **aucun
 traceur publicitaire**. Le site a pourtant un coût réel : lecture quotidienne des avis,
@@ -90,7 +90,7 @@ sans les compromis que la publicité impose toujours à un service d'emploi.
 En vous abonnant, vous ne payez pas pour être mieux placé. Vous payez pour que personne
 ne le soit.
 
-### 💰 Tarif de l'abonnement
+## 💰 Tarif de l'abonnement
 
 Le prix est **calculé au coût**, pas à la valeur : il couvre ce que la génération des
 illustrations, l'hébergement et la maintenance nous coûtent, avec une marge modeste. Plus
@@ -123,7 +123,7 @@ est facturé 15 000 XPF.
 - À chaque renouvellement, le palier est recalculé sur les douze mois écoulés.
 - Montants hors TGC, facturés en XPF.
 
-### ✅ Comment ça se passe
+## ✅ Comment ça se passe
 
 **Pour afficher votre logo, gratuitement : deux choses.**
 
@@ -149,7 +149,7 @@ Dans les deux cas, **vous pouvez demander le retrait de votre logo à tout momen
 simple courriel : il disparaît du site à la publication suivante, sans discussion. Un
 abonnement en cours va alors à son terme et ne se renouvelle pas.
 
-### ✉️ Nous contacter
+## ✉️ Nous contacter
 
 Écrivez à **[melanie+webmaster@strategiezenit.com](mailto:melanie+webmaster@strategiezenit.com?subject=avps.nc%20—%20identité%20de%20notre%20collectivité)**
 en indiquant votre collectivité et le service qui vous habilite. Nous vous répondons avec

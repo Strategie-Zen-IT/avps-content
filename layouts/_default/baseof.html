@@ -5,6 +5,9 @@
        JobPosting : deux types contradictoires pour la même page. Le partial schema.html,
        qui alimentait cet item en microdonnées, est neutralisé de la même façon.
 
+       Seconde différence (05/12/2026) : la bannière de consentement est rendue ici,
+       juste après le lien d'évitement, et non plus en fin de document.
+
        ⚠️ À RÉALIGNER À CHAQUE MONTÉE DE VERSION DU THÈME (diff avec le fichier d'origine).
        Faute de l'avoir fait, le site est resté 8 jours sans être déployé : Dependabot a
        monté Relearn le 14/10/2026 à 20:17, la 9.2 a rendu les zones de la barre
@@ -55,6 +58,12 @@
   </head>
   <body class="mobile-support {{ with .Store.Get "relearnOutputFormat" }}{{ . }}{{ else }}html{{ end }}{{- if site.Params.disableHoverBlockCopyToClipBoard }} disableHoverBlockCopyToClipBoard{{ end }}{{- if site.Params.link.underline }} link-underline{{ end }}" data-origin="{{ partial "permalink.gotmpl" (dict "to" .) }}">
     <a id="R-skip-link" href="#R-body-inner">{{ T "Skip-to-content" }}</a>
+    {{- /* Bannière de consentement en TÊTE de document : en fin de page, un utilisateur
+           au clavier ou au lecteur d'écran ne l'atteignait qu'après tout le reste. Le
+           marqueur évite un second rendu par custom-footer.html, qui la porte encore
+           pour les gabarits ne passant pas par ce fichier (la page 404 du thème). */}}
+    {{- .Store.Set "avpConsentRendu" true }}
+    {{- partial "avp-consentement.html" . }}
 {{- block "menu" . }}{{ end }}
     <div id="R-body" class="default-animation">
       <div id="R-body-overlay"></div>

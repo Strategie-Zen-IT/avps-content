@@ -175,8 +175,8 @@
   text-decoration: none;
 }
 .avp-build-info {
-  font-size: 0.65rem;
-  opacity: 0.5;
+  font-size: 0.75rem;
+  color: var(--AVP-attenue, #5A605C);
   padding: 10px;
   text-align: center;
   border-top: 1px solid var(--CARD-BORDER-color);
@@ -202,7 +202,7 @@
   letter-spacing: 0.12em;
   text-transform: uppercase;
   font-weight: 700;
-  color: var(--INTERNAL-ACCENT-HOVER-color, #B8862B);
+  color: var(--AVP-accent-texte, #7A5A12);
 }
 .avp-hero__title {
   margin: 0 0 0.6rem !important;
@@ -241,7 +241,7 @@
 }
 .avp-hero__btn--primary {
   background: var(--INTERNAL-PRIMARY-color, #0F6E56);
-  color: #fff;
+  color: var(--AVP-on-primary, #fff);
 }
 .avp-hero__btn--primary:hover {
   background: var(--INTERNAL-PRIMARY-HOVER-color, #0A4F3E);
@@ -359,13 +359,18 @@
   font-size: 0.82rem;
   font-weight: 700;
   line-height: 1.2;
-  color: #fff;
+  /* Texte posé sur la couleur primaire : blanc en clair (6,2:1), encre foncée en sombre
+     (6,8:1), où le primaire est un vert clair sur lequel le blanc tombait à 2,6:1.
+     La variable est définie par variante dans theme-avps-{light,dark}.css. */
+  color: var(--AVP-on-primary, #fff);
   background: var(--INTERNAL-PRIMARY-color, #0F6E56);
 }
 .badge-info     { background: var(--INTERNAL-PRIMARY-color, #0F6E56); }
-.badge-warning  { background: #B8862B; }
-.badge-critical { background: #B23A3A; }
-.badge-expired  { background: #6B7280; }
+/* Ambre foncé : blanc à 5,4:1. L'ambre d'origine (#B8862B) donnait 3,2:1, sous le seuil,
+   sur le badge le plus important de la fiche — « Plus que N jours ». */
+.badge-warning  { background: #8A6417; color: #fff; }
+.badge-critical { background: #B23A3A; color: #fff; }
+.badge-expired  { background: #6B7280; color: #fff; }
 .famille-badge {
   display: inline-block;
   padding: 0.2rem 0.65rem;
@@ -545,7 +550,7 @@
 }
 .avp-tag-item-card__count {
   background: var(--INTERNAL-PRIMARY-color, #0F6E56);
-  color: #fff;
+  color: var(--AVP-on-primary, #fff);
   padding: 3px 10px;
   border-radius: 999px;
   font-size: 0.78rem;
@@ -651,11 +656,11 @@
 }
 .avp-facts dt {
   margin: 0 0 0.3rem;
-  font-size: 0.7rem;
+  font-size: 0.8rem;
   font-weight: 700;
   letter-spacing: 0.08em;
   text-transform: uppercase;
-  opacity: 0.6;
+  color: var(--AVP-attenue, #5A605C);
 }
 .avp-facts dd {
   margin: 0;
@@ -710,7 +715,7 @@
   padding: 0.6rem 1.15rem;
   border-radius: 999px;
   background: var(--INTERNAL-PRIMARY-color, #0F6E56);
-  color: #fff !important;
+  color: var(--AVP-on-primary, #fff) !important;
   font-weight: 700;
   text-decoration: none !important;
 }
@@ -767,11 +772,11 @@
 }
 .avp-detail dt {
   margin: 0 0 0.25rem;
-  font-size: 0.72rem;
+  font-size: 0.8rem;
   font-weight: 700;
   letter-spacing: 0.08em;
   text-transform: uppercase;
-  opacity: 0.6;
+  color: var(--AVP-attenue, #5A605C);
 }
 .avp-detail dd {
   margin: 0;
@@ -820,17 +825,17 @@
   border-color: var(--INTERNAL-PRIMARY-color, #0F6E56);
 }
 .avp-explorer__quoi {
-  font-size: 0.72rem;
+  font-size: 0.8rem;
   text-transform: uppercase;
   letter-spacing: 0.06em;
-  opacity: 0.6;
+  color: var(--AVP-attenue, #5A605C);
 }
 
 /* ---- Ligne de révision (une seule ligne) -------------------------------- */
 .avp-build-info {
   margin: 0;
-  font-size: 0.68rem;
-  opacity: 0.5;
+  font-size: 0.75rem;
+  color: var(--AVP-attenue, #5A605C);
   padding: 10px;
   text-align: center;
   border-top: 1px solid var(--CARD-BORDER-color, #e2dacb);
@@ -1175,11 +1180,11 @@ article .R-taxonomy.tags a.term-link {
   transform: rotate(-45deg);
 }
 .avp-eligibilite__quoi {
-  font-size: 0.72rem;
+  font-size: 0.8rem;
   font-weight: 700;
   letter-spacing: 0.07em;
   text-transform: uppercase;
-  opacity: 0.6;
+  color: var(--AVP-attenue, #5A605C);
 }
 .avp-eligibilite__valeur {
   font-weight: 500;
@@ -1368,11 +1373,11 @@ article .R-taxonomy.tags a.term-link {
   align-items: center;
 }
 .avp-filtres__grille label span {
-  font-size: 0.7rem;
+  font-size: 0.8rem;
   font-weight: 700;
   letter-spacing: 0.06em;
   text-transform: uppercase;
-  opacity: 0.6;
+  color: var(--AVP-attenue, #5A605C);
 }
 .avp-filtres select {
   padding: 0.35rem 0.5rem;
@@ -1544,9 +1549,9 @@ article .R-taxonomy.tags a.term-link {
   align-items: center;
   gap: 0.45rem;
   padding: 0.3rem 0.85rem;
-  border: 1px solid var(--INTERNAL-ACCENT-HOVER-color, #B8862B);
+  border: 1px solid var(--AVP-accent-texte, #7A5A12);
   border-radius: 999px;
-  color: var(--INTERNAL-ACCENT-HOVER-color, #B8862B) !important;
+  color: var(--AVP-accent-texte, #7A5A12) !important;
   font-weight: 600;
   text-decoration: none !important;
 }
@@ -1611,7 +1616,7 @@ article .R-taxonomy.tags a.term-link {
   font-size: 0.8rem;
   font-weight: 600;
   text-decoration: none !important;
-  color: var(--INTERNAL-ACCENT-HOVER-color, #B8862B) !important;
+  color: var(--AVP-accent-texte, #7A5A12) !important;
 }
 
 /* ---- Bannière de consentement à la mesure d'audience -------------------- */
@@ -1672,7 +1677,7 @@ article .R-taxonomy.tags a.term-link {
    qu'un accord. */
 .avp-consent__btn--oui {
   background: var(--INTERNAL-PRIMARY-color, #0F6E56);
-  color: #fff;
+  color: var(--AVP-on-primary, #fff);
 }
 .avp-consent__btn:hover {
   filter: brightness(1.08);
@@ -1721,8 +1726,9 @@ article .R-taxonomy.tags a.term-link {
    un bâtiment institutionnel se lit comme « employeur », ce qui est exact. */
 .avp-logo__vide {
   font-size: calc(var(--avp-logo-h) * 0.5);
-  color: var(--MAIN-TEXT-color, #333);
-  opacity: 0.32;
+  /* Couleur fixe : la case a toujours un fond blanc, dans les deux variantes. La couleur
+     du texte courant, claire en thème sombre, y rendait le symbole invisible. */
+  color: #6B7280;
 }
 /* Sur la fiche, l'emplacement précède le nom de l'employeur sur la même ligne. */
 .avp-facts__item--employeur dd {
@@ -1847,4 +1853,170 @@ article .R-taxonomy.tags a.term-link {
   margin-top: 0.3rem;
   font-size: 0.85em;
   opacity: 0.85;
+}
+
+
+/* ==========================================================================
+   Accessibilité et ergonomie — lot du 05/12/2026
+   ========================================================================== */
+
+/* ---- Focus du champ de recherche -----------------------------------------
+   Le champ est une zone de saisie sans bordure posée DANS une pastille : son contour
+   natif est coupé (`outline: none` plus haut) parce qu'il dessinait un rectangle à
+   l'intérieur de la pastille. C'est donc la pastille qui porte le focus. */
+.avp-filtres__recherche:focus-within {
+  outline: 2px solid var(--INTERNAL-PRIMARY-color, #0F6E56);
+  outline-offset: 2px;
+}
+
+/* ---- Lien « Passer la carte » --------------------------------------------
+   Invisible tant qu'il n'a pas le focus : il n'est utile qu'au clavier. */
+.avp-passer-carte {
+  position: absolute;
+  left: -9999px;
+}
+.avp-passer-carte:focus {
+  position: static;
+  display: inline-block;
+  margin-bottom: 0.4rem;
+  padding: 0.3rem 0.7rem;
+  border-radius: 6px;
+  background: var(--INTERNAL-PRIMARY-color, #0F6E56);
+  color: var(--AVP-on-primary, #fff) !important;
+  font-weight: 600;
+}
+
+/* ---- Liens dans une bulle de carte ---------------------------------------
+   La bulle Leaflet a un fond blanc dans les deux variantes : le vert clair des liens du
+   thème sombre y tombait à 2,6:1. On y fixe le vert foncé de la variante claire (6,2:1). */
+.leaflet-popup-content a,
+.leaflet-popup-content .avp-popup-link {
+  color: #0F6E56 !important;
+}
+.leaflet-popup-content,
+.leaflet-popup-content code {
+  color: #222624;
+}
+
+/* ---- Bannière de fiche ---------------------------------------------------- */
+.avp-banner picture {
+  display: block;
+  height: 100%;          /* l'image remplit le cadre comme avant l'ajout de <picture> */
+}
+/* Le QR code sert à rouvrir l'offre sur un téléphone depuis un écran d'ordinateur :
+   sur téléphone il n'a pas d'objet, et sa bibliothèque n'y est plus chargée. */
+@media (max-width: 680px) {
+  .avp-banner__qr,
+  .avp-apply__qr {
+    display: none !important;
+  }
+}
+
+/* ---- Nouvel onglet --------------------------------------------------------- */
+.avp-nouvel-onglet {
+  font-size: 0.75em;
+  margin-left: 0.3em;
+}
+
+/* ---- Bouton qui a l'apparence d'un lien (pied de page) -------------------- */
+.avp-lien-bouton {
+  padding: 0;
+  border: 0;
+  background: none;
+  font: inherit;
+  color: var(--MAIN-LINK-color, #0F6E56);
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+/* ---- Icône d'alerte du bloc-marque ---------------------------------------- */
+.avp-logo-alerte {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 2rem;
+  min-height: 2rem;
+  font-size: 1.3rem;
+  color: var(--AVP-accent-texte, #7A5A12) !important;
+}
+
+/* ---- Icônes sociales : une cible confortable pour un pouce ---------------- */
+.avp-footer-social a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 2.75rem;
+  min-height: 2.75rem;
+}
+
+/* ---- Filtres de « Toutes les offres » ------------------------------------- */
+.avp-filtres[hidden] {
+  display: none !important;
+}
+.avp-filtres__plus > summary {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  margin: 0.2rem 0 0.7rem;
+  padding: 0.35rem 0.85rem;
+  border: 1px solid var(--CARD-BORDER-color, #e2dacb);
+  border-radius: 999px;
+  font-weight: 600;
+  font-size: 0.88rem;
+  cursor: pointer;
+}
+/* Sur grand écran les filtres sont toujours dépliés : le bouton n'apporte rien. */
+@media (min-width: 621px) {
+  .avp-filtres__plus > summary {
+    display: none;
+  }
+}
+/* 16 px au minimum dans les champs sur petit écran : en dessous, iOS zoome dans la page
+   au moment où l'on touche le champ. */
+@media (max-width: 620px) {
+  .avp-filtres select,
+  .avp-filtres input {
+    font-size: 1rem;
+  }
+}
+.avp-ligne__famille {
+  font-weight: 600;
+}
+.avp-ligne--close .avp-ligne__titre {
+  font-weight: 600;
+}
+
+/* ---- Statistiques : données en texte sous chaque graphique ---------------- */
+.avp-chart-donnees {
+  margin: 0.3rem 0 1.6rem;
+  font-size: 0.88rem;
+}
+.avp-chart-donnees > summary {
+  cursor: pointer;
+  font-weight: 600;
+}
+.avp-chart-donnees ul {
+  margin: 0.5rem 0 0;
+  columns: 2 16rem;
+}
+
+/* ---- Bannière de consentement --------------------------------------------
+   Elle reste en position fixe : elle est rendue en tête de document (pour le clavier et
+   les lecteurs d'écran), et le <body> du thème est une rangée flex — la remettre dans le
+   flux la poserait à côté du menu et écraserait la page. On borne sa hauteur, pour
+   qu'elle ne recouvre jamais tout l'écran sur un téléphone ou à fort grossissement. */
+.avp-consent {
+  max-height: 60vh;
+  overflow: auto;
+}
+.avp-consent__titre:focus {
+  outline: 2px solid var(--INTERNAL-PRIMARY-color, #0F6E56);
+  outline-offset: 2px;
+}
+
+/* ---- Raccourci clavier de l'accueil : sans objet sur un écran tactile ----- */
+@media (pointer: coarse) {
+  .avp-hero__kbd {
+    display: none;
+  }
 }

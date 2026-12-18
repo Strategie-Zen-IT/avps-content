@@ -14,7 +14,7 @@ index_contenu: false
 Plutôt que de revenir vérifier, laissez les nouvelles offres venir à vous. Chaque famille
 de métier et chaque collectivité a son propre flux.
 
-### Comment ça marche
+## Comment ça marche
 
 Un **flux RSS** est une adresse que votre lecteur d'actualités interroge à votre place.
 Dès qu'une offre paraît, elle apparaît chez vous. C'est gratuit, il n'y a **rien à
@@ -29,17 +29,17 @@ le faire. Copiez l'adresse d'un flux ci-dessous, collez-la dans votre lecteur, c
 Si vous voulez tout suivre, un seul flux suffit : [toutes les offres](/index.xml).
 {{% /notice %}}
 
-### Suivre un métier
+## Suivre un métier
 
 Un flux par famille, avec le nombre d'offres actuellement ouvertes.
 
 {{< avp-flux axe="familles" >}}
 
-### Suivre un employeur
+## Suivre un employeur
 
 {{< avp-flux axe="collectivites" >}}
 
-### Autres façons de suivre
+## Autres façons de suivre
 
 - **Par commune, province ou corps** : chaque page d'étiquette a aussi son flux. Ouvrez-la
   et cliquez sur « S'abonner à ces offres ».

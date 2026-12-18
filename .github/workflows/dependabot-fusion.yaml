@@ -1,0 +1,106 @@
+name: Fusion automatique Dependabot
+
+# Fusionne une PR Dependabot (actions, thème) dès que « Contrôle des PR » est vert sur
+# son dernier commit, puis lance la publication du site.
+#
+# POURQUOI `workflow_run` : le workflow lancé par la PR de Dependabot n'a qu'un jeton en
+# lecture seule, et c'est voulu — il exécute le code d'un thème non relu. Celui-ci
+# s'exécute depuis `main`, avec NOTRE code et un jeton en écriture, et ne récupère JAMAIS
+# le code de la PR : il lit le résultat de la CI et appelle l'API.
+#
+# Ce dépôt est PUBLIC : n'importe qui peut ouvrir une PR depuis une copie du dépôt. Rien
+# de tel n'est fusionné ici — l'auteur doit être Dependabot, la branche doit vivre dans
+# CE dépôt, et tous ses commits doivent venir de Dependabot. Dans le doute, le workflow
+# s'arrête sans rien faire et la PR reste ouverte.
+
+on:
+  workflow_run:
+    workflows: ["Contrôle des PR"]
+    types: [completed]
+
+permissions:
+  contents: write       # fusionner la PR
+  pull-requests: write  # idem (API pulls/merge)
+  actions: write        # lancer deploy_site.yaml après la fusion
+  checks: read          # relire l'état de tous les contrôles du commit
+
+concurrency:
+  group: dependabot-fusion
+  cancel-in-progress: false
+
+jobs:
+  fusion:
+    if: >-
+      github.event.workflow_run.conclusion == 'success'
+      && github.event.workflow_run.event == 'pull_request'
+      && startsWith(github.event.workflow_run.head_branch, 'dependabot/')
+      && github.event.workflow_run.actor.login == 'dependabot[bot]'
+      && github.event.workflow_run.head_repository.full_name == github.repository
+    runs-on: ubuntu-latest
+    steps:
+      - name: Vérifier puis fusionner
+        id: fusion
+        env:
+          GH_TOKEN: ${{ github.token }}
+          DEPOT: ${{ github.repository }}
+          PROPRIETAIRE: ${{ github.repository_owner }}
+          # Passés par l'environnement, JAMAIS interpolés dans le script : un nom de
+          # branche est une donnée, pas du code.
+          BRANCHE: ${{ github.event.workflow_run.head_branch }}
+          SHA: ${{ github.event.workflow_run.head_sha }}
+        run: |
+          set -euo pipefail
+
+          pr=$(gh api "repos/$DEPOT/pulls?state=open&head=$PROPRIETAIRE:$BRANCHE" --jq '.[0] // empty')
+          if [ -z "$pr" ]; then
+            echo "Aucune PR ouverte pour $BRANCHE : rien à faire."; exit 0
+          fi
+          numero=$(jq -r '.number' <<<"$pr")
+          auteur=$(jq -r '.user.login' <<<"$pr")
+          tete=$(jq -r '.head.sha' <<<"$pr")
+          base=$(jq -r '.base.ref' <<<"$pr")
+          depot_tete=$(jq -r '.head.repo.full_name' <<<"$pr")
+          defaut=$(gh api "repos/$DEPOT" --jq '.default_branch')
+
+          refuser() { echo "::notice::PR #$numero non fusionnée : $1"; exit 0; }
+
+          [ "$auteur" = "dependabot[bot]" ] || refuser "auteur $auteur"
+          [ "$depot_tete" = "$DEPOT" ]      || refuser "branche d'un autre dépôt"
+          [ "$base" = "$defaut" ]           || refuser "cible $base, pas $defaut"
+          # La CI qui vient de réussir doit porter sur le DERNIER commit de la PR.
+          [ "$tete" = "$SHA" ]              || refuser "nouveau commit depuis la CI ($tete)"
+
+          autres=$(gh api "repos/$DEPOT/pulls/$numero/commits" --paginate \
+                     --jq '[.[] | select(.author.login != "dependabot[bot]")] | length')
+          [ "$autres" = "0" ] || refuser "$autres commit(s) d'un autre auteur"
+
+          # TOUTE la CI : chaque contrôle attaché à ce commit, quel que soit le workflow.
+          controles=$(gh api "repos/$DEPOT/commits/$SHA/check-runs" --paginate --jq '.check_runs[]')
+          en_cours=$(jq -s '[.[] | select(.status != "completed")] | length' <<<"$controles")
+          rouges=$(jq -s '[.[] | select(.status == "completed" and (.conclusion | IN("success","skipped","neutral") | not))] | length' <<<"$controles")
+          total=$(jq -s 'length' <<<"$controles")
+          [ "$total" != "0" ]   || refuser "aucun contrôle trouvé sur $SHA"
+          [ "$en_cours" = "0" ] || refuser "$en_cours contrôle(s) encore en cours"
+          [ "$rouges" = "0" ]   || refuser "$rouges contrôle(s) en échec"
+
+          # `sha` : GitHub refuse la fusion si la branche a bougé entre-temps.
+          # Un échec ICI est volontairement bruyant (job rouge, donc notifié).
+          gh api -X PUT "repos/$DEPOT/pulls/$numero/merge" \
+            -f sha="$SHA" -f merge_method=squash >/dev/null
+          echo "fusionnee=true" >> "$GITHUB_OUTPUT"
+          echo "### ✅ PR #$numero fusionnée ($total contrôle(s) verts)" >> "$GITHUB_STEP_SUMMARY"
+
+      # Une fusion faite avec le jeton du workflow ne déclenche PAS l'événement `push` :
+      # sans cette étape, la montée serait dans `main` mais pas en ligne avant le prochain
+      # commit du moteur ou la reconstruction quotidienne. `workflow_dispatch` est l'une
+      # des deux exceptions à cette règle.
+      #
+      # DÉSACTIVABLE : variable de dépôt DEPENDABOT_DEPLOIEMENT_AUTO à `false`. Sans la
+      # variable, la publication automatique est ACTIVE.
+      - name: Publier le site
+        if: ${{ steps.fusion.outputs.fusionnee == 'true' && vars.DEPENDABOT_DEPLOIEMENT_AUTO != 'false' }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh workflow run deploy_site.yaml --repo "${{ github.repository }}" --ref "${{ github.event.repository.default_branch }}"
+          echo "🚀 Publication du site déclenchée." >> "$GITHUB_STEP_SUMMARY"

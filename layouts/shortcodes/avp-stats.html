@@ -287,15 +287,15 @@
   <div class="avp-stat"><span class="avp-stat-n">{{ len $ouvertes }}</span><span class="avp-stat-l">offres ouvertes</span></div>
   <div class="avp-stat"><span class="avp-stat-n">{{ $postes }}</span><span class="avp-stat-l">postes à pourvoir</span></div>
   <div class="avp-stat"><span class="avp-stat-n">{{ len $parMet }}</span><span class="avp-stat-l">métiers différents</span></div>
-  <div class="avp-stat"><span class="avp-stat-n">{{ len $parDir }}</span><span class="avp-stat-l">collectivités qui recrutent</span></div>
+  <div class="avp-stat"><span class="avp-stat-n">{{ len $parDir }}</span><span class="avp-stat-l">employeurs qui recrutent</span></div>
   <div class="avp-stat"><span class="avp-stat-n">{{ $median }} j</span><span class="avp-stat-l">délai médian pour candidater</span></div>
   <div class="avp-stat"><span class="avp-stat-n">{{ $mini }} j</span><span class="avp-stat-l">délai le plus court observé</span></div>
-  <div class="avp-stat avp-stat-sec"><span class="avp-stat-n">{{ len $archives }}</span><span class="avp-stat-l">offres archivées</span></div>
+  <div class="avp-stat avp-stat-sec"><span class="avp-stat-n">{{ len $archives }}</span><span class="avp-stat-l">offres clôturées</span></div>
 </div>
 
-<p class="avp-stats-note">Les barres des graphiques sont <strong>cliquables</strong> : chacune mène à la liste des offres qu'elle représente.</p>
+<p class="avp-stats-note">Les barres des graphiques sont <strong>cliquables</strong> : chacune mène à la liste des offres qu'elle représente. Sous chaque graphique, « Voir les données » en donne les chiffres et les mêmes liens, en texte.</p>
 
-<h3>Où sont les postes ?</h3>
+<h2>Où sont les postes ?</h2>
 
 <p class="avp-stats-note">Répartition des {{ len $ouvertes }} offres ouvertes par province. Une offre couvrant plusieurs provinces est comptée dans chacune.</p>
 <div class="avp-chart-box"><canvas id="avp-chart-provinces" height="{{ mul (len $provs) 34 | add 50 }}"></canvas></div>
@@ -306,7 +306,7 @@
 </p>
 <div class="avp-chart-box"><canvas id="avp-chart-communes" height="{{ mul (len $communesTop) 26 | add 50 }}"></canvas></div>
 
-<h3>Quels métiers ?</h3>
+<h2>Quels métiers ?</h2>
 
 <p class="avp-stats-note">Familles de métier du référentiel RESPNC. Une offre pouvant relever de plusieurs familles, la somme dépasse le nombre d'offres.</p>
 <div class="avp-chart-box"><canvas id="avp-chart-familles" height="{{ mul (len $familles) 24 | add 50 }}"></canvas></div>
@@ -320,26 +320,25 @@
 </p>
 <div class="avp-chart-box"><canvas id="avp-chart-corps" height="{{ mul (len $corpsTop) 26 | add 50 }}"></canvas></div>
 
-<h3>Qui recrute ?</h3>
+<h2>Qui recrute ?</h2>
 
 <p class="avp-stats-note">
-  Les {{ len $parDir }} collectivités ayant au moins une offre ouverte. Ce sont elles
-  les employeurs : ce site ne recrute pas.
+  Les {{ len $parDir }} employeurs publics ayant au moins une offre ouverte. Ce sont eux
+  qui recrutent : ce site ne recrute pas.
   {{- with $sansDir }} {{ . }} offre{{ if gt . 1 }}s n'indiquent{{ else }} n'indique{{ end }} pas d'employeur exploitable ; {{ if gt . 1 }}elles apparaissent{{ else }}elle apparaît{{ end }} à part.{{ end }}
 </p>
 <div class="avp-chart-box"><canvas id="avp-chart-collectivites" height="{{ mul (len $dirs) 26 | add 50 }}"></canvas></div>
 
-<h3>Combien de temps pour candidater ?</h3>
+<h2>Combien de temps pour candidater ?</h2>
 
 <p class="avp-stats-note">
   Délai entre la publication d'un avis et sa date de clôture, sur l'ensemble du corpus
   ({{ len $delais }} offres datées, archives comprises). Médiane : <strong>{{ $median }} jours</strong>,
-  le plus court observé : {{ $mini }} jours. Aucun avis ne laisse donc moins de deux semaines
-  et demie pour monter un dossier.
+  le plus court observé : {{ $mini }} jour{{ if gt $mini 1 }}s{{ end }}.
 </p>
 <div class="avp-chart-box"><canvas id="avp-chart-delais" height="200"></canvas></div>
 
-<h3>Activité mois par mois</h3>
+<h2>Activité mois par mois</h2>
 <p class="avp-stats-note">Nombre d'offres publiées et clôturées, sur l'ensemble du corpus ({{ len $avps }} offres, archives comprises). Les mois sans activité valent zéro.</p>
 <div class="avp-chart-box"><canvas id="avp-chart-timeline" height="120"></canvas></div>
 
@@ -347,28 +346,28 @@
      Sur $ouvertes et non sur les offres non archivées : une échéance déjà passée n'est
      pas une « prochaine date de clôture ». */ -}}
 {{- $futures := sort $ouvertes "Params.date_cloture" }}
-<h3>Prochaines dates de clôture</h3>
+<h2>Prochaines dates de clôture</h2>
 {{- if $futures }}
 <ul class="avp-stats-list">
   {{- range first 8 $futures }}
   <li><a href="{{ .RelPermalink }}">{{ .Title }}</a>
-      <span class="avp-stats-date">{{ .Params.date_cloture }}</span></li>
+      <span class="avp-stats-date"><time datetime="{{ .Params.date_cloture }}">{{ partial "avp-date.html" .Params.date_cloture }}</time></span></li>
   {{- end }}
 </ul>
 {{- else }}<p>Aucune offre ouverte.</p>{{- end }}
 
 {{- /* ---- Dernières clôtures ----------------------------------------------- */ -}}
 {{- $recentes := sort $archives "Params.date_cloture" "desc" }}
-<h3>Dernières offres clôturées</h3>
+<h2>Dernières offres clôturées</h2>
 {{- if $recentes }}
 <ul class="avp-stats-list">
   {{- range first 8 $recentes }}
   <li><a href="{{ .RelPermalink }}">{{ .Title }}</a>
-      <span class="avp-stats-date">{{ .Params.date_cloture }}</span></li>
+      <span class="avp-stats-date"><time datetime="{{ .Params.date_cloture }}">{{ partial "avp-date.html" .Params.date_cloture }}</time></span></li>
   {{- end }}
 </ul>
-<p class="avp-stats-note"><a href="{{ "archives/" | relURL }}">Voir les {{ len $archives }} offres archivées →</a></p>
-{{- else }}<p>Aucune offre archivée.</p>{{- end }}
+<p class="avp-stats-note"><a href="{{ "archives/" | relURL }}">Voir les {{ len $archives }} offres clôturées →</a></p>
+{{- else }}<p>Aucune offre clôturée.</p>{{- end }}
 
 <script src="{{ "vendor/chartjs/chart.umd.js" | relURL }}" defer></script>
 <script>
@@ -392,9 +391,45 @@
     // libellé à gauche, valeur en abscisse. Une seule fonction, cinq appels — c'est
     // précisément ce qui rend la page lisible, là où cinq graphiques différents
     // obligeaient le lecteur à réapprendre la légende à chaque fois.
+    // Alternative textuelle d'un graphique : un <canvas> est une image, illisible pour
+    // un lecteur d'écran, et ses barres ne se cliquent qu'à la souris. Sous chacun, un
+    // bloc repliable redonne les mêmes chiffres en liste, avec les mêmes liens — au
+    // clavier comme au toucher. Le canvas reçoit un nom, qui y renvoie.
+    function donneesEnTexte(el, nom, lignes) {
+      el.setAttribute('role', 'img');
+      el.setAttribute('aria-label', nom + '. Les chiffres sont donnés en texte juste après, dans « Voir les données ».');
+      var bloc = document.createElement('details');
+      bloc.className = 'avp-chart-donnees';
+      var resume = document.createElement('summary');
+      resume.textContent = 'Voir les données';
+      bloc.appendChild(resume);
+      var liste = document.createElement('ul');
+      lignes.forEach(function (l) {
+        var item = document.createElement('li');
+        var lib = l.url ? document.createElement('a') : document.createElement('span');
+        if (l.url) lib.href = l.url;
+        lib.textContent = l.lib;
+        item.appendChild(lib);
+        item.appendChild(document.createTextNode(' : ' + l.n));
+        liste.appendChild(item);
+      });
+      bloc.appendChild(liste);
+      var boite = el.closest('.avp-chart-box') || el;
+      boite.parentNode.insertBefore(bloc, boite.nextSibling);
+    }
+    var NOMS = {
+      "avp-chart-provinces": "Offres ouvertes par province",
+      "avp-chart-communes": "Offres ouvertes par commune",
+      "avp-chart-familles": "Offres ouvertes par famille de métier",
+      "avp-chart-metiers": "Offres ouvertes par métier de référence",
+      "avp-chart-corps": "Offres ouvertes par corps ou grade",
+      "avp-chart-collectivites": "Offres ouvertes par employeur"
+    };
+
     function classement(id, donnees, couleur) {
       var el = document.getElementById(id);
       if (!el || !donnees.length) return;
+      donneesEnTexte(el, NOMS[id] || "Classement", donnees);
       new Chart(el, {
         type: "bar",
         data: {
@@ -446,10 +481,13 @@
     // Le dégradé va de l'ambre au vert — pas de rouge, puisque même la tranche la plus
     // courte laisse près de trois semaines : la signaler comme une alerte serait faux.
     var tranches = {{ $tranches | jsonify | safeJS }};
+    var libTranches = ["3 semaines ou moins", "22 à 30 jours", "1 à 2 mois", "plus de 2 mois"];
+    donneesEnTexte(document.getElementById("avp-chart-delais"), "Nombre d'offres selon le délai laissé pour candidater",
+      [tranches.a, tranches.b, tranches.c, tranches.d].map(function (n, i) { return { lib: libTranches[i], n: n }; }));
     new Chart(document.getElementById("avp-chart-delais"), {
       type: "bar",
       data: {
-        labels: ["3 semaines ou moins", "22 à 30 jours", "1 à 2 mois", "plus de 2 mois"],
+        labels: libTranches,
         datasets: [{
           label: "Offres",
           data: [tranches.a, tranches.b, tranches.c, tranches.d],
@@ -471,20 +509,32 @@
     var etiqMois = {{ $etiqMois | jsonify | safeJS }};
     var etiqAn = {{ $etiqAn | jsonify | safeJS }};
     var mois = etiqMois.map(function (m, i) { return etiqAn[i] ? [m, etiqAn[i]] : [m]; });
+    var pubs = {{ $pubs | jsonify | safeJS }}, clos = {{ $clos | jsonify | safeJS }};
+    var annee = '';
+    donneesEnTexte(document.getElementById("avp-chart-timeline"), "Offres publiées et clôturées, mois par mois",
+      etiqMois.map(function (m, i) {
+        if (etiqAn[i]) annee = etiqAn[i];
+        return { lib: m + ' ' + annee, n: pubs[i] + ' publiée' + (pubs[i] > 1 ? 's' : '') + ', ' + clos[i] + ' clôturée' + (clos[i] > 1 ? 's' : '') };
+      }));
     new Chart(document.getElementById("avp-chart-timeline"), {
       type: "line",
       data: {
         labels: mois,
         datasets: [
-          { label: "Publiées", data: {{ $pubs | jsonify | safeJS }},
-            borderColor: "#007A3F", backgroundColor: "rgba(0,122,63,.12)", fill: true, tension: .3 },
-          { label: "Clôturées", data: {{ $clos | jsonify | safeJS }},
-            borderColor: "#C8102E", backgroundColor: "rgba(200,16,46,.10)", fill: true, tension: .3 }
+          // Deux courbes que la couleur seule distinguait (vert / rouge) : le trait et
+          // la forme des points les séparent aussi, pour qui ne perçoit pas l'écart.
+          { label: "Publiées", data: pubs,
+            borderColor: "#007A3F", backgroundColor: "rgba(0,122,63,.12)", fill: true, tension: .3,
+            pointStyle: "circle" },
+          { label: "Clôturées", data: clos,
+            borderColor: "#C8102E", backgroundColor: "rgba(200,16,46,.10)", fill: true, tension: .3,
+            borderDash: [6, 4], pointStyle: "rectRot", pointRadius: 4 }
         ]
       },
       options: {
         responsive: true, maintainAspectRatio: false,
         interaction: { mode: "index", intersect: false },
+        plugins: { legend: { labels: { usePointStyle: true } } },
         scales: {
           y: { beginAtZero: true, ticks: { precision: 0 }, grid: { color: grille } },
           x: { grid: { display: false } }
