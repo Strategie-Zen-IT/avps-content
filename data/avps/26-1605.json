@@ -18,18 +18,8 @@
       },
       {
         "@type": "PropertyValue",
-        "name": "Astreintes",
-        "value": "Prise en charge des urgences notamment lors des périodes d'astreintes"
-      },
-      {
-        "@type": "PropertyValue",
-        "name": "Horaires",
-        "value": "Horaires pour permettre la continuité des soins de semaine, de nuit et de weekend"
-      },
-      {
-        "@type": "PropertyValue",
-        "name": "Interventions ponctuelles",
-        "value": "Interventions ponctuelles à l'UPASS de La Foa susceptibles d'être demandées"
+        "name": "Caractéristiques particulières de l'emploi",
+        "value": "Le poste nécessite une autonomie et une capacité d'adaptation. L'attention des candidats est attirée sur le fait que ce poste nécessite un bon niveau en termes d'urgences médicales. Il est spécifié également que les horaires pour permettre la continuité des soins sont de semaine, de nuit et de weekend. Des interventions ponctuelles à l'UPASS de La Foa sont susceptibles d'être demandées dans le cadre de la collaboration entre UPASS de la zone La Foa/Bourail."
       },
       {
         "@type": "PropertyValue",
@@ -39,8 +29,8 @@
     ]
   },
   "alternateName": null,
-  "description": "La direction de l'action sanitaire et sociale de la province Sud (DPASS) contribue à offrir des prestations de santé publique, à mener des actions de prévention et de promotion de la santé, à permettre l'accès aux soins et répondre aux difficultés sociales. Au sein du pôle santé et territoires, le médecin généraliste retenu travaillera au sein d'une équipe pluridisciplinaire à l'UPASS de Bourail.",
-  "disambiguatingDescription": "Poste de médecin généraliste à l'UPASS de Bourail avec interventions ponctuelles à La Foa, nécessitant d'assurer la médecine curative, préventive et les urgences.",
+  "description": "La direction de l'action sanitaire et sociale de la province Sud (DPASS) est rattachée au pôle développement et épanouissement de la personne et exerce son action sur l'ensemble du territoire provincial, au sein des services centraux, des unités provinciales d'actions sanitaire et sociale (UPASS), des centres médico-sociaux et des autres sites excentrés. Grâce à ce maillage territorial, les services de la DPASS répartis en 4 pôles fonctionnels, contribuent dans une dynamique de synergie médico-sociale à offrir des prestations de santé publique, à mener des actions de prévention et de promotion de la santé, à permettre l'accès aux soins et répondre aux difficultés sociales, à soutenir et à accompagner les établissements médico-sociaux, et à prendre en charge les difficultés intrafamiliales. Au sein du pôle santé et territoires de la DPASS, notamment au sein de l'UPASS de Bourail, le médecin généraliste retenu travaillera au sein d'une équipe pluridisciplinaire (médecin, infirmières, assistantes sociales, diététicienne, orthophoniste, spécialistes vacataires, etc.), attachée à la synergie médico-sociale et aux démarches continues d'amélioration de la qualité et de l'évaluation des pratiques professionnelles. Une attention particulière est portée à la prévention, à la promotion de la santé ainsi qu'aux différentes priorités de santé publique (protection maternelle et infantile (PMI), contraception, etc.).",
+  "disambiguatingDescription": null,
   "identifier": "26-1605",
   "image": null,
   "mainEntityOfPage": null,
@@ -48,7 +38,7 @@
   "owner": {
     "@type": "Organization",
     "name": "Province Sud",
-    "url": "https://www.province-sud.nc"
+    "url": "www.province-sud.nc"
   },
   "potentialAction": null,
   "sameAs": null,
@@ -56,7 +46,18 @@
   "url": "https://www.province-sud.nc/avpweb/app/avis-vacance-de-poste",
   "@context": "https://schema.org",
   "@type": "JobPosting",
-  "applicantLocationRequirements": null,
+  "applicantLocationRequirements": {
+    "@type": "Area",
+    "name": "UPASS de Bourail",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": null,
+      "addressLocality": "Bourail",
+      "addressRegion": "Province Sud",
+      "addressCountry": "NC",
+      "province": "province Sud"
+    }
+  },
   "applicationContact": {
     "@type": "ContactPoint",
     "telephone": "20.46.59",
@@ -78,21 +79,21 @@
     ]
   },
   "eligibilityToWorkRequirement": ".",
-  "employerOverview": "La direction de l'action sanitaire et sociale de la province Sud (DPASS) est rattachée au pôle développement et épanouissement de la personne et exerce son action sur l'ensemble du territoire provincial, au sein des services centraux, des unités provinciales d'actions sanitaire et sociale (UPASS), des centres médico-sociaux et des autres sites excentrés.",
+  "employerOverview": null,
   "employmentType": "FULL_TIME",
   "employmentUnit": {
     "@type": "OrganizationalUnit",
-    "name": "UPASS de Bourail",
-    "url": null,
+    "name": "Province Sud",
+    "url": "www.province-sud.nc",
     "logo": null
   },
   "estimatedSalary": null,
   "experienceInPlaceOfEducation": null,
-  "experienceRequirements": "Un bon niveau en termes d'urgences médicales est nécessaire. Une capacité d'aide médicale urgente ou une expérience en poste isolé serait utile.",
+  "experienceRequirements": "Une capacité d'aide médicale urgente ou une expérience en poste isolé serait utile",
   "hiringOrganization": {
     "@type": "Organization",
     "name": "Province Sud",
-    "url": "https://www.province-sud.nc"
+    "url": "www.province-sud.nc"
   },
   "incentiveCompensation": null,
   "industry": "Santé",
@@ -113,7 +114,7 @@
     }
   },
   "jobLocationType": null,
-  "jobStartDate": "Immédiatement",
+  "jobStartDate": null,
   "occupationalCategory": [
     "Santé publique soins",
     "Politique de santé publique"
@@ -125,11 +126,11 @@
     "name": "Médecin du travail"
   },
   "responsibilities": [
-    "Assurer la médecine curative et préventive",
-    "Assurer la prise en charge des urgences notamment lors des périodes d'astreintes",
-    "Travailler en équipe avec les acteurs du secteur social et éducatif de la zone",
-    "Participer aux actions de santé publique provinciales et de la Nouvelle-Calédonie (éducation sanitaire, programmes de vaccinations, promotion de la santé, etc.) et travailler en partenariat pour mettre en œuvre les projets",
-    "Émettre des propositions sur la prise en charge efficiente des patients accueillis"
+    "assurer la médecine curative et préventive",
+    "assurer la prise en charge des urgences notamment lors des périodes d'astreintes",
+    "travailler en équipe avec les acteurs du secteur social et éducatif de la zone",
+    "participer aux actions de santé publique provinciales et de la Nouvelle-Calédonie (éducation sanitaire, programmes de vaccinations, promotion de la santé, etc.) et travailler en partenariat pour mettre en œuvre les projets",
+    "émettre des propositions sur la prise en charge efficiente des patients accueillis"
   ],
   "salaryCurrency": null,
   "securityClearanceRequirement": null,
@@ -147,7 +148,7 @@
     "Être ouvert d'esprit",
     "Travailler en équipe et en synergie médico-sociale"
   ],
-  "specialCommitments": "Astreintes et horaires de nuit et de week-end pour assurer la continuité des soins. Interventions ponctuelles à l'UPASS de La Foa.",
+  "specialCommitments": "Astreintes, horaires de semaine, de nuit et de weekend pour permettre la continuité des soins",
   "title": "Médecin à l'UPASS de Bourail",
   "totalJobOpenings": 1,
   "validThrough": "2026-12-18",
