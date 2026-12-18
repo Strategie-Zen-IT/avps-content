@@ -65,8 +65,7 @@ publique calédonienne a imposé les changements suivants :
    RESPNC avec son code ROME (le référentiel RESPNC n'a pas de page par famille, seulement
    un PDF par fiche, déjà lié depuis chaque offre).
 6. **Page « développeurs » refaite** : il n'y a pas d'API, donc plus de portail ni de clé
-   — les données sont exposées en fichiers statiques (JSON-LD, RSS, flux ATS, dataset
-   Hugging Face).
+   — les données sont exposées en fichiers statiques (JSON-LD, RSS, flux ATS).
 
 ### Les flux produits au build
 

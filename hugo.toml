@@ -83,12 +83,8 @@ enableGitInfo = true
 
   # ⚠️ Les clés simples de [params] doivent rester AVANT le premier sous-tableau
   # ([params.editeur], [params.author]…) : en TOML, tout ce qui suit l'ouverture d'un
-  # sous-tableau lui appartient. Placées après, `dataset_url` et `ga_id` se retrouvaient
-  # dans `params.editeur` et étaient donc introuvables.
-
-  # Adresse du dataset Hugging Face (HF_REPO_ID côté moteur). Vide tant qu'il n'est
-  # pas créé : le lien du pied de page est alors masqué.
-  dataset_url = ""
+  # sous-tableau lui appartient. Placées après, `ga_id` se retrouvait
+  # dans `params.editeur` et était donc introuvable.
 
   # Mesure d'audience Google Analytics 4, chargée UNIQUEMENT après consentement explicite
   # (voir layouts/partials/avp-consentement.html). Vider cette valeur suffit à tout

@@ -63,7 +63,7 @@
    DONNÉES STRUCTURÉES JSON-LD (Schema.org/JobPosting) — VERSION ÉPURÉE
    On ne sérialise que les champs valides et utiles à Google for Jobs,
    au lieu d'injecter le JSON brut (qui contient des `null` et des propriétés
-   non standard conservées, elles, pour le dataset Hugging Face).
+   non standard, utiles aux seuls exports du moteur).
    ========================================================================== */}}
 {{ if .Params.ref }}
   {{ $key := replace .Params.ref "/" "_" }}

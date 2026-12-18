@@ -105,12 +105,6 @@
     <a href="{{ "etre-alerte/" | relLangURL }}">
       <i class="fas fa-rss" aria-hidden="true"></i> Flux RSS
     </a>
-    {{- with site.Params.dataset_url }}
-    <a href="{{ . }}" target="_blank" rel="noopener">
-      <i class="fas fa-brain" aria-hidden="true"></i> Dataset Hugging Face
-      {{- partial "avp-nouvel-onglet.html" . }}
-    </a>
-    {{- end }}
   </div>
 
 </footer>
