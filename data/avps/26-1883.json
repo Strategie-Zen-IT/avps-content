@@ -1,0 +1,169 @@
+{
+  "additionalType": {
+    "corpsDomaine": "Sapeur pompier",
+    "direction": "INCENDIE ET SECOURS",
+    "uniteOrganisationnelle": "Centre de Secours de la Ville de Dumbéa",
+    "nbAgentsEncadres": 0,
+    "superieurHierarchique": "Chef d'équipe",
+    "placeOrganigramme": "Sous l'autorité du chef d'équipe",
+    "relationsFonctionnelles": [
+      "SAMU",
+      "Police",
+      "Gendarmerie"
+    ],
+    "informationsLibres": [
+      {
+        "@type": "PropertyValue",
+        "name": "Durée de résidence exigée pour le recrutement sur titre",
+        "value": "Sans objet"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Caractéristiques particulières de l'emploi",
+        "value": "Régime de garde 24 h / 48 h. Le service incendie de la ville est un organe fonctionnant 365 jours par an, 24 h / 24 h, ainsi les contraintes induisent une grande disponibilité. Le candidat se verra imposer des gardes opérationnelles ou fonctionnelles en weekend, jours fériés, vacances scolaires, ponts, il pourra être sollicité pour toutes demandes de présence supplémentaire sur demande du service. A l'issue de son recrutement, le candidat devra suivre et réussir la formation initiale obligatoire de sapeur-pompier pour être confirmé dans son emploi. Visite médicale obligatoire en amont de tout recrutement, avec test cannabis, vaccins obligatoires à jour."
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Fiche d'emploi générique RESPNC",
+        "value": "https://drhfpnc.gouv.nc/sites/default/files/atoms/files/12957664.PDF"
+      }
+    ]
+  },
+  "alternateName": null,
+  "description": "Deuxième commune de Nouvelle Calédonie avec ses 35 000 habitants, DUMBEA s'affiche comme une ville d'avenir, dynamique, vivante et multiculturelle dans laquelle il fait bon vivre. Sa richesse est de réunir à la fois un caractère très urbain au sud et plus rural au nord. Ainsi, les activités de secours à personnes se sont diversifiées et multipliées ces dernières années avec la densification des infrastructures au sud, alors que les actions de protection de l'environnement, sont-elles aussi en perpétuelle croissance compte tenu de l'attractivité de la partie nord, avec ses grands espaces vierges et riches en biodiversité, pour l'ensemble des administrés de l'agglomération. Le Centre de Secours fonctionnant 24h/24 et 365 jours par an est placé sous l'autorité d'un chef de Corps des Sapeurs-Pompiers de la Ville de Dumbéa. Les sapeurs-pompiers effectuent différents types de missions dont les plus connues restent la lutte contre les incendies de toute nature, le secours à personne, les interventions pour catastrophes naturelles (inondations, cyclones...), les divers types de pollutions, la prévention en générale tant en matière d'incendie, d'accidents de la route ou en matière de protection de l'environnement.",
+  "disambiguatingDescription": null,
+  "identifier": "26-1883",
+  "image": null,
+  "mainEntityOfPage": null,
+  "name": "2 Equipiers au centre de secours de la ville de Dumbéa",
+  "owner": {
+    "@type": "Organization",
+    "name": "Ville de Dumbéa"
+  },
+  "potentialAction": null,
+  "sameAs": null,
+  "subjectOf": null,
+  "url": null,
+  "@context": "https://schema.org",
+  "@type": "JobPosting",
+  "applicantLocationRequirements": null,
+  "applicationContact": {
+    "@type": "ContactPoint",
+    "telephone": "41.00.13",
+    "email": "bruno.chitussi@ville-dumbea.nc"
+  },
+  "baseSalary": null,
+  "datePosted": "2026-12-18",
+  "directApply": false,
+  "educationRequirements": {
+    "credentialCategory": "Formation initiale de SP",
+    "competencyRequired": [
+      "Gestes de secours",
+      "Modalités opérationnelles",
+      "Matériels de protection individuelle, appareils de sauvetages, d'extinction, d'exploration",
+      "Réglementation (guides nationaux de référence, règlement intérieur, dispositions statutaires)",
+      "Radiotéléphonie",
+      "Plans d'intervention, lecture de carte, topographie, planimétrie",
+      "Connaissances des services transversaux, tels que le SAMU, la police, la gendarmerie",
+      "Bonnes connaissances de la commune"
+    ]
+  },
+  "eligibilityToWorkRequirement": null,
+  "employerOverview": null,
+  "employmentType": "FULL_TIME",
+  "employmentUnit": {
+    "@type": "OrganizationalUnit",
+    "name": "Centre de Secours de la Ville de Dumbéa",
+    "url": null,
+    "logo": null
+  },
+  "estimatedSalary": null,
+  "experienceInPlaceOfEducation": null,
+  "experienceRequirements": "Une formation initiale de SP et/ou une expérience en tant qu'équipier, serait un plus.",
+  "hiringOrganization": {
+    "@type": "Organization",
+    "name": "Ville de Dumbéa"
+  },
+  "incentiveCompensation": null,
+  "industry": "Sécurité civile",
+  "jobBenefits": null,
+  "jobDuration": null,
+  "jobImmediateStart": true,
+  "jobLocation": {
+    "@type": "Place",
+    "name": "Centre de Secours de la Ville de Dumbéa",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": null,
+      "addressLocality": "Dumbéa",
+      "addressRegion": "Province Sud",
+      "addressCountry": "NC",
+      "province": "province Sud",
+      "postalCode": "98835"
+    }
+  },
+  "jobLocationType": null,
+  "jobStartDate": "Immédiatement",
+  "occupationalCategory": [
+    "Incendie et secours"
+  ],
+  "physicalRequirement": "Très bonne condition physique",
+  "qualifications": "Permis de conduire B obligatoire, Permis poids lourd (PL) serait un plus",
+  "relevantOccupation": {
+    "@type": "Occupation",
+    "name": "équipier"
+  },
+  "responsibilities": [
+    "Mettre en œuvre les techniques opérationnelles concernant les opérations de lutte contre les incendies, qu'ils soient en milieu urbain ou rural",
+    "Intervenir afin d'assurer la protection des personnes, des biens et de l'environnement",
+    "Exécuter les interventions de secours routier",
+    "Mettre en œuvre les marches générales des opérations (MGO) inhérentes à son champ de compétence",
+    "Effectuer toutes missions, ordres ou directives, que le chef de corps jugera nécessaire afin d'assurer le bon fonctionnement du service incendie",
+    "Participer à la conduite des fourgons et engins d'incendie",
+    "Participer au bon entretien des locaux et des matériels du centre",
+    "Actions de prévention des risques liés aux incendies et accidents domestiques",
+    "Assurer la fonction de chef d'équipe et de chef d'agrès au prorata",
+    "Participer à la formation de la section des jeunes sapeurs-pompiers lorsque celle-ci est présente dans l'enceinte du casernement"
+  ],
+  "salaryCurrency": null,
+  "securityClearanceRequirement": null,
+  "sensoryRequirement": null,
+  "skills": [
+    "Appliquer les consignes de sécurité individuelle et collectives",
+    "Préserver l'intégrité physique des victimes",
+    "Réaliser des bilans de secouriste",
+    "Préparer le matériel médical",
+    "Évoluer en milieux périlleux et difficile",
+    "Baliser et protéger le périmètre d'intervention",
+    "Reconditionner le matériel et en prendre le plus grand soin",
+    "Mettre en œuvre les différentes MGO",
+    "Connaître les fondements de la pédagogie afin de dispenser son savoir auprès des pompiers volontaires",
+    "Maîtrise de la procédure radio",
+    "Avoir une bonne connaissance des normes EPI",
+    "Maîtrise de l'outil informatique Microsoft",
+    "Sens aigu de la discipline",
+    "Esprit d'équipe",
+    "Rigueur et sens de l'organisation",
+    "Maîtrise de soi en situation difficile ou de crise",
+    "Sens des responsabilités",
+    "Disponibilité",
+    "Présentation compatible avec le port de l'uniforme",
+    "Rendre compte à sa hiérarchie",
+    "Confidentialité et devoir de réserve"
+  ],
+  "specialCommitments": "Gardes opérationnelles ou fonctionnelles en weekend, jours fériés, vacances scolaires, ponts",
+  "title": "2 Equipiers au centre de secours de la ville de Dumbéa",
+  "totalJobOpenings": 2,
+  "validThrough": "2027-01-08",
+  "workHours": "Régime de garde 24 h / 48 h",
+  "champs_open_data": 7,
+  "employeur_sigle": "VILLE-DE-DUMBEA",
+  "collectivite": "Ville de Dumbéa",
+  "direction": "INCENDIE ET SECOURS",
+  "direction_source": "document",
+  "employeur_source": "document",
+  "famille_respnc": "Incendie et secours",
+  "famille_source": "respnc",
+  "famille_score": 0.851,
+  "dossier": "incendie-et-secours"
+}
