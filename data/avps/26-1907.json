@@ -1,0 +1,174 @@
+{
+  "additionalType": {
+    "corpsDomaine": "Infirmier anesthésiste",
+    "direction": "CENTRE HOSPITALIER DU NORD",
+    "uniteOrganisationnelle": "Pôle Sanitaire du Nord, Koohnê",
+    "nbAgentsEncadres": 0,
+    "superieurHierarchique": null,
+    "placeOrganigramme": null,
+    "relationsFonctionnelles": [
+      "Direction des Ressources Humaines",
+      "Coordinatrice des Soins"
+    ],
+    "informationsLibres": [
+      {
+        "@type": "PropertyValue",
+        "name": "Durée de résidence exigée pour le recrutement sur titre",
+        "value": "au moins égale à 5 ans"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Planning de travail",
+        "value": "rythme jour et nuit, travail le week-end et jours fériés"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Astreinte",
+        "value": "Astreinte à domicile en dehors des heures ouvrables"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Fiche d'emploi générique RESPNC",
+        "value": "https://drhfpnc.gouv.nc/sites/default/files/atoms/files/12952050.PDF"
+      }
+    ]
+  },
+  "alternateName": null,
+  "description": "Réaliser des soins infirmiers d'anesthésiste et/ou de réanimation concourant au diagnostic, au traitement et à la recherche en accompagnant le patient dans les domaines de l'intervention chirurgicale, du traitement de la douleur, de l'urgence ou de la réanimation.",
+  "disambiguatingDescription": null,
+  "identifier": "26-1907",
+  "image": null,
+  "mainEntityOfPage": null,
+  "name": "1 Infirmier(e) anéthesiste diplômé d'état",
+  "owner": {
+    "@type": "Organization",
+    "name": "Centre hospitalier du Nord"
+  },
+  "potentialAction": null,
+  "sameAs": null,
+  "subjectOf": null,
+  "url": null,
+  "@context": "https://schema.org",
+  "@type": "JobPosting",
+  "applicantLocationRequirements": {
+    "@type": "Place",
+    "name": "Pôle Sanitaire du Nord",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "rue Jimmy WELEPANE derrière la Province Nord à Paiamboué",
+      "addressLocality": "Koné",
+      "addressRegion": "Province Nord",
+      "addressCountry": "NC",
+      "province": "province Nord"
+    }
+  },
+  "applicationContact": {
+    "@type": "ContactPoint",
+    "telephone": "42.11.05",
+    "email": "recrutement@chn.nc"
+  },
+  "baseSalary": null,
+  "datePosted": "2026-12-18",
+  "directApply": false,
+  "educationRequirements": {
+    "credentialCategory": "Diplôme d'état d'infirmier anesthésiste",
+    "competencyRequired": [
+      "Anatomie, physiologie",
+      "Ethique et déontologie médicales",
+      "Anesthésie et réanimation",
+      "Risques et vigilances",
+      "Pharmacologie",
+      "Hygiène hospitalière",
+      "Soins infirmiers",
+      "Communication et relation d'aide",
+      "Diplôme d'état d'infirmier",
+      "Diplôme d'état d'infirmier anesthésiste",
+      "AFGSU 2"
+    ]
+  },
+  "eligibilityToWorkRequirement": "Durée de résidence exigée pour le recrutement sur titre au moins égale à 5 ans",
+  "employerOverview": "Centre Hospitalier du Nord",
+  "employmentType": "FULL_TIME",
+  "employmentUnit": {
+    "@type": "Organization",
+    "name": "Pôle Sanitaire du Nord, Koohnê",
+    "url": null,
+    "logo": null
+  },
+  "estimatedSalary": null,
+  "experienceInPlaceOfEducation": false,
+  "experienceRequirements": "Expérience professionnelle de deux ans",
+  "hiringOrganization": {
+    "@type": "Organization",
+    "name": "Centre hospitalier du Nord"
+  },
+  "incentiveCompensation": null,
+  "industry": "Santé",
+  "jobBenefits": null,
+  "jobDuration": null,
+  "jobImmediateStart": true,
+  "jobLocation": {
+    "@type": "Place",
+    "name": "Pôle Sanitaire du Nord",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "rue Jimmy WELEPANE derrière la Province Nord à Paiamboué",
+      "addressLocality": "Koné",
+      "addressRegion": "Province Nord",
+      "addressCountry": "NC",
+      "province": "province Nord",
+      "postalCode": "98860"
+    }
+  },
+  "jobLocationType": null,
+  "jobStartDate": "Immédiatement",
+  "occupationalCategory": [
+    "Santé publique soins"
+  ],
+  "physicalRequirement": null,
+  "qualifications": "Diplôme d'état d'infirmier anesthésiste, AFGSU 2",
+  "relevantOccupation": {
+    "@type": "Occupation",
+    "name": "Infirmier"
+  },
+  "responsibilities": [
+    "Réaliser des soins infirmiers d'anesthésiste et/ou de réanimation concourant au diagnostic, au traitement et à la recherche en accompagnant le patient dans les domaines de l'intervention chirurgicale, du traitement de la douleur, de l'urgence ou de la réanimation"
+  ],
+  "salaryCurrency": "XPF",
+  "securityClearanceRequirement": null,
+  "sensoryRequirement": null,
+  "skills": [
+    "Adapter son comportement, sa pratique professionnelle à des situations critiques dans son domaine de compétences",
+    "Identifier/analyser des situations d'urgences spécifiques à son domaine de compétences et définir les actions",
+    "Analyser/évaluer la situation clinique d'une personne, d'un groupe de personnes relative à son domaine de compétence",
+    "Identifier, évaluer, choisir des matériels, des outils adaptés à la réalisation des activités de son domaine",
+    "Réaliser l'induction anesthésique en collaboration avec le médecin anesthésiste, entretenir l'anesthésie et la réanimation opératoire, réveillé",
+    "Identifier, analyser, prioriser et synthétiser les informations relevant de son domaine d'activité professionnel",
+    "Analyser et optimiser les stocks de produits, matériaux, équipements, outillages dans son domaine de compétence",
+    "Evaluer et traiter la douleur des patients",
+    "Identifier, analyser, évaluer et prévenir les risques relevant de son domaine et définir les actions correctives/préventives",
+    "Disponibilité",
+    "Autonomie",
+    "Rigueur",
+    "Respect",
+    "Sens de l'organisation",
+    "Esprit de synthèse et d'analyse",
+    "Esprit d'équipe",
+    "Endurance"
+  ],
+  "specialCommitments": "Astreinte à domicile en dehors des heures ouvrables",
+  "title": "1 Infirmier(e) anéthesiste diplômé d'état",
+  "totalJobOpenings": 1,
+  "validThrough": "2027-01-08",
+  "workHours": "Temps plein, rythme jour et nuit, travail le week-end et jours fériés",
+  "champs_open_data": 7,
+  "employeur_sigle": "CHN",
+  "collectivite": "Centre hospitalier du Nord",
+  "direction": "CENTRE HOSPITALIER DU NORD",
+  "direction_source": "source",
+  "employeur_source": "source",
+  "famille_respnc": "Santé publique soins",
+  "famille_source": "respnc",
+  "famille_score": 1.0,
+  "dossier": "sante-publique-soins"
+}
