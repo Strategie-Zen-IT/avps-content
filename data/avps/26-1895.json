@@ -1,0 +1,190 @@
+{
+  "additionalType": {
+    "corpsDomaine": "Contrôleur",
+    "direction": "OFFICE DES POSTES ET TELECOMMUNICATIONS",
+    "uniteOrganisationnelle": "Section achats, douane et facturation",
+    "nbAgentsEncadres": 0,
+    "superieurHierarchique": "Chef de Section achats, facturation et gestion de stocks",
+    "placeOrganigramme": "N-3 (par rapport au directeur opérationnel)",
+    "relationsFonctionnelles": [
+      "Services internes",
+      "Fournisseurs",
+      "Equipes techniques"
+    ],
+    "informationsLibres": [
+      {
+        "@type": "PropertyValue",
+        "name": "Conditions de travail",
+        "value": "Bureau/ Docks"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Fourniture ou mise à disposition de matériels, biens ou services",
+        "value": "Poste de travail informatique, téléphone fixe d’exploitation, téléphone de sécurité (fixe et mobile). EPI adapté au poste de travail"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Fiche d'emploi générique RESPNC",
+        "value": "https://drhfpnc.gouv.nc/sites/default/files/atoms/files/12953826.PDF"
+      }
+    ]
+  },
+  "alternateName": null,
+  "description": "Garantir l’achat optimal des biens et des services selon les besoins de l’OPT-NC, en sélectionnant les produits et service, en évaluant leur qualité et en s’assurant du meilleur prix et délais selon les besoins exprimés par le client interne. Gérer le processus complet d’achat et d’approvisionnement, depuis l’expression du besoin jusqu’à la disponibilité des produits.",
+  "disambiguatingDescription": null,
+  "identifier": "26-1895",
+  "image": null,
+  "mainEntityOfPage": null,
+  "name": "Acheteur - CENTAL",
+  "owner": {
+    "@type": "Organization",
+    "name": "Office des postes et télécommunications",
+    "url": "www.opt.nc"
+  },
+  "potentialAction": null,
+  "sameAs": null,
+  "subjectOf": null,
+  "url": null,
+  "@context": "https://schema.org",
+  "@type": "JobPosting",
+  "applicantLocationRequirements": null,
+  "applicationContact": {
+    "@type": "ContactPoint",
+    "telephone": "26.87.05",
+    "email": "DRH-candidature@opt.nc"
+  },
+  "baseSalary": null,
+  "datePosted": "2026-12-18",
+  "directApply": false,
+  "educationRequirements": {
+    "credentialCategory": "Bac à Bac +2",
+    "competencyRequired": [
+      "Connaissance de l’Organisation et fonctionnement de l’OPT-NC",
+      "Outils de bureautique (Word, Excel, OFFICE S365) et applications informatiques spécifiques (OA-STOCK, DOCUWARE, OTRS)",
+      "Maîtrise des processus achats et approvisionnements",
+      "Techniques commerciales",
+      "Notions en comptabilité publique",
+      "Règles des contrats publics",
+      "Connaissance de la chaîne logistique ou des approvisionnements",
+      "Notion sur la réglementation douanière",
+      "Connaissance des flux financiers, transport, douane"
+    ]
+  },
+  "eligibilityToWorkRequirement": null,
+  "employerOverview": null,
+  "employmentType": "FULL_TIME",
+  "employmentUnit": {
+    "@type": "OrganizationalUnit",
+    "name": "CENTAL"
+  },
+  "estimatedSalary": null,
+  "experienceInPlaceOfEducation": null,
+  "experienceRequirements": null,
+  "hiringOrganization": {
+    "@type": "Organization",
+    "name": "Office des postes et télécommunications",
+    "url": "www.opt.nc"
+  },
+  "incentiveCompensation": null,
+  "industry": "Postes et télécommunications",
+  "jobBenefits": null,
+  "jobDuration": null,
+  "jobImmediateStart": true,
+  "jobLocation": {
+    "@type": "Place",
+    "name": "CENTAL - 1 rue Eiffel ZI Ducos",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "1 rue Eiffel ZI Ducos",
+      "addressLocality": "Nouméa",
+      "addressRegion": "Province Sud",
+      "addressCountry": "NC",
+      "province": "province Sud",
+      "postalCode": "98800"
+    }
+  },
+  "jobLocationType": null,
+  "jobStartDate": "Dès que possible",
+  "occupationalCategory": [
+    "Finances et budget"
+  ],
+  "physicalRequirement": null,
+  "qualifications": "Permis B",
+  "relevantOccupation": {
+    "@type": "Occupation",
+    "name": "Acheteur"
+  },
+  "responsibilities": [
+    "Recueillir les besoins des services internes",
+    "Planifier et programmer les achats et les approvisionnements",
+    "Réaliser des analyses de marché et définir des stratégies d’achat / approvisionnement",
+    "Déterminer les paramètres logistiques : stocks mini/maxi",
+    "Rechercher et qualifier de nouveaux fournisseurs",
+    "Rédiger les cahiers des charges en lien avec les équipes techniques",
+    "Lancer et analyser des appels d’offres",
+    "Évaluer les fournisseurs sur critères qualité, coût, délai, risque",
+    "Appliquer la stratégie de négociation",
+    "Négocier tarifs, conditions de paiement, incoterms, délais, volumes",
+    "Rédiger ou mettre à jour les contrats",
+    "Assurer la conformité aux règles internes et aux exigences réglementaires (marchés publics)",
+    "Créer et suivre les commandes dans l’ERP (ORACLE) et dans OTRS",
+    "Relancer les fournisseurs en cas de retard, incohérence ou risque de rupture",
+    "Ajuster les commandes en fonction des besoins réels et des aléas",
+    "Mettre à jour la base de données de suivi des commandes sur SHAREPOINT",
+    "Coordonner le transport, la livraison et superviser le contrôle de la marchandise",
+    "Traiter les litiges : non-conformités, manquants, retards",
+    "Réceptionner les lettres de commande dans l’application ORACLE",
+    "Traiter les factures sur DOCUWARE après service fait",
+    "Suivre les indicateurs QCDR (Qualité / Coût / Délai / Réactivité)",
+    "Organiser des revues fournisseurs",
+    "Mettre en place des plans d’amélioration",
+    "Gérer les risques : obsolescence, dépendance, fragilité financière",
+    "Identifier des opportunités de réduction de coûts",
+    "Évaluer la satisfaction des clients internes (conformité de la marchandise commandée, respect des délais de livraison)",
+    "Optimiser les stocks et les flux",
+    "Participer à l’inventaire de fin d’année : aider au comptage",
+    "Effectuer toutes tâches confiées par son supérieur hiérarchique"
+  ],
+  "salaryCurrency": null,
+  "securityClearanceRequirement": null,
+  "sensoryRequirement": null,
+  "skills": [
+    "Travailler en équipe",
+    "Suivre le processus d’acheminement de la marchandise (de la commande à la facturation)",
+    "Connaissance des flux financiers, transport, douane",
+    "Réceptionner et contrôler administrativement des commandes",
+    "Analyse des données et des performances",
+    "Prise de décision",
+    "Prendre en compte et respecter les différentes contraintes, techniques, organisationnelles, administratives ou financières",
+    "Qualités relationnelles",
+    "Avoir l’esprit d’équipe",
+    "Être force de proposition",
+    "Autonomie",
+    "Sens de l’anticipation",
+    "Sens de l’initiative",
+    "Bonne communication",
+    "Faire preuve de rigueur",
+    "Esprit d’analyse",
+    "Réactivité",
+    "Souci du service client",
+    "Gestion des priorités",
+    "Gestion des délais",
+    "Faire preuve d’adaptation aux outils, procédures et méthodes de travail",
+    "Maîtrise de soi"
+  ],
+  "specialCommitments": null,
+  "title": "Acheteur - CENTAL",
+  "totalJobOpenings": 1,
+  "validThrough": "2027-01-08",
+  "workHours": null,
+  "champs_open_data": 7,
+  "employeur_sigle": "OPT",
+  "collectivite": "Office des postes et télécommunications",
+  "direction": "OFFICE DES POSTES ET TELECOMMUNICATIONS",
+  "direction_source": "source",
+  "employeur_source": "source",
+  "famille_respnc": "Transports terrestres et maritimes",
+  "famille_source": "respnc",
+  "famille_score": 0.761,
+  "dossier": "transports-terrestres-et-maritimes"
+}
