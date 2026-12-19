@@ -1,0 +1,148 @@
+{
+  "additionalType": {
+    "corpsDomaine": "Attaché",
+    "direction": "DIRECTION DES FINANCES",
+    "uniteOrganisationnelle": "Service support et préparation budgétaire",
+    "nbAgentsEncadres": 0,
+    "superieurHierarchique": "Chef de la section des marchés",
+    "placeOrganigramme": "Sous l'autorité du chef de la section des marchés",
+    "relationsFonctionnelles": [
+      "Services de la collectivité",
+      "Elus"
+    ],
+    "informationsLibres": [
+      {
+        "@type": "PropertyValue",
+        "name": "Caractéristiques particulières de l'emploi",
+        "value": "Travail en bureau ; déplacements éventuels. Horaires avec amplitude variable en fonction des obligations de service."
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Fiche d'emploi générique RESPNC",
+        "value": "https://drhfpnc.gouv.nc/sites/default/files/atoms/files/12953460.PDF"
+      }
+    ]
+  },
+  "alternateName": null,
+  "description": "La ville de Nouméa et ses 1 500 collaborateurs sont engagés quotidiennement au service des 86 000 Nouméens. Ils oeuvrent au développement de la Ville avec plus de 200 équipements et services en lien avec les nombreux domaines de compétence dévolus à la commune. Sous l'autorité du secrétaire général adjoint en charge du pôle ressources, la direction des finances est chargée de la préparation et de l'exécution des budgets, du suivi de la trésorerie et de la gestion administrative et financière des marchés publics de la collectivité.",
+  "disambiguatingDescription": "Référent juridique au sein de la direction des finances de la Mairie de Nouméa.",
+  "identifier": "26-1913",
+  "image": null,
+  "mainEntityOfPage": null,
+  "name": "1 Référent juridique",
+  "owner": {
+    "@type": "Organization",
+    "name": "Ville de Nouméa"
+  },
+  "potentialAction": null,
+  "sameAs": null,
+  "subjectOf": null,
+  "url": null,
+  "@context": "https://schema.org",
+  "@type": "JobPosting",
+  "applicantLocationRequirements": null,
+  "applicationContact": {
+    "@type": "ContactPoint",
+    "telephone": "27.07.64",
+    "email": "cedric.gence@ville-noumea.nc"
+  },
+  "baseSalary": null,
+  "datePosted": "2026-12-18",
+  "directApply": false,
+  "educationRequirements": {
+    "credentialCategory": "Bac+3",
+    "competencyRequired": [
+      "Connaissances juridiques dans le domaine de la commande publique",
+      "Connaissance sur la réglementation et modalités d'application",
+      "Règles et procédures des marchés publics",
+      "Validation des procédures juridiques au regard des risques contentieux",
+      "Fonctionnement et enjeux du contrôle de légalité",
+      "Procédures administratives liées à l'activité du service",
+      "Risque pénal"
+    ]
+  },
+  "eligibilityToWorkRequirement": null,
+  "employerOverview": "La ville de Nouméa et ses 1 500 collaborateurs sont engagés quotidiennement au service des 86 000 Nouméens. Ils oeuvrent au développement de la Ville avec plus de 200 équipements et services en lien avec les nombreux domaines de compétence dévolus à la commune.",
+  "employmentType": "FULL_TIME",
+  "employmentUnit": {
+    "@type": "OrganizationalUnit",
+    "name": "Mairie de Nouméa",
+    "url": null,
+    "logo": null
+  },
+  "estimatedSalary": null,
+  "experienceInPlaceOfEducation": null,
+  "experienceRequirements": null,
+  "hiringOrganization": {
+    "@type": "Organization",
+    "name": "Ville de Nouméa"
+  },
+  "incentiveCompensation": null,
+  "industry": "Service public",
+  "jobBenefits": null,
+  "jobDuration": null,
+  "jobImmediateStart": true,
+  "jobLocation": {
+    "@type": "Place",
+    "name": "Hôtel de ville",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "16, rue du général Mangin",
+      "addressLocality": "Nouméa",
+      "addressRegion": "Province Sud",
+      "addressCountry": "NC",
+      "province": "province Sud",
+      "postalCode": "98800"
+    }
+  },
+  "jobLocationType": null,
+  "jobStartDate": "Immédiatement",
+  "occupationalCategory": [
+    "Ingénierie juridique"
+  ],
+  "physicalRequirement": null,
+  "qualifications": null,
+  "relevantOccupation": {
+    "@type": "Occupation",
+    "name": "Référent juridique"
+  },
+  "responsibilities": [
+    "Conseiller les services et les élus quant aux choix des procédures et à l'évaluation des risques juridiques",
+    "Elaborer des dossiers de consultation des entreprises et des marchés publics",
+    "Assurer la gestion administrative en lien avec les services concernés",
+    "Apporter une assistance juridique",
+    "Elaborer des DCE et marchés publics",
+    "Formaliser des procédures et documents type",
+    "Elaborer un guide de la commande publique",
+    "Assurer la formation des agents"
+  ],
+  "salaryCurrency": null,
+  "securityClearanceRequirement": null,
+  "sensoryRequirement": null,
+  "skills": [
+    "Devoir de réserve (confidentialité renforcée) et sens du service public",
+    "Force de proposition et de conseil auprès de l'autorité territoriale et des services",
+    "Qualités rédactionnelles, relationnelles et d'écoute",
+    "Discrétion",
+    "Disponibilité",
+    "Large autonomie dans l'organisation du travail",
+    "Rigueur",
+    "Capacité d'analyse et de synthèse",
+    "Sens du travail en équipe"
+  ],
+  "specialCommitments": null,
+  "title": "1 Référent juridique",
+  "totalJobOpenings": 1,
+  "validThrough": "2027-01-08",
+  "workHours": "Horaires avec amplitude variable en fonction des obligations de service",
+  "champs_open_data": 7,
+  "employeur_sigle": "VILLE-DE-NOUMEA",
+  "collectivite": "Ville de Nouméa",
+  "direction": "DIRECTION DES FINANCES",
+  "direction_source": "document",
+  "employeur_source": "document",
+  "famille_respnc": "Ingénierie juridique",
+  "famille_source": "respnc",
+  "famille_score": 0.781,
+  "dossier": "ingenierie-juridique"
+}
