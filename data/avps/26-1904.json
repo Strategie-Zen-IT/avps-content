@@ -1,0 +1,178 @@
+{
+  "additionalType": {
+    "corpsDomaine": "Technicien",
+    "direction": "VILLE DU MONT-DORE",
+    "uniteOrganisationnelle": "Service Infrastructures",
+    "nbAgentsEncadres": 6,
+    "superieurHierarchique": "Chef de section",
+    "placeOrganigramme": "Placé(e) sous l’autorité du chef de section",
+    "relationsFonctionnelles": [
+      "DSTP",
+      "Etat civil"
+    ],
+    "informationsLibres": [
+      {
+        "@type": "PropertyValue",
+        "name": "Durée de résidence exigée pour le recrutement",
+        "value": "au moins égale à 10 ans"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Caractéristiques particulières de l'emploi",
+        "value": "Interventions en intérieur comme en extérieur, par tous les temps et à toute heure, à pied ou motorisé, selon l'incident technique à gérer ; Astreintes techniques et horaires irréguliers selon les obligations du service public ; Participation au Plan de Sauvegarde Communal (PCS) et renfort des équipes de la direction en tant que de besoin."
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Fiche d'emploi générique RESPNC",
+        "value": "https://drhfpnc.gouv.nc/sites/default/files/atoms/files/12955402.PDF"
+      }
+    ]
+  },
+  "alternateName": null,
+  "description": "Placé(e) sous l’autorité du chef de section, l’agent(e) retenu(e) exercera les fonctions de chef(fe) de pôle : supervision, planification et coordination des opérations du pôle voirie, y compris les travaux réalisés par des entreprises et des concessionnaires.",
+  "disambiguatingDescription": null,
+  "identifier": "26-1904",
+  "image": null,
+  "mainEntityOfPage": null,
+  "name": "Chef(fe) de pôle voirie",
+  "owner": {
+    "@type": "Organization",
+    "name": "Ville du Mont-Dore"
+  },
+  "potentialAction": null,
+  "sameAs": null,
+  "subjectOf": null,
+  "url": null,
+  "@context": "https://schema.org",
+  "@type": "JobPosting",
+  "applicantLocationRequirements": {
+    "@type": "Schedule",
+    "name": "La Coulée",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": null,
+      "addressLocality": "Mont-Dore",
+      "addressRegion": "Province Sud",
+      "addressCountry": "NC",
+      "province": "province Sud"
+    }
+  },
+  "applicationContact": {
+    "@type": "ContactPoint",
+    "telephone": "43.30.36",
+    "email": "daniel.contal@ville-montdore.nc"
+  },
+  "baseSalary": null,
+  "datePosted": "2026-12-18",
+  "directApply": false,
+  "educationRequirements": {
+    "credentialCategory": "Baccalauréat",
+    "competencyRequired": [
+      "Réglementation en matière d'hygiène/sécurité sur chantiers, de signalisation routière et de ralentisseurs",
+      "Techniques de construction et d'entretien des chaussées, revêtements routiers et réseaux divers (assainissement, AEP, électricité et éclairage public, mobilier urbain)",
+      "Bonnes connaissances de la commande publique et de la gestion du domaine public",
+      "Notions de gestion d'un parc automobile et d'engins de TP, et de réglementation funéraire",
+      "Expérience confirmée en suivi de travaux",
+      "Maîtrise de la bureautique (messagerie, traitement de texte, tableur)"
+    ]
+  },
+  "eligibilityToWorkRequirement": "Durée de résidence exigée pour le recrutement au moins égale à 10 ans",
+  "employerOverview": null,
+  "employmentType": "FULL_TIME",
+  "employmentUnit": {
+    "@type": "OrganizationalUnit",
+    "name": "Service Infrastructures",
+    "url": null,
+    "logo": null
+  },
+  "estimatedSalary": null,
+  "experienceInPlaceOfEducation": true,
+  "experienceRequirements": "Cinq années de service effectif dans le domaine d'activité à défaut du diplôme requis, expérience confirmée en suivi de travaux.",
+  "hiringOrganization": {
+    "@type": "Organization",
+    "name": "Ville du Mont-Dore"
+  },
+  "incentiveCompensation": null,
+  "industry": "Service public",
+  "jobBenefits": null,
+  "jobDuration": null,
+  "jobImmediateStart": false,
+  "jobLocation": {
+    "@type": "Place",
+    "name": "La Coulée",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": null,
+      "addressLocality": "Mont-Dore",
+      "addressRegion": "Province Sud",
+      "addressCountry": "NC",
+      "province": "province Sud",
+      "postalCode": "98809"
+    }
+  },
+  "jobLocationType": null,
+  "jobStartDate": null,
+  "occupationalCategory": [
+    "Infrastructures, réseaux, eaux et assainissements",
+    "Ateliers et véhicules"
+  ],
+  "physicalRequirement": null,
+  "qualifications": "Permis B et E exigé, permis PL appréciés",
+  "relevantOccupation": {
+    "@type": "Occupation",
+    "name": "Responsable de chantier"
+  },
+  "responsibilities": [
+    "Participer à l'élaboration des consultations d'entreprises (détails estimatifs, contraintes techniques, dossiers de consultation, etc.), puis suivre et contrôler les travaux de VRD et de travaux publics jusqu'à la garantie de parfait achèvement",
+    "Piloter le pôle : implantation et suivi des projets, recensement des besoins, tableaux de bord des interventions, rapports d'activité hebdomadaires",
+    "Établir l'état des lieux du patrimoine routier et de l'assainissement",
+    "Être le référent des administrés (visites, programmation des travaux, réponses écrites)",
+    "Établir et suivre les autorisations de voirie et arrêtés de circulation",
+    "Piloter l'entretien de la signalisation et des ralentisseurs (conformité réglementaire), les illuminations de Noël et la gestion des cimetières (en lien avec l'état civil)",
+    "Encadrer une équipe de 4 à 6 agents, gérer les moyens techniques du pôle",
+    "Piloter l'entretien du parc automobile, des engins de TP et des équipements mécaniques de la DSTP et autres directions"
+  ],
+  "salaryCurrency": "XPF",
+  "securityClearanceRequirement": null,
+  "sensoryRequirement": null,
+  "skills": [
+    "Management d'équipe",
+    "Planification et organisation des tâches de production",
+    "Évaluation technique et financière des travaux",
+    "Rédaction de cahiers des charges",
+    "Suivi des prestations externalisées",
+    "Contrôle de la conformité des travaux selon les règles de l'art",
+    "Disponibilité",
+    "Réactivité",
+    "Rigueur",
+    "Dynamisme",
+    "Sens du service public",
+    "Sens du résultat",
+    "Initiative",
+    "Autonomie",
+    "Sens relationnel",
+    "Esprit d'équipe",
+    "Sens de la négociation",
+    "Discernement",
+    "Capacité organisationnelle",
+    "Respect de la hiérarchie et des procédures",
+    "Discrétion",
+    "Confidentialité",
+    "Bonne présentation"
+  ],
+  "specialCommitments": "Astreintes techniques et horaires irréguliers selon les obligations du service public",
+  "title": "Chef(fe) de pôle voirie",
+  "totalJobOpenings": 1,
+  "validThrough": "2027-01-08",
+  "workHours": "Astreintes techniques et horaires irréguliers",
+  "champs_open_data": 8,
+  "employeur_sigle": "VILLE-DU-MONT-DORE",
+  "collectivite": "Ville du Mont-Dore",
+  "direction": "VILLE DU MONT-DORE",
+  "direction_source": "source",
+  "employeur_source": "source",
+  "famille_respnc": "Patrimoine bâti",
+  "famille_source": "respnc",
+  "famille_score": 0.929,
+  "dossier": "patrimoine-bati"
+}
