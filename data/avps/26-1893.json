@@ -1,0 +1,157 @@
+{
+  "additionalType": {
+    "corpsDomaine": "Technicien",
+    "direction": "",
+    "uniteOrganisationnelle": "Pôle gestion des déchets et ressources valorisables",
+    "nbAgentsEncadres": 0,
+    "superieurHierarchique": null,
+    "placeOrganigramme": null,
+    "relationsFonctionnelles": [
+      "SIVM SUD",
+      "Communes de Thio, Boulouparis, La Foa, Moindou, Farino, Sarraméa, et Bourail",
+      "Entreprise privée sur la gestion du service"
+    ],
+    "informationsLibres": [
+      {
+        "@type": "PropertyValue",
+        "name": "Durée de résidence exigée pour le recrutement sur titre",
+        "value": "au moins égale à 10 ans"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Poste à pourvoir",
+        "value": "01 avril 2027 (sous réserve)"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Fiche d'emploi générique RESPNC",
+        "value": "https://drhfpnc.gouv.nc/sites/default/files/atoms/files/12956388.PDF"
+      }
+    ]
+  },
+  "alternateName": null,
+  "description": "Le SIVM SUD est compétent en matière de gestion des déchets sur les communes de THIO, BOULOUPARIS, LA FOA, MOINDOU, FARINO, SARRAMÉA, et BOURAIL. Le/la Gestionnaire pôle gestion des déchets et ressources valorisables propose et met en œuvre la politique de la collectivité en matière de gestion des déchets. Il veille à l’application du cadre réglementaire dans l’organisation des filières de déchets, contrôle, réalise les études prospectives pour la gestion des déchets, accompagne les communes dans la gestion des déchets et donne un avis technique sur des projets innovants, notamment dans le cadre du soutien financier des collectivités. Il peut être amené à encadrer une équipe.",
+  "disambiguatingDescription": null,
+  "identifier": "26-1893",
+  "image": null,
+  "mainEntityOfPage": null,
+  "name": "Gestionnaire pôle gestion des déchets et ressources valorisables",
+  "owner": {
+    "@type": "Organization",
+    "name": "SIVM SUD"
+  },
+  "potentialAction": null,
+  "sameAs": null,
+  "subjectOf": null,
+  "url": null,
+  "@context": "https://schema.org",
+  "@type": "JobPosting",
+  "applicantLocationRequirements": {
+    "@type": "Schedule",
+    "name": "SIVM SUD",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "rue Gally-Passebosc",
+      "addressLocality": "La Foa",
+      "addressRegion": "Province Sud",
+      "addressCountry": "NC",
+      "province": "province Sud"
+    }
+  },
+  "applicationContact": {
+    "@type": "ContactPoint",
+    "telephone": "44.32.28",
+    "email": "secretariat@sivmsud.nc"
+  },
+  "baseSalary": null,
+  "datePosted": "2026-12-18",
+  "directApply": false,
+  "educationRequirements": {
+    "credentialCategory": "Bac+2",
+    "competencyRequired": [
+      "Formation Bac + 2 (DEUST, BTS,..) ou supérieure dans le domaine de la protection de l'environnement, des déchets ou de l'aménagement du territoire",
+      "Notions en marchés publics",
+      "Maîtrise de l'outil informatique"
+    ]
+  },
+  "eligibilityToWorkRequirement": "Durée de résidence exigée pour le recrutement sur titre au moins égale à 10 ans",
+  "employerOverview": "Le SIVM SUD est compétent en matière de gestion des déchets sur les communes de THIO, BOULOUPARIS, LA FOA, MOINDOU, FARINO, SARRAMÉA, et BOURAIL.",
+  "employmentType": "FULL_TIME",
+  "employmentUnit": {
+    "@type": "OrganizationalUnit",
+    "name": "SIVM SUD",
+    "url": null,
+    "logo": null
+  },
+  "estimatedSalary": null,
+  "experienceInPlaceOfEducation": null,
+  "experienceRequirements": null,
+  "hiringOrganization": {
+    "@type": "Organization",
+    "name": "SIVM SUD"
+  },
+  "incentiveCompensation": null,
+  "industry": "Environnement",
+  "jobBenefits": null,
+  "jobDuration": null,
+  "jobImmediateStart": false,
+  "jobLocation": {
+    "@type": "Place",
+    "name": "SIVM SUD La Foa",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "rue Gally-Passebosc",
+      "addressLocality": "La Foa",
+      "addressRegion": "Province Sud",
+      "addressCountry": "NC",
+      "province": "province Sud",
+      "postalCode": "98880"
+    }
+  },
+  "jobLocationType": null,
+  "jobStartDate": "2027-04-01",
+  "occupationalCategory": [
+    "Environnement",
+    "Propreté et gestion des déchets"
+  ],
+  "physicalRequirement": null,
+  "qualifications": "Permis B",
+  "relevantOccupation": {
+    "@type": "Occupation",
+    "name": "Ingénieur gestion des déchets"
+  },
+  "responsibilities": [
+    "Renforcer la cohérence des actions communales et provinciales en fédérant les différents acteurs sur le territoire du SIVM SUD",
+    "Optimiser le fonctionnement des déchèteries et accompagner la valorisation des plateformes de compostage, par un suivi permanent du marché confié à une entreprise privée sur la gestion du service",
+    "Suivre les diverses opérations de travaux et d'investissements menées afin d'optimiser les sites",
+    "Proposer, animer et réaliser un calendrier d'actions de prévention, sensibilisation, communication TOUS PUBLICS (compostage domestique, enjeux de la collecte sélective pour l'environnement (élus, personnel des collectivités locales, associations, commerçants)",
+    "Animer ponctuellement des stands dans des lieux publics ou des réunions de sensibilisation dans les écoles élémentaires et les collèges",
+    "Alimenter un observatoire des déchets à l'échelle du syndicat en lien avec les communes sur la collecte et le traitement des déchets (suivi qualitatif et quantitatif des déchets valorisables, collecte des données et analyse (tonnages, rendements, erreurs de tri) et actualisation la base de données",
+    "Toutes autres missions pour les besoins du service"
+  ],
+  "salaryCurrency": "XPF",
+  "securityClearanceRequirement": null,
+  "sensoryRequirement": null,
+  "skills": [
+    "Aptitude à communiquer et à convaincre",
+    "Sens de la pédagogie, du contact et de l'écoute",
+    "Rigueur",
+    "Autonomie et disponibilité",
+    "Discrétion"
+  ],
+  "specialCommitments": "Mobilité à l'échelle de l'intercommunalité",
+  "title": "Gestionnaire pôle gestion des déchets et ressources valorisables",
+  "totalJobOpenings": 4,
+  "validThrough": "2027-01-08",
+  "workHours": null,
+  "champs_open_data": 9,
+  "employeur_sigle": "SIVM-SUD",
+  "collectivite": "SIVM SUD",
+  "direction": "",
+  "direction_source": "absente",
+  "employeur_source": "document",
+  "famille_respnc": "Propreté et gestion des déchets",
+  "famille_source": "respnc",
+  "famille_score": 0.862,
+  "dossier": "proprete-et-gestion-des-dechets"
+}
