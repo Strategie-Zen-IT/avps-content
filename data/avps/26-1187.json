@@ -1,160 +1,154 @@
 {
   "additionalType": {
-    "corpsDomaine": "Infirmier en soins généraux",
-    "direction": "PROVINCE NORD",
-    "uniteOrganisationnelle": "CMS de POUEBO",
+    "corpsDomaine": "Assistant d'enseignement musical",
+    "direction": "CONSERVATOIRE DES ARTS",
+    "uniteOrganisationnelle": null,
     "nbAgentsEncadres": 0,
-    "superieurHierarchique": "Chef de bureau de proximité des soins",
+    "superieurHierarchique": "Directeur adjoint du CDA-NC",
     "placeOrganigramme": null,
     "relationsFonctionnelles": [
-      "Chef du Bureau de Proximité de Soins (BPS) du Pôle Soins",
-      "Médecin"
+      "Collectivités publiques",
+      "Établissements et services publics à vocation culturelle"
     ],
     "informationsLibres": [
       {
         "@type": "PropertyValue",
+        "name": "Catégorie",
+        "value": "B+"
+      },
+      {
+        "@type": "PropertyValue",
         "name": "Durée de résidence exigée pour le recrutement sur titre",
-        "value": "au moins égale 5 ans"
+        "value": "Sans objet"
       },
       {
         "@type": "PropertyValue",
         "name": "Caractéristiques particulières de l'emploi",
-        "value": "Ce poste est soumis à astreinte de nuit."
+        "value": "Cours individuels et ensembles, Accompagnement du chœur lyrique du CDANC"
       },
       {
         "@type": "PropertyValue",
         "name": "Fiche d'emploi générique RESPNC",
-        "value": "https://drhfpnc.gouv.nc/sites/default/files/atoms/files/12952050.PDF"
+        "value": "https://drhfpnc.gouv.nc/sites/default/files/atoms/files/12952132.PDF"
       }
     ]
   },
   "alternateName": null,
-  "description": "La Direction des Affaires sanitaires, sociales, de la Prévention et de la Solidarité est organisée en 4 pôles (administration générale, Solidarité, Prévention et promotion de la santé, Soins), 8 services et 14 bureaux. La DASSPS comprend 249 agents. Les centres médico-sociaux sont gérés par le Chef du Bureau de Proximité de Soins (BPS) du Pôle Soins.",
+  "description": "Le Conservatoire des Arts de la Nouvelle-Calédonie est un établissement public de la Nouvelle-Calédonie. Ses missions sont à la fois pédagogiques et artistiques. Les missions pédagogiques consistent à dispenser l'enseignement de la musique et de la danse sur l'ensemble de la Nouvelle-Calédonie en liaison avec les différentes collectivités publiques. Les missions artistiques consistent à apporter un soutien aux activités pédagogiques de l'établissement. Ces missions peuvent être réalisées en relation avec les collectivités, établissements et services publics à vocation culturelle.",
   "disambiguatingDescription": null,
   "identifier": "26-1187",
   "image": null,
   "mainEntityOfPage": null,
-  "name": "2 Infimier(e)s en soins généraux à Pouebo",
+  "name": "1 Enseignant(e) en Piano Classique",
   "owner": {
     "@type": "Organization",
-    "name": "Province Nord",
-    "url": "https://www.province-nord.nc"
+    "name": "Conservatoire des arts"
   },
   "potentialAction": null,
   "sameAs": null,
   "subjectOf": null,
-  "url": "https://www.province-nord.nc/avp",
+  "url": null,
   "@context": "https://schema.org",
   "@type": "JobPosting",
-  "applicantLocationRequirements": {
-    "@type": "Place",
-    "name": "CMS de POUEBO",
-    "address": {
-      "@type": "PostalAddress",
-      "streetAddress": null,
-      "addressLocality": "Pouébo",
-      "addressRegion": "Province Nord",
-      "addressCountry": "NC",
-      "province": "province Nord"
-    }
-  },
+  "applicantLocationRequirements": null,
   "applicationContact": {
     "@type": "ContactPoint",
-    "telephone": "47.71.00",
-    "email": "m.oudare@province-nord.nc"
+    "telephone": "24.63.19",
+    "email": "daf@cdanc.nc"
   },
   "baseSalary": null,
-  "datePosted": "2026-08-07",
+  "datePosted": "2026-12-18",
   "directApply": false,
   "educationRequirements": {
-    "credentialCategory": "Diplôme d'état infirmier",
+    "credentialCategory": "DE de professeur de piano",
     "competencyRequired": [
-      "Diplôme d'état infirmier exigé",
-      "Expérience du travail en poste isolé",
-      "Expérience des urgences"
+      "DE de professeur de piano"
     ]
   },
-  "eligibilityToWorkRequirement": "Durée de résidence exigée pour le recrutement sur titre : au moins égale 5 ans",
-  "employerOverview": "La Direction des Affaires sanitaires, sociales, de la Prévention et de la Solidarité est organisée en 4 pôles (administration générale, Solidarité, Prévention et promotion de la santé, Soins), 8 services et 14 bureaux. La DASSPS comprend 249 agents.",
+  "eligibilityToWorkRequirement": null,
+  "employerOverview": "Le Conservatoire des Arts de la Nouvelle-Calédonie est un établissement public de la Nouvelle-Calédonie dont les missions sont à la fois pédagogiques et artistiques.",
   "employmentType": "FULL_TIME",
   "employmentUnit": {
-    "@type": "Organization",
-    "name": "CMS de POUEBO",
+    "@type": "OrganizationalUnit",
+    "name": "Conservatoire des Arts de la Nouvelle-Calédonie",
     "url": null,
     "logo": null
   },
   "estimatedSalary": null,
   "experienceInPlaceOfEducation": null,
-  "experienceRequirements": "Expérience du travail en poste isolé et expérience des urgences exigées.",
+  "experienceRequirements": "Expérience avérée de l’enseignement et de la pratique collective, Expérience professionnelle avérée de la pédagogie fondamentale, Expérience des concerts, écriture, lecture à vue, accompagnement des élèves aux examens et mini-concerts",
   "hiringOrganization": {
     "@type": "Organization",
-    "name": "Province Nord",
-    "url": "https://www.province-nord.nc"
+    "name": "Conservatoire des arts"
   },
   "incentiveCompensation": null,
-  "industry": "Santé publique soins",
-  "jobBenefits": "Astreinte de nuit",
+  "industry": "Education",
+  "jobBenefits": null,
   "jobDuration": null,
-  "jobImmediateStart": true,
+  "jobImmediateStart": false,
   "jobLocation": {
     "@type": "Place",
-    "name": "CMS de POUEBO",
+    "name": "Conservatoire des Arts de la Nouvelle-Calédonie",
     "address": {
       "@type": "PostalAddress",
-      "streetAddress": null,
-      "addressLocality": "Pouébo",
-      "addressRegion": "Province Nord",
+      "streetAddress": "17 avenue des Frères Carcopino",
+      "addressLocality": "Nouméa",
+      "addressRegion": "Province Sud",
       "addressCountry": "NC",
-      "province": "province Nord",
-      "postalCode": "98824"
+      "province": "province Sud",
+      "postalCode": "98800"
     }
   },
   "jobLocationType": null,
-  "jobStartDate": "Dès que possible",
+  "jobStartDate": "2027-04-09",
   "occupationalCategory": [
-    "Santé publique soins"
+    "Education",
+    "Culture"
   ],
   "physicalRequirement": null,
-  "qualifications": "Permis de conduire B",
+  "qualifications": null,
   "relevantOccupation": {
     "@type": "Occupation",
-    "name": "Infirmier"
+    "name": "Enseignant du premier degré"
   },
   "responsibilities": [
-    "Assurer sa fonction en conformité avec les textes régissant la profession et les protocoles organisationnels spécifiques définis institutionnellement et en équipe",
-    "Prendre en charge les actes curatifs (consultations, urgences, soins)",
-    "Prendre en charge les actes préventifs (vaccinations, dépistages, PMI, santé scolaire, médecine du travail, suivi des maladies chroniques...)",
-    "Prendre en charge les actes éducatifs (hygiène de vie, éducation thérapeutique des patients chroniques, santé scolaire…)",
-    "Assurer la téléconsultation (en l'absence de médecin en présentiel)",
-    "Assurer l'encadrement des stagiaires, notamment les étudiants infirmiers"
+    "Enseignement du piano classique (Cycle 1, cycle 2 et CEM)",
+    "Dispenser des cours individuels et d'ensembles",
+    "Assurer l'accompagnement du chœur lyrique du CDANC"
   ],
-  "salaryCurrency": "XPF",
+  "salaryCurrency": null,
   "securityClearanceRequirement": null,
   "sensoryRequirement": null,
   "skills": [
-    "Maîtrise des logiciels de bureautique (Excel et Word)",
-    "Disponibilité",
+    "Enseignement et pratique collective",
+    "Pédagogie fondamentale",
+    "Pratique des concerts",
+    "Écriture musicale",
+    "Lecture à vue",
+    "Accompagnement des élèves aux examens et mini-concerts",
+    "Méthodologique",
+    "Aptitude à travailler en équipe",
+    "Connaissances pédagogiques",
     "Rigueur",
-    "Respect de la confidentialité des informations et du secret médical",
-    "Sens des responsabilités",
-    "Goût des relations humaines",
-    "Esprit d'initiative",
-    "Capacité d'écoute",
-    "Goût du travail en équipe"
+    "Confidentialité",
+    "Discrétion",
+    "Disponibilité",
+    "Qualités artistiques",
+    "Culture musicale"
   ],
-  "specialCommitments": "Astreinte de nuit",
-  "title": "2 Infimier(e)s en soins généraux à Pouebo",
-  "totalJobOpenings": 2,
-  "validThrough": "2026-12-18",
-  "workHours": "Astreinte de nuit",
-  "champs_open_data": 7,
-  "employeur_sigle": "PVN",
-  "collectivite": "Province Nord",
-  "direction": "PROVINCE NORD",
+  "specialCommitments": "Déplacements hebdomadaires sur des lieux différents, disponibilité pour les répétitions de la pratique collective",
+  "title": "1 Enseignant(e) en Piano Classique",
+  "totalJobOpenings": 4,
+  "validThrough": "2027-01-08",
+  "workHours": "Temps complet",
+  "champs_open_data": 9,
+  "employeur_sigle": "CDA-NC",
+  "collectivite": "Conservatoire des arts",
+  "direction": "CONSERVATOIRE DES ARTS",
   "direction_source": "source",
   "employeur_source": "source",
-  "famille_respnc": "Santé publique soins",
+  "famille_respnc": "Education",
   "famille_source": "respnc",
-  "famille_score": 1.0,
-  "dossier": "sante-publique-soins"
+  "famille_score": 0.749,
+  "dossier": "education"
 }
