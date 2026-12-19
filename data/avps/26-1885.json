@@ -1,0 +1,176 @@
+{
+  "additionalType": {
+    "corpsDomaine": "Adjoint administratif / rédacteur",
+    "direction": "VICE-RECTORAT",
+    "uniteOrganisationnelle": "Cabinet du vice-recteur de la Nouvelle-Calédonie",
+    "nbAgentsEncadres": 0,
+    "superieurHierarchique": "Vice-recteur de la Nouvelle-Calédonie",
+    "placeOrganigramme": null,
+    "relationsFonctionnelles": [
+      "Cabinet",
+      "Services du vice-rectorat",
+      "Établissements scolaires",
+      "Partenaires institutionnels",
+      "Ministère",
+      "Gouvernement de la Nouvelle-Calédonie",
+      "Élus",
+      "Haut-commissariat",
+      "Collectivités",
+      "Chefs d'établissements",
+      "Organisations syndicales",
+      "Usagers"
+    ],
+    "informationsLibres": [
+      {
+        "@type": "PropertyValue",
+        "name": "Durée de résidence exigée pour le recrutement",
+        "value": "adjoint administratif : au moins égale à 10 ans"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Caractéristiques particulières de l'emploi",
+        "value": "Grande disponibilité et horaires adaptés aux contraintes de l'agenda du vice-recteur et du cabinet. Coordination avec les autres membres du cabinet pour assurer la continuité du service et les permanences, notamment pendant les congés scolaires. Collaboration au sein pôle de secrétariat du comité de direction composé du vice-recteur, du DAASEN, de la directrice de cabinet et de la secrétaire générale. Susceptible d'être intégré dans la cellule de crise en cas de besoin. Possibilité de recourir au télétravail jusqu'à un jour par semaine, sous réserve de maintenir la continuité du service."
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Formations et montée en compétences",
+        "value": "Possibilité d'accéder à des formations permettant de diversifier et enrichir les pratiques professionnelles."
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Fiche d'emploi générique RESPNC",
+        "value": "https://drhfpnc.gouv.nc/sites/default/files/atoms/files/12957150.PDF"
+      }
+    ]
+  },
+  "alternateName": null,
+  "description": "Assurer l'assistance administrative, organisationnelle et relationnelle du vice-recteur, et de ses proches collaborateurs (directeur de cabinet, DAASEN). Faire le lien entre le cabinet, les services du vice-rectorat, les établissements scolaires et les partenaires institutionnels.",
+  "disambiguatingDescription": null,
+  "identifier": "26-1885",
+  "image": null,
+  "mainEntityOfPage": null,
+  "name": "Assistant(e) de direction",
+  "owner": {
+    "@type": "Organization",
+    "name": "Vice-rectorat"
+  },
+  "potentialAction": null,
+  "sameAs": null,
+  "subjectOf": null,
+  "url": null,
+  "@context": "https://schema.org",
+  "@type": "JobPosting",
+  "applicantLocationRequirements": {
+    "@type": "AdministrativeArea",
+    "name": "Vice-rectorat de la Nouvelle-Calédonie",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": null,
+      "addressLocality": "Nouméa",
+      "addressRegion": "Province Sud",
+      "addressCountry": "NC",
+      "province": "province Sud"
+    }
+  },
+  "applicationContact": {
+    "@type": "ContactPoint",
+    "telephone": null,
+    "email": "dircab@ac-noumea.nc"
+  },
+  "baseSalary": null,
+  "datePosted": "2026-12-18",
+  "directApply": false,
+  "educationRequirements": {
+    "credentialCategory": null,
+    "competencyRequired": [
+      "Bonne connaissance de l'organisation du système éducatif, des services de l'Éducation nationale et de la Direction générale des enseignements de la Nouvelle-Calédonie, des institutions publiques et des partenaires de l'Éducation nationale",
+      "Maîtrise des règles de rédaction administrative, des usages protocolaires et des circuits de décision"
+    ]
+  },
+  "eligibilityToWorkRequirement": "Durée de résidence exigée pour le recrutement : adjoint administratif : au moins égale à 10 ans",
+  "employerOverview": null,
+  "employmentType": "FULL_TIME",
+  "employmentUnit": {
+    "@type": "OrganizationalUnit",
+    "name": "Vice-rectorat de la Nouvelle-Calédonie",
+    "url": null,
+    "logo": null
+  },
+  "estimatedSalary": null,
+  "experienceInPlaceOfEducation": null,
+  "experienceRequirements": null,
+  "hiringOrganization": {
+    "@type": "Organization",
+    "name": "Vice-rectorat"
+  },
+  "incentiveCompensation": null,
+  "industry": "Éducation",
+  "jobBenefits": null,
+  "jobDuration": null,
+  "jobImmediateStart": false,
+  "jobLocation": {
+    "@type": "Place",
+    "name": "Vice-rectorat de la Nouvelle-Calédonie – Cabinet du vice-recteur de la Nouvelle-Calédonie",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": null,
+      "addressLocality": "Nouméa",
+      "addressRegion": "Province Sud",
+      "addressCountry": "NC",
+      "province": "province Sud",
+      "postalCode": "98800"
+    }
+  },
+  "jobLocationType": null,
+  "jobStartDate": "2027-02-01",
+  "occupationalCategory": [
+    "Administration générale"
+  ],
+  "physicalRequirement": null,
+  "qualifications": null,
+  "relevantOccupation": {
+    "@type": "Occupation",
+    "name": "Gestionnaire administratif"
+  },
+  "responsibilities": [
+    "Tenir à jour les agendas, hiérarchiser les demandes et ajuster les rendez-vous en fonction des urgences",
+    "Organiser les déplacements, réserver les transports et l'hébergement et établir les ordres de mission",
+    "Réunir auprès des services les notes, dossiers et éléments de langage nécessaires aux réunions et aux visites officielles",
+    "Assurer l'accueil physique et téléphonique",
+    "Filtrer et orienter les demandes du ministère, du gouvernement de la Nouvelle-Calédonie, des élus, du Haut-commissariat, des collectivités, des chefs d'établissements, des organisations syndicales et des usagers",
+    "Assurer le suivi des invitations officielles et protocolaires adressées au vice-recteur et à ses collaborateurs",
+    "Enregistrer, trier et diffuser le courrier entrant et sortant (interne et externe) y compris le courrier réservé et les dossiers confidentiels",
+    "Rédiger et mettre en forme les courriers courants, les notes administratives et les projets de réponse",
+    "Préparer le parapheur quotidien et suivre les circuits de validation et de signature dans les délais impartis",
+    "Organiser, classer et archiver les dossiers du vice-recteur et de ses proches collaborateurs",
+    "Planifier les réunions du cabinet et de la direction, convoquer les participants et réserver les salles",
+    "Contribuer à l'organisation logistique des réceptions, des cérémonies et des visites ministérielles"
+  ],
+  "salaryCurrency": null,
+  "securityClearanceRequirement": null,
+  "sensoryRequirement": null,
+  "skills": [
+    "Très bonne maîtrise des outils bureautiques et collaboratifs, notamment du traitement de texte, du tableur, de la messagerie, de l'agenda partagé et des logiciels de gestion électronique des documents (GED)",
+    "Solides qualités rédactionnelles, excellente maîtrise de l'orthographe et esprit de synthèse",
+    "Approfondir les possibilités offertes par le recours à l'intelligence artificielle",
+    "Capacité à hiérarchiser les demandes et à réorganiser le travail en fonction des urgences et des échéances",
+    "Discrétion professionnelle, respect strict de la confidentialité des échanges et des dossiers du cabinet et respect du devoir de réserve",
+    "Diplomatie, sens de l'accueil, courtoisie et maîtrise de soi auprès d'interlocuteurs variés",
+    "Disponibilité, réactivité et capacité d'adaptation face aux imprévus"
+  ],
+  "specialCommitments": null,
+  "title": "Assistant(e) de direction",
+  "totalJobOpenings": 4,
+  "validThrough": "2027-01-08",
+  "workHours": "Grande disponibilité et horaires adaptés aux contraintes de l'agenda",
+  "champs_open_data": 9,
+  "employeur_sigle": "VR",
+  "collectivite": "Vice-rectorat",
+  "direction": "VICE-RECTORAT",
+  "direction_source": "source",
+  "employeur_source": "source",
+  "famille_respnc": "Administration générale",
+  "famille_source": "respnc",
+  "famille_score": 0.885,
+  "dossier": "administration-generale"
+}
