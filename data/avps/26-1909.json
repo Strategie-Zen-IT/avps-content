@@ -1,0 +1,158 @@
+{
+  "additionalType": {
+    "corpsDomaine": "ACDP-Grille rémunération 2-Diplôme niveau V",
+    "direction": "CENTRE HOSPITALIER DU NORD",
+    "uniteOrganisationnelle": "Pôle Sanitaire du Nord",
+    "nbAgentsEncadres": 0,
+    "superieurHierarchique": "Coordinatrice des Soins",
+    "placeOrganigramme": null,
+    "relationsFonctionnelles": [
+      "Direction des Ressources Humaines",
+      "Coordinatrice des Soins"
+    ],
+    "informationsLibres": [
+      {
+        "@type": "PropertyValue",
+        "name": "Caractéristiques particulières de l'emploi",
+        "value": "Travail le week-end et jours fériés. Horaire de travail lié à la délivrance des prestations. Polyvalence du poste (bio-nettoyage, lingerie et restauration)."
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Fiche d'emploi générique RESPNC",
+        "value": "https://drhfpnc.gouv.nc/sites/default/files/atoms/files/12952024.PDF"
+      }
+    ]
+  },
+  "alternateName": null,
+  "description": "Réaliser des prestations d'accueil, des prestations alimentaires, de distribution de linge et d'entretien des locaux et du matériel, et ce pour contribuer au bien-être du patient. Réaliser les opérations de bio-nettoyage des surfaces et des locaux de l'établissement et vérifier par auto contrôles l'application des procédures afin de participer à la lutte contre les infections nosocomiales.",
+  "disambiguatingDescription": "Poste d'Agent des Services Hospitaliers au Pôle Sanitaire du Nord à Koné, impliquant polyvalence entre bio-nettoyage, lingerie et restauration, avec travail le week-end et jours fériés.",
+  "identifier": "26-1909",
+  "image": null,
+  "mainEntityOfPage": null,
+  "name": "1 Agent des services hsopitaliers",
+  "owner": {
+    "@type": "Organization",
+    "name": "Centre hospitalier du Nord"
+  },
+  "potentialAction": null,
+  "sameAs": null,
+  "subjectOf": null,
+  "url": null,
+  "@context": "https://schema.org",
+  "@type": "JobPosting",
+  "applicantLocationRequirements": null,
+  "applicationContact": {
+    "@type": "ContactPoint",
+    "telephone": "42.11.05",
+    "email": "recrutement@chn.nc"
+  },
+  "baseSalary": null,
+  "datePosted": "2026-12-18",
+  "directApply": false,
+  "educationRequirements": {
+    "credentialCategory": "CAP ou BEP",
+    "competencyRequired": [
+      "Diététique",
+      "Hygiène hospitalière et préventions d'infections nosocomiales",
+      "Géographie et topographie de l'établissement",
+      "Bio-nettoyage et hygiène des locaux (connaissances approfondies)",
+      "Hôtellerie",
+      "Normes d'hygiène en restauration et en lingerie (connaissances détaillées)",
+      "Nettoyage- désinfection (connaissances détaillées)",
+      "Gestes et postures- manutention",
+      "Bac Bio services",
+      "Expérience dans le milieu hospitalier et dans les secteurs de la restauration et de l'hôtellerie"
+    ]
+  },
+  "eligibilityToWorkRequirement": null,
+  "employerOverview": null,
+  "employmentType": "FULL_TIME",
+  "employmentUnit": {
+    "@type": "OrganizationalUnit",
+    "name": "Centre Hospitalier du Nord",
+    "url": null,
+    "logo": null
+  },
+  "estimatedSalary": null,
+  "experienceInPlaceOfEducation": null,
+  "experienceRequirements": "Expérience dans le milieu hospitalier et dans les secteurs de la restauration et de l'hôtellerie.",
+  "hiringOrganization": {
+    "@type": "Organization",
+    "name": "Centre hospitalier du Nord"
+  },
+  "incentiveCompensation": null,
+  "industry": "Santé",
+  "jobBenefits": null,
+  "jobDuration": null,
+  "jobImmediateStart": false,
+  "jobLocation": {
+    "@type": "Place",
+    "name": "Pôle Sanitaire du Nord",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "rue Jimmy WELEPANE derrière la Province Nord à Paiamboué",
+      "addressLocality": "Koné",
+      "addressRegion": "Province Nord",
+      "addressCountry": "NC",
+      "province": "province Nord",
+      "postalCode": "98860"
+    }
+  },
+  "jobLocationType": null,
+  "jobStartDate": "2027-01-01",
+  "occupationalCategory": [
+    "Santé publique soins",
+    "Entretien, surveillance et logistique"
+  ],
+  "physicalRequirement": "Gestes et postures- manutention",
+  "qualifications": "CAP ou BEP, Bac Bio services",
+  "relevantOccupation": {
+    "@type": "Occupation",
+    "name": "Agent des services hospitaliers"
+  },
+  "responsibilities": [
+    "Réaliser des prestations d'accueil, des prestations alimentaires, de distribution de linge et d'entretien des locaux et du matériel",
+    "Réaliser les opérations de bio-nettoyage des surfaces et des locaux de l'établissement et vérifier par auto contrôles l'application des procédures",
+    "Réalisation quotidienne du bio-nettoyage des locaux classés dans le respect des procédures établies",
+    "Réalisation des prestations périodiques d'entretien et de désinfection",
+    "Approvisionnement en produits, en matériels, dans son domaine",
+    "Contrôle de la conformité des produits relatifs à son domaine",
+    "Contrôle et suivi de la propreté des locaux, dans son domaine d'activité",
+    "Contrôle et suivi de la qualité des prestations, dans son domaine d'activité en lingerie",
+    "Contrôle et suivi de la qualité des produits en lingerie",
+    "Nettoyage et entretien des locaux et des outils, spécifiques à son domaine d'activité en lingerie",
+    "Préparation et réalisation des prestations de restauration et d'hôtellerie",
+    "Réalisation du service en chambre",
+    "Contrôle et suivi de la qualité des prestations, dans son domaine d'activité en restauration",
+    "Nettoyage et entretien des locaux et des outils, spécifiques à son domaine d'activité en restauration",
+    "Vérification et maintenance préventive du matériel",
+    "Contrôle et réapprovisionnement des consommables nécessaire à l'activité",
+    "Evacuation des déchets générés par l'activité dans le respect des procédures"
+  ],
+  "salaryCurrency": "XPF",
+  "securityClearanceRequirement": null,
+  "sensoryRequirement": null,
+  "skills": [
+    "Accueil des personnes (patients, usagers, familles, etc.)",
+    "Disponibilité",
+    "Autonomie",
+    "Respect",
+    "Sens de l'organisation",
+    "Esprit d'équipe"
+  ],
+  "specialCommitments": "Travail le week-end et jours fériés",
+  "title": "1 Agent des services hsopitaliers",
+  "totalJobOpenings": 4,
+  "validThrough": "2027-01-08",
+  "workHours": "Horaire de travail lié à la délivrance des prestations",
+  "champs_open_data": 9,
+  "employeur_sigle": "CHN",
+  "collectivite": "Centre hospitalier du Nord",
+  "direction": "CENTRE HOSPITALIER DU NORD",
+  "direction_source": "source",
+  "employeur_source": "source",
+  "famille_respnc": "Santé publique soins",
+  "famille_source": "respnc",
+  "famille_score": 1.0,
+  "dossier": "sante-publique-soins"
+}
