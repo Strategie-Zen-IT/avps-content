@@ -1,0 +1,173 @@
+{
+  "additionalType": {
+    "corpsDomaine": "Technicien",
+    "direction": "UNIVERSITE DE NOUVELLE-CALEDONIE",
+    "uniteOrganisationnelle": "Service Technique, Logistique et Assistance aux Utilisateurs (STLAU)",
+    "nbAgentsEncadres": 0,
+    "superieurHierarchique": "Responsable de pôle",
+    "placeOrganigramme": null,
+    "relationsFonctionnelles": [
+      "Service Technique, Logistique et Assistance aux Utilisateurs (STLAU)",
+      "Direction du Numérique et des Systèmes d’Information (DNSI)"
+    ],
+    "informationsLibres": [
+      {
+        "@type": "PropertyValue",
+        "name": "Corps / Domaine de l'Etat",
+        "value": "Technicien de recherche et de formation"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Corps / Domaine de la Nouvelle-Calédonie",
+        "value": "Technicien 2ème grade / Informatique"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Statut de recrutement",
+        "value": "Poste ouvert aux contractuels_ACDP"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Caractéristiques particulières",
+        "value": "Mobilité occasionnelle (permis de conduire) ; Possibilités d’astreintes / de travail en horaires décalés, de façon très occasionnelle et programmée."
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Référentiel Référens BAP E",
+        "value": "Technicien d’exploitation, d'assistance et de traitement de l'information (fiche E4X41)"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Fiche d'emploi générique RESPNC",
+        "value": "https://drhfpnc.gouv.nc/sites/default/files/atoms/files/12955518.PDF"
+      }
+    ]
+  },
+  "alternateName": null,
+  "description": "L’Université de la Nouvelle-Calédonie est un établissement pluridisciplinaire qui répond notamment aux besoins de formation et de recherche propres à la Nouvelle-Calédonie. Elle veille à accompagner efficacement les évolutions de la Nouvelle-Calédonie et à répondre à ses besoins spécifiques. Au sein du Service Technique, Logistique et Assistance aux Utilisateurs (STLAU) de la Direction du Numérique et des Systèmes d'Information (DNSI) de l'UNC, le technicien ou la technicienne informatique recruté aura pour mission d'assurer l'installation, de garantir le fonctionnement et la disponibilité des équipements informatiques et/ou téléphoniques (tant matériels que logiciels), de prendre en charge le traitement et l'exploitation des données, d'offrir une assistance aux utilisateurs et de résoudre les incidents de premier et second niveau.",
+  "disambiguatingDescription": null,
+  "identifier": "26-1914",
+  "image": null,
+  "mainEntityOfPage": null,
+  "name": "1 Technicien(ne) informatique",
+  "owner": {
+    "@type": "Organization",
+    "name": "Université de Nouvelle-Calédonie"
+  },
+  "potentialAction": null,
+  "sameAs": null,
+  "subjectOf": null,
+  "url": null,
+  "@context": "https://schema.org",
+  "@type": "JobPosting",
+  "applicantLocationRequirements": null,
+  "applicationContact": {
+    "@type": "ContactPoint",
+    "telephone": "29.00.94",
+    "email": "emmanuel.bonnet@unc.nc"
+  },
+  "baseSalary": null,
+  "datePosted": "2026-12-18",
+  "directApply": false,
+  "educationRequirements": {
+    "credentialCategory": null,
+    "competencyRequired": [
+      "Systèmes d'exploitation Windows, Mac, Linux",
+      "Gestion des serveurs (Active Directory, DFS, GPO, Exchange, serveurs de fichiers, serveur d’impression, notion de PowerShell, WSUS)",
+      "Gestion de Microsoft 365, VMWare Horizon, GLPI, Papercut",
+      "Bonne connaissance des outils bureautiques, notion sur les logiciels métiers",
+      "Sécurité des systèmes d'information",
+      "Bonne connaissance des outils de ticketing et gestion de projets (JIRA, Confluence…)",
+      "Bonne connaissance des outils visio : teams, zoom, Polycom",
+      "Connaissance en architecture et environnement technique des réseaux (VLAN, switch, téléphonie sous IP)",
+      "Anglais technique"
+    ]
+  },
+  "eligibilityToWorkRequirement": null,
+  "employerOverview": "L’Université de la Nouvelle-Calédonie est un établissement pluridisciplinaire qui répond notamment aux besoins de formation et de recherche propres à la Nouvelle-Calédonie. Elle veille à accompagner efficacement les évolutions de la Nouvelle-Calédonie et à répondre à ses besoins spécifiques. L’UNC en chiffres, c’est 250 personnels, 3 500 étudiants, 3 départements de formation, 1 IAE, 1 IUT, 1 INSPE, 1 CFA, 1 service de la formation continue, 3 unités de recherche, 2 UMR, 1 école doctorale.",
+  "employmentType": "FULL_TIME",
+  "employmentUnit": {
+    "@type": "OrganizationalUnit",
+    "name": "Université de la Nouvelle-Calédonie",
+    "url": null,
+    "logo": null
+  },
+  "estimatedSalary": null,
+  "experienceInPlaceOfEducation": null,
+  "experienceRequirements": null,
+  "hiringOrganization": {
+    "@type": "Organization",
+    "name": "Université de Nouvelle-Calédonie"
+  },
+  "incentiveCompensation": null,
+  "industry": "Education",
+  "jobBenefits": null,
+  "jobDuration": null,
+  "jobImmediateStart": false,
+  "jobLocation": {
+    "@type": "Place",
+    "name": "Campus de Nouville",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Campus de Nouville",
+      "addressLocality": "Nouméa",
+      "addressRegion": "Province Sud",
+      "addressCountry": "NC",
+      "province": "province Sud",
+      "postalCode": "98800"
+    }
+  },
+  "jobLocationType": null,
+  "jobStartDate": "2027-02-01",
+  "occupationalCategory": [
+    "Système d'information"
+  ],
+  "physicalRequirement": null,
+  "qualifications": "Permis de conduire",
+  "relevantOccupation": {
+    "@type": "Occupation",
+    "name": "Technicien de maintenance poste de travail"
+  },
+  "responsibilities": [
+    "Hotline : Réception et traitement des demandes et des appels, assistance téléphonique et résolution des problèmes techniques rencontrés par les utilisateurs",
+    "Urgentiste : Diagnostic et résolution rapide des incidents critiques, interventions sur site si nécessaire",
+    "Suivi des projets et des demandes : Gestion des demandes d'assistance, suivi de l'avancement des projets techniques, coordination avec les autres équipes",
+    "Installation, paramétrage et mise à jour des équipements et logiciels du parc (1200 machines : salles informatiques étudiants et postes agents - environnements Windows, Mac, Linux ; 40 multi-copieurs ; 110 vidéoprojecteurs, 130 licences logicielles ; 400 postes téléphoniques)",
+    "Connaissance en Administration des serveurs Windows, gestion de Vmware Horizon et Papercut",
+    "Gestion des incidents (prise en compte, priorisation, maintenance de premier et second niveau)",
+    "Participer aux actions de formation et d'accompagnement des utilisateurs",
+    "Gestion des profils et des droits informatiques",
+    "Application des règles de sécurité et des consignes d'exploitation",
+    "Gestion du parc matériel et logiciel (suivi des licences) et du stock de pièces détachées",
+    "Suivi des contrats de maintenance avec les fournisseurs (application des clauses SAV)",
+    "Sensibilisation aux règles d’utilisation et au respect de la charte informatique",
+    "Rédaction de procédures, traçabilité des interventions et contribution aux démarches qualité"
+  ],
+  "salaryCurrency": null,
+  "securityClearanceRequirement": null,
+  "sensoryRequirement": null,
+  "skills": [
+    "Respect des règles et des délais",
+    "Rigueur et méthodologie",
+    "Capacités relationnelles",
+    "Esprit d’équipe",
+    "Initiative",
+    "Autonomie",
+    "Partage des connaissances"
+  ],
+  "specialCommitments": "Possibilités d’astreintes / de travail en horaires décalés, de façon très occasionnelle et programmée.",
+  "title": "1 Technicien(ne) informatique",
+  "totalJobOpenings": 4,
+  "validThrough": "2027-01-08",
+  "workHours": "Possibilités d’astreintes / de travail en horaires décalés, de façon très occasionnelle et programmée",
+  "champs_open_data": 9,
+  "employeur_sigle": "UNC",
+  "collectivite": "Université de Nouvelle-Calédonie",
+  "direction": "UNIVERSITE DE NOUVELLE-CALEDONIE",
+  "direction_source": "source",
+  "employeur_source": "source",
+  "famille_respnc": "Système d'information",
+  "famille_source": "respnc",
+  "famille_score": 1.0,
+  "dossier": "systeme-d-information"
+}
