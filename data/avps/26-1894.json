@@ -1,0 +1,164 @@
+{
+  "additionalType": {
+    "corpsDomaine": "Technicien",
+    "direction": "OFFICE DES POSTES ET TELECOMMUNICATIONS",
+    "uniteOrganisationnelle": "Section Hotline",
+    "nbAgentsEncadres": 0,
+    "superieurHierarchique": "Chef de Section Hotline",
+    "placeOrganigramme": "N-3 (par rapport au directeur opérationnel)",
+    "relationsFonctionnelles": [],
+    "informationsLibres": [
+      {
+        "@type": "PropertyValue",
+        "name": "Conditions de travail",
+        "value": "Bureau"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Fourniture ou mise à disposition de matériels, biens ou services",
+        "value": "Poste de travail informatique, tél fixe"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Régimes indemnitaires rattachés au poste de travail",
+        "value": "Néant"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Fiche d'emploi générique RESPNC",
+        "value": "https://drhfpnc.gouv.nc/sites/default/files/atoms/files/12957424.PDF"
+      }
+    ]
+  },
+  "alternateName": "DMI – Technicien Hotline – CPSM",
+  "description": "Contribue à la sécurité des systèmes en appliquant les règles de cybersécurité et en traitant les incidents liés aux services sensibles, garantissant ainsi la fiabilité des opérations critiques. Qualifie, oriente et traite les incidents tout en réalisant les demandes de travaux informatiques pour assurer la continuité et la qualité des services.",
+  "disambiguatingDescription": "Technicien support utilisateur au sein de la Section Hotline de l'Office des Postes et des Télécommunications.",
+  "identifier": "26-1894",
+  "image": null,
+  "mainEntityOfPage": null,
+  "name": "Technicien Hotline - CPSM",
+  "owner": {
+    "@type": "Organization",
+    "name": "Office des postes et télécommunications",
+    "url": "www.opt.nc"
+  },
+  "potentialAction": null,
+  "sameAs": null,
+  "subjectOf": null,
+  "url": null,
+  "@context": "https://schema.org",
+  "@type": "JobPosting",
+  "applicantLocationRequirements": null,
+  "applicationContact": {
+    "@type": "ContactPoint",
+    "telephone": "26.74.82",
+    "email": "DRH-candidature@opt.nc"
+  },
+  "baseSalary": null,
+  "datePosted": "2026-12-18",
+  "directApply": false,
+  "educationRequirements": {
+    "credentialCategory": null,
+    "competencyRequired": [
+      "Maîtrise des outils d’un outil de gestion de ticket",
+      "Expérience en micro-informatique",
+      "Solide connaissance des systèmes d’exploitation Microsoft",
+      "Bonne connaissance des logiciels Microsoft (Suite Office)",
+      "Connaissances en réseau informatique"
+    ]
+  },
+  "eligibilityToWorkRequirement": null,
+  "employerOverview": null,
+  "employmentType": "FULL_TIME",
+  "employmentUnit": {
+    "@type": "OrganizationalUnit",
+    "name": "Office des Postes et des Télécommunications",
+    "url": "www.opt.nc",
+    "logo": null
+  },
+  "estimatedSalary": null,
+  "experienceInPlaceOfEducation": null,
+  "experienceRequirements": "Expérience en micro-informatique",
+  "hiringOrganization": {
+    "@type": "Organization",
+    "name": "Office des postes et télécommunications",
+    "url": "www.opt.nc"
+  },
+  "incentiveCompensation": null,
+  "industry": "Postes et télécommunications",
+  "jobBenefits": null,
+  "jobDuration": null,
+  "jobImmediateStart": null,
+  "jobLocation": {
+    "@type": "Place",
+    "name": "Centre parc service et maintenance",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "15 rue Fernand FOREST, Ducos",
+      "addressLocality": "Nouméa",
+      "addressRegion": "Province Sud",
+      "addressCountry": "NC",
+      "province": "province Sud",
+      "postalCode": "98800"
+    }
+  },
+  "jobLocationType": null,
+  "jobStartDate": null,
+  "occupationalCategory": [
+    "Système d'information"
+  ],
+  "physicalRequirement": null,
+  "qualifications": "Néant",
+  "relevantOccupation": {
+    "@type": "Occupation",
+    "name": "Technicien support utilisateur"
+  },
+  "responsibilities": [
+    "Qualifier, orienter et assurer le suivi des incidents pour garantir une résolution rapide et efficace",
+    "Répondre aux sollicitations des utilisateurs (appels téléphoniques, emails ou tickets de support)",
+    "Traiter et réaliser les demandes de travaux informatiques, en veillant à maintenir et mettre à jour la base de connaissances, afin de faciliter le support et le partage d’informations",
+    "Contribuer à la mise en œuvre et à la gestion des applications critiques telles que Endpoints Central et les correctifs zéro day",
+    "Assurer une veille technologique en informatique et cybersécurité, traiter les attaques et incidents liés à la sécurité informatique",
+    "Fournir des instructions claires et concises sur l'utilisation de l'ordinateur et des logiciels, en veillant particulièrement à assister les utilisateurs dans la gestion des problèmes liés aux virus, aux logiciels malveillants et à la sécurité informatique",
+    "Collaborer avec d'autres techniciens informatiques pour résoudre les problèmes plus complexes",
+    "Rédiger, documenter et actualiser les procédures internes pour assurer la conformité et la cohérence des pratiques",
+    "Proposer et mettre en œuvre des solutions visant à améliorer la qualité des services, la productivité et l’organisation du service",
+    "Participer à des projets de développement informatique pour fournir une assistance technique et aider à la mise en place de nouvelles technologies",
+    "Contribuer aux inspections et audits réglementaires",
+    "Soutien technique à la hiérarchie dans les domaines qui lui sont confiés",
+    "Conseille sa hiérarchie sur l’organisation et les moyens à mettre en œuvre"
+  ],
+  "salaryCurrency": null,
+  "securityClearanceRequirement": null,
+  "sensoryRequirement": null,
+  "skills": [
+    "Diagnostiquer et qualifier rapidement les incidents informatiques",
+    "Proposer des solutions adaptées",
+    "Capacité d’écoute et de conseil",
+    "Aptitude à la gestion du stress",
+    "Appliquer rigoureusement les règles de cybersécurité, y compris les attaques ciblées ou les vulnérabilités critiques",
+    "Capacité à rendre compte de son activité et à prioriser l’urgence",
+    "Gestion de l’urgence, réactivité et rapidité d’exécution",
+    "Rigueur et autonomie",
+    "Sens des responsabilités",
+    "Bonne communication et bon relationnel",
+    "Sens de l’anticipation et prise d’initiative",
+    "Force de proposition",
+    "Esprit d’analyse et de synthèse"
+  ],
+  "specialCommitments": null,
+  "title": "Technicien Hotline - CPSM",
+  "totalJobOpenings": 1,
+  "validThrough": "2027-01-08",
+  "workHours": "Bureau",
+  "champs_open_data": 8,
+  "employeur_sigle": "OPT",
+  "collectivite": "Office des postes et télécommunications",
+  "direction": "OFFICE DES POSTES ET TELECOMMUNICATIONS",
+  "direction_source": "source",
+  "employeur_source": "source",
+  "famille_respnc": "Ateliers et véhicules",
+  "famille_source": "respnc",
+  "famille_score": 0.794,
+  "dossier": "ateliers-et-vehicules"
+}
