@@ -1,0 +1,161 @@
+{
+  "additionalType": {
+    "corpsDomaine": "Attaché",
+    "direction": "PROVINCE SUD",
+    "uniteOrganisationnelle": null,
+    "nbAgentsEncadres": 0,
+    "superieurHierarchique": "Directrice de l'emploi et du logement",
+    "placeOrganigramme": "Placé(e) sous l'autorité de la directrice de l'emploi et du logement",
+    "relationsFonctionnelles": [
+      "Services de la collectivité (urbanisme, action sociale, développement économique, etc.)",
+      "Partenaires externes (associations, bailleurs sociaux, entreprises, services de l'État, etc.)"
+    ],
+    "informationsLibres": [
+      {
+        "@type": "PropertyValue",
+        "name": "Caractéristiques particulières de l'emploi",
+        "value": "Déplacements possibles sur les communes de l'agglomération et l'intérieur selon les actions et dispositifs mis en place"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Fiche d'emploi générique RESPNC",
+        "value": "https://drhfpnc.gouv.nc/sites/default/files/atoms/files/12957366.PDF"
+      }
+    ]
+  },
+  "alternateName": null,
+  "description": "La direction de l'emploi et du logement de la province Sud (DEL) est chargée de mettre en œuvre la politique publique en matière d'emploi, de logement et d'insertion de la province Sud. Le/la candidat(e) retenu(e) aura pour rôle le pilotage de projets transversaux dans le domaine de l'emploi, du logement et de l'insertion ainsi que dans le domaine de la communication interne (à l'échelle de la direction).",
+  "disambiguatingDescription": "Pilotage de projets transversaux liés aux stratégies provinciales en matière d'emploi, de logement et d'insertion, et développement de projets de communication interne.",
+  "identifier": "26-1906",
+  "image": null,
+  "mainEntityOfPage": null,
+  "name": "Chargé(e) d'études",
+  "owner": {
+    "@type": "Organization",
+    "name": "Province Sud",
+    "url": "https://www.province-sud.nc"
+  },
+  "potentialAction": null,
+  "sameAs": null,
+  "subjectOf": null,
+  "url": "https://www.province-sud.nc/avpweb/app/avis-vacance-de-poste",
+  "@context": "https://schema.org",
+  "@type": "JobPosting",
+  "applicantLocationRequirements": null,
+  "applicationContact": {
+    "@type": "ContactPoint",
+    "telephone": "20.36.00",
+    "email": "marie.benzaglou@province-sud.nc"
+  },
+  "baseSalary": null,
+  "datePosted": "2026-12-18",
+  "directApply": false,
+  "educationRequirements": {
+    "credentialCategory": "Bac+3 à Bac+5",
+    "competencyRequired": [
+      "Management, Gestion de Projet ou équivalent",
+      "Connaissance approfondie des enjeux locaux en matière de logement, d'emploi et d'insertion",
+      "Connaissance approfondie en matière d'insertion par le logement et par l'emploi, notamment pour les publics dits spécifiques",
+      "Expérience en management, communication interne et digitale et en gestion du bien-être au travail"
+    ]
+  },
+  "eligibilityToWorkRequirement": null,
+  "employerOverview": "La direction de l'emploi et du logement de la province Sud (DEL) est chargée de mettre en œuvre la politique publique en matière d'emploi, de logement et d'insertion de la province Sud.",
+  "employmentType": "FULL_TIME",
+  "employmentUnit": {
+    "@type": "OrganizationalUnit",
+    "name": "Province Sud",
+    "url": "https://www.province-sud.nc",
+    "logo": null
+  },
+  "estimatedSalary": null,
+  "experienceInPlaceOfEducation": null,
+  "experienceRequirements": "Expérience professionnelle confirmée dans la conduite de projets transversaux au sein d'une collectivité territoriale ou d'un organisme public. Expérience au minimum de 2 ans dans le domaine de l'emploi et du logement.",
+  "hiringOrganization": {
+    "@type": "Organization",
+    "name": "Province Sud",
+    "url": "https://www.province-sud.nc"
+  },
+  "incentiveCompensation": null,
+  "industry": "Service public",
+  "jobBenefits": null,
+  "jobDuration": null,
+  "jobImmediateStart": false,
+  "jobLocation": {
+    "@type": "Place",
+    "name": "Direction de l'Emploi et du Logement",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": null,
+      "addressLocality": "Nouméa",
+      "addressRegion": "Province Sud",
+      "addressCountry": "NC",
+      "province": "province Sud",
+      "postalCode": "98800"
+    }
+  },
+  "jobLocationType": null,
+  "jobStartDate": "2027-03-03",
+  "occupationalCategory": [
+    "Administration générale",
+    "Habitat et logement",
+    "Politique de santé publique"
+  ],
+  "physicalRequirement": null,
+  "qualifications": null,
+  "relevantOccupation": {
+    "@type": "Occupation",
+    "name": "Responsable administratif"
+  },
+  "responsibilities": [
+    "Elaborer et piloter des projets transversaux liés aux stratégies provinciales en matière d'emploi et de logement",
+    "Identifier et proposer des axes d'amélioration et d'innovation en matière d'insertion par le logement et l'emploi",
+    "Animer des groupes de travail pluridisciplinaires impliquant différents services de la collectivité ou des partenaires externes",
+    "Garantir la cohérence des projets avec les orientations politiques de la collectivité",
+    "Suivre et évaluer les projets",
+    "Etre à l'écoute des tendances et des innovations en matière de politique du logement et de l'emploi, et des politiques d'insertion des publics spécifiques",
+    "Assurer une veille stratégique sur les évolutions législatives et réglementaires impactant les domaines de l'emploi, du logement et de l'insertion",
+    "Assurer un reporting régulier auprès de la direction et des instances décisionnelles de la collectivité",
+    "Suivre et analyser les indicateurs de satisfaction des collaborateurs",
+    "Promouvoir au sein de la direction un environnement de travail inclusif, respectueux et collaboratif",
+    "Elaborer et mettre en œuvre une stratégie de communication interne en adéquation avec les valeurs et les objectifs de la collectivité et de la direction",
+    "Coordonner les actions de communication lors des événements internes à la direction"
+  ],
+  "salaryCurrency": null,
+  "securityClearanceRequirement": null,
+  "sensoryRequirement": null,
+  "skills": [
+    "Gestion de projet",
+    "Compétences relationnelles",
+    "Communication écrite et orale",
+    "Organisation",
+    "Rigueur",
+    "Créativité",
+    "Empathie",
+    "Digital",
+    "Dynamisme",
+    "Autonomie",
+    "Proactivité",
+    "Sens de l'écoute",
+    "Diplomatie",
+    "Sensibilité aux enjeux du bien-être au travail",
+    "Forte capacité d'adaptation",
+    "Travail en équipe",
+    "Respect de la confidentialité"
+  ],
+  "specialCommitments": null,
+  "title": "Chargé(e) d'études",
+  "totalJobOpenings": 4,
+  "validThrough": "2027-01-08",
+  "workHours": null,
+  "champs_open_data": 9,
+  "employeur_sigle": "PVS",
+  "collectivite": "Province Sud",
+  "direction": "PROVINCE SUD",
+  "direction_source": "source",
+  "employeur_source": "source",
+  "famille_respnc": "Administration générale",
+  "famille_source": "respnc",
+  "famille_score": 1.0,
+  "dossier": "administration-generale"
+}
