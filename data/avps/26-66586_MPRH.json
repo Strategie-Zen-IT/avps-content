@@ -1,0 +1,187 @@
+{
+  "additionalType": {
+    "corpsDomaine": "Assistant socio-éducatif",
+    "direction": "DIRECTION DE L'ENSEIGNEMENT DE LA NOUVELLE-CALEDONIE",
+    "uniteOrganisationnelle": "Service de la Prévention et du Décrochage Scolaire",
+    "nbAgentsEncadres": 0,
+    "superieurHierarchique": "Chef de service de la prévention du décrochage scolaire",
+    "placeOrganigramme": null,
+    "relationsFonctionnelles": [
+      "Collège et écoles de la commune d'Ouvéa",
+      "Institutions scolaires",
+      "Services sociaux et médico-sociaux",
+      "Services socio-éducatifs",
+      "Aide sociale à l'enfance (ASE)",
+      "Services de la Justice"
+    ],
+    "informationsLibres": [
+      {
+        "@type": "PropertyValue",
+        "name": "Durée du contrat",
+        "value": "Contrat initial de 3 ans, renouvelable dans la limite du 31 décembre 2030"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Service recruteur",
+        "value": "Service de la Prévention et du Décrochage Scolaire"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Interlocuteur",
+        "value": "Frédéric THOMAS-DUMONT"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Service RH de la collectivité",
+        "value": "la direction des ressources humaines et de la fonction publique de Nouvelle Calédonie"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Adresse de dépôt du dossier",
+        "value": "Bureaux 106 et 107 - Section recrutement - DRHFPNC - Centre administratif Jacques Iékawé - 1er étage - 18 avenue Paul Doumer - Centre-ville de Nouméa"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Adresse postale",
+        "value": "B.P M2 - 98849 Nouméa cedex"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Courriel de la collectivité",
+        "value": "drhfpnc.recrutement@gouv.nc"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Fiche d'emploi générique RESPNC",
+        "value": "https://drhfpnc.gouv.nc/sites/default/files/atoms/files/12952226.PDF"
+      }
+    ]
+  },
+  "alternateName": "Educateur(trice) Prévention du Décrochage Scolaire (SPDS)-Collèges-Ecoles",
+  "description": "La direction de l'enseignement de la Nouvelle-Calédonie est chargée :\n- des programmes scolaires de l'école primaire publique, sous réserve de la compétence des provinces pour leur adaptation en fonction des réalités culturelles et linguistiques ;\n- de la formation initiale et continue des maîtres de l'enseignement primaire public ;\n- du contrôle pédagogique de l'enseignement primaire public, c'est à dire notamment de l'animation, de l'aide et de l'inspection pédagogiques dans les écoles publiques.\nLa direction comprend , un service administratif, financier et de la communication, un service pédagogique , une antenne à Koné, 7 circonscriptions et un service de la prévention du décrochage scolaire.",
+  "disambiguatingDescription": null,
+  "identifier": "26-66586/MPRH",
+  "image": null,
+  "mainEntityOfPage": null,
+  "name": "Educateur(trice) Prévention du Décrochage Scolaire (SPDS)- Collèges-Ecoles en province Iles",
+  "owner": {
+    "@type": "Organization",
+    "name": "Nouvelle-Calédonie"
+  },
+  "potentialAction": null,
+  "sameAs": null,
+  "subjectOf": null,
+  "url": null,
+  "@context": "https://schema.org",
+  "@type": "JobPosting",
+  "applicantLocationRequirements": null,
+  "applicationContact": {
+    "@type": "ContactPoint",
+    "telephone": "76.85.05",
+    "email": "frederic.thomas-dumont@gouv.nc"
+  },
+  "baseSalary": null,
+  "datePosted": "2026-12-18",
+  "directApply": false,
+  "educationRequirements": {
+    "credentialCategory": "DEES, diplôme d'état d'assistance sociale ou CESF",
+    "competencyRequired": [
+      "Être titulaire du diplôme de formation DEES; ou du diplôme  d'état d 'assistance sociale ou CESF.",
+      "Connaissance et respect de la déontologie, sens de la discrétion et de la disponibilité."
+    ]
+  },
+  "eligibilityToWorkRequirement": null,
+  "employerOverview": "La direction de l'enseignement de la Nouvelle-Calédonie est chargée des programmes scolaires de l'école primaire publique, de la formation initiale et continue des maîtres de l'enseignement primaire public, et du contrôle pédagogique de l'enseignement primaire public.",
+  "employmentType": "TEMPORARY",
+  "employmentUnit": {
+    "@type": "OrganizationalUnit",
+    "name": "Service de la Prévention et du Décrochage Scolaire",
+    "url": null,
+    "logo": null
+  },
+  "estimatedSalary": null,
+  "experienceInPlaceOfEducation": null,
+  "experienceRequirements": null,
+  "hiringOrganization": {
+    "@type": "Organization",
+    "name": "Nouvelle-Calédonie"
+  },
+  "incentiveCompensation": null,
+  "industry": "Service public",
+  "jobBenefits": null,
+  "jobDuration": "3 ans",
+  "jobImmediateStart": false,
+  "jobLocation": {
+    "@type": "Place",
+    "name": "Collège et écoles dans la commune d'Ouvéa",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": null,
+      "addressLocality": "Ouvéa",
+      "addressRegion": "Province des Îles Loyauté",
+      "addressCountry": "NC",
+      "province": "province des îles Loyauté",
+      "postalCode": "98814"
+    }
+  },
+  "jobLocationType": null,
+  "jobStartDate": "2027-02-01",
+  "occupationalCategory": [
+    "Action sociale",
+    "Education"
+  ],
+  "physicalRequirement": null,
+  "qualifications": "Permis B obligatoire",
+  "relevantOccupation": {
+    "@type": "Occupation",
+    "name": "Educateur spécialisé"
+  },
+  "responsibilities": [
+    "L'agent sera placé sous l'autorité hiérarchique du chef de service de la prévention du décrochage scolaire de la direction de l'enseignement de la Nouvelle-Calédonie , affecté auprès  du collège et écoles  dans la commune d'Ouvéa, il ou elle  intervient dans le cadre de la prévention du décrochage scolaire.",
+    "Intervention auprès de mineurs en risque de déscolarisation suite à un absentéisme  scolaire régulier ou important et une absence de réponse adaptée des titulaires de l'autorité parentale, dans la perspective de permettre une prise en charge des problématiques sociales sous-jacents et de créer les conditions d'une poursuite de la scolarisation réussie",
+    "Intervention auprès des établissements scolaires du secteur d'intervention",
+    "Evaluation de la situation de l'enfant dans son contexte de vie et mise en place de propositions d'action et /ou de mesures adaptées",
+    "Travail en réseau avec les institutions scolaires, les services sociaux et médico-sociaux, les services socio-éducatifs présents sur le quartier ou la commune d'affectation",
+    "Le rendu compte des suivis sous la  forme d'un écrit synthétique reprenant les actions menées.",
+    "Activités secondaires  :",
+    "Rédaction de notes, de rapports éducatifs, fiche de signalement auprès des services de l'ASE et de la Justice",
+    "Mettre en place des projets transversaux",
+    "Représenter le chef de service sur des instances institutionnelles",
+    "Contribuer activement au projet de service."
+  ],
+  "salaryCurrency": null,
+  "securityClearanceRequirement": null,
+  "sensoryRequirement": null,
+  "skills": [
+    "Repérer les parcours des jeunes",
+    "Traduire des objectifs généraux en objectifs opérationnels",
+    "Maîtriser l'outil informatique pour l'élaboration des comptes rendus d'activité et des bilans trimestriels",
+    "Recueillir les éléments nécessaires à l'élaboration des bilans trimestriels",
+    "Utiliser les mécanismes de la médiation, de la négociation et de la conciliation dans les relations avec les familles.",
+    "Sens du service public",
+    "Capacité de remise en question",
+    "Rigueur",
+    "Sens du relationnel",
+    "Sens de l'organisation",
+    "Curiosité intellectuelle",
+    "Qualités relationnelles",
+    "Esprit d'équipe",
+    "Capacité à rendre compte",
+    "Permis B obligatoire."
+  ],
+  "specialCommitments": null,
+  "title": "Educateur(trice) Prévention du Décrochage Scolaire (SPDS)- Collèges-Ecoles en province Iles",
+  "totalJobOpenings": 3,
+  "validThrough": "2027-01-08",
+  "workHours": null,
+  "champs_open_data": 26,
+  "employeur_sigle": "DENC",
+  "collectivite": "Nouvelle-Calédonie",
+  "direction": "DIRECTION DE L'ENSEIGNEMENT DE LA NOUVELLE-CALEDONIE",
+  "direction_source": "source",
+  "employeur_source": "source",
+  "famille_respnc": "Action sociale",
+  "famille_source": "respnc",
+  "famille_score": 1.0,
+  "dossier": "action-sociale"
+}
