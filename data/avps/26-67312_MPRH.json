@@ -1,0 +1,175 @@
+{
+  "additionalType": {
+    "corpsDomaine": "Attaché",
+    "direction": "",
+    "uniteOrganisationnelle": "Pôle communication",
+    "nbAgentsEncadres": 0,
+    "superieurHierarchique": "Responsable du pôle communication",
+    "placeOrganigramme": null,
+    "relationsFonctionnelles": [
+      "Cabinets des membres du gouvernement",
+      "Directions et services",
+      "Prestataires"
+    ],
+    "informationsLibres": [
+      {
+        "@type": "PropertyValue",
+        "name": "Poste à pourvoir",
+        "value": "immédiatement"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Durée de résidence exigée pour le recrutement sur titre",
+        "value": "Oui"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Interlocuteur",
+        "value": "Ludvina HMEUN"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Service RH de la collectivité",
+        "value": "la direction des ressources humaines et de la fonction publique de Nouvelle Calédonie"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Adresse de dépôt du dossier",
+        "value": "Bureaux 106 et 107 - Section recrutement - DRHFPNC - Centre administratif Jacques Iékawé - 1er étage - 18 avenue Paul Doumer - Centre-ville de Nouméa"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Adresse postale",
+        "value": "B.P M2 - 98849 Nouméa cedex"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Courriel de la collectivité",
+        "value": "drhfpnc.recrutement@gouv.nc"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Fiche d'emploi générique RESPNC",
+        "value": "https://drhfpnc.gouv.nc/sites/default/files/atoms/files/12952202.PDF"
+      }
+    ]
+  },
+  "alternateName": null,
+  "description": "Sous l'autorité de la responsable du pôle communication, le/la webmaster-infographiste conçoit et réalise les supports graphiques et multimédias nécessaires à la communication institutionnelle. Il/Elle participe à la mise en œuvre des campagnes de communication, à la production de contenus numériques et audiovisuels et veille à la cohérence de l'identité visuelle de l'institution, dans le respect de la charte graphique du gouvernement. Il/Elle assure la gestion, l'animation et l'évolution des supports numériques du gouvernement de la Nouvelle-Calédonie, notamment le site internet ainsi que les réseaux sociaux. Il/Elle contribue ainsi à la valorisation de l'action publique et à la diffusion de l'information auprès des usagers et des agents.",
+  "disambiguatingDescription": null,
+  "identifier": "26-67312/MPRH",
+  "image": null,
+  "mainEntityOfPage": null,
+  "name": "Webmaster - Infographiste",
+  "owner": {
+    "@type": "Organization",
+    "name": "Nouvelle-Calédonie"
+  },
+  "potentialAction": null,
+  "sameAs": null,
+  "subjectOf": null,
+  "url": null,
+  "@context": "https://schema.org",
+  "@type": "JobPosting",
+  "applicantLocationRequirements": null,
+  "applicationContact": {
+    "@type": "ContactPoint",
+    "telephone": "72.55.95",
+    "email": "ludvina.hmeun@gouv.nc"
+  },
+  "baseSalary": null,
+  "datePosted": "2026-12-18",
+  "directApply": false,
+  "educationRequirements": {
+    "credentialCategory": "Bac+3",
+    "competencyRequired": [
+      "Diplôme de niveau Bac +3 dans les domaines du design graphique, de la communication visuelle et du numérique, notamment Bachelor Designer Graphique et Web, ou diplôme équivalent",
+      "Une expérience professionnelle dans un poste similaire serait appréciée.",
+      "Connaissance du fonctionnement des institutions et des principes de la communication publique."
+    ]
+  },
+  "eligibilityToWorkRequirement": null,
+  "employerOverview": "Sous l'autorité de la responsable du pôle communication, le/la webmaster-infographiste conçoit et réalise les supports graphiques et multimédias nécessaires à la communication institutionnelle. Il/Elle participe à la mise en œuvre des campagnes de communication, à la production de contenus numériques et audiovisuels et veille à la cohérence de l'identité visuelle de l'institution, dans le respect de la charte graphique du gouvernement.\nIl/Elle assure la gestion, l'animation et l'évolution des supports numériques du gouvernement de la Nouvelle-Calédonie, notamment le site internet ainsi que les réseaux sociaux.\nIl/Elle contribue ainsi à la valorisation de l'action publique et à la diffusion de l'information auprès des usagers et des agents.",
+  "employmentType": "FULL_TIME",
+  "employmentUnit": null,
+  "estimatedSalary": null,
+  "experienceInPlaceOfEducation": null,
+  "experienceRequirements": "Une expérience professionnelle dans un poste similaire serait appréciée.",
+  "hiringOrganization": {
+    "@type": "Organization",
+    "name": "Nouvelle-Calédonie"
+  },
+  "incentiveCompensation": null,
+  "industry": "Service public",
+  "jobBenefits": null,
+  "jobDuration": null,
+  "jobImmediateStart": true,
+  "jobLocation": {
+    "@type": "Place",
+    "name": "Gouvernement de la Nouvelle-Calédonie",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": null,
+      "addressLocality": "Nouméa",
+      "addressRegion": "Province Sud",
+      "addressCountry": "NC",
+      "province": "province Sud",
+      "postalCode": "98800"
+    }
+  },
+  "jobLocationType": null,
+  "jobStartDate": null,
+  "occupationalCategory": [
+    "Communication",
+    "Système d'information"
+  ],
+  "physicalRequirement": null,
+  "qualifications": null,
+  "relevantOccupation": {
+    "@type": "Occupation",
+    "name": "Infographiste"
+  },
+  "responsibilities": [
+    "Conception graphique et création de supports",
+    "Concevoir et réaliser les supports de communication print et numériques : affiches, brochures, rapports d'activité, infographies, dépliants, visuels pour les réseaux sociaux et supports événementiels",
+    "Assurer le suivi graphique des campagnes de communication, de leur conception à leur réalisation",
+    "Répondre aux demandes de création graphique des cabinets des membres du gouvernement, des directions et des services, dans le cadre des orientations définies par le pôle communication",
+    "Veiller au strict respect de la charte graphique et de l'identité visuelle institutionnelle",
+    "Préparer les fichiers destinés à l'impression et assurer le suivi technique des productions avec les prestataires.",
+    "Administration et animation des supports numériques",
+    "Actualiser et alimenter le site internet du gouvernement",
+    "Participer à l'animation des réseaux sociaux institutionnels et à la mise en œuvre de la stratégie de communication numérique du gouvernement",
+    "Suivre et analyser les statistiques de fréquentation et les indicateurs d'engagement",
+    "Proposer des améliorations fonctionnelles et graphiques des supports numériques.",
+    "Concevoir et réaliser des vidéos et des contenus animés",
+    "Seconder le chargé de communication et la journaliste dans la couverture photographique des événements et de l'actualité du gouvernement",
+    "Assurer une veille sur les évolutions technologiques, les nouveaux outils et les tendances en matière de communication numérique."
+  ],
+  "salaryCurrency": null,
+  "securityClearanceRequirement": null,
+  "sensoryRequirement": null,
+  "skills": [
+    "Maîtrise de la suite Adobe (photoshop, illustrator, Indesign, premiere pro)",
+    "Maîtrise des prises de vue photo et vidéo, des solutions de stockage et d'archivages photos",
+    "Sens de la communication virale",
+    "Capacités rédactionnelles.",
+    "Ouverture d'esprit, curiosité, créativité et sens artistique",
+    "Gestion des délais et des plannings, travail en équipe, réactivité et autonomie",
+    "Discrétion et grande disponibilité (soir et week-end)."
+  ],
+  "specialCommitments": "Disponibilité soir et week-end",
+  "title": "Webmaster - Infographiste",
+  "totalJobOpenings": 1,
+  "validThrough": "2027-01-08",
+  "workHours": "Grande disponibilité (soir et week-end)",
+  "champs_open_data": 23,
+  "employeur_sigle": "NOUVELLE-CALEDONIE",
+  "collectivite": "Nouvelle-Calédonie",
+  "direction": "",
+  "direction_source": "absente",
+  "employeur_source": "source",
+  "famille_respnc": "Communication",
+  "famille_source": "respnc",
+  "famille_score": 1.0,
+  "dossier": "communication"
+}
