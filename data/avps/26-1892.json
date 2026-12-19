@@ -1,0 +1,144 @@
+{
+  "additionalType": {
+    "corpsDomaine": "Emploi fonctionnel",
+    "direction": "DIRECTION",
+    "uniteOrganisationnelle": null,
+    "nbAgentsEncadres": 0,
+    "superieurHierarchique": "Directeur",
+    "placeOrganigramme": null,
+    "relationsFonctionnelles": [
+      "Ressources internes du SMTI",
+      "Transporteurs",
+      "Comité syndical"
+    ],
+    "informationsLibres": [
+      {
+        "@type": "PropertyValue",
+        "name": "Durée de résidence exigée pour le recrutement sur titre",
+        "value": null
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Fiche d'emploi générique RESPNC",
+        "value": "https://drhfpnc.gouv.nc/sites/default/files/atoms/files/12957714.PDF"
+      }
+    ]
+  },
+  "alternateName": null,
+  "description": "Le Syndicat Mixte de Transport Interurbain (SMTI) intervient en tant qu'autorité organisatrice du transport public régulier de personnes en dehors de l'agglomération du Grand Nouméa. A ce titre, le SMTI gère le réseau R.A.I. (Réseau d'Autocars Interurbain) qui est opérationnel depuis mars 2014.",
+  "disambiguatingDescription": "Sous la responsabilité du directeur, le directeur adjoint a la responsabilité des activités liées à l'exploitation du R.A.I.",
+  "identifier": "26-1892",
+  "image": null,
+  "mainEntityOfPage": null,
+  "name": "Directeur adjoint",
+  "owner": {
+    "@type": "Organization",
+    "name": "Syndicat Mixte de Transport Interurbain"
+  },
+  "potentialAction": null,
+  "sameAs": null,
+  "subjectOf": null,
+  "url": null,
+  "@context": "https://schema.org",
+  "@type": "JobPosting",
+  "applicantLocationRequirements": null,
+  "applicationContact": {
+    "@type": "ContactPoint",
+    "telephone": "27.77.66",
+    "email": "ludovic.lombard@smti.nc"
+  },
+  "baseSalary": null,
+  "datePosted": "2026-12-18",
+  "directApply": false,
+  "educationRequirements": {
+    "credentialCategory": "Bac+3 ou Bac+4 (Niveau II)",
+    "competencyRequired": [
+      "Titulaire d'un diplôme de niveau II",
+      "Expérience très appréciée dans le domaine du transport et de l'éco mobilité",
+      "Réelle aptitude à se positionner en tant qu'interlocuteur efficace auprès des usagers et institutions locales",
+      "Bonne connaissance du fonctionnement des institutions de la Nouvelle-Calédonie",
+      "Très bonne capacité rédactionnelle"
+    ]
+  },
+  "eligibilityToWorkRequirement": null,
+  "employerOverview": "Le Syndicat Mixte de Transport Interurbain (SMTI) intervient en tant qu'autorité organisatrice du transport public régulier de personnes en dehors de l'agglomération du Grand Nouméa.",
+  "employmentType": "FULL_TIME",
+  "employmentUnit": null,
+  "estimatedSalary": null,
+  "experienceInPlaceOfEducation": null,
+  "experienceRequirements": "Expérience très appréciée dans le domaine du transport et de l'éco mobilité.",
+  "hiringOrganization": {
+    "@type": "Organization",
+    "name": "Syndicat Mixte de Transport Interurbain"
+  },
+  "incentiveCompensation": null,
+  "industry": "Transports terrestres et maritimes",
+  "jobBenefits": null,
+  "jobDuration": null,
+  "jobImmediateStart": false,
+  "jobLocation": {
+    "@type": "Place",
+    "name": "Syndicat Mixte de Transport Interurbain",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "19 avenue du Maréchal FOCH",
+      "addressLocality": "Nouméa",
+      "addressRegion": "Province Sud",
+      "addressCountry": "NC",
+      "province": "province Sud",
+      "postalCode": "98800"
+    }
+  },
+  "jobLocationType": null,
+  "jobStartDate": "2027-02-01",
+  "occupationalCategory": [
+    "Transports terrestres et maritimes",
+    "Pilotage"
+  ],
+  "physicalRequirement": null,
+  "qualifications": null,
+  "relevantOccupation": {
+    "@type": "Occupation",
+    "name": "Directeur adjoint"
+  },
+  "responsibilities": [
+    "Management stratégique de la direction en lien étroit avec le directeur",
+    "Exercer une veille permanente sur les évolutions relatives au transport en commun (matériel roulant et systèmes embarqués)",
+    "Piloter et manager la section du parc et de la logistique (gestion stratégique de la GMAO, gestion opérationnelle des marchés de transports et gestion des relations avec les transporteurs, définition et exploitation des indicateurs de son secteur visant à dresser des bilans mensuels et annuels d'activités et à optimiser le réseau en fonction des problématiques de terrain)",
+    "Rédiger en lien avec les ressources internes du SMTI, le PCA et le PRA de la direction",
+    "Rédiger un manuel de gestion des activités malveillantes et un manuel de gestion du risque inondation",
+    "Piloter la définition et la rédaction des procédures internes de son secteur",
+    "Collaborer à la préparation, le suivi et l'exécution budgétaire du syndicat mixte",
+    "Gestion des travaux des gares et des arrêts du réseau RAÏ",
+    "Assurer la suppléance de la direction en cas d'absence"
+  ],
+  "salaryCurrency": null,
+  "securityClearanceRequirement": null,
+  "sensoryRequirement": null,
+  "skills": [
+    "Encadrer et animer une équipe pluridisciplinaire",
+    "Maîtriser les techniques de négociation",
+    "Maîtriser les techniques de rédaction des actes administratifs",
+    "Maîtriser l'outil informatique",
+    "Grandes qualités relationnelles et diplomatiques",
+    "Esprit d'initiative et d'autonomie",
+    "Grande disponibilité horaire",
+    "Esprit d'équipe",
+    "Investissement managérial"
+  ],
+  "specialCommitments": "Déplacements fréquents sur tout le territoire de Nouvelle-Calédonie",
+  "title": "Directeur adjoint",
+  "totalJobOpenings": 4,
+  "validThrough": "2027-01-08",
+  "workHours": "Grande disponibilité horaire",
+  "champs_open_data": 9,
+  "employeur_sigle": "SYNDICAT-MIXTE-DE-TRANSPORT-INTERURBAIN",
+  "collectivite": "Syndicat Mixte de Transport Interurbain",
+  "direction": "DIRECTION",
+  "direction_source": "document",
+  "employeur_source": "document",
+  "famille_respnc": "Pilotage",
+  "famille_source": "respnc",
+  "famille_score": 0.855,
+  "dossier": "pilotage"
+}
