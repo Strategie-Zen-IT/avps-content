@@ -15,10 +15,10 @@ other = "Famille de métier"
 other = "Familles de métier"
 
 [collectivite]
-other = "Collectivité"
+other = "Employeur"
 
 [collectivites]
-other = "Collectivités"
+other = "Employeurs"
 
 [direction]
 other = "Direction"
@@ -40,3 +40,17 @@ other = "Provinces"
 
 [corps]
 other = "Corps ou grade"
+
+# Les deux taxonomies qui n'avaient pas de libellé : leurs pages affichaient
+# l'identifiant technique (« theme : … », « tag : … »).
+[theme]
+other = "Thème de métiers"
+
+[themes]
+other = "Thèmes de métiers"
+
+[tag]
+other = "Mot-clé"
+
+[tags]
+other = "Mots-clés"

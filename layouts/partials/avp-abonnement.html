@@ -5,10 +5,12 @@
      n'utilise pas un navigateur qui les détecte. Ce lien les rend simplement visibles. */ -}}
 {{- with .OutputFormats.Get "rss" }}
 <p class="avp-abonnement">
+  {{- /* Le lien reste celui du flux de CETTE page (c'est sa raison d'être), mais il le
+         dit : « S'abonner » tout court menait un non-initié sur du XML brut. */}}
   <a href="{{ .RelPermalink }}">
     <i class="fas fa-rss" aria-hidden="true"></i>
-    S'abonner à ces offres
+    Flux RSS de ces offres
   </a>
-  <span class="avp-abonnement__aide">Un flux RSS vous prévient des nouvelles offres, sans inscription. <a href="{{ "etre-alerte/" | relLangURL }}">Comment faire</a></span>
+  <span class="avp-abonnement__aide">Un flux RSS vous prévient des nouvelles offres, sans inscription. <a href="{{ "etre-alerte/" | relLangURL }}">Comment s'en servir</a></span>
 </p>
 {{- end }}

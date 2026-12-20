@@ -13,7 +13,7 @@ aliases: ["/developpeurs/"]
 
 ---
 
-### 🏛️ Ce que fait ce site — et ce qu'il ne fait pas
+## 🏛️ Ce que fait ce site — et ce qu'il ne fait pas
 
 avps.nc **republie** les avis de vacance de poste (AVP) de la fonction publique
 calédonienne, publiés en données ouvertes par la direction des ressources humaines et de
@@ -28,7 +28,7 @@ modalités indiquées sur l'avis.
 **Le PDF officiel de l'avis fait seul foi.** Les fiches de ce site sont produites
 automatiquement : en cas de divergence, c'est le document d'origine qui prime.
 
-### ⚙️ La démarche de production
+## ⚙️ La démarche de production
 
 1. **Données ouvertes d'abord.** Tout ce que la source fournit de façon structurée est
    repris tel quel : référence, dates, corps et grade, nombre de postes, contacts, et —
@@ -49,7 +49,7 @@ automatiquement : en cas de divergence, c'est le document d'origine qui prime.
 Le code source du site est consultable sur GitHub :
 [avps-content](https://github.com/Strategie-Zen-IT/avps-content).
 
-### 🔓 Réutiliser les données
+## 🔓 Réutiliser les données
 
 Il n'y a **pas d'API** sur ce site, et c'est délibéré : les données sont exposées en
 fichiers statiques, que n'importe quel client HTTP peut lire directement. Rien à

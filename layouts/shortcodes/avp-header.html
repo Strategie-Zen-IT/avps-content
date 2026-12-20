@@ -17,6 +17,13 @@
 {{- $sigle := $p.Params.employeur_sigle | default "" }}
 {{- $termsColl := $p.GetTerms "collectivites" }}
 {{- $couleurs := hugo.Data.familles_couleurs.familles }}
+{{- /* Les deux façons d'être close, que la fiche doit distinguer dans ses textes :
+       l'échéance est passée, ou l'employeur a retiré son avis AVANT l'échéance (la
+       fiche est alors archivée avec une date limite encore à venir). */ -}}
+{{- $close := partialCached "avp-close.html" $p $p.Path }}
+{{- $archivee := eq $p.Params.archive true }}
+{{- $dateCloture := printf "%v" ($p.Params.date_cloture | default "") }}
+{{- $retireeAvantTerme := and $archivee (eq (len $dateCloture) 10) (ge $dateCloture (now.Format "2006-01-02")) }}
 
 {{- /* Table slug -> URL des pages de tag réelles : .RelPermalink gère le préfixe de
        baseURL ET l'encodage des accents, ce qu'une URL reconstruite à la main rate. */ -}}
@@ -28,23 +35,38 @@
 <div class="avp-fiche">
 
   {{- /* ---- 1. Bannière, avec le QR code et l'échéance en surimpression ---- */ -}}
+  {{- /* La bannière est une URL ABSOLUE vers le bucket public : `resources.Get` ne sait
+         résoudre que les fichiers du dépôt, la conversion WebP que tentait ce gabarit
+         n'était donc jamais prise et le PNG d'origine (environ 1 Mo) partait tel quel.
+         C'est le MOTEUR qui produit les variantes légères ; quand la fiche les annonce
+         (`image_webp`, `image_webp_640`), on les sert, avec le PNG en repli. Les fiches
+         publiées avant cela n'ont pas ces clés et gardent leur PNG. */ -}}
   {{- $banniere := "" }}
-  {{- with $p.Params.featured_image }}
-    {{- $chemin := strings.TrimPrefix "/" . }}
-    {{- with resources.Get $chemin }}
-      {{- $banniere = (.Process "webp q80").RelPermalink }}
-    {{- else }}
-      {{- $banniere = $p.Params.featured_image | relURL }}
-    {{- end }}
-  {{- end }}
+  {{- with $p.Params.featured_image }}{{ $banniere = . | relURL }}{{ end }}
+  {{- $webp := $p.Params.image_webp }}
+  {{- $webp640 := $p.Params.image_webp_640 }}
+  {{- /* Dimensions réelles des bannières générées (1376 × 768, vérifié le 05/12/2026).
+         Les annoncer réserve la place avant le chargement : le texte ne saute plus. */ -}}
+  {{- $largeur := $p.Params.image_largeur | default 1376 }}
+  {{- $hauteur := $p.Params.image_hauteur | default 768 }}
   {{- if $banniere }}
   <figure class="avp-banner">
     {{/* onerror : une bannière absente du bucket (quota du modèle d'image au moment de la
          publication) ne doit pas laisser un cadre vide — on retire tout le bloc, QR compris,
-         et le QR de secours du bloc « Candidater » prend le relais. */}}
-    <img src="{{ $banniere }}" alt="Illustration du poste : {{ $p.Title }}" loading="lazy"
-         onerror="this.closest('.avp-banner').classList.add('avp-banner--absente')">
-    <div class="avp-banner__badge avp-urgency-badge" data-cloture="{{ $p.Params.date_cloture }}"></div>
+         et le QR de secours du bloc « Candidater » prend le relais.
+         Pas de `loading="lazy"` : c'est l'image principale, en haut de page.
+         `alt` vide : l'illustration est générée, elle n'apporte aucune information que
+         le titre ne donne déjà. */}}
+    <picture>
+      {{- if $webp }}
+      <source type="image/webp"
+              srcset="{{ with $webp640 }}{{ . }} 640w, {{ end }}{{ $webp }} {{ $largeur }}w"
+              sizes="(max-width: 900px) 100vw, 900px">
+      {{- end }}
+      <img src="{{ $banniere }}" alt="" width="{{ $largeur }}" height="{{ $hauteur }}" decoding="async"
+           onerror="this.closest('.avp-banner').classList.add('avp-banner--absente')">
+    </picture>
+    <div class="avp-banner__badge avp-urgency-badge" data-cloture="{{ $p.Params.date_cloture }}" data-archive="{{ if $archivee }}oui{{ end }}"></div>
     <div class="avp-banner__qr">
       <span class="sr-only">Code QR menant à cette offre, pour la rouvrir depuis un téléphone.</span>
       <div id="avp-page-qrcode" class="avp-qrcode-zone"></div>
@@ -66,12 +88,14 @@
       </dd>
     </div>
     <div class="avp-facts__item">
-      <dt>Candidatures jusqu'au</dt>
-      <dd>{{ $p.Params.date_cloture | default "non précisé" }}
+      {{- /* Le libellé suit l'état de l'offre : « Candidatures jusqu'au » au présent sur
+             une offre close se lisait comme une invitation. */ -}}
+      <dt>{{ if $retireeAvantTerme }}Échéance initialement prévue le{{ else if $close }}Candidatures closes le{{ else }}Candidatures jusqu'au{{ end }}</dt>
+      <dd>{{ with $p.Params.date_cloture }}<time datetime="{{ . }}">{{ partial "avp-date.html" . }}</time>{{ else }}non précisé{{ end }}
         {{- /* Avis prolongé : la source a reporté la date limite (le moteur garde la
                première date dans `date_cloture_initiale`). Le dire évite qu'un candidat
                qui a noté l'ancienne date croie l'offre close. */ -}}
-        {{- with $p.Params.date_cloture_initiale }} <span class="badge badge-warning" title="Date limite reportée, initialement le {{ . }}">Prolongée</span>{{ end }}</dd>
+        {{- with $p.Params.date_cloture_initiale }} <span class="badge badge-warning" title="Date limite reportée, initialement le {{ partial "avp-date.html" . }}">Prolongée</span>{{ end }}</dd>
     </div>
     <div class="avp-facts__item">
       <dt>Lieu de travail</dt>
@@ -108,15 +132,18 @@
          perdre son temps au lecteur, et des fiches closes continuent d'être ouvertes
          depuis les moteurs de recherche et les liens partagés. À la place, un
          avertissement net et une sortie vers les offres du moment. */ -}}
-  {{- if partial "avp-close.html" $p }}
+  {{- if $close }}
   <aside class="avp-apply avp-apply--close" aria-label="Offre clôturée">
     <div class="avp-apply__main">
       <h2 class="avp-apply__title"><i class="fas fa-lock" aria-hidden="true"></i> Offre clôturée</h2>
       <p class="avp-apply__deadline">
         {{- /* Pas de point final : le libellé de date est une puce encadrée par le CSS,
                un point posé juste derrière s'en détache et flotte. */ -}}
-        {{- with $p.Params.date_cloture }}Les candidatures étaient reçues jusqu'au <strong>{{ . }}</strong>
-        {{- else }}Cette offre n'accepte plus de candidature.{{ end }}
+        {{- /* Avis retiré avant son échéance : écrire « étaient reçues jusqu'au »
+               suivi d'une date à venir se contredit. On dit ce qui s'est passé. */ -}}
+        {{- if $retireeAvantTerme }}L'employeur a retiré cet avis avant son échéance, prévue le <strong>{{ partial "avp-date.html" $dateCloture }}</strong>
+        {{- else }}{{ with $p.Params.date_cloture }}Les candidatures étaient reçues jusqu'au <strong>{{ partial "avp-date.html" . }}</strong>
+        {{- else }}Cette offre n'accepte plus de candidature.{{ end }}{{ end }}
       </p>
       <p class="avp-apply__note">
         Cette fiche reste consultable pour mémoire.
@@ -140,13 +167,15 @@
         {{- if $p.Params.url_fiche_generique }}
           <a href="{{ $p.Params.url_fiche_generique }}" target="_blank" rel="noopener"
              data-avp-evt="avp_pdf_officiel" data-avp-detail="fiche_respnc"
-             title="Voir la fiche d'emploi générique RESPNC — nouvelle fenêtre">
-            <i class="fas fa-book" aria-hidden="true"></i> {{ . }}</a>
+             title="Voir la fiche d'emploi générique RESPNC">
+            <i class="fas fa-book" aria-hidden="true"></i> {{ . }}{{ partial "avp-nouvel-onglet.html" . }}</a>
         {{- else }}{{ . }}{{ end }}
       </dd>
     </div>
     {{- end }}
-    {{- with $p.Params.disponibilite }}<div><dt>Poste à pourvoir</dt><dd>{{ . }}</dd></div>{{ end }}
+    {{- /* La source écrit souvent cette valeur en capitales (« IMMÉDIATEMENT ») : on la
+           rend en casse de phrase, sans toucher aux valeurs déjà bien écrites. */ -}}
+    {{- with $p.Params.disponibilite }}<div><dt>Poste à pourvoir</dt><dd>{{ if eq . (upper .) }}{{ . | lower | strings.FirstUpper }}{{ else }}{{ . }}{{ end }}</dd></div>{{ end }}
     {{- if $p.Params.nb_agents }}<div><dt>Agents encadrés</dt><dd>{{ $p.Params.nb_agents }}</dd></div>{{ end }}
   </dl>
 
@@ -180,15 +209,34 @@
   <script src="{{ "vendor/leaflet/leaflet.js" | relURL }}" defer></script>
 
   <div class="avp-single-map-wrapper">
-    <div id="avp-single-map-{{ $p.Params.ref | urlize }}" class="avp-map-container avp-single-map" role="application"
+    {{- /* Pas de `role="application"` : il coupe la navigation de lecture des lecteurs
+           d'écran pour toute la zone. L'adresse est écrite juste au-dessus ; la carte
+           n'ajoute rien pour qui ne la voit pas, d'où le lien pour la passer. */ -}}
+    <a class="avp-passer-carte" href="#apres-carte-{{ $p.Params.ref | urlize }}">Passer la carte</a>
+    <div id="avp-single-map-{{ $p.Params.ref | urlize }}" class="avp-map-container avp-single-map" role="region"
       aria-label="Carte de localisation du poste"></div>
     {{/* Légende cliquable des familles de cet AVP (même rendu que les autres cartes). */}}
     {{ partial "avp-map-legend.html" (slice $p) }}
-    <p class="avp-map-note">Localisation approximative, déduite de l'adresse indiquée sur l'avis.</p>
+    <p class="avp-map-note" id="apres-carte-{{ $p.Params.ref | urlize }}" tabindex="-1">Localisation approximative, déduite de l'adresse indiquée sur l'avis.</p>
   </div>
 
   <script>
     document.addEventListener("DOMContentLoaded", function () {
+      // La carte n'est construite qu'à l'approche : elle est en bas de fiche, et la
+      // dessiner d'office téléchargeait une vingtaine de tuiles que la plupart des
+      // lecteurs ne font jamais défiler jusqu'à l'écran.
+      const cadre = document.getElementById('avp-single-map-{{ $p.Params.ref | urlize }}');
+      if (!cadre) return;
+      if (!('IntersectionObserver' in window)) { construire(); return; }
+      const guet = new IntersectionObserver(function (entrees) {
+        if (!entrees.some(function (e) { return e.isIntersecting; })) return;
+        guet.disconnect();
+        construire();
+      }, { rootMargin: '400px' });
+      guet.observe(cadre);
+
+      function construire() {
+      if (typeof L === "undefined") return;
       const lat = {{ $p.Params.latitude }};
       const lng = {{ $p.Params.longitude }};
       const title = {{ $p.Title }};
@@ -226,7 +274,7 @@
       const map = L.map('avp-single-map-{{ $p.Params.ref | urlize }}').setView([lat, lng], 14);
 
       L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
-        attribution: '© OpenStreetMap contributors'
+        attribution: '© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'
       }).addTo(map);
 
       // Popup construite par le DOM : `title` et `address` viennent d'une extraction faite
@@ -255,9 +303,13 @@
       metaPopup.appendChild(document.createTextNode(' ' + (address ? address : ville)));
       popup.appendChild(metaPopup);
 
-      L.marker([lat, lng], { alt: "Localisation du poste", icon: avpRingIcon() }).addTo(map)
-        .bindPopup(popup, { maxHeight: 260, minWidth: 220, maxWidth: 280, keepInView: true, autoPanPadding: L.point(16, 60) })
-        .openPopup();
+      // Leaflet ne pose `alt` que sur une icône <img> : sur un marqueur dessiné en
+      // <div>, il laissait un bouton sans nom. `title` et `aria-label` le nomment.
+      const repere = L.marker([lat, lng], { title: "Localisation du poste : " + title, icon: avpRingIcon() }).addTo(map)
+        .bindPopup(popup, { maxHeight: 260, minWidth: 220, maxWidth: 280, keepInView: true, autoPanPadding: L.point(16, 60) });
+      if (repere.getElement()) repere.getElement().setAttribute('aria-label', "Localisation du poste : " + title);
+      repere.openPopup();
+      }
     });
   </script>
   {{- end }}
@@ -269,8 +321,15 @@
   document.addEventListener("DOMContentLoaded", function () {
     // QR code de la page. Un seul par fiche : sur la bannière quand elle existe,
     //    sinon dans le bloc « Candidater ».
+    // Il sert à ROUVRIR l'offre sur un téléphone depuis un écran d'ordinateur : sur un
+    // téléphone il ne sert à rien. La bibliothèque (50 Ko) n'est donc demandée que sur
+    // grand écran, et seulement ici — elle était chargée sur toutes les pages du site.
     const zone = document.getElementById('avp-page-qrcode');
-    if (zone && typeof QRCode !== 'undefined') {
+    if (!zone || !window.matchMedia('(min-width: 681px)').matches) return;
+    const lib = document.createElement('script');
+    lib.src = {{ "vendor/easyqrcode/easy.qrcode.min.js" | relURL }};
+    lib.onload = function () {
+      if (typeof QRCode === 'undefined') return;
       new QRCode(zone, {
         text: window.location.href,
         width: 96, height: 96,
@@ -282,6 +341,7 @@
           el.setAttribute('alt', ''); el.setAttribute('aria-hidden', 'true');
         });
       }, 200);
-    }
+    };
+    document.head.appendChild(lib);
   });
 </script>

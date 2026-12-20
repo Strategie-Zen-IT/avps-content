@@ -1,0 +1,59 @@
+name: Veille de fraîcheur du site
+
+# Sonne quand le site EN LIGNE n'a pas été reconstruit depuis plus de 36 heures.
+#
+# Le site peut très bien répondre (c'est ce que surveille le contrôle de disponibilité
+# Cloud Monitoring, côté avps-engine) tout en étant figé : build en échec, déploiement
+# Pages refusé, workflow désactivé. Pour un candidat, cela veut dire des offres closes
+# affichées ouvertes et des offres nouvelles absentes. C'est arrivé 19 jours en octobre.
+#
+# La mesure est faite sur ce que voit le public : `genere_le` dans /app-v1.json, écrit à
+# chaque build. Avec la reconstruction quotidienne de deploy_site.yaml, cette date a
+# moins de 24 h quand tout va bien ; 36 h laissent une marge d'un build raté.
+#
+# C'est l'ÉCHEC de ce workflow qui notifie (e-mail GitHub « run failed », à activer dans
+# Settings → Notifications → Actions).
+#
+# ⚠️ LIMITE : cette veille tourne sur la même plateforme que ce qu'elle surveille. Si
+# GitHub Actions est arrêté pour tout le dépôt, elle ne tourne pas non plus.
+
+on:
+  schedule:
+    # Toutes les six heures.
+    - cron: '25 */6 * * *'
+  workflow_dispatch:
+
+permissions: {}
+
+env:
+  URL_FLUX: https://avps.nc/app-v1.json
+  AGE_MAX_H: "36"
+
+jobs:
+  fraicheur:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Âge du dernier build en ligne
+        run: |
+          python3 - <<'PY'
+          import datetime as dt, json, os, sys, urllib.request
+
+          url, age_max = os.environ["URL_FLUX"], float(os.environ["AGE_MAX_H"])
+          try:
+              requete = urllib.request.Request(url, headers={"User-Agent": "veille-fraicheur"})
+              with urllib.request.urlopen(requete, timeout=30) as reponse:
+                  flux = json.load(reponse)
+              genere = dt.datetime.fromisoformat(flux["genere_le"])
+          except Exception as e:  # réseau, JSON, clé absente : dans tous les cas, on sonne
+              print(f"::error::{url} illisible : {e!r}")
+              sys.exit(1)
+
+          age = (dt.datetime.now(dt.timezone.utc) - genere).total_seconds() / 3600
+          print(f"Dernier build en ligne : {genere.isoformat()} — il y a {age:.1f} h, "
+                f"{flux.get('nombre')} offres ouvertes.")
+          if age > age_max:
+              print(f"::error::Le site n'a pas été reconstruit depuis {age:.0f} h "
+                    f"(seuil : {age_max:.0f} h). Voir l'onglet Actions : deploy_site.yaml.")
+              sys.exit(1)
+          print("✅ Site à jour.")
+          PY

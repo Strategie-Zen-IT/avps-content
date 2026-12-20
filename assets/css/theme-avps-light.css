@@ -1,12 +1,20 @@
 :root {
   /* Bloc-marque du menu : logotype bleu marine, sur fond clair. Les deux fichiers sont
      produits par avps-app/scripts/generer_icones.py. */
-  --LOGO-url: url("../assets/logo-avps.png");
+  --LOGO-url: url("../assets/logo-avps-menu.png");
   /* avps-light — variante Relearn propre à avps.nc.
      Palette « lagon » : vert profond + or, sur fonds sable. Volontairement éloignée des
      chartes des collectivités agrégées (bleu/orange, bleu/rouge) pour qu'aucune ne
      paraisse éditer le site. Les valeurs de couleur des familles de métier restent
      celles de data/familles_couleurs.yml. */
+  /* Variables propres au site (préfixe AVP), lues par avp-components.css.
+     --AVP-on-primary   : texte posé SUR la couleur primaire (boutons, badges, compteurs).
+     --AVP-accent-texte : l'accent or quand il sert de TEXTE ou d'icône (≥ 4,5:1 sur le fond).
+     --AVP-attenue      : texte secondaire (petits libellés), à la place d'une opacité
+                          qui faisait passer le contraste sous le seuil. */
+  --AVP-on-primary: #fff;
+  --AVP-accent-texte: #7A5A12;
+  --AVP-attenue: #5A605C;
   --PRIMARY-color: rgba( 15, 110, 86, 1 );
   --PRIMARY-HOVER-color: rgba( 10, 79, 62, 1 );
   --SECONDARY-color: rgba( 15, 110, 86, 1 );

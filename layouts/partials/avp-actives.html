@@ -26,16 +26,12 @@
 
   Usage : {{ $actives := partial "avp-actives.html" .Site.RegularPages }}
 */ -}}
-{{- $aujourdhui := now.Format "2006-01-02" }}
 {{- $ouvertes := slice }}
-{{- range where . "Params.archive" "!=" true }}
-  {{- $ouverte := true }}
-  {{- with .Params.date_cloture }}
-    {{- $d := string . }}
-    {{- /* Comparaison de chaînes ISO (AAAA-MM-JJ) : sûre et sans échec de parsing. Une
-           date d'une autre forme est ignorée plutôt que de faire tomber le build. */ -}}
-    {{- if and (eq (len $d) 10) (lt $d $aujourdhui) }}{{ $ouverte = false }}{{ end }}
-  {{- end }}
-  {{- if $ouverte }}{{ $ouvertes = $ouvertes | append . }}{{ end }}
+{{- range . }}
+  {{- /* La règle « on ne peut plus candidater » vit dans `avp-close.html`, et seulement
+         là : elle était recopiée dans cinq fichiers, qu'il fallait faire évoluer ensemble.
+         `partialCached` par chemin : la réponse est calculée une fois par offre, alors
+         que ce filtre est appelé sur chaque page de liste. */ -}}
+  {{- if not (partialCached "avp-close.html" . .Path) }}{{ $ouvertes = $ouvertes | append . }}{{ end }}
 {{- end }}
 {{- return $ouvertes }}

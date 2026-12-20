@@ -10,7 +10,7 @@ Conformément aux dispositions des articles 6-III et 19 de la loi n° 2004-575 d
 2004 pour la confiance dans l'économie numérique (LCEN), nous portons à la connaissance
 des utilisateurs et visiteurs du site les informations suivantes.
 
-### Informations légales
+## Informations légales
 
 - **Éditeur du site** : SARL Stratégie Zen IT, société à responsabilité limitée au
   capital de 100 000 XPF
@@ -22,7 +22,7 @@ des utilisateurs et visiteurs du site les informations suivantes.
 - **Hébergeur** : GitHub Pages, service fourni par GitHub, Inc., 88 Colin P. Kelly Jr.
   Street, San Francisco, CA 94107, États-Unis — [github.com](https://github.com)
 
-### Origine et licence des données
+## Origine et licence des données
 
 Les avis de vacance de poste republiés ici proviennent du jeu de données
 [« Avis de vacances de poste (AVP) — DRHFPNC »](https://data.gouv.nc/explore/dataset/avis-de-vacances-de-poste-avp-drhfpnc)
@@ -40,7 +40,7 @@ clôture, telles qu'elles figurent à la source. La date de la dernière reconst
 site est indiquée en pied de page ; le contenu est rafraîchi plusieurs fois par jour.
 En cas de divergence, la plateforme data.gouv.nc et le PDF officiel font foi.
 
-### Présentation et principe
+## Présentation et principe
 
 Est désigné ci-après : *Utilisateur*, tout internaute se connectant et utilisant le site
 **avps.nc** (ci-après : *le Site*).
@@ -63,14 +63,14 @@ garantir l'exactitude, la complétude ni l'actualité des informations diffusée
 reconnaît utiliser ces informations, données à titre indicatif, sous sa responsabilité
 exclusive.
 
-### Accessibilité du service
+## Accessibilité du service
 
 Le Site est par principe accessible aux utilisateurs 24 h/24, 7 j/7, sauf interruption,
 programmée ou non, pour les besoins de sa maintenance ou en cas de force majeure. N'étant
 soumis qu'à une obligation de moyens, l'éditeur ne saurait être tenu pour responsable de
 tout dommage résultant d'une indisponibilité du service.
 
-### Propriété intellectuelle
+## Propriété intellectuelle
 
 Les avis de vacance de poste, leur contenu et les logos des collectivités restent la
 propriété de leurs émetteurs respectifs. Ils sont repris depuis la plateforme de données
@@ -84,7 +84,7 @@ structurées (JSON-LD, flux RSS et ATS) sont librement réutilisables, à condit
 jamais présenter le Site comme l'employeur d'une offre. Pour toute autre demande :
 melanie+juridique@strategiezenit.com.
 
-### Liens hypertextes et cookies
+## Liens hypertextes et cookies
 
 Le Site contient des liens vers d'autres sites (source officielle, sites des
 collectivités, cartographie OpenStreetMap). L'éditeur n'a pas la possibilité de vérifier
@@ -92,10 +92,12 @@ l'ensemble du contenu de ces sites et décline toute responsabilité quant à le
 
 **Aucun cookie n'est déposé sans votre accord.** Votre préférence d'affichage (thème clair
 ou sombre) et votre réponse à la bannière de consentement sont enregistrées localement dans
-votre navigateur (localStorage) et ne quittent jamais votre appareil.
+votre navigateur (localStorage) et ne quittent jamais votre appareil. La liste complète de
+ces enregistrements locaux figure dans la [politique de cookies](/politique-cookies/).
 
 **Mesure d'audience.** Le Site utilise Google Analytics 4 pour savoir quelles offres sont
-consultées. Ce service dépose des cookies et **n'est chargé qu'après votre accord
+consultées, et combien de lecteurs ouvrent l'avis officiel ou les coordonnées de
+l'employeur. Ce service dépose des cookies et **n'est chargé qu'après votre accord
 explicite** : tant que vous n'avez pas répondu à la bannière, ou si vous avez refusé,
 aucun script Google n'est chargé et aucune donnée ne part. Vous pouvez revenir sur votre
 choix à tout moment par le lien « Mesure d'audience » en pied de page. Le détail figure
@@ -114,17 +116,18 @@ des fichiers chez eux pour afficher les pages :
 Hors mesure d'audience, aucun de ces chargements ne dépose de cookie, mais tous impliquent
 une connexion à un serveur tiers, qui journalise l'adresse IP appelante.
 
-### Données personnelles
+## Données personnelles
 
-Le Site ne collecte aucune donnée personnelle sur ses visiteurs : il n'y a ni formulaire,
-ni compte, ni inscription.
+Le Site n'a ni formulaire, ni compte, ni inscription. La seule collecte concernant ses
+visiteurs est la mesure d'audience décrite ci-dessus, qui n'a lieu qu'avec leur accord ;
+sans cet accord, le Site ne collecte aucune donnée personnelle sur eux.
 
 L'**application mobile** avps.nc suit le même principe — ni compte, ni inscription, et
 tout ce qui vous concerne reste sur votre téléphone. Ce qu'elle traite et ce qu'elle
 contacte sont détaillés dans
 [Confidentialité de l'application](/confidentialite-application/).
 
-#### Personnes nommées dans les avis
+### Personnes nommées dans les avis
 
 Les fiches reprennent des données à caractère personnel **telles qu'elles figurent dans
 l'avis officiel publié par la collectivité** : nom et fonction de l'interlocuteur du

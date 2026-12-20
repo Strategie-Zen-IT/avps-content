@@ -1,8 +1,14 @@
-{{ partial "avp-consentement.html" . }}
+{{- /* La bannière de consentement est rendue en TÊTE de page (voir baseof.html) : placée
+       ici, en fin de document, un utilisateur au clavier ou au lecteur d'écran ne
+       l'atteignait qu'après avoir traversé toute la page. Repli pour les gabarits qui
+       ne passent pas par baseof.html. */ -}}
+{{- if not (.Store.Get "avpConsentRendu") }}{{ partial "avp-consentement.html" . }}{{ end }}
 {{ partial "avp-mesure.html" . }}
 {{ partial "avp-app-banniere.html" . }}
 
-<script src="{{ "vendor/easyqrcode/easy.qrcode.min.js" | relURL }}" defer></script>
+{{- /* La bibliothèque de QR code n'est plus chargée ici, sur toutes les pages : elle ne
+       sert qu'aux fiches d'offres, et seulement sur grand écran. C'est `avp-header.html`
+       qui la demande, quand elle sert. */ -}}
 
 <script>
   // ⌨️ Raccourci clavier Ctrl+K
@@ -13,141 +19,140 @@
     }
   });
 
-  document.addEventListener('DOMContentLoaded', () => {
-    let touchstartX = 0;
-    let touchstartY = 0;
-    let touchendX = 0;
-    let touchendY = 0;
+  // Le changement de page par balayage horizontal a été retiré le 05/12/2026 : il
+  // s'emparait du geste sur la carte et les listes déroulantes, et envoyait le lecteur
+  // sur une autre offre sans qu'il l'ait voulu. Les boutons « précédent » et « suivant »
+  // de la barre supérieure restent.
 
-    const minSwipeDistance = 90;    // Distance minimale (en px) pour déclencher le swipe
-    const maxVerticalDistance = 40; // Seuil vertical max pour éviter de confondre défilement et swipe
-
-    function checkSwipe() {
-      const diffX = touchendX - touchstartX;
-      const diffY = Math.abs(touchendY - touchstartY);
-
-      // Sécurité : On s'assure que le geste est horizontal et pas un défilement vertical (scroll)
-      if (Math.abs(diffX) > minSwipeDistance && diffY < maxVerticalDistance) {
-        if (diffX > 0) {
-          // Swipe vers la DROITE -> Page PRÉCÉDENTE
-          const prevButton = document.querySelector('.topbar-button-prev a, a.nav-prev');
-          if (prevButton) prevButton.click();
-        } else {
-          // Swipe vers la GAUCHE -> Page SUIVANTE
-          const nextButton = document.querySelector('.topbar-button-next a, a.nav-next');
-          if (nextButton) nextButton.click();
-        }
-      }
-    }
-
-    // Gestionnaires d'événements tactiles
-    document.addEventListener('touchstart', e => {
-      // Optionnel : Bloquer le swipe si l'utilisateur glisse sur un tableau ou un bloc de code scrollable
-      if (e.target.closest('pre, code, table, .scroller')) return;
-
-      touchstartX = e.changedTouches[0].screenX;
-      touchstartY = e.changedTouches[0].screenY;
-    }, { passive: true });
-
-    document.addEventListener('touchend', e => {
-      // Même sécurité qu'au touchstart
-      if (e.target.closest('pre, code, table, .scroller')) return;
-
-      touchendX = e.changedTouches[0].screenX;
-      touchendY = e.changedTouches[0].screenY;
-      checkSwipe();
-    }, { passive: true });
-  });
+  // 📅 Date lisible, pour ce que le script écrit lui-même (même rendu que le partial
+  //    `avp-date.html` côté gabarits).
+  function avpDateLisible(iso) {
+    var m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(iso || '');
+    if (!m) return iso || '';
+    var d = new Date(Number(m[1]), Number(m[2]) - 1, Number(m[3]));
+    var texte = d.toLocaleDateString('fr-FR', { day: 'numeric', month: 'long', year: 'numeric' });
+    return texte.replace(/^1 /, '1er ');
+  }
 
   // ⏳ Badge d'échéance, sur TOUTES les pages (fiches et listes) : le site est statique,
   //    une date figée au build afficherait « Plus que 3 jours » indéfiniment.
+  //    Le badge est construit en DOM et non par `innerHTML`, comme le reste du site.
+  function avpJoursRestants(iso) {
+    var m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(iso || '');
+    if (!m) return null;
+    var cloture = new Date(Number(m[1]), Number(m[2]) - 1, Number(m[3]));
+    var jour = new Date(); jour.setHours(0, 0, 0, 0);
+    return Math.round((cloture - jour) / 86400000);
+  }
   document.addEventListener("DOMContentLoaded", function () {
     document.querySelectorAll('.avp-urgency-badge[data-cloture]').forEach(function (badge) {
-      const dateClotureStr = badge.getAttribute('data-cloture');
-      if (!dateClotureStr) return;
-      const cloture = new Date(dateClotureStr + 'T00:00:00');
-      const now = new Date();
-      cloture.setHours(0, 0, 0, 0); now.setHours(0, 0, 0, 0);
-      const diffDays = Math.ceil((cloture - now) / (1000 * 60 * 60 * 24));
+      var classe = 'badge-info', texte = 'Candidatures ouvertes';
+      // Une offre ARCHIVÉE est close quelle que soit sa date : l'employeur retire parfois
+      // son avis avant l'échéance, et le badge affichait alors « Plus que 13 jours »
+      // au-dessus de « Offre clôturée ».
+      if (badge.getAttribute('data-archive') === 'oui') { classe = 'badge-expired'; texte = 'Clôturée'; }
+      else {
+        var jours = avpJoursRestants(badge.getAttribute('data-cloture'));
+        if (jours === null) return;
+        if (jours < 0) { classe = 'badge-expired'; texte = 'Clôturée'; }
+        else if (jours === 0) { classe = 'badge-critical'; texte = 'Dernier jour'; }
+        else if (jours === 1) { classe = 'badge-critical'; texte = 'Clôture demain'; }
+        else if (jours <= 7) { classe = 'badge-warning'; texte = 'Plus que ' + jours + ' jours'; }
+      }
+      var puce = document.createElement('span');
+      puce.className = 'badge ' + classe;
+      puce.textContent = texte;
+      badge.textContent = '';
+      badge.appendChild(puce);
+    });
+  });
 
-      let html = '<span class="badge badge-info">Candidatures ouvertes</span>';
-      if (diffDays < 0) html = '<span class="badge badge-expired">Clôturé</span>';
-      else if (diffDays === 0) html = '<span class="badge badge-critical">Dernier jour</span>';
-      else if (diffDays === 1) html = '<span class="badge badge-critical">Clôture demain</span>';
-      else if (diffDays <= 7) html = '<span class="badge badge-warning">Plus que ' + diffDays + ' jours</span>';
-      badge.innerHTML = html;
+  // 🔒 Une offre dont l'échéance est passée DEPUIS le dernier build.
+  //    L'état « clos » est calculé à la construction du site. Entre l'échéance et la
+  //    construction suivante, la fiche affichait le badge « Clôturée » à côté d'un bloc
+  //    « Candidater » intact. On aligne donc la fiche sur la date du jour : le bloc
+  //    d'action et les modalités de dépôt laissent la place au même avertissement que
+  //    celui que le build produira.
+  document.addEventListener("DOMContentLoaded", function () {
+    var blocs = document.querySelectorAll('.avp-apply[data-cloture]');
+    if (!blocs.length) return;
+    var jours = avpJoursRestants(blocs[0].getAttribute('data-cloture'));
+    if (jours === null || jours >= 0) return;
+    blocs.forEach(function (bloc, i) {
+      if (i > 0) { bloc.hidden = true; return; }          // le rappel de fin de page
+      bloc.classList.add('avp-apply--close');
+      bloc.setAttribute('aria-label', 'Offre clôturée');
+      bloc.textContent = '';
+      var corps = document.createElement('div');
+      corps.className = 'avp-apply__main';
+      var titre = document.createElement('h2');
+      titre.className = 'avp-apply__title';
+      titre.textContent = 'Offre clôturée';
+      var quand = document.createElement('p');
+      quand.className = 'avp-apply__deadline';
+      quand.appendChild(document.createTextNode("Les candidatures étaient reçues jusqu'au "));
+      var fort = document.createElement('strong');
+      fort.textContent = avpDateLisible(bloc.getAttribute('data-cloture'));
+      quand.appendChild(fort);
+      var note = document.createElement('p');
+      note.className = 'avp-apply__note';
+      note.appendChild(document.createTextNode('Cette fiche reste consultable pour mémoire. '));
+      var lien = document.createElement('a');
+      lien.href = {{ "offres/" | relURL }};
+      lien.textContent = 'Voir les offres actuellement ouvertes';
+      note.appendChild(lien);
+      note.appendChild(document.createTextNode('.'));
+      corps.appendChild(titre); corps.appendChild(quand); corps.appendChild(note);
+      bloc.appendChild(corps);
+    });
+    // Les modalités de dépôt écrites dans le corps de la fiche (voir `content.html`,
+    // qui les retire au build pour une offre déjà close).
+    var article = blocs[0].closest('article') || document;
+    article.querySelectorAll('h2[id*="contact"]').forEach(function (titre) {
+      var n = titre;
+      while (n && !(n !== titre && n.tagName === 'H2')) {
+        var suivant = n.nextElementSibling;
+        n.hidden = true;
+        n = suivant;
+      }
     });
   });
 
   // 🔢 COMPTEURS D'OFFRES DANS LE MENU
   //    Le libellé des entrées de menu est rendu par un partial du thème partagé avec le
   //    fil d'Ariane et les flux : l'étendre aurait affiché le compteur partout. On
-  //    l'ajoute donc après coup, à partir de /offres.json. Sans JavaScript, le menu
-  //    reste parfaitement utilisable, simplement sans les nombres.
-  // NB : dans un bloc <script>, Go échappe ET met déjà la valeur entre guillemets. Ne
-  //      pas y ajouter de `jsonify` ni de quotes, sinon on obtient une chaîne qui
-  //      contient elle-même des guillemets. Et pas d'accolades doubles en commentaire :
-  //      Hugo les interprète comme une action de template.
+  //    l'ajoute donc après coup. Sans JavaScript, le menu reste parfaitement utilisable,
+  //    simplement sans les nombres.
+  //    Les nombres sont écrits ICI au build (voir `avp-compteurs.html`) : ils étaient
+  //    recalculés dans le navigateur à partir de /offres.json, téléchargé pour cela sur
+  //    chaque page du site.
+  // NB : dans un bloc <script>, Go échappe ET sérialise déjà la valeur. Ne pas y ajouter
+  //      de `jsonify` ni de quotes. Et pas d'accolades doubles en commentaire : Hugo les
+  //      interprète comme une action de template.
   document.addEventListener("DOMContentLoaded", function () {
     var menu = document.getElementById('R-sidebar');
     if (!menu) return;
-    fetch({{ "offres.json" | relURL }})
-      .then(function (r) { return r.ok ? r.json() : null; })
-      .then(function (data) {
-        if (!data) return;
-        // ⚠️ Le compte se fait sur les FAMILLES de l'offre, plus sur le premier
-        //    segment de son adresse. Depuis le 15/10/2026 une rubrique liste par
-        //    taxonomie : compter par dossier donnait un nombre qui ne correspondait
-        //    pas à ce que la page affiche — 47 offres sur 177 étaient rangées dans
-        //    un dossier absent de leurs propres badges.
-        //    On indexe par SLUG de famille, puisque c'est ce que porte l'adresse de
-        //    la rubrique.
-        function slug(s) {
-          return (s || '')
-            .normalize('NFD').replace(/[\u0300-\u036f]/g, '')  // sans accents
-            .toLowerCase()
-            .replace(/[^a-z0-9]+/g, '-')
-            .replace(/^-|-$/g, '');
-        }
-        var parSection = {};
-        data.offres.forEach(function (o) {
-          if (!o.ouverte) return;                    // le menu ne compte que l'ouvert
-          var vues = {};
-          (o.familles || []).forEach(function (f) {
-            var s = slug(f);
-            if (s) vues[s] = true;
-          });
-          // Le dossier reste compté : une offre dont la famille de dossier n'est pas
-          // dans ses badges doit tout de même apparaître là où elle est rangée. Même
-          // union que `avp-offres-famille.html`.
-          var seg = (o.url || '').split('/').filter(Boolean)[0];
-          if (seg) vues[seg] = true;
-          Object.keys(vues).forEach(function (s) {
-            parSection[s] = (parSection[s] || 0) + 1;
-          });
-        });
-        menu.querySelectorAll('li[data-nav-id] > a').forEach(function (lien) {
-          var segs = (new URL(lien.href, window.location.origin)).pathname
-            .replace(/\/index\.html$/, '')
-            .split('/').filter(Boolean);
-          if (segs.length !== 1) return;              // seules les rubriques de 1er niveau
-          var n = parSection[segs[0]];
-          if (!n) return;
-          if (lien.querySelector('.avp-menu-compte')) return;
-          var badge = document.createElement('span');
-          badge.className = 'avp-menu-compte';
-          badge.textContent = n;
-          badge.setAttribute('aria-label', n + ' offre' + (n > 1 ? 's' : '') + ' ouverte' + (n > 1 ? 's' : ''));
-          lien.appendChild(badge);
-        });
-      })
-      .catch(function () { /* sans le JSON, le menu reste sans compteurs */ });
+    var parSection = {{ partialCached "avp-compteurs.html" "site" }};
+    menu.querySelectorAll('li[data-nav-id] > a').forEach(function (lien) {
+      var segs = (new URL(lien.href, window.location.origin)).pathname
+        .replace(/\/index\.html$/, '')
+        .split('/').filter(Boolean);
+      if (segs.length !== 1) return;              // seules les rubriques de 1er niveau
+      var n = parSection[segs[0]];
+      if (!n) return;
+      if (lien.querySelector('.avp-menu-compte')) return;
+      var badge = document.createElement('span');
+      badge.className = 'avp-menu-compte';
+      badge.textContent = n;
+      badge.setAttribute('aria-label', n + ' offre' + (n > 1 ? 's' : '') + ' ouverte' + (n > 1 ? 's' : ''));
+      lien.appendChild(badge);
+    });
   });
 
   // 🔎 RÉSULTATS DE RECHERCHE EN CARTES
   //    Le thème rend chaque résultat en simple lien. Sur la page de recherche, on les
-  //    enrichit APRÈS coup à partir de /offres.json (déjà produit au build pour la page
-  //    « Toutes les offres ») : employeur, logo éventuel, commune, échéance.
+  //    enrichit APRÈS coup à partir de /offres.json : employeur, logo éventuel, commune,
+  //    échéance. Le fichier n'est demandé que sur la page de recherche.
   //
   //    Les résultats qui ne sont PAS des offres — pages de tags, pages éditoriales —
   //    gardaient auparavant le rendu du thème : un lien précédé d'un chevron, avec le
@@ -229,7 +234,7 @@
       if (offre.commune) meta.appendChild(document.createTextNode(offre.commune));
       if (offre.cloture) {
         if (offre.commune) meta.appendChild(document.createTextNode(' · '));
-        meta.appendChild(document.createTextNode("jusqu'au " + offre.cloture));
+        meta.appendChild(document.createTextNode("jusqu'au " + avpDateLisible(offre.cloture)));
       }
       lien.appendChild(meta);
     }
@@ -237,7 +242,7 @@
     // Préfixes posés par i18n/fr.toml sur les pages de tags : « Collectivité : Nouméa ».
     // On les reconnaît pour en faire un badge de type et ne garder que le terme comme
     // titre. Tout le reste est une page du site.
-    var TYPES = ['Famille de métier', 'Collectivité', 'Commune', 'Province',
+    var TYPES = ['Famille de métier', 'Employeur', 'Collectivité', 'Commune', 'Province',
                  'Corps ou grade', 'Direction'];
 
     function enrichirPage(lien) {
@@ -327,60 +332,39 @@
       .catch(function () { /* sans le JSON, les résultats gardent leur rendu d'origine */ });
   });
 
-  // 🃏 📱 AUTO-INJECTION DES QR CODES SUR LES CARTES D'AVP
-  document.addEventListener("DOMContentLoaded", function () {
-    if (typeof QRCode === 'undefined') return;
-
-    // On cible toutes les cartes d'offres de la liste
-    const cards = document.querySelectorAll('.avp-list-card');
-
-    cards.forEach(function (card, index) {
-      // On cherche le lien de la fiche dans la carte (le titre h3 ou premier lien)
-      const targetLink = card.querySelector('h3 a') || card.querySelector('a');
-      if (!targetLink) return;
-
-      // Création dynamique d'un conteneur pour le mini QR Code
-      const qrWrapper = document.createElement('div');
-      qrWrapper.className = 'avp-card-qrcode-container';
-
-      const qrCanvasDiv = document.createElement('div');
-      qrCanvasDiv.id = 'card-qr-' + index;
-
-      qrWrapper.appendChild(qrCanvasDiv);
-      card.appendChild(qrWrapper); // On l'injecte dans la carte
-
-      // Génération du mini QR code ciblant l'URL exacte de la fiche
-      new QRCode(qrCanvasDiv, {
-        text: targetLink.href,
-        width: 65,
-        height: 65,
-        colorDark: "#0F6E56",
-        colorLight: "#ffffff",
-        correctLevel: QRCode.CorrectLevel.M // Pas besoin du logo sur les petites cartes
-      });
-
-      // Ajout d'attributs d'accessibilité sur les mini QR codes générés
-      setTimeout(function () {
-        const qrImages = qrCanvasDiv.querySelectorAll('img, canvas');
-        qrImages.forEach(function (el) {
-          el.setAttribute('alt', '');
-          el.setAttribute('aria-hidden', 'true');
-        });
-      }, 200);
-    });
-  });
+  // Les mini QR codes des cartes de liste ont été retirés le 05/12/2026 : la page des
+  // archives en générait 527 d'un coup, y compris sur téléphone où ils étaient masqués.
+  // Le QR de la fiche (rouvrir l'offre depuis un téléphone) reste, sur grand écran.
 
   // ☎️ Rend les numéros de téléphone cliquables sur les fiches déjà publiées
   //    (les fiches régénérées par le pipeline contiennent déjà un lien tel:).
+  //
+  //    ⚠️ On parcourt les NŒUDS TEXTE et on crée le lien en DOM. La version précédente
+  //    relisait puis réécrivait `innerHTML` : un numéro placé dans un attribut (le titre
+  //    d'un lien Markdown, par exemple) recevait une balise dont les guillemets
+  //    fermaient l'attribut, et la suite devenait du HTML actif. Le contenu des fiches
+  //    est écrit par un modèle à partir de PDF externes : il n'est pas de confiance.
   document.addEventListener("DOMContentLoaded", function () {
-    const NC_PHONE = /(\(?\+?\s*687\)?[\s. \-]*\d[\d\s. \-]{4,}\d)/;
-    document.querySelectorAll('li, p').forEach(function (el) {
+    var NC_PHONE = /\(?\+?\s*687\)?[\s.\u00a0\-]*\d[\d\s.\u00a0\-]{4,}\d/;
+    document.querySelectorAll('#R-body-inner li, #R-body-inner p').forEach(function (el) {
       if (el.querySelector('a[href^="tel:"]')) return;                 // déjà cliquable
       if (!/par t[ée]l[ée]phone/i.test(el.textContent)) return;        // bloc « Par téléphone »
-      el.innerHTML = el.innerHTML.replace(NC_PHONE, function (num) {
-        const href = num.replace(/[^\d+]/g, '');
-        return '<a href="tel:' + href + '">' + num.trim() + '</a>';
-      });
+      var marcheur = document.createTreeWalker(el, NodeFilter.SHOW_TEXT);
+      var noeud;
+      while ((noeud = marcheur.nextNode())) {
+        if (noeud.parentNode.closest('a')) continue;                   // déjà dans un lien
+        var m = NC_PHONE.exec(noeud.nodeValue);
+        if (!m) continue;
+        // L'espace qui précède le numéro reste dans le texte, hors du lien.
+        var numero = m[0].replace(/^\s+/, '');
+        var apres = noeud.splitText(m.index + m[0].length - numero.length);
+        apres.nodeValue = apres.nodeValue.slice(numero.length);
+        var lien = document.createElement('a');
+        lien.href = 'tel:' + numero.replace(/[^\d+]/g, '');
+        lien.textContent = numero.trim();
+        noeud.parentNode.insertBefore(lien, apres);
+        break;                                                          // un numéro par bloc
+      }
     });
   });
 </script>

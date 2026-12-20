@@ -85,12 +85,10 @@ la mise en ligne.
       et que les étiquettes filtrent par collectivité, commune, province, corps.
 - [ ] **`content/developpeurs.md`** — refaite : il n'y a pas d'API, donc plus de portail
       ni de clé ; les données sont exposées en fichiers statiques (JSON-LD, RSS, flux
-      ATS, dataset Hugging Face). Raccrochée au menu le 14/09/2026.
+      ATS). Raccrochée au menu le 14/09/2026.
 - [ ] **`content/mentions-legales.md`** — adaptée des mentions légales de
       strategiezenit.com (éditeur SARL Stratégie Zen IT, hébergeur GitHub Pages, aucun
       cookie, données de contact issues des avis officiels). À relire.
-- [ ] **`params.dataset_url`** dans `hugo.toml` : renseigner l'URL du dataset Hugging
-      Face une fois créé, pour que le lien du pied de page apparaisse.
 - [x] `a-propos`, `stats`, `developpeurs` et `mentions-legales` sont dans les raccourcis du
       menu (14/09/2026). Elles restent `hidden: true` pour ne pas encombrer l'arborescence.
 
