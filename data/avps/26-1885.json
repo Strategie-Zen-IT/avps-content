@@ -4,7 +4,7 @@
     "direction": "VICE-RECTORAT",
     "uniteOrganisationnelle": "Cabinet du vice-recteur de la Nouvelle-Calédonie",
     "nbAgentsEncadres": 0,
-    "superieurHierarchique": "Vice-recteur de la Nouvelle-Calédonie",
+    "superieurHierarchique": "Vice-recteur",
     "placeOrganigramme": null,
     "relationsFonctionnelles": [
       "Cabinet",
@@ -16,20 +16,13 @@
       "Élus",
       "Haut-commissariat",
       "Collectivités",
-      "Chefs d'établissements",
-      "Organisations syndicales",
-      "Usagers"
+      "Organisations syndicales"
     ],
     "informationsLibres": [
       {
         "@type": "PropertyValue",
-        "name": "Durée de résidence exigée pour le recrutement",
-        "value": "adjoint administratif : au moins égale à 10 ans"
-      },
-      {
-        "@type": "PropertyValue",
         "name": "Caractéristiques particulières de l'emploi",
-        "value": "Grande disponibilité et horaires adaptés aux contraintes de l'agenda du vice-recteur et du cabinet. Coordination avec les autres membres du cabinet pour assurer la continuité du service et les permanences, notamment pendant les congés scolaires. Collaboration au sein pôle de secrétariat du comité de direction composé du vice-recteur, du DAASEN, de la directrice de cabinet et de la secrétaire générale. Susceptible d'être intégré dans la cellule de crise en cas de besoin. Possibilité de recourir au télétravail jusqu'à un jour par semaine, sous réserve de maintenir la continuité du service."
+        "value": "Grande disponibilité et horaires adaptés aux contraintes de l'agenda du vice-recteur et du cabinet. Coordination avec les autres membres du cabinet pour assurer la continuité du service et les permanences, notamment pendant les congés scolaires. Collaboration au sein pôle de secrétariat du comité de direction composé du vice-recteur, du DAASEN, de la directrice de cabinet et de la secrétaire générale. Susceptible d'être intégré dans la cellule de crise en cas de besoin."
       },
       {
         "@type": "PropertyValue",
@@ -60,22 +53,11 @@
   "url": null,
   "@context": "https://schema.org",
   "@type": "JobPosting",
-  "applicantLocationRequirements": {
-    "@type": "AdministrativeArea",
-    "name": "Vice-rectorat de la Nouvelle-Calédonie",
-    "address": {
-      "@type": "PostalAddress",
-      "streetAddress": null,
-      "addressLocality": "Nouméa",
-      "addressRegion": "Province Sud",
-      "addressCountry": "NC",
-      "province": "province Sud"
-    }
-  },
+  "applicantLocationRequirements": null,
   "applicationContact": {
     "@type": "ContactPoint",
     "telephone": null,
-    "email": "dircab@ac-noumea.nc"
+    "email": "ce.dpae@ac-noumea.nc"
   },
   "baseSalary": null,
   "datePosted": "2026-12-18",
@@ -87,12 +69,12 @@
       "Maîtrise des règles de rédaction administrative, des usages protocolaires et des circuits de décision"
     ]
   },
-  "eligibilityToWorkRequirement": "Durée de résidence exigée pour le recrutement : adjoint administratif : au moins égale à 10 ans",
+  "eligibilityToWorkRequirement": null,
   "employerOverview": null,
   "employmentType": "FULL_TIME",
   "employmentUnit": {
     "@type": "OrganizationalUnit",
-    "name": "Vice-rectorat de la Nouvelle-Calédonie",
+    "name": "Cabinet du vice-recteur de la Nouvelle-Calédonie",
     "url": null,
     "logo": null
   },
@@ -104,13 +86,13 @@
     "name": "Vice-rectorat"
   },
   "incentiveCompensation": null,
-  "industry": "Éducation",
+  "industry": "Service public",
   "jobBenefits": null,
   "jobDuration": null,
   "jobImmediateStart": false,
   "jobLocation": {
     "@type": "Place",
-    "name": "Vice-rectorat de la Nouvelle-Calédonie – Cabinet du vice-recteur de la Nouvelle-Calédonie",
+    "name": "Vice-rectorat de la Nouvelle-Calédonie",
     "address": {
       "@type": "PostalAddress",
       "streetAddress": null,
@@ -121,7 +103,7 @@
       "postalCode": "98800"
     }
   },
-  "jobLocationType": null,
+  "jobLocationType": "TELECOMMUTE",
   "jobStartDate": "2027-02-01",
   "occupationalCategory": [
     "Administration générale"
@@ -146,7 +128,7 @@
     "Planifier les réunions du cabinet et de la direction, convoquer les participants et réserver les salles",
     "Contribuer à l'organisation logistique des réceptions, des cérémonies et des visites ministérielles"
   ],
-  "salaryCurrency": null,
+  "salaryCurrency": "XPF",
   "securityClearanceRequirement": null,
   "sensoryRequirement": null,
   "skills": [
