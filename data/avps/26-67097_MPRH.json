@@ -10,11 +10,6 @@
     "informationsLibres": [
       {
         "@type": "PropertyValue",
-        "name": "Durée de résidence exigée pour le recrutement sur titre",
-        "value": "Oui"
-      },
-      {
-        "@type": "PropertyValue",
         "name": "Interlocuteur",
         "value": "Muriel FRIGENI"
       },
@@ -47,7 +42,7 @@
   },
   "alternateName": null,
   "description": "Le gestionnaire recrutement joue un rôle clé dans la mise en œuvre du processus de recrutement au sein de la fonction publique et de la collectivité Nouvelle-Calédonie. Ses principales responsabilités incluent la gestion des avis de vacance de postes, le suivi des lauréats de concours et des recrutements sur titre, l'organisation et la coordination des commissions de recrutement, ainsi que la mise en œuvre complète du processus de recrutement au sein de sa collectivité.",
-  "disambiguatingDescription": "Le gestionnaire recrutement joue un rôle clé dans la mise en œuvre du processus de recrutement au sein de la fonction publique et de la collectivité Nouvelle-Calédonie.",
+  "disambiguatingDescription": null,
   "identifier": "26-67097/MPRH",
   "image": null,
   "mainEntityOfPage": null,
@@ -84,10 +79,8 @@
   "employerOverview": "La Direction des Ressources Humaines et de la Fonction Publique de Nouvelle-Calédonie a pour mission principale d'assurer la mise en œuvre de la politique des ressources humaines de la Nouvelle-Calédonie, ainsi que de gérer le statut des fonctionnaires et la réglementation en matière de fonction publique.\n\nLe Service Recrutement est spécifiquement chargé de mettre en place les outils et dispositifs nécessaires au recrutement au sein de la fonction publique calédonienne, ainsi qu'aux emplois de la collectivité Nouvelle-Calédonie.",
   "employmentType": "FULL_TIME",
   "employmentUnit": {
-    "@type": "OrganizationalUnit",
-    "name": "Nouvelle-Calédonie",
-    "url": null,
-    "logo": null
+    "@type": "Organization",
+    "name": "Service Recrutement"
   },
   "estimatedSalary": null,
   "experienceInPlaceOfEducation": null,
@@ -103,7 +96,7 @@
   "jobImmediateStart": true,
   "jobLocation": {
     "@type": "Place",
-    "name": "Centre administratif Jacques Iékawé",
+    "name": "Nouméa",
     "address": {
       "@type": "PostalAddress",
       "streetAddress": "18 avenue Paul Doumer",
