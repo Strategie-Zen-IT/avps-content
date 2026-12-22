@@ -17,12 +17,12 @@
       {
         "@type": "PropertyValue",
         "name": "Durée de résidence exigée",
-        "value": "pour le recrutement sur titre pour ingénieur 2ème grade domaine informatique ou numérique : au moins égale à 5 ans"
+        "value": "Pour le recrutement sur titre, pour ingénieur 2ème grade domaine informatique ou numérique : au moins égale à 5 ans"
       },
       {
         "@type": "PropertyValue",
-        "name": "Caractéristiques particulières de l'emploi",
-        "value": "Pour intégrer une équipe dynamique au sein d’une collectivité en pleine transformation numérique. Pour participer à des projets innovants ayant un impact réel sur le service public. Pour bénéficier d'opportunités de formation continue et de développement professionnel."
+        "name": "Date de clôture initialement prévue",
+        "value": "La date de clôture initialement prévue le 11/12/2026 a été reportée."
       },
       {
         "@type": "PropertyValue",
@@ -71,12 +71,7 @@
   "eligibilityToWorkRequirement": ".",
   "employerOverview": "La DSIN est une direction d'une cinquantaine de personnes, regroupées dans 4 services : CDS (Centre De Services, 10 personnes), SIL (Service des Infrastructures et de la Logistique, 11 personnes), DEVOPS (Service des Développements et des Opérations, 14 personnes), POP (Service de la Performance Opérationnelle, 12 personnes). La direction est composée d'un directeur et d'une directrice adjointe.",
   "employmentType": "FULL_TIME",
-  "employmentUnit": {
-    "@type": "OrganizationalUnit",
-    "name": "Province Sud",
-    "url": "https://www.province-sud.nc",
-    "logo": null
-  },
+  "employmentUnit": null,
   "estimatedSalary": null,
   "experienceInPlaceOfEducation": null,
   "experienceRequirements": "Expérience de 5 ans attendue sur un poste similaire",
@@ -116,14 +111,14 @@
   },
   "responsibilities": [
     "Créer et alimenter un entrepôt de données global (DrHouse), en centralisant les informations issues des différentes applications pour définir de nouvelles stratégies basées sur l’analyse des données",
-    "Mettre en place et de maintenir un catalogue de données (GeoCat)",
+    "Mettre en place et maintenir un catalogue de données (GeoCat)",
     "Accompagner les directions opérationnelles dans la conception de leurs supports d’aide à la décision (Métabase)",
     "Accompagner les directions opérationnelles, en promouvant une culture de la Data au sein de la collectivité, et en identifiant les opportunités d'innovation",
     "Animer la gouvernance transversale des données pour toutes les directions internes",
     "Garantir la conformité réglementaire en étroite collaboration avec le DPO (Data Protection Officer)",
     "Soutenir les directions opérationnelles dans la gestion des conventions d’échange de données avec les organismes externes, en lien avec le DPO",
     "Assurer une veille technologique sur les évolutions en matière de data",
-    "Identifier et de mettre en place la collecte des données internes et externes, en garantissant la qualité des métadonnées et en supervisant le bon fonctionnement des systèmes"
+    "Identifier et mettre en place la collecte des données internes et externes, en garantissant la qualité des métadonnées et en supervisant le bon fonctionnement des systèmes"
   ],
   "salaryCurrency": null,
   "securityClearanceRequirement": null,
