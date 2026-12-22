@@ -7,23 +7,23 @@
     "superieurHierarchique": "Chef de service POP",
     "placeOrganigramme": null,
     "relationsFonctionnelles": [
-      "Le chef de service POP",
-      "Les directions métiers",
-      "Les équipes opérationnelles DEVOPS et SIL",
-      "La direction (directeur + directrice adjointe)",
-      "Le RSI",
-      "Le DPO"
+      "Chef de service POP",
+      "Directions métiers",
+      "Equipes opérationnelles DEVOPS et SIL",
+      "Direction (directeur + directrice adjointe)",
+      "RSI",
+      "DPO"
     ],
     "informationsLibres": [
       {
         "@type": "PropertyValue",
         "name": "Durée de résidence exigée",
-        "value": "au moins égale à 5 ans pour le recrutement sur titre"
+        "value": "Au moins égale à 5 ans pour le recrutement sur titre"
       },
       {
         "@type": "PropertyValue",
-        "name": "Caractéristiques particulières de l'emploi",
-        "value": "Intégrer une équipe dynamique au sein d'une collectivité en pleine transformation numérique, participer à des projets innovants ayant un impact réel sur le service public, bénéficier d'opportunités de formation continue et de développement professionnel"
+        "name": "Cadre d'emploi",
+        "value": "Ingénieur 1er grade ou ingénieur 2ème grade / Informatique ou Numérique"
       },
       {
         "@type": "PropertyValue",
@@ -33,8 +33,8 @@
     ]
   },
   "alternateName": null,
-  "description": "La province Sud place l'usager au cœur de ses priorités et a pour ambition de mener une véritable stratégie client. Leader en matière d'e-administration sur le territoire, son objectif est de tendre vers une administration 100% numérique afin de moderniser, de simplifier et d'optimiser les procédures administratives et les démarches des usagers. La direction du système d'information et du numérique de la province Sud (DSIN) tient un rôle essentiel dans la transformation opérée par la collectivité, et est responsable de la politique de développement du numérique.",
-  "disambiguatingDescription": "Product Manager au sein de la Direction du Système d'Information et du Numérique de la Province Sud, chargé de piloter la transformation des systèmes d'information en véritables produits centrés sur les besoins des utilisateurs.",
+  "description": "La province Sud place l'usager au cœur de ses priorités et a pour ambition de mener une véritable stratégie client. Leader en matière d'e-administration sur le territoire, son objectif est de tendre vers une administration 100% numérique afin de moderniser, de simplifier et d'optimiser les procédures administratives et les démarches des usagers. La direction du système d'information et du numérique de la province Sud (DSIN) tient un rôle essentiel dans la transformation opérée par la collectivité, et est responsable de la politique de développement du numérique. Sa nouvelle ambition est de faire de la donnée un axe prioritaire, et d'intégrer l'intelligence artificielle dans ses outils pour améliorer la performance de ses services.",
+  "disambiguatingDescription": "Product Manager au sein de la Direction du Système d'Information et du Numérique de la Province Sud.",
   "identifier": "26-1648",
   "image": null,
   "mainEntityOfPage": null,
@@ -51,11 +51,11 @@
   "@context": "https://schema.org",
   "@type": "JobPosting",
   "applicantLocationRequirements": {
-    "@type": "AreaServed",
-    "name": "Province Sud",
+    "@type": "Place",
+    "name": "Hôtel de province",
     "address": {
       "@type": "PostalAddress",
-      "streetAddress": null,
+      "streetAddress": "6 route des artifices",
       "addressLocality": "Nouméa",
       "addressRegion": "Province Sud",
       "addressCountry": "NC",
@@ -71,7 +71,7 @@
   "datePosted": "2026-11-06",
   "directApply": false,
   "educationRequirements": {
-    "credentialCategory": "Ingénieur 1er grade ou ingénieur 2ème grade",
+    "credentialCategory": "Ingénieur",
     "competencyRequired": [
       "Connaissance approfondie des principes de gestion de produit et de développement agile",
       "Accompagnement et formation des utilisateurs",
@@ -82,7 +82,7 @@
     ]
   },
   "eligibilityToWorkRequirement": ".",
-  "employerOverview": "La DSIN est une direction d'une cinquantaine de personnes, regroupées dans 4 services : SIL (Service des Infrastructure et de la Logistique), DEVOPS (Service des Développements et des Opérations), POP (Service de la Performance Opérationnelle) et CDS (Centre De Services).",
+  "employerOverview": "La DSIN est une direction d'une cinquantaine de personnes, regroupées dans 4 services : SIL (Service des Infrastructure et de la Logistique), DEVOPS (Service des Développements et des Opérations), POP (Service de la Performance Opérationnelle), CDS (Centre De Services).",
   "employmentType": "FULL_TIME",
   "employmentUnit": {
     "@type": "OrganizationalUnit",
@@ -99,7 +99,7 @@
     "url": "https://www.province-sud.nc"
   },
   "incentiveCompensation": null,
-  "industry": "Système d'information",
+  "industry": "Service public",
   "jobBenefits": null,
   "jobDuration": null,
   "jobImmediateStart": true,
@@ -117,7 +117,7 @@
     }
   },
   "jobLocationType": null,
-  "jobStartDate": null,
+  "jobStartDate": "Immédiatement",
   "occupationalCategory": [
     "Système d'information"
   ],
@@ -130,19 +130,19 @@
   "responsibilities": [
     "Définir la feuille de route des produits numériques en accord avec les objectifs de la DSIN et les besoins des utilisateurs",
     "Collaborer avec les équipes techniques et fonctionnelles pour assurer la livraison des produits dans les délais et les budgets impartis",
-    "Analyser les besoins des utilisateurs et traduire ces exigences en spécifications fonctionnelles et techniques",
-    "Évaluer et prioriser les demandes de fonctionnalités, les améliorations et les corrections",
-    "Suivre la performance des produits et proposer des optimisations basées sur les retours utilisateurs et les indicateurs clés de performance",
+    "Analyser les besoins des utilisateurs et de traduire ces exigences en spécifications fonctionnelles et techniques",
+    "Évaluer et de prioriser les demandes de fonctionnalités, les améliorations et les corrections",
+    "Suivre la performance des produits et de proposer des optimisations basées sur les retours utilisateurs et les indicateurs clés de performance",
     "Gérer le cycle de vie des produits, de la conception à la mise en production et au support",
-    "Rédiger la documentation fonctionnelle et contribuer à la mise à jour de la base de connaissances",
+    "Rédiger la documentation fonctionnelle et de contribuer à la mise à jour de la base de connaissances",
     "Participer aux paramétrages, à la gestion et à l'exploitation des données en phase d'exploitation",
-    "Analyser et prioriser les tickets de support, en assurant leur résolution dans les délais convenus, ou en faisant le lien avec l'équipe technique pour leur résolution"
+    "Analyser et de prioriser les tickets de support, en assurant leur résolution dans les délais convenus, ou en faisant le lien avec l'équipe technique pour leur résolution"
   ],
-  "salaryCurrency": null,
+  "salaryCurrency": "XPF",
   "securityClearanceRequirement": null,
   "sensoryRequirement": null,
   "skills": [
-    "Fortes capacités à gérer plusieurs projets en parallèle dans un environnement dynamique",
+    "Gérer plusieurs projets en parallèle dans un environnement dynamique",
     "Maîtrise des problématiques de qualification d'applications",
     "Capacités à synthétiser",
     "Capacités à imaginer des solutions et à les présenter de façon pédagogique",
