@@ -7,7 +7,7 @@
     "superieurHierarchique": "Directeur du système d'information et du numérique",
     "placeOrganigramme": null,
     "relationsFonctionnelles": [
-      "Son équipe",
+      "Son équipe (sans management intermédiaire)",
       "La direction (directeur + directrice adjointe)",
       "Les autres chefs de service (DEVOPS, POP, SIL)",
       "Les correspondants informatiques au sein des directions métiers",
@@ -16,22 +16,17 @@
     "informationsLibres": [
       {
         "@type": "PropertyValue",
-        "name": "Cadre d'emploi / Domaine",
-        "value": "Ingénieur 2ème grade - domaine informatique"
-      },
-      {
-        "@type": "PropertyValue",
         "name": "Durée de résidence exigée pour le recrutement sur titre",
         "value": "au moins égale à 5 ans"
       },
       {
         "@type": "PropertyValue",
-        "name": "Statut du poste",
+        "name": "Poste à pourvoir",
         "value": "Susceptible d'être vacant"
       },
       {
         "@type": "PropertyValue",
-        "name": "Particularités de l'emploi",
+        "name": "Caractéristiques particulières de l'emploi",
         "value": "Vous pouvez être ponctuellement contacté(e) en dehors des horaires administratifs en cas de défaillance des services."
       },
       {
@@ -80,9 +75,9 @@
   "datePosted": "2026-10-23",
   "directApply": false,
   "educationRequirements": {
-    "credentialCategory": "Ingénieur",
+    "credentialCategory": "Ingénieur 2ème grade",
     "competencyRequired": [
-      "Maîtrise des processus ITIL",
+      "Maîtrise des processus ITIL, une certification serait appréciée",
       "Connaissance des outils de gestion de tickets et des logiciels de monitoring (GLPI, JIRA, autre)",
       "Solides bases en systèmes d'information (réseaux, infrastructure, sécurité)",
       "Compréhension des enjeux et des contraintes des collectivités territoriales",
@@ -93,7 +88,7 @@
   "employerOverview": "La province Sud place l'usager au cœur de ses priorités et a pour ambition de mener une véritable stratégie client. Leader en matière d'e-administration sur le territoire, son objectif est de tendre vers une administration 100% numérique afin de moderniser, de simplifier et d'optimiser les procédures administratives et les démarches des usagers.",
   "employmentType": "FULL_TIME",
   "employmentUnit": {
-    "@type": "OrganizationalUnit",
+    "@type": "Organization",
     "name": "Centre De Services"
   },
   "estimatedSalary": null,
@@ -105,8 +100,8 @@
     "url": "https://www.province-sud.nc"
   },
   "incentiveCompensation": null,
-  "industry": "Système d'information",
-  "jobBenefits": "Pour intégrer une équipe dynamique au sein d'une collectivité en pleine transformation numérique. Pour participer à des projets innovants ayant un impact réel sur le service public. Pour bénéficier d'opportunités de formation continue et de développement professionnel.",
+  "industry": "Service public",
+  "jobBenefits": null,
   "jobDuration": null,
   "jobImmediateStart": false,
   "jobLocation": {
@@ -128,7 +123,7 @@
     "Système d'information"
   ],
   "physicalRequirement": null,
-  "qualifications": "Certification ITIL appréciée",
+  "qualifications": "Maîtrise des processus ITIL, une certification serait appréciée",
   "relevantOccupation": {
     "@type": "Occupation",
     "name": "Responsable production / exploitation / maintenance"
@@ -142,7 +137,7 @@
     "Former et accompagner : animer le réseau des correspondants informatiques et suivre les formations dispensées par les membres de l'équipe auprès des utilisateurs",
     "Être en veille technologique et de bonnes pratiques : assurer une veille sur les outils et méthodes liés à l'activité du centre de services (ITIL, gestion des incidents, etc.)"
   ],
-  "salaryCurrency": null,
+  "salaryCurrency": "XPF",
   "securityClearanceRequirement": null,
   "sensoryRequirement": null,
   "skills": [
@@ -163,11 +158,11 @@
     "Force de propositions pour améliorer les processus en place",
     "Gestion du stress"
   ],
-  "specialCommitments": "Vous pouvez être ponctuellement contacté(e) en dehors des horaires administratifs en cas de défaillance des services.",
+  "specialCommitments": "Astreintes ou interventions ponctuelles en dehors des horaires administratifs en cas de défaillance des services",
   "title": "Chef de service du centre de services",
   "totalJobOpenings": 1,
   "validThrough": "2026-12-25",
-  "workHours": "Horaires administratifs (avec astreintes ponctuelles possibles en dehors de ces horaires)",
+  "workHours": "Temps plein avec interventions ponctuelles possibles en dehors des horaires administratifs",
   "champs_open_data": 8,
   "employeur_sigle": "PVS",
   "collectivite": "Province Sud",
