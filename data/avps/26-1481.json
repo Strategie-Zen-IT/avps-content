@@ -8,7 +8,12 @@
     "placeOrganigramme": null,
     "relationsFonctionnelles": [
       "CMS de la province Sud",
-      "Dispensaires provinciaux de brousse"
+      "CMS de Nouméa",
+      "CMS du Grand Nouméa",
+      "Dispensaires provinciaux de brousse (Bourail, La Foa, Yaté et Thio)",
+      "Dispensaire de l'Ile des Pins",
+      "Dispensaire de Dumbéa",
+      "Dispensaire de Païta"
     ],
     "informationsLibres": [
       {
@@ -24,7 +29,7 @@
     ]
   },
   "alternateName": null,
-  "description": "La direction de l'action sanitaire et sociale de la province Sud (DPASS) contribue à offrir des prestations de santé publique, à mener des actions de prévention et de promotion de la santé, à permettre l'accès aux soins, à répondre aux difficultés sociales, à soutenir et à accompagner les établissements médico-sociaux, et à prendre en charge les difficultés intrafamiliales. Le médecin retenu sera rattaché à l'UPASS de Nouméa et travaillera au sein des équipes pluridisciplinaires des CMS de la province Sud.",
+  "description": "La direction de l'action sanitaire et sociale de la province Sud (DPASS) est rattachée au pôle développement et épanouissement de la personne et exerce son action sur l'ensemble du territoire provincial, au sein des services centraux, des UPASS, des centres médico-sociaux (CMS) et des autres sites excentrés. Grace à ce maillage territorial, les services de la DPASS répartis en 4 pôles fonctionnels, contribuent dans une dynamique de synergie médico-sociale à offrir des prestations de santé publique, à mener des actions de prévention et de promotion de la santé, à permettre l'accès aux soins, à répondre aux difficultés sociales, à soutenir et à accompagner les établissements médico-sociaux, et à prendre en charge les difficultés intrafamiliales. Le médecin retenu sera rattaché à l'UPASS de Nouméa et travaillera au sein des équipes pluridisciplinaires des CMS de la province Sud (médecins, sage-femme, infirmiers, psychologue, secrétaire) attachées à la synergie médico-sociale et aux démarches continues d'amélioration de la qualité et des pratiques professionnelles.",
   "disambiguatingDescription": null,
   "identifier": "26-1481",
   "image": null,
@@ -70,7 +75,7 @@
     ]
   },
   "eligibilityToWorkRequirement": null,
-  "employerOverview": "La direction de l'action sanitaire et sociale de la province Sud (DPASS) est rattachée au pôle développement et épanouissement de la personne et exerce son action sur l'ensemble du territoire provincial, au sein des services centraux, des UPASS, des centres médico-sociaux (CMS) et des autres sites excentrés.",
+  "employerOverview": null,
   "employmentType": "FULL_TIME",
   "employmentUnit": {
     "@type": "OrganizationalUnit",
@@ -107,8 +112,7 @@
   "jobLocationType": null,
   "jobStartDate": "2027-03-01",
   "occupationalCategory": [
-    "Santé publique soins",
-    "Politique de santé publique"
+    "Santé publique soins"
   ],
   "physicalRequirement": null,
   "qualifications": "Permis de conduire B indispensable",
