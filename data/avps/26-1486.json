@@ -28,8 +28,8 @@
     ]
   },
   "alternateName": null,
-  "description": "La direction de l'action sanitaire et sociale de la province Sud (DPASS) est rattachée au pôle développement et épanouissement de la personne et exerce son action sur l'ensemble du territoire provincial, au sein des services centraux, des unités provinciales d'actions sanitaire et sociale (UPASS) et des centres médico-sociaux (CMS) et des autres sites excentrés. Grâce à ce maillage territorial, les services de la DPASS répartis en 4 pôles fonctionnels, contribuent dans une dynamique de synergie médico-sociale à offrir des prestations de santé publique, à mener des actions de prévention et de promotion de la santé, à permettre l'accès aux soins et à répondre aux difficultés sociales, à soutenir et à accompagner les établissements médico-sociaux, et à prendre en charge les difficultés intrafamiliales. Le médecin généraliste retenu travaillera au sein d'une équipe pluridisciplinaire attachée à la synergie médico-sociale et aux démarches continues d'amélioration de la qualité et de l'évaluation des pratiques professionnelles.",
-  "disambiguatingDescription": null,
+  "description": "La direction de l'action sanitaire et sociale de la province Sud (DPASS) est rattachée au pôle développement et épanouissement de la personne et exerce son action sur l'ensemble du territoire provincial, au sein des services centraux, des unités provinciales d'actions sanitaire et sociale (UPASS) et des centres médico-sociaux (CMS) et des autres sites excentrés. Le médecin généraliste retenu travaillera au sein d'une équipe pluridisciplinaire attachée à la synergie médico-sociale et aux démarches continues d'amélioration de la qualité et de l'évaluation des pratiques professionnelles.",
+  "disambiguatingDescription": "Médecin généraliste à l'UPASS de Yaté assurant la médecine curative, d'urgence et préventive au sein d'une équipe pluridisciplinaire.",
   "identifier": "26-1486",
   "image": null,
   "mainEntityOfPage": null,
@@ -55,32 +55,32 @@
   "datePosted": "2026-10-09",
   "directApply": false,
   "educationRequirements": {
-    "credentialCategory": "Diplôme de médecin",
+    "credentialCategory": "Diplôme de médecine",
     "competencyRequired": [
-      "Diplôme de médecin, de spécialiste en médecine générale ou en médecine d'urgence",
-      "Diplôme d'épidémiologie et/ou de santé publique",
+      "Titulaire d'un diplôme de médecine, de spécialiste en médecine générale ou en médecine d'urgence",
+      "Titulaire d'un diplôme d'épidémiologie et/ou de santé publique",
       "Connaissances de la charte d'Ottawa"
     ]
   },
   "eligibilityToWorkRequirement": null,
-  "employerOverview": null,
+  "employerOverview": "La direction de l'action sanitaire et sociale de la province Sud (DPASS) contribue dans une dynamique de synergie médico-sociale à offrir des prestations de santé publique, à mener des actions de prévention et de promotion de la santé, à permettre l'accès aux soins et à répondre aux difficultés sociales, à soutenir et à accompagner les établissements médico-sociaux, et à prendre en charge les difficultés intrafamiliales.",
   "employmentType": "FULL_TIME",
   "employmentUnit": {
     "@type": "OrganizationalUnit",
     "name": "Province Sud",
-    "url": "https://www.province-sud.nc",
+    "url": null,
     "logo": null
   },
   "estimatedSalary": null,
   "experienceInPlaceOfEducation": null,
-  "experienceRequirements": "Une capacité d'aide médicale urgente ou une expérience en poste isolé serait utile",
+  "experienceRequirements": "Une capacité d'aide médicale urgente ou une expérience en poste isolé serait utile.",
   "hiringOrganization": {
     "@type": "Organization",
     "name": "Province Sud",
     "url": "https://www.province-sud.nc"
   },
   "incentiveCompensation": null,
-  "industry": "Santé",
+  "industry": "Santé publique",
   "jobBenefits": null,
   "jobDuration": null,
   "jobImmediateStart": false,
@@ -100,7 +100,6 @@
   "jobLocationType": null,
   "jobStartDate": "2027-03-01",
   "occupationalCategory": [
-    "Politique de santé publique",
     "Santé publique soins"
   ],
   "physicalRequirement": null,
@@ -116,7 +115,7 @@
     "proposer des actions de prévention en lien avec les pathologies prédominantes et les problématiques de santé publique rencontrées",
     "formuler des propositions d'actions visant à améliorer la prise en charge des patients"
   ],
-  "salaryCurrency": null,
+  "salaryCurrency": "XPF",
   "securityClearanceRequirement": null,
   "sensoryRequirement": null,
   "skills": [
@@ -135,11 +134,11 @@
     "Ouverture d'esprit",
     "Bonne écoute"
   ],
-  "specialCommitments": "Astreintes, horaires de semaine, de nuit et de week-end",
+  "specialCommitments": "Astreintes, horaires de semaine, de nuit et de week-end pour assurer la continuité des soins.",
   "title": "Médecin à l'UPASS de Yaté",
   "totalJobOpenings": 4,
-  "validThrough": "2026-11-27",
-  "workHours": "Horaires pour permettre la continuité des soins de semaine, de nuit et de week-end",
+  "validThrough": "2026-12-25",
+  "workHours": "Horaires de semaine, de nuit et de week-end",
   "champs_open_data": 9,
   "employeur_sigle": "PVS",
   "collectivite": "Province Sud",
