@@ -2,24 +2,24 @@
   "additionalType": {
     "corpsDomaine": "Adjoint administratif",
     "direction": "PROVINCE SUD",
-    "uniteOrganisationnelle": "UPASS Grande Couronne - Agglomération",
+    "uniteOrganisationnelle": "CMS de Dumbéa (UPASS Grande Couronne - Agglomération)",
     "nbAgentsEncadres": 0,
     "superieurHierarchique": "Responsable de l'UPASS",
     "placeOrganigramme": null,
     "relationsFonctionnelles": [
       "Service des affaires financières",
-      "Service des ressources humaines et des moyens"
+      "Service des ressources humaines et des moyens (SRHM)"
     ],
     "informationsLibres": [
       {
         "@type": "PropertyValue",
         "name": "Durée de résidence exigée pour le recrutement sur titre",
-        "value": "Au moins égale à 10 ans"
+        "value": "au moins égale à 10 ans"
       },
       {
         "@type": "PropertyValue",
         "name": "Caractéristiques particulières de l'emploi",
-        "value": "Le ou la candidat(e) retenu(e) travaillera au sein d'une équipe pluridisciplinaire (médecins, infirmiers, assistants de service social, agent d'aide médicale, vacataire, prestataires, etc.) et en étroite collaboration avec le service des affaires financières en ce qui concerne la régie de recettes. Rigoureux(euse), il/elle devra faire preuve d'un respect inconditionnel du secret professionnel et de qualités en termes de relations humaines importantes. Il/Elle pourra être appelé à contribuer à des actions de santé communautaire."
+        "value": "Le ou la candidat(e) retenu(e) travaillera au sein d’une équipe pluridisciplinaire (médecins, infirmiers, assistants de service social, agent d’aide médicale, vacataire, prestataires, etc.) et en étroite collaboration avec le service des affaires financières en ce qui concerne la régie de recettes. Rigoureux(euse), il/elle devra faire preuve d’un respect inconditionnel du secret professionnel et de qualités en termes de relations humaines importantes. Il/Elle pourra être appelé à contribuer à des actions de santé communautaire."
       },
       {
         "@type": "PropertyValue",
@@ -29,8 +29,8 @@
     ]
   },
   "alternateName": "Secrétaire médical(e) régisseur(euse) suppléant(e)",
-  "description": "La direction de l'action sanitaire et sociale de la province Sud (DPASS), rattachée au pôle développement et épanouissement de la personne, exerce son action sur l'ensemble du territoire provincial, au sein des services centraux, des unités provinciales d'action sanitaire et sociale (UPASS), des centres médico-sociaux (CMS) et des autres sites excentrés. Au sein du pôle santé et territoires et de l'UPASS Grande Couronne- Agglomération, le ou la candidat(e) retenu(e) exercera ses fonctions au CMS de Dumbéa. Celui-ci couvre un champ social et sanitaire important : médecine curative, PMI, contraception, dépistage, médecine scolaire, suivis d'enfants relevant de la protection de l'enfance. Sur le plan médical, il prend en charge prioritairement les personnes relevant de l'aide médicale.",
-  "disambiguatingDescription": "Poste de secrétaire médicale et régisseur suppléant au sein du CMS de Dumbéa.",
+  "description": "La direction de l’action sanitaire et sociale de la province Sud (DPASS), rattachée au pôle développement et épanouissement de la personne, exerce son action sur l’ensemble du territoire provincial, au sein des services centraux, des unités provinciales d’action sanitaire et sociale (UPASS), des centres médico-sociaux (CMS) et des autres sites excentrés. Grâce à ce maillage territorial, les services de la DPASS répartis en 4 pôles fonctionnels, contribuent dans une dynamique de synergie médico-sociale à offrir des prestations de santé publique, à mener des actions de prévention et de promotion de la santé, à permettre l'accès aux soins et à répondre aux difficultés sociales, à soutenir et à accompagner les établissements médico-sociaux, et à prendre en charge les difficultés intrafamiliales. Au sein du pôle santé et territoires et de l'UPASS Grande Couronne- Agglomération, le ou la candidat(e) retenu(e) exercera ses fonctions au CMS de Dumbéa. Celui-ci couvre un champ social et sanitaire important : médecine curative, PMI, contraception, dépistage, médecine scolaire, suivis d’enfants relevant de la protection de l’enfance. Sur le plan médical, il prend en charge prioritairement les personnes relevant de l’aide médicale.",
+  "disambiguatingDescription": "Poste de secrétaire médicale et régisseur suppléant au CMS de Dumbéa, rattaché à la DPASS de la Province Sud.",
   "identifier": "26-1796",
   "image": null,
   "mainEntityOfPage": null,
@@ -47,7 +47,7 @@
   "@context": "https://schema.org",
   "@type": "JobPosting",
   "applicantLocationRequirements": {
-    "@type": "Schedule",
+    "@type": "LandmarksOrHistoricalBuildings",
     "name": "CMS de Dumbéa",
     "address": {
       "@type": "PostalAddress",
@@ -61,20 +61,20 @@
   "applicationContact": {
     "@type": "ContactPoint",
     "telephone": "20.47.32",
-    "email": "drh.candidatures@province-sud.nc"
+    "email": "oca.weniewa@province-sud.nc"
   },
   "baseSalary": null,
   "datePosted": "2026-12-04",
   "directApply": false,
   "educationRequirements": {
-    "credentialCategory": null,
+    "credentialCategory": "Diplôme de secrétaire médicale",
     "competencyRequired": [
       "Bonne connaissance du fonctionnement de l'administration et de son organisation",
       "Bonne connaissance de la population calédonienne et de ses spécificités"
     ]
   },
   "eligibilityToWorkRequirement": "Durée de résidence exigée pour le recrutement sur titre au moins égale à 10 ans",
-  "employerOverview": "La direction de l'action sanitaire et sociale de la province Sud (DPASS), rattachée au pôle développement et épanouissement de la personne, exerce son action sur l'ensemble du territoire provincial, au sein des services centraux, des unités provinciales d'action sanitaire et sociale (UPASS), des centres médico-sociaux (CMS) et des autres sites excentrés.",
+  "employerOverview": "La direction de l’action sanitaire et sociale de la province Sud (DPASS), rattachée au pôle développement et épanouissement de la personne, exerce son action sur l’ensemble du territoire provincial, au sein des services centraux, des unités provinciales d’action sanitaire et sociale (UPASS), des centres médico-sociaux (CMS) et des autres sites excentrés.",
   "employmentType": "FULL_TIME",
   "employmentUnit": {
     "@type": "OrganizationalUnit",
@@ -122,7 +122,7 @@
   },
   "responsibilities": [
     "l'accueil des usagers",
-    "l'organisation et le contrôle du traitement des demandes des usagers",
+    "l’organisation et le contrôle du traitement des demandes des usagers",
     "l'analyse et l'organisation du secrétariat et de la régie",
     "la conception des procédures d'accueil du CMS",
     "la gestion en suppléance de la régie de recettes (encaissements, tenue journalière de la caisse, tenue du compte bancaire de la régie, établissement des états mensuels de la caisse et des rapprochements bancaires, suivi des impayés)",
@@ -130,7 +130,7 @@
     "la gestion des commandes de matériel en lien avec le service des ressources humaines et des moyens (SRHM)",
     "la gestion des suivis rendez - vous des patients (rappel par téléphone des patients la veille de certains rendez - vous médicaux)",
     "la gestion des agendas du personnel pour les différents sites couverts par ceux-ci",
-    "le suivi et l'affichage des plannings de présence des professionnels de l'équipe en fonction",
+    "le suivi et l'affichage des plannings de présence des professionnels de l’équipe en fonction",
     "l'organisation du déroulé journalier des visites médicales",
     "l'élaboration et l'envoi de convocations diverses",
     "la centralisation du recueil des statistiques",
@@ -145,7 +145,7 @@
     "Expérience en comptabilité ou en tarification souhaitée",
     "Bonne maîtrise de l'outil informatique (logiciels ASCLEPIOS, Word, Excel, etc.)",
     "Élaboration et suivi de tableaux de bord",
-    "Capacité d'accueil",
+    "Capacité d’accueil",
     "Écoute et empathie",
     "Calme",
     "Bienveillance",
