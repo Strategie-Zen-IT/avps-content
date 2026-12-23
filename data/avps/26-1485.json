@@ -2,12 +2,12 @@
   "additionalType": {
     "corpsDomaine": "Médecin de santé publique",
     "direction": "PROVINCE SUD",
-    "uniteOrganisationnelle": "Unité provinciale d’action sanitaire et sociale (UPASS) de Nouméa",
+    "uniteOrganisationnelle": "Unité provinciale d'action sanitaire et sociale (UPASS) de Nouméa",
     "nbAgentsEncadres": 0,
     "superieurHierarchique": "Responsable de l'UPASS de Nouméa",
     "placeOrganigramme": null,
     "relationsFonctionnelles": [
-      "Service de protection de l’enfance (SPE)",
+      "Service de protection de l'enfance (SPE)",
       "Commissions de reconnaissance du handicap pour les enfants de 0 à 6 ans (CEJH)",
       "CSF",
       "DPASS"
@@ -31,8 +31,8 @@
     ]
   },
   "alternateName": null,
-  "description": "Rattachée au pôle développement et épanouissement de la personne de la province Sud, la direction de l’action sanitaire et sociale (DPASS) exerce son action sur l’ensemble du territoire provincial, au sein de ses services centraux, de ses unités provinciales d'action sanitaire et sociale (UPASS) et de ses centres médico-sociaux (CMS) et de ses autres sites excentrés. Au sein du pôle santé et territoires, l'unité provinciale d’action sanitaire et sociale (UPASS) de Nouméa comprend l'espace Santé situé au centre-ville, et, sur le site de Montravel, le centre de protection maternelle et infantile (PMI), le centre médico-social de Montravel, et le centre de médecine scolaire dont le champ d'action s'étend à l'ensemble de la province Sud.",
-  "disambiguatingDescription": "Médecin à temps partiel au centre médico-scolaire de la province Sud",
+  "description": "Rattachée au pôle développement et épanouissement de la personne de la province Sud, la direction de l’action sanitaire et sociale (DPASS) exerce son action sur l’ensemble du territoire provincial, au sein de ses services centraux, de ses unités provinciales d'action sanitaire et sociale (UPASS) et de ses centres médico-sociaux (CMS) et de ses autres sites excentrés. Grâce à ce maillage territorial, les services de la DPASS, répartis en 4 pôles fonctionnels, contribuent dans une dynamique de synergie médico-sociale à offrir des prestations de santé publique, à mener des actions de prévention et de promotion de la santé, à permettre l'accès aux soins et à répondre aux difficultés sociales, à soutenir et à accompagner les établissements médico-sociaux, et à prendre en charge les difficultés intrafamiliales.",
+  "disambiguatingDescription": null,
   "identifier": "26-1485",
   "image": null,
   "mainEntityOfPage": null,
@@ -49,8 +49,8 @@
   "@context": "https://schema.org",
   "@type": "JobPosting",
   "applicantLocationRequirements": {
-    "@type": "AreaServed",
-    "name": "Province Sud",
+    "@type": "Place",
+    "name": "Centre médico-scolaire",
     "address": {
       "@type": "PostalAddress",
       "streetAddress": null,
@@ -69,8 +69,9 @@
   "datePosted": "2026-10-09",
   "directApply": false,
   "educationRequirements": {
-    "credentialCategory": "Titulaire d'un diplôme de médecin",
+    "credentialCategory": "Diplôme de médecin",
     "competencyRequired": [
+      "Titulaire d'un diplôme de médecin",
       "Connaissances de la population néo-calédonienne",
       "Connaissances sur les troubles du développement au sens large type DYS - TDAH",
       "Concepts de la promotion de la santé au sens de la Charte d’Ottawa",
@@ -79,11 +80,11 @@
     ]
   },
   "eligibilityToWorkRequirement": null,
-  "employerOverview": "La direction de l’action sanitaire et sociale (DPASS) contribue dans une dynamique de synergie médico-sociale à offrir des prestations de santé publique, à mener des actions de prévention et de promotion de la santé, à permettre l'accès aux soins et à répondre aux difficultés sociales, à soutenir et à accompagner les établissements médico-sociaux, et à prendre en charge les difficultés intrafamiliales.",
+  "employerOverview": null,
   "employmentType": "PART_TIME",
   "employmentUnit": {
-    "@type": "OrganizationalUnit",
-    "name": "Centre de médecine scolaire de l'UPASS de Nouméa",
+    "@type": "Organization",
+    "name": "Centre de médecine scolaire",
     "url": null,
     "logo": null
   },
@@ -102,7 +103,7 @@
   "jobImmediateStart": false,
   "jobLocation": {
     "@type": "Place",
-    "name": "Centre médico-scolaire",
+    "name": "Centre de médecine scolaire",
     "address": {
       "@type": "PostalAddress",
       "streetAddress": null,
@@ -131,19 +132,17 @@
     "Accompagner les familles pour la prise en charge des problématiques de santé repérées, dépistées",
     "Participer à la connaissance et à l'évaluation de l'état de santé des jeunes calédoniens",
     "Assurer la vaccination des enfants de l'enseignement du premier degré public et privé dans le cadre de la médecine préventive et curative",
-    "Participer au dépistage et à la surveillance des mineurs en danger",
-    "Faire des signalements en relation avec le service de protection de l'enfance (SPE) pouvant mener à une enquête d'évaluation sociale, une mesure d'accompagnement administrative ou judiciaire, ou un placement",
-    "Siéger aux commissions de reconnaissance du handicap pour les enfants de 0 à 6 ans (CEJH)",
-    "Participer aux équipes éducatives et valider les PAI (projet d'accueil individualisé de l'enfant)",
-    "Participer aux différentes actions et projets de santé communautaire en lien avec le CSF et la DPASS"
+    "Participer au dépistage et à la surveillance des mineurs en danger, et effectuer des signalements en relation avec le service de protection de l'enfance (SPE)",
+    "Siéger aux commissions de reconnaissance du handicap pour les enfants de 0 à 6 ans (CEJH), participer aux équipes éducatives et valider les PAI (projet d'accueil individualisé de l'enfant)",
+    "Participer aux différentes actions et projets de santé communautaire en lien avec le CSF, et la DPASS"
   ],
   "salaryCurrency": null,
   "securityClearanceRequirement": null,
   "sensoryRequirement": null,
   "skills": [
     "Autonomie",
-    "Capacité d’adaptation",
-    "Prise d’initiatives",
+    "Capacité d'adaptation",
+    "Prise d'initiatives",
     "Sens de l'écoute",
     "Communication bienveillante",
     "Empathie",
@@ -154,7 +153,7 @@
     "Capacités à répondre aux demandes institutionnelles et aux demandes du responsable de service",
     "Disponibilité"
   ],
-  "specialCommitments": "Déplacements fréquents sur l'ensemble de la province Sud (grand Nouméa, Yaté, Île des Pins)",
+  "specialCommitments": "Déplacements possibles à prévoir",
   "title": "Médecin à temps partiel au centre médico-scolaire DPASS",
   "totalJobOpenings": 4,
   "validThrough": "2026-12-25",
