@@ -29,8 +29,8 @@
     ]
   },
   "alternateName": null,
-  "description": "La direction de l'action sanitaire et sociale de la province Sud (DPASS) contribue à offrir des prestations de santé publique, à mener des actions de prévention et de promotion de la santé, à permettre l'accès aux soins et répondre aux difficultés sociales. Le poste de médecin itinérant permet de garantir la continuité de l'activité médicale sur toutes les structures de la province Sud et présente l'intérêt de la diversité, avec des interventions au sein d'équipes pluridisciplinaires pour des activités de médecine curative et préventive.",
-  "disambiguatingDescription": "Poste de médecin itinérant assurant des remplacements et la continuité médicale dans les centres médico-sociaux de la province Sud, avec des déplacements fréquents et des astreintes.",
+  "description": "La direction de l'action sanitaire et sociale de la province Sud (DPASS) est rattachée au pôle développement et épanouissement de la personne et exerce son action sur l'ensemble du territoire provincial, au sein des services centraux, des UPASS, des centres médico-sociaux et des autres sites excentrés. Le poste de médecin itinérant permet de garantir la continuité de l'activité médicale sur toutes les structures de la province Sud et présente l'intérêt de la diversité. Le médecin ayant vocation à intervenir dans les équipes pluridisciplinaires aura pour missions des activités de médecine curative et préventive.",
+  "disambiguatingDescription": "Poste de médecin itinérant assurant des remplacements et la continuité de l'activité médicale curative et préventive sur l'ensemble des structures de la province Sud.",
   "identifier": "26-1482",
   "image": null,
   "mainEntityOfPage": null,
@@ -46,18 +46,7 @@
   "url": "https://www.province-sud.nc/avpweb/app/avis-vacance-de-poste",
   "@context": "https://schema.org",
   "@type": "JobPosting",
-  "applicantLocationRequirements": {
-    "@type": "AreaServed",
-    "name": "Hôtel de province",
-    "address": {
-      "@type": "PostalAddress",
-      "streetAddress": "6 route des artifices",
-      "addressLocality": "Nouméa",
-      "addressRegion": "Province Sud",
-      "addressCountry": "NC",
-      "province": "province Sud"
-    }
-  },
+  "applicantLocationRequirements": null,
   "applicationContact": {
     "@type": "ContactPoint",
     "telephone": "20.44.71",
@@ -67,27 +56,15 @@
   "datePosted": "2026-10-09",
   "directApply": false,
   "educationRequirements": {
-    "credentialCategory": "Diplôme de médecin ou de spécialiste en médecine générale ou d'urgence",
+    "credentialCategory": "Diplôme de médecin",
     "competencyRequired": [
-      "Médecine générale",
-      "Médecine d'urgence",
-      "Médecine curative",
-      "Médecine préventive",
-      "Protection maternelle et infantile",
-      "Médecine scolaire",
-      "Contraception",
-      "Santé publique"
+      "Titulaire d'un diplôme de médecin ou de spécialiste en médecine générale ou d'urgence"
     ]
   },
   "eligibilityToWorkRequirement": null,
-  "employerOverview": "La direction de l'action sanitaire et sociale de la province Sud (DPASS) est rattachée au pôle développement et épanouissement de la personne et exerce son action sur l'ensemble du territoire provincial, au sein des services centraux, des UPASS, des centres médico-sociaux et des autres sites excentrés.",
+  "employerOverview": "La direction de l'action sanitaire et sociale de la province Sud (DPASS) est rattachée au pôle développement et épanouissement de la personne et exerce son action sur l'ensemble du territoire provincial, au sein des services centraux, des UPASS, des centres médico-sociaux et des autres sites excentrés. Grâce à ce maillage territorial, les services de la DPASS répartis en 4 pôles fonctionnels, contribuent dans une dynamique de synergie médico-sociale à offrir des prestations de santé publique, à mener des actions de prévention et de promotion de la santé, à permettre l'accès aux soins et répondre aux difficultés sociales, à soutenir et à accompagner les établissements médico-sociaux, et à prendre en charge les difficultés intrafamiliales.",
   "employmentType": "FULL_TIME",
-  "employmentUnit": {
-    "@type": "OrganizationalUnit",
-    "name": "Province Sud",
-    "url": "https://www.province-sud.nc",
-    "logo": null
-  },
+  "employmentUnit": null,
   "estimatedSalary": null,
   "experienceInPlaceOfEducation": null,
   "experienceRequirements": "Expérience en médecine générale, expérience en médecine d'urgence, expérience médicale si possible en milieu isolé, expérience et capacité dans la prise en charge des urgences et en protection maternelle et infantile, expérience en réalisation d'études dans le domaine de la santé.",
@@ -96,9 +73,9 @@
     "name": "Province Sud",
     "url": "https://www.province-sud.nc"
   },
-  "incentiveCompensation": "Indemnisation pour les astreintes de nuit et de week-end. Logement provincial mis à disposition lors des remplacements en brousse.",
-  "industry": "Santé",
-  "jobBenefits": null,
+  "incentiveCompensation": "Les agents sont indemnisés pour leurs astreintes de nuit et de week-end, auxquelles ils sont soumis selon les plannings établis par roulement.",
+  "industry": "Service public",
+  "jobBenefits": "Lors des remplacements en brousse, un logement provincial sera mis à disposition.",
   "jobDuration": null,
   "jobImmediateStart": false,
   "jobLocation": {
@@ -117,7 +94,6 @@
   "jobLocationType": null,
   "jobStartDate": "2027-02-01",
   "occupationalCategory": [
-    "Politique de santé publique",
     "Santé publique soins"
   ],
   "physicalRequirement": null,
@@ -127,12 +103,12 @@
     "name": "Médecin du travail"
   },
   "responsibilities": [
-    "Assurer les remplacements des médecins dans les centres médico-sociaux de la province Sud, en particulier ceux situés en brousse et qui assurent les urgences médicales 24h/24 (Thio, Yaté, Bourail, Ile des Pins et La Foa)",
-    "Assurer la médecine curative, y compris les urgences avec des périodes d'astreintes",
-    "Participer, en lien avec les cabinets paramédicaux libéraux et les dispositifs de proximité, au maintien à domicile des personnes en situation de dépendance, et/ou dans ce cadre, organiser et réaliser des visites à domicile",
-    "Assurer la médecine préventive, notamment l'activité de protection maternelle et infantile, la médecine scolaire et la contraception",
-    "Participer et, le cas échéant, mener des programmes de santé publique et des projets impliquant plusieurs partenaires",
-    "Proposer des actions notamment de prévention"
+    "assurer les remplacements des médecins dans les centres médico-sociaux de la province Sud, en particulier ceux situés en brousse et qui assurent les urgences médicales 24h/24 (Thio, Yaté, Bourail, Ile des Pins et La Foa)",
+    "assurer la médecine curative, y compris les urgences avec des périodes d'astreintes",
+    "participer, en lien avec les cabinets paramédicaux libéraux et les dispositifs de proximité, au maintien à domicile des personnes en situation de dépendance, et/ou dans ce cadre, d'organiser et de réaliser des visites à domicile",
+    "assurer la médecine préventive, notamment l'activité de protection maternelle et infantile, la médecine scolaire et la contraception",
+    "participer et, le cas échéant, de mener des programmes de santé publique et des projets impliquant plusieurs partenaires",
+    "proposer des actions notamment de prévention"
   ],
   "salaryCurrency": null,
   "securityClearanceRequirement": null,
@@ -140,9 +116,9 @@
   "skills": [
     "Expérience en médecine générale",
     "Expérience en médecine d'urgence",
-    "Expérience médicale en milieu isolé",
-    "Prise en charge des urgences et en protection maternelle et infantile",
-    "Réalisation d'études dans le domaine de la santé",
+    "Expérience médicale, si possible en milieu isolé",
+    "Expérience et capacité dans la prise en charge des urgences et en protection maternelle et infantile",
+    "Expérience en réalisation d'études dans le domaine de la santé",
     "Disponibilité",
     "Facultés d'adaptation et d'intégration au sein de plusieurs équipes",
     "Sens de la négociation et de la pédagogie",
