@@ -8,19 +8,13 @@
     "placeOrganigramme": null,
     "relationsFonctionnelles": [
       "Agents de la DINUM",
-      "Directions métiers",
-      "Partenaires locaux ou nationaux"
+      "Directions métiers"
     ],
     "informationsLibres": [
       {
         "@type": "PropertyValue",
-        "name": "Durée de la mission",
+        "name": "Durée du contrat",
         "value": "Un an, renouvelable"
-      },
-      {
-        "@type": "PropertyValue",
-        "name": "Type de mission",
-        "value": "Mission ponctuelle"
       },
       {
         "@type": "PropertyValue",
@@ -61,7 +55,7 @@
   },
   "alternateName": null,
   "description": "Le chef de produit \"Messagerie et outils collaboratifs\" est responsable de missions essentielles pour le bon fonctionnement de la collectivité. \nIl  pilote l'identification et la mise en place d'alternatives en mode produit aux outils collaboratifs de la suite Google Workspace, en recherchant des outils moins couteux, transparents et adaptés à la manipulation de données sensibles, dans les différents périmètres qui sont les siens, et notamment: la  messagerie électronique, le chat, la visioconférence, le stockage et la création/édition ainsi que le travail collaboratif sur les documents. \nIl y intègre la gestion de l'IA générative dans un cadre d'usage respectueux des contraintes et règles de cybersécurité. \nIl s'assure de la bonne intégration des outils dans le système d'information du gouvernement (référentiels, authentification, usage dans les applications, API)  et de leur disponibilité en mode \"cloud\".\nEn tant que responsable de la messagerie, il s'assure également du bon respect des normes de fonctionnement de cette dernière, notamment dans l'usage des technologies SPF/DKIM/DMARK/BIMI que dans les mécanismes de sécurité (antivirus, antispams) et de protection réputationnels du domaine de messagerie.\nIl peut-être amené à travailler avec des partenaires locaux ou nationaux sur l'évolution des outils collaboratifs, dont la nature peut être innovante par rapport aux usages traditionnels",
-  "disambiguatingDescription": "Chef de produit Messagerie et outils collaboratifs au sein de la DINUM pour piloter la mise en place d'alternatives aux outils collaboratifs Google Workspace.",
+  "disambiguatingDescription": null,
   "identifier": "26-66408/MPRH",
   "image": null,
   "mainEntityOfPage": null,
@@ -76,18 +70,7 @@
   "url": null,
   "@context": "https://schema.org",
   "@type": "JobPosting",
-  "applicantLocationRequirements": {
-    "@type": "Schedule",
-    "name": "Direction du numérique et de la modernisation",
-    "address": {
-      "@type": "PostalAddress",
-      "streetAddress": null,
-      "addressLocality": "Nouméa",
-      "addressRegion": "Province Sud",
-      "addressCountry": "NC",
-      "province": "province Sud"
-    }
-  },
+  "applicantLocationRequirements": null,
   "applicationContact": {
     "@type": "ContactPoint",
     "telephone": "27.58.88",
@@ -133,7 +116,7 @@
   "jobImmediateStart": true,
   "jobLocation": {
     "@type": "Place",
-    "name": "Direction du numérique et de la modernisation (DINUM)",
+    "name": "Direction du numérique et de la modernisation",
     "address": {
       "@type": "PostalAddress",
       "streetAddress": "B.P M2",
