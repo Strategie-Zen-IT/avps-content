@@ -22,19 +22,19 @@
       },
       {
         "@type": "PropertyValue",
-        "name": "Logement",
-        "value": "Lors des remplacements en brousse, un logement provincial sera mis à disposition."
+        "name": "Caractéristiques particulières de l'emploi",
+        "value": "Une attention particulière est portée à la santé communautaire, à la prévention et à la promotion de la santé, étant rappelé que le poste nécessite un bon niveau en termes d'urgences médicales. Ce poste demande des déplacements fréquents en province Sud. Les agents sont soumis à des astreintes de nuit et de week-end selon les plannings établis par roulements. Lors des remplacements en brousse, un logement provincial sera mis à disposition."
       },
       {
         "@type": "PropertyValue",
         "name": "Fiche d'emploi générique RESPNC",
-        "value": "https://drhfpnc.gouv.nc/sites/default/files/atoms/files/12953390.PDF"
+        "value": "https://drhfpnc.gouv.nc/sites/default/files/atoms/files/12955534.PDF"
       }
     ]
   },
   "alternateName": null,
   "description": "Le poste de médecin itinérant permet de garantir la continuité de l'activité médicale sur toutes les structures de la province Sud et présente l'intérêt de la diversité. Le médecin ayant vocation à intervenir dans les équipes pluridisciplinaires aura pour missions des activités de médecine curative et préventive.",
-  "disambiguatingDescription": "Poste de médecin itinérant assurant des remplacements et des activités de médecine curative et préventive en province Sud.",
+  "disambiguatingDescription": "Poste de médecin itinérant assurant des remplacements et des activités de médecine curative et préventive au sein de la DPASS de la province Sud.",
   "identifier": "26-1484",
   "image": null,
   "mainEntityOfPage": null,
@@ -51,7 +51,7 @@
   "@context": "https://schema.org",
   "@type": "JobPosting",
   "applicantLocationRequirements": {
-    "@type": "WorkLocationConnection",
+    "@type": "Place",
     "name": "Hôtel de province",
     "address": {
       "@type": "PostalAddress",
@@ -71,32 +71,32 @@
   "datePosted": "2026-10-09",
   "directApply": false,
   "educationRequirements": {
-    "credentialCategory": "Diplôme de médecin ou de spécialiste",
+    "credentialCategory": "Diplôme de médecin ou de spécialiste en médecine générale ou d'urgence",
     "competencyRequired": [
       "Titulaire d'un diplôme de médecin ou de spécialiste en médecine générale ou d'urgence",
       "Titulaire d'un diplôme d'épidémiologie et/ou de santé publique",
       "Connaissances de la charte d'Ottawa"
     ]
   },
-  "eligibilityToWorkRequirement": null,
+  "eligibilityToWorkRequirement": "Durée de résidence exigée pour le recrutement sur titre inférieure à 3 ans",
   "employerOverview": "Rattachée au pôle développement et épanouissement de la personne, la direction de l'action sanitaire et sociale de la province Sud (DPASS) exerce son action sur l'ensemble du territoire provincial, au sein des services centraux, des unités provinciales d'action sanitaire et sociale (UPASS), des centres médico-sociaux (CMS) et des autres sites excentrés.",
   "employmentType": "FULL_TIME",
   "employmentUnit": {
     "@type": "OrganizationalUnit",
-    "name": "Province Sud",
-    "url": "https://www.province-sud.nc",
+    "name": "Direction Provinciale de l'Action Sanitaire et Sociale",
+    "url": null,
     "logo": null
   },
   "estimatedSalary": null,
   "experienceInPlaceOfEducation": null,
-  "experienceRequirements": "Une expérience en poste isolé serait utile.",
+  "experienceRequirements": "Une capacité d'aide médicale urgente ou une expérience en poste isolé serait utile",
   "hiringOrganization": {
     "@type": "Organization",
     "name": "Province Sud",
     "url": "https://www.province-sud.nc"
   },
   "incentiveCompensation": null,
-  "industry": "Santé",
+  "industry": "Santé publique",
   "jobBenefits": "Lors des remplacements en brousse, un logement provincial sera mis à disposition.",
   "jobDuration": null,
   "jobImmediateStart": false,
@@ -116,20 +116,19 @@
   "jobLocationType": null,
   "jobStartDate": "2027-05-01",
   "occupationalCategory": [
-    "Santé publique soins",
-    "Politique de santé publique"
+    "Santé publique soins"
   ],
   "physicalRequirement": null,
-  "qualifications": "Titulaire du permis de conduire B",
+  "qualifications": "Permis de conduire B",
   "relevantOccupation": {
     "@type": "Occupation",
-    "name": "Médecin"
+    "name": "Médecin du travail"
   },
   "responsibilities": [
     "Assurer les remplacements des médecins dans les CMS de la province Sud, en particulier ceux situés en brousse et qui assurent les urgences médicales 24h/24 (La Foa, Bourail, Thio, Yaté, Île des Pins)",
     "Assurer la médecine curative, y compris les urgences avec des périodes d'astreintes",
     "Assurer la médecine préventive, notamment l'activité de protection maternelle et infantile, la médecine scolaire et la contraception",
-    "Participer et, le cas échéant, mener des programmes de santé publique et des projets impliquant plusieurs partenaires",
+    "Participer et, le cas échéant, de mener des programmes de santé publique et des projets impliquant plusieurs partenaires",
     "Proposer des actions de prévention en lien avec les pathologies prédominantes et les problématiques de santé publique rencontrées",
     "Formuler des propositions d'actions visant à améliorer la prise en charge des patients"
   ],
@@ -142,8 +141,8 @@
     "Capacité à mener des projets de santé communautaire",
     "Connaissances en obstétrique",
     "Connaissances en pédiatrie",
-    "Connaissances en santé publique (PMI, médecine scolaire, contraception-IVG, dépistage et traitement des IST)",
-    "Notions du logiciel de gestion de données médicales ASCLEPIOS",
+    "Connaissances en santé publique (PMI, médecine scolaire, contraception-IVG dépistage et traitement des IST, etc.)",
+    "Notions du logiciel de gestion de données médicales (ASCLEPIOS)",
     "Capacités relationnelles et d'accueil",
     "Motivation professionnelle",
     "Capacités d'entreprendre et d'innover",
@@ -164,8 +163,8 @@
   "direction": "PROVINCE SUD",
   "direction_source": "source",
   "employeur_source": "source",
-  "famille_respnc": "Politique de santé publique",
+  "famille_respnc": "Travail",
   "famille_source": "respnc",
-  "famille_score": 0.869,
-  "dossier": "politique-de-sante-publique"
+  "famille_score": 0.743,
+  "dossier": "travail"
 }
