@@ -15,8 +15,13 @@
     "informationsLibres": [
       {
         "@type": "PropertyValue",
-        "name": "Caractéristiques particulières de l'emploi",
-        "value": null
+        "name": "Poste à pourvoir",
+        "value": "Susceptible d'être vacant"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Modification de la date de clôture",
+        "value": "Initialement prévue le 18/12/2026"
       },
       {
         "@type": "PropertyValue",
@@ -102,7 +107,7 @@
     "Ingénierie juridique"
   ],
   "physicalRequirement": null,
-  "qualifications": "Permis B souhaité",
+  "qualifications": "Permis B souhaité.",
   "relevantOccupation": {
     "@type": "Occupation",
     "name": "Chargé d'études juridiques"
@@ -140,7 +145,7 @@
   "specialCommitments": null,
   "title": "Juriste",
   "totalJobOpenings": 1,
-  "validThrough": "2026-12-18",
+  "validThrough": "2027-01-08",
   "workHours": null,
   "champs_open_data": 8,
   "employeur_sigle": "PVN",
