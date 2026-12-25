@@ -1,0 +1,144 @@
+{
+  "additionalType": {
+    "corpsDomaine": "ACDP-Grille rémunération 1-Sans diplôme",
+    "direction": "",
+    "uniteOrganisationnelle": "Cantine Municipale de Waho",
+    "nbAgentsEncadres": 0,
+    "superieurHierarchique": null,
+    "placeOrganigramme": null,
+    "relationsFonctionnelles": [],
+    "informationsLibres": [
+      {
+        "@type": "PropertyValue",
+        "name": "Caractéristiques particulières de l'emploi",
+        "value": "Ecole publique du Village de Waho. Travail pendant le temps scolaire et vacances à prendre pendant les vacances scolaires."
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Statut du poste",
+        "value": "Poste susceptible d'être vacant"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Fiche d'emploi générique RESPNC",
+        "value": "https://drhfpnc.gouv.nc/sites/default/files/atoms/files/12954714.PDF"
+      }
+    ]
+  },
+  "alternateName": null,
+  "description": "L'aide cantinière participe, sous la responsabilité de la hiérarchie, aux activités de production de restauration collective, au respect des normes d'hygiène et de sécurité en vigueur, aux missions de réception et de distribution des repas, à l'entretien des locaux et matériels de restauration.",
+  "disambiguatingDescription": null,
+  "identifier": "26-1940",
+  "image": null,
+  "mainEntityOfPage": null,
+  "name": "2 Aides-cantinières",
+  "owner": {
+    "@type": "Organization",
+    "name": "Commune de Yaté"
+  },
+  "potentialAction": null,
+  "sameAs": null,
+  "subjectOf": null,
+  "url": null,
+  "@context": "https://schema.org",
+  "@type": "JobPosting",
+  "applicantLocationRequirements": null,
+  "applicationContact": {
+    "@type": "ContactPoint",
+    "telephone": "46.17.01",
+    "email": "s.g@mairie-yate.nc"
+  },
+  "baseSalary": null,
+  "datePosted": "2026-12-25",
+  "directApply": false,
+  "educationRequirements": {
+    "credentialCategory": "BEP assistance sanitaire et social ou diplôme équivalent",
+    "competencyRequired": [
+      "Idéalement être titulaire du BEP assistance sanitaire et social ou diplôme équivalent dans le domaine"
+    ]
+  },
+  "eligibilityToWorkRequirement": null,
+  "employerOverview": null,
+  "employmentType": "FULL_TIME",
+  "employmentUnit": {
+    "@type": "Organization",
+    "name": "Commune de Yaté",
+    "url": null,
+    "logo": null
+  },
+  "estimatedSalary": null,
+  "experienceInPlaceOfEducation": null,
+  "experienceRequirements": "Au minimum 6 mois d'expérience sur un poste équivalent",
+  "hiringOrganization": {
+    "@type": "Organization",
+    "name": "Commune de Yaté"
+  },
+  "incentiveCompensation": null,
+  "industry": "Restauration collective",
+  "jobBenefits": null,
+  "jobDuration": null,
+  "jobImmediateStart": false,
+  "jobLocation": {
+    "@type": "Place",
+    "name": "Cantine Municipale de Waho",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Village de Waho",
+      "addressLocality": "Yaté",
+      "addressRegion": "Province Sud",
+      "addressCountry": "NC",
+      "province": "province Sud",
+      "postalCode": "98834"
+    }
+  },
+  "jobLocationType": null,
+  "jobStartDate": "2027-02-15",
+  "occupationalCategory": [
+    "Restauration collective / hôtellerie"
+  ],
+  "physicalRequirement": null,
+  "qualifications": null,
+  "relevantOccupation": {
+    "@type": "Occupation",
+    "name": "Aide cuisinier"
+  },
+  "responsibilities": [
+    "Assistance à la production de préparations culinaires",
+    "Maintenance et hygiène des locaux et matériels",
+    "Dégagement des matières premières de leurs conditionnements (boîtes, sachets...)",
+    "Réception des produits et stockage",
+    "Lavage mécanisé",
+    "Participation aux inventaires de la cuisine"
+  ],
+  "salaryCurrency": "XPF",
+  "securityClearanceRequirement": null,
+  "sensoryRequirement": null,
+  "skills": [
+    "S'adapter devant des situations critiques",
+    "Apprécier un niveau de cuisson",
+    "Choisir et mettre en œuvre les techniques culinaires adaptées",
+    "Discerner les saveurs",
+    "Évaluer l'état de propreté des surfaces",
+    "Choisir et utiliser les matériels appropriés",
+    "Repérer les dysfonctionnements et les signaler au supérieur hiérarchique",
+    "Respect de l'autre, sens de l'écoute",
+    "Prévenance",
+    "Discrétion professionnelle",
+    "Sens du travail en équipe"
+  ],
+  "specialCommitments": null,
+  "title": "2 Aides-cantinières",
+  "totalJobOpenings": 4,
+  "validThrough": "2027-01-15",
+  "workHours": "Temps scolaire",
+  "champs_open_data": 9,
+  "employeur_sigle": "COMMUNE-DE-YATE",
+  "collectivite": "Commune de Yaté",
+  "direction": "",
+  "direction_source": "absente",
+  "employeur_source": "document",
+  "famille_respnc": "Restauration collective / hôtellerie",
+  "famille_source": "respnc",
+  "famille_score": 0.807,
+  "dossier": "restauration-collective-hotellerie"
+}
