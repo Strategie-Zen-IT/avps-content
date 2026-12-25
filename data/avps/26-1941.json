@@ -1,0 +1,144 @@
+{
+  "additionalType": {
+    "corpsDomaine": "ACDP-Grille rémunération 1-Sans diplôme",
+    "direction": "COMMUNE DE YATE",
+    "uniteOrganisationnelle": "Ecole Maternelle de Goro",
+    "nbAgentsEncadres": 0,
+    "superieurHierarchique": null,
+    "placeOrganigramme": null,
+    "relationsFonctionnelles": [
+      "Enseignant"
+    ],
+    "informationsLibres": [
+      {
+        "@type": "PropertyValue",
+        "name": "Caractéristiques particulières de l'emploi",
+        "value": "Ecole publique du Village de Waho et de la tribu de Goro, Travail pendant le temps scolaire et vacances à prendre pendant les vacances scolaires."
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Fiche d'emploi générique RESPNC",
+        "value": "https://drhfpnc.gouv.nc/sites/default/files/atoms/files/12957424.PDF"
+      }
+    ]
+  },
+  "alternateName": "Aide maternelle",
+  "description": "L'aide maternelle assiste le personnel enseignant dans l'accueil, l'animation et l'hygiène des très jeunes enfants dès 2ans et 9mois en école maternelle. Il / elle prépare et met en état de propreté les locaux et les matériels destinés directement aux enfants.",
+  "disambiguatingDescription": "Poste d'aide maternelle susceptible d'être vacant à l'Ecole Maternelle de Goro.",
+  "identifier": "26-1941",
+  "image": null,
+  "mainEntityOfPage": null,
+  "name": "Assistant(e) maternel(le)",
+  "owner": {
+    "@type": "Organization",
+    "name": "Commune de Yaté"
+  },
+  "potentialAction": null,
+  "sameAs": null,
+  "subjectOf": null,
+  "url": null,
+  "@context": "https://schema.org",
+  "@type": "JobPosting",
+  "applicantLocationRequirements": null,
+  "applicationContact": {
+    "@type": "ContactPoint",
+    "telephone": "46.17.01",
+    "email": "s.g@mairie-yate.nc"
+  },
+  "baseSalary": null,
+  "datePosted": "2026-12-25",
+  "directApply": false,
+  "educationRequirements": {
+    "credentialCategory": "BEP assistance sanitaire et social ou diplôme équivalent",
+    "competencyRequired": [
+      "BEP assistance sanitaire et social ou diplôme équivalent dans le domaine"
+    ]
+  },
+  "eligibilityToWorkRequirement": null,
+  "employerOverview": null,
+  "employmentType": "FULL_TIME",
+  "employmentUnit": {
+    "@type": "OrganizationalUnit",
+    "name": "Commune de Yaté",
+    "url": null,
+    "logo": null
+  },
+  "estimatedSalary": null,
+  "experienceInPlaceOfEducation": null,
+  "experienceRequirements": "Au minimum 6 mois d'expérience sur un poste équivalent",
+  "hiringOrganization": {
+    "@type": "Organization",
+    "name": "Commune de Yaté"
+  },
+  "incentiveCompensation": null,
+  "industry": "Service public",
+  "jobBenefits": null,
+  "jobDuration": null,
+  "jobImmediateStart": false,
+  "jobLocation": {
+    "@type": "Place",
+    "name": "Ecole Maternelle de Goro",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Tribu de Goro",
+      "addressLocality": "Yaté",
+      "addressRegion": "Province Sud",
+      "addressCountry": "NC",
+      "province": "province Sud",
+      "postalCode": "98834"
+    }
+  },
+  "jobLocationType": null,
+  "jobStartDate": "2027-02-15",
+  "occupationalCategory": [
+    "Education"
+  ],
+  "physicalRequirement": null,
+  "qualifications": null,
+  "relevantOccupation": {
+    "@type": "Occupation",
+    "name": "AIDE MATERNELLE"
+  },
+  "responsibilities": [
+    "Accueil avec l'enseignant des enfants et des parents ou substituts parentaux",
+    "Aide à l'enfant dans l'acquisition de l'autonomie",
+    "Surveillance de la sécurité et de l'hygiène des enfants et réalisation de petits soins",
+    "Assistance de l'enseignant dans la préparation et/ou l'animation des activités pédagogiques",
+    "Aménagement et entretien des locaux et des matériaux destinés aux enfants"
+  ],
+  "salaryCurrency": "XPF",
+  "securityClearanceRequirement": null,
+  "sensoryRequirement": null,
+  "skills": [
+    "Prendre en compte les différences des enfants en cohérence avec le règlement intérieur",
+    "Porter attention au bien-être des enfants",
+    "Repérer et signaler à l'enseignant les enfants en détresse",
+    "Accompagner l'enfant dans les apprentissages scolaires quotidiens",
+    "Accompagner l'enfant dans l'apprentissage des règles de vie en collectivité (respect d'autrui, de l'environnement, etc.) et de l'hygiène corporelle",
+    "Aider l'enfant dans l'acquisition de l'autonomie (vestimentaire, alimentaire, motrice, etc.)",
+    "Accompagner l'enfant dans le développement affectif et intellectuel et dans l'acquisition des fonctions sensorielles et motrices",
+    "Gérer les conflits entre les enfants",
+    "Préparer des supports pédagogiques selon les consignes de l'enseignant (mise en place et participation aux ateliers)",
+    "Fabriquer des éléments éducatifs simples (décoration, rangement, etc.)",
+    "Participer et/ou animer des activités sous la responsabilité de l'enseignant (mise en place et participation aux ateliers)",
+    "Respect de l'autre, sens de l'écoute",
+    "Prévenance",
+    "Discrétion professionnelle",
+    "Sens du travail en équipe"
+  ],
+  "specialCommitments": null,
+  "title": "Assistant(e) maternel(le)",
+  "totalJobOpenings": 4,
+  "validThrough": "2027-01-15",
+  "workHours": "Travail pendant le temps scolaire",
+  "champs_open_data": 9,
+  "employeur_sigle": "COMMUNE-DE-YATE",
+  "collectivite": "Commune de Yaté",
+  "direction": "COMMUNE DE YATE",
+  "direction_source": "document",
+  "employeur_source": "document",
+  "famille_respnc": "Ateliers et véhicules",
+  "famille_source": "respnc",
+  "famille_score": 0.763,
+  "dossier": "ateliers-et-vehicules"
+}
