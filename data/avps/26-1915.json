@@ -1,0 +1,151 @@
+{
+  "additionalType": {
+    "corpsDomaine": "Sapeur pompier",
+    "direction": "VILLE DU MONT-DORE",
+    "uniteOrganisationnelle": "Centre d'incendie et de secours",
+    "nbAgentsEncadres": 0,
+    "superieurHierarchique": "Chef de corps",
+    "placeOrganigramme": "Placé sous l'autorité du chef de corps et sous la responsabilité du chef de centre",
+    "relationsFonctionnelles": [
+      "Chef de garde",
+      "Sapeurs-pompiers volontaires"
+    ],
+    "informationsLibres": [
+      {
+        "@type": "PropertyValue",
+        "name": "Caractéristiques particulières de l'emploi",
+        "value": "Service en garde 24/48 h avec amplitude variable liée à l'activité opérationnelle ; Exposition à des risques opérationnels importants liés aux missions de sécurité civile ; Travail fréquent en extérieur, quelles que soient les conditions météorologiques ; Emploi soumis à aptitude médicale et physique réglementaire."
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Fiche d'emploi générique RESPNC",
+        "value": "https://drhfpnc.gouv.nc/sites/default/files/atoms/files/12957664.PDF"
+      }
+    ]
+  },
+  "alternateName": "Sapeur-pompier professionnel - équipier - chef d'équipe",
+  "description": "L'agent retenu intervient au sein d'une équipe dans le cadre d'opérations de secours à des personnes, de protection des biens et de l'environnement, de lutte contre les incendies. Il participe également au fonctionnement et à l'entretien du centre d'incendie et de secours.",
+  "disambiguatingDescription": "Recrutement d'un sapeur-pompier professionnel au sein de la Ville du Mont-Dore.",
+  "identifier": "26-1915",
+  "image": null,
+  "mainEntityOfPage": null,
+  "name": "Sapeur(se)-pompier(e) professionel(le)",
+  "owner": {
+    "@type": "Organization",
+    "name": "Ville du Mont-Dore"
+  },
+  "potentialAction": null,
+  "sameAs": null,
+  "subjectOf": null,
+  "url": null,
+  "@context": "https://schema.org",
+  "@type": "JobPosting",
+  "applicantLocationRequirements": null,
+  "applicationContact": {
+    "@type": "ContactPoint",
+    "telephone": "43.68.04",
+    "email": "cis@ville-montdore.nc"
+  },
+  "baseSalary": null,
+  "datePosted": "2026-12-25",
+  "directApply": false,
+  "educationRequirements": {
+    "credentialCategory": "Titulaire des unités de valeur de formation initiale d'équipier",
+    "competencyRequired": [
+      "Maîtrise des gestes de secours et techniques de base en intervention",
+      "Connaissance des procédures opérationnelles de secours à personnes, de lutte contre l'incendie et de protection des biens et de l'environnement",
+      "Connaissances des radiocommunications opérationnelles",
+      "Connaissances des plans d'intervention et des matériels de secours",
+      "Connaissance des équipements de protection individuelle et des matériels de sauvetage et d'extinction",
+      "Connaissances de la réglementation (guides nationaux de références, règlement opérationnel, règlement intérieur...)",
+      "Compréhension de l'organisation des secours, de la chaîne de commandement et des services associés aux secours"
+    ]
+  },
+  "eligibilityToWorkRequirement": null,
+  "employerOverview": null,
+  "employmentType": "FULL_TIME",
+  "employmentUnit": {
+    "@type": "Organization",
+    "name": "Ville du Mont-Dore",
+    "url": null,
+    "logo": null
+  },
+  "estimatedSalary": null,
+  "experienceInPlaceOfEducation": null,
+  "experienceRequirements": null,
+  "hiringOrganization": {
+    "@type": "Organization",
+    "name": "Ville du Mont-Dore"
+  },
+  "incentiveCompensation": null,
+  "industry": "Service public",
+  "jobBenefits": null,
+  "jobDuration": null,
+  "jobImmediateStart": true,
+  "jobLocation": {
+    "@type": "Place",
+    "name": "Centre d'incendie et de secours",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "4468 avenue des deux baies Boulari",
+      "addressLocality": "Mont-Dore",
+      "addressRegion": "Province Sud",
+      "addressCountry": "NC",
+      "province": "province Sud",
+      "postalCode": "98809"
+    }
+  },
+  "jobLocationType": null,
+  "jobStartDate": "Immédiatement",
+  "occupationalCategory": [
+    "Incendie et secours"
+  ],
+  "physicalRequirement": "Emploi soumis à aptitude médicale et physique réglementaire",
+  "qualifications": "Titulaire des unités de valeur de formation initiale d'équipier",
+  "relevantOccupation": {
+    "@type": "Occupation",
+    "name": "Equipier"
+  },
+  "responsibilities": [
+    "L'agent participe aux opérations de secours à personnes, de protection des biens, d'intervention de secours et de l'environnement, ainsi qu'à la lutte contre les incendies, y compris dans le cadre de la gestion des catastrophes naturelles",
+    "Il assure ou participe au standard et à l'accueil du Centre d'Incendie et de Secours",
+    "Il contribue au fonctionnement et à l'entretien du centre d'Incendie et de Secours",
+    "Il participe à l'encadrement des sapeurs-pompiers volontaires"
+  ],
+  "salaryCurrency": null,
+  "securityClearanceRequirement": null,
+  "sensoryRequirement": null,
+  "skills": [
+    "Appliquer les consignes de sécurité individuelles et collectives en intervention",
+    "Assurer la prise en charge des victimes dans le respect de leur intégrité physique",
+    "Adopter une attitude rassurante envers les victimes et le public",
+    "Mettre en place un balisage et assurer la protection du périmètre d'intervention",
+    "Réaliser les bilans de secouriste",
+    "Mettre en œuvre les matériels de secours à personnes",
+    "Évoluer en milieux dangereux, difficile ou dégradé",
+    "Réaliser les techniques de désincarcération lors d'interventions de secours routiers",
+    "Participer aux reconditionnements du matériel et des engins",
+    "Rendre compte de son action au responsable hiérarchique ou opérationnel",
+    "Qualités relationnelles et sens du travail en équipe",
+    "Rigueur, sens de l'organisation et respect des procédures",
+    "Maîtrise de soi dans les situations difficiles et dégradées",
+    "Disponibilité et engagement opérationnel",
+    "Sens aigu de la discipline et du service public",
+    "Respect du devoir de réserve, de discrétion et du secret professionnel"
+  ],
+  "specialCommitments": "Service en garde 24/48 h",
+  "title": "Sapeur(se)-pompier(e) professionel(le)",
+  "totalJobOpenings": 1,
+  "validThrough": "2027-01-15",
+  "workHours": "Service en garde 24/48 h avec amplitude variable",
+  "champs_open_data": 7,
+  "employeur_sigle": "VILLE-DU-MONT-DORE",
+  "collectivite": "Ville du Mont-Dore",
+  "direction": "VILLE DU MONT-DORE",
+  "direction_source": "source",
+  "employeur_source": "source",
+  "famille_respnc": "Incendie et secours",
+  "famille_source": "respnc",
+  "famille_score": 1.0,
+  "dossier": "incendie-et-secours"
+}
