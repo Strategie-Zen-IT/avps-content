@@ -1,0 +1,161 @@
+{
+  "additionalType": {
+    "corpsDomaine": "ACDP-Grille rémunération 2-Diplôme niveau V",
+    "direction": "VILLE DU MONT-DORE",
+    "uniteOrganisationnelle": "Service de la vie scolaire",
+    "nbAgentsEncadres": 0,
+    "superieurHierarchique": "Cheffe de service de la vie scolaire",
+    "placeOrganigramme": null,
+    "relationsFonctionnelles": [
+      "Directeur d'établissement scolaire",
+      "Enseignants",
+      "Personnels de service",
+      "Équipe enseignante"
+    ],
+    "informationsLibres": [
+      {
+        "@type": "PropertyValue",
+        "name": "Catégorie",
+        "value": "Catégorie C"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Caractéristiques particulières de l'emploi",
+        "value": "Mobilité au sein des structures municipales, Pénibilité de l'emploi (station debout prolongée et port de charges lourdes), Port d'une tenue de travail obligatoire (fournie par le service), Les congés annuels ne seront accordés que pendant les vacances scolaires, Manipulation de détergents et de déchets courants, Effectuer des travaux de jardinage, Tri et évacuation des petits déchets"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Fiche d'emploi générique RESPNC",
+        "value": "https://drhfpnc.gouv.nc/sites/default/files/atoms/files/12955394.PDF"
+      }
+    ]
+  },
+  "alternateName": "Agent d'entretien et aide-maternelle",
+  "description": "Placé sous l'autorité de la cheffe de service de la vie scolaire de la direction administrative, l'agent retenu sera affecté au service de la vie scolaire et mis à disposition de chaque directeur d'établissement scolaire de la Ville. En fonction des nécessités de service, l'agent polyvalent itinérant peut être amené à effectuer les missions de personnel de service mais aussi des missions d'aide maternelle et à travailler au sein de l'ensemble des établissements scolaires de la Ville.",
+  "disambiguatingDescription": null,
+  "identifier": "26-1920",
+  "image": null,
+  "mainEntityOfPage": null,
+  "name": "1 agent polyvalent itinérant à temps plein",
+  "owner": {
+    "@type": "Organization",
+    "name": "Ville du Mont-Dore"
+  },
+  "potentialAction": null,
+  "sameAs": null,
+  "subjectOf": null,
+  "url": null,
+  "@context": "https://schema.org",
+  "@type": "JobPosting",
+  "applicantLocationRequirements": null,
+  "applicationContact": {
+    "@type": "ContactPoint",
+    "telephone": "43.72.20",
+    "email": "scolaire@ville-montdore.nc"
+  },
+  "baseSalary": null,
+  "datePosted": "2026-12-25",
+  "directApply": false,
+  "educationRequirements": {
+    "credentialCategory": "CAP de Petite Enfance",
+    "competencyRequired": [
+      "Gestes et postures de la manutention",
+      "Règles de sécurité et d'hygiène des locaux",
+      "Notions de respect de l'environnement",
+      "Règlement intérieur de l'école et procédures internes"
+    ]
+  },
+  "eligibilityToWorkRequirement": null,
+  "employerOverview": null,
+  "employmentType": "FULL_TIME",
+  "employmentUnit": {
+    "@type": "OrganizationalUnit",
+    "name": "Service de la Vie Scolaire",
+    "url": null,
+    "logo": null
+  },
+  "estimatedSalary": null,
+  "experienceInPlaceOfEducation": null,
+  "experienceRequirements": "Expérience professionnelle au sein d'un établissement scolaire souhaitée",
+  "hiringOrganization": {
+    "@type": "Organization",
+    "name": "Ville du Mont-Dore"
+  },
+  "incentiveCompensation": null,
+  "industry": "Service public",
+  "jobBenefits": null,
+  "jobDuration": null,
+  "jobImmediateStart": false,
+  "jobLocation": {
+    "@type": "Place",
+    "name": "Établissements scolaires de la commune",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": null,
+      "addressLocality": "Mont-Dore",
+      "addressRegion": "Province Sud",
+      "addressCountry": "NC",
+      "province": "province Sud",
+      "postalCode": "98809"
+    }
+  },
+  "jobLocationType": null,
+  "jobStartDate": "2027-02-01",
+  "occupationalCategory": [
+    "Education",
+    "Entretien, surveillance et logistique"
+  ],
+  "physicalRequirement": "Aptitude à la station debout prolongée et au port de charges supérieures à 7kg",
+  "qualifications": "Permis B et véhicule exigés",
+  "relevantOccupation": {
+    "@type": "Occupation",
+    "name": "agent polyvalent"
+  },
+  "responsibilities": [
+    "Assurer l'aération, l'entretien et le nettoyage de tous les locaux et mobiliers scolaires suivant les instructions et planning du Directeur de l'établissement scolaire",
+    "Effectuer l'entretien des toilettes, des cours de récréation, des jardins et des alentours immédiats de l'établissement",
+    "Aider à l'accueil des enfants et à leur surveillance, sous la responsabilité d'un enseignant",
+    "Apporter leur concours aux enseignants dans les tâches matérielles (rangement des classes, installation des dortoirs...)",
+    "Assurer certaines tâches matérielles communes à toute l'école (préparation et distribution du goûter, préparation du matériel entrant dans le cadre des activités pédagogiques, confection et entretien du matériel scolaire...)",
+    "Assurer les soins corporels d'hygiène des jeunes enfants",
+    "Accompagner les enfants à la sieste",
+    "Participer à la vie de l'école en partenariat avec les autres personnels de service et l'équipe enseignante affectés au sein de l'établissement, (accompagner les élèves lors de sorties scolaires...)",
+    "Assurer le lavage du linge et de la vaisselle du goûter",
+    "Ouvrir les locaux et veiller à la fermeture des portes et fenêtres avant de quitter l'établissement, ainsi que la mise en fonction de l'alarme"
+  ],
+  "salaryCurrency": null,
+  "securityClearanceRequirement": null,
+  "sensoryRequirement": null,
+  "skills": [
+    "Sens du travail en équipe obligatoire, respect impératif des horaires et de la hiérarchie",
+    "Appliquer les règles de sécurité et d'hygiène en vigueur",
+    "Organiser méthodiquement le travail en fonction du planning et des consignes données",
+    "Faire preuve d'esprit d'initiative",
+    "Aptitude à travailler au contact des enfants (patience et écoute)",
+    "Prendre en compte les différences des enfants en cohérence avec le règlement intérieur",
+    "Porter attention au bien-être des enfants",
+    "Repérer et signaler à l'enseignant les enfants en détresse",
+    "Accompagner l'enfant dans les apprentissages scolaires quotidiens",
+    "Accompagner l'enfant dans l'apprentissage des règles de vie en collectivité (respect d'autrui, de l'environnement, etc.) et de l'hygiène corporelle",
+    "Aider l'enfant dans l'acquisition de l'autonomie (vestimentaire, alimentaire, motrice, etc.)",
+    "Gérer les conflits entre les enfants",
+    "Qualités relationnelles, patience, rigueur et disponibilité exigées",
+    "Discrétion professionnelle et tenue convenable exigées",
+    "Bonne élocution"
+  ],
+  "specialCommitments": null,
+  "title": "1 agent polyvalent itinérant à temps plein",
+  "totalJobOpenings": 4,
+  "validThrough": "2027-01-15",
+  "workHours": "Temps plein",
+  "champs_open_data": 9,
+  "employeur_sigle": "VILLE-DU-MONT-DORE",
+  "collectivite": "Ville du Mont-Dore",
+  "direction": "VILLE DU MONT-DORE",
+  "direction_source": "source",
+  "employeur_source": "source",
+  "famille_respnc": "Patrimoine bâti",
+  "famille_source": "respnc",
+  "famille_score": 0.791,
+  "dossier": "patrimoine-bati"
+}
