@@ -1,0 +1,226 @@
+{
+  "additionalType": {
+    "corpsDomaine": "Cadre de santé",
+    "direction": "CENTRE HOSPITALIER TERRITORIAL \"GASTON BOURRET\"",
+    "uniteOrganisationnelle": "Secteur Chirurgie-Anesthésie",
+    "nbAgentsEncadres": 0,
+    "superieurHierarchique": null,
+    "placeOrganigramme": null,
+    "relationsFonctionnelles": [
+      "DRH",
+      "DCS",
+      "Equipes médicales",
+      "Chirurgiens",
+      "Anesthésistes",
+      "Cadres et équipes de bloc"
+    ],
+    "informationsLibres": [
+      {
+        "@type": "PropertyValue",
+        "name": "Durée de résidence exigée pour le recrutement sur titre",
+        "value": "au moins égale à 10 ans"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Périmètre d'activité",
+        "value": "Environ 290 ETP rémunérés de personnel paramédical, 105 lits d'hospitalisation conventionnelle et 15 lits de chirurgie ambulatoire"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Conditions d'exercice",
+        "value": "Disponibilité adaptée aux contraintes des activités chirurgicales et à la continuité du service public"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Service RH de la collectivité",
+        "value": "Direction des Ressources Humaines / Cellule recrutement"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Adresse de dépôt du dossier",
+        "value": "Direction des Ressources Humaines - Cellule recrutement - Médipôle Koutio"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Adresse postale",
+        "value": "BP J5-98849 - Nouméa cedex"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Courriel de la collectivité",
+        "value": "kelly.miloud@cht.nc"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Fiche d'emploi générique RESPNC",
+        "value": "https://drhfpnc.gouv.nc/sites/default/files/atoms/files/12952036.PDF"
+      }
+    ]
+  },
+  "alternateName": null,
+  "description": "Le cadre supérieur de santé coordonne les organisations paramédicales du secteur Chirurgie-Anesthésie, comprenant les services de chirurgie (orthopédique, neurochirurgie, viscérale, vasculaire et polyvalente), la chirurgie ambulatoire, les blocs opératoires central et interventionnel ainsi que les consultations associées. Sa mission consiste à piloter la performance, la qualité et la sécurité des soins, à fédérer les équipes d'encadrement, à optimiser les ressources et à accompagner les transformations médico-chirurgicales de l'établissement.",
+  "disambiguatingDescription": null,
+  "identifier": "26-1937",
+  "image": null,
+  "mainEntityOfPage": null,
+  "name": "Cadre supérieur de santé - secteur chirurgie-anethésiste",
+  "owner": {
+    "@type": "Organization",
+    "name": "Centre hospitalier territorial \"Gaston Bourret\""
+  },
+  "potentialAction": null,
+  "sameAs": null,
+  "subjectOf": null,
+  "url": null,
+  "@context": "https://schema.org",
+  "@type": "JobPosting",
+  "applicantLocationRequirements": {
+    "@type": "Schedule",
+    "name": "Médipôle Koutio",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Médipôle Koutio",
+      "addressLocality": "Dumbéa",
+      "addressRegion": "Province Sud",
+      "addressCountry": "NC",
+      "province": "province Sud"
+    }
+  },
+  "applicationContact": {
+    "@type": "ContactPoint",
+    "telephone": "20.86.51",
+    "email": "myriam.beaumont@cht.nc"
+  },
+  "baseSalary": null,
+  "datePosted": "2026-12-25",
+  "directApply": false,
+  "educationRequirements": {
+    "credentialCategory": "Master 2",
+    "competencyRequired": [
+      "Diplôme de cadre de santé",
+      "Master 2 en management en santé",
+      "Vision transversale des organisations hospitalières",
+      "Maîtrise des enjeux médico-économiques",
+      "Pilotage de la performance et conduite de projets complexes",
+      "Connaissance des activités chirurgicales, anesthésiques, des blocs et de l'ambulatoire",
+      "Maîtrise de la GPEC, de la qualité, de la gestion des risques et des interfaces médico-soignantes"
+    ]
+  },
+  "eligibilityToWorkRequirement": "Durée de résidence exigée pour le recrutement sur titre : au moins égale à 10 ans",
+  "employerOverview": "Le Centre Hospitalier Territorial Gaston Bourret (CHT) est l'établissement de santé de référence en Nouvelle-Calédonie, situé au Médipôle Koutio.",
+  "employmentType": "FULL_TIME",
+  "employmentUnit": {
+    "@type": "Organization",
+    "name": "Centre Hospitalier Territorial",
+    "url": null,
+    "logo": null
+  },
+  "estimatedSalary": null,
+  "experienceInPlaceOfEducation": null,
+  "experienceRequirements": "Aux cadres supérieurs de santé expérimentés, disposant d'une expérience confirmée en management et coordination des organisations de soins. Ou aux cadres de santé souhaitant évoluer vers des fonctions de cadre supérieur, justifiant d'au moins 5 années d'expérience managériale, y compris en qualité de faisant fonction, et d'une expérience managériale dans au moins deux services de soins différents, idéalement au sein de pôles distincts.",
+  "hiringOrganization": {
+    "@type": "Organization",
+    "name": "Centre hospitalier territorial \"Gaston Bourret\""
+  },
+  "incentiveCompensation": null,
+  "industry": "Santé publique",
+  "jobBenefits": "Reprise de l'ancienneté possible selon la réglementation en vigueur. Grilles indiciaires de la fonction publique de Nouvelle-Calédonie. Prise en charge du billet aller uniquement.",
+  "jobDuration": null,
+  "jobImmediateStart": false,
+  "jobLocation": {
+    "@type": "Place",
+    "name": "Médipôle Koutio",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Médipôle Koutio",
+      "addressLocality": "Dumbéa",
+      "addressRegion": "Province Sud",
+      "addressCountry": "NC",
+      "province": "province Sud",
+      "postalCode": "98835"
+    }
+  },
+  "jobLocationType": null,
+  "jobStartDate": "2027-02-01",
+  "occupationalCategory": [
+    "Santé publique soins"
+  ],
+  "physicalRequirement": null,
+  "qualifications": "Diplôme de cadre de santé, Master 2 en management en santé",
+  "relevantOccupation": {
+    "@type": "Occupation",
+    "name": "Cadre de santé"
+  },
+  "responsibilities": [
+    "Assurer la continuité et la qualité des soins paramédicaux, en collaboration avec les équipes médicales",
+    "Organiser la prise en charge centrée sur le patient, optimiser les moyens disponibles et accompagner son équipe",
+    "Décliner les orientations du projet d'établissement et du projet médico-soignant dans le secteur",
+    "Piloter les organisations et les capacités de prise en charge, notamment les lits d'hospitalisation conventionnelle et les 15 lits de chirurgie ambulatoire",
+    "Définir, analyser et partager les indicateurs d'activité, de qualité, de sécurité et d'efficience",
+    "Contribuer aux arbitrages médico-économiques, à l'optimisation des moyens et à la préparation des projets d'équipement",
+    "Organiser et animer le conseil de bloc, en collaboration avec ses responsables et membres",
+    "Accompagner l'amélioration de la programmation opératoire et de la coordination entre chirurgiens, anesthésistes, cadres et équipes de bloc",
+    "Suivre les indicateurs pertinents : utilisation des salles, démarrages, annulations, rotations, débordements, qualité et sécurité",
+    "Analyser les écarts, prioriser les mesures correctrices et évaluer leur efficacité",
+    "Accompagner les projets médico-chirurgicaux de développement de l'ambulatoire",
+    "Optimiser les parcours préopératoires et postopératoires et les interfaces entre consultations, blocs et unités",
+    "Suivre les indicateurs de flux, de qualité, de délais et d'expérience patient",
+    "Fédérer, accompagner et animer les cadres de proximité du secteur",
+    "Développer une culture commune de coopération, d'autonomie, de responsabilité et de management participatif",
+    "Soutenir les cadres dans les situations complexes, les arbitrages, les projets et la conduite des transformations",
+    "Contribuer au développement de leurs compétences managériales et à la préparation de la relève",
+    "Piloter l'analyse des besoins en effectifs et compétences sur un périmètre d'environ 290 ETP",
+    "Développer une GPEC ciblée sur les métiers spécialisés IBO, IBODE et IADE",
+    "Construire les priorités de formation, soutenir les parcours qualifiants et accompagner les évolutions professionnelles",
+    "Veiller à l'adéquation entre charge de travail, compétences disponibles, continuité des soins et conditions d'exercice",
+    "Participer à la réorganisation de la DCS selon une logique de filières et de périmètres clarifiés",
+    "Accompagner les changements d'organisation liés au projet d'établissement et aux projets médico-chirurgicaux",
+    "Associer les cadres, équipes et partenaires médicaux à l'analyse des impacts, à la construction des solutions et à leur évaluation",
+    "Renforcer les coopérations entre chirurgie, anesthésie, consultations, hospitalisation, ambulatoire et fonctions support",
+    "Décliner la politique institutionnelle de qualité et sécurité des soins",
+    "Accompagner les analyses d'événements indésirables, les retours d'expérience et le suivi des plans d'action",
+    "Contribuer à l'évaluation des pratiques, aux démarches de certification et à l'amélioration continue",
+    "Participer au collectif des cadres supérieurs de la DCS et aux projets transversaux",
+    "Produire un reporting régulier et argumenté : activité, ressources, indicateurs, risques, décisions et points d'arbitrage",
+    "Contribuer au rapport d'activité et aux réflexions sur les métiers, les organisations et les parcours de soins"
+  ],
+  "salaryCurrency": "XPF",
+  "securityClearanceRequirement": null,
+  "sensoryRequirement": null,
+  "skills": [
+    "Leadership fédérateur",
+    "Management participatif",
+    "Accompagnement des cadres",
+    "Gestion des situations complexes",
+    "Conduite du changement",
+    "Sens du service public",
+    "Éthique",
+    "Discrétion",
+    "Loyauté institutionnelle",
+    "Rigueur",
+    "Discernement",
+    "Anticipation",
+    "Réactivité",
+    "Esprit d'initiative",
+    "Écoute",
+    "Coopération",
+    "Capacité de synthèse",
+    "Autonomie décisionnelle",
+    "Capacité à rendre compte"
+  ],
+  "specialCommitments": null,
+  "title": "Cadre supérieur de santé - secteur chirurgie-anethésiste",
+  "totalJobOpenings": 4,
+  "validThrough": "2027-01-15",
+  "workHours": "Disponibilité adaptée aux contraintes des activités chirurgicales",
+  "champs_open_data": 13,
+  "employeur_sigle": "CHT",
+  "collectivite": "Centre hospitalier territorial \"Gaston Bourret\"",
+  "direction": "CENTRE HOSPITALIER TERRITORIAL \"GASTON BOURRET\"",
+  "direction_source": "source",
+  "employeur_source": "source",
+  "famille_respnc": "Santé publique soins",
+  "famille_source": "respnc",
+  "famille_score": 1.0,
+  "dossier": "sante-publique-soins"
+}
