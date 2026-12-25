@@ -1,0 +1,186 @@
+{
+  "additionalType": {
+    "corpsDomaine": "Sage femme",
+    "direction": "CENTRE HOSPITALIER TERRITORIAL \"GASTON BOURRET\"",
+    "uniteOrganisationnelle": null,
+    "nbAgentsEncadres": 0,
+    "superieurHierarchique": "Cadre Sage-femme supérieur de santé du CHT",
+    "placeOrganigramme": null,
+    "relationsFonctionnelles": [
+      "Familles",
+      "Différents partenaires"
+    ],
+    "informationsLibres": [
+      {
+        "@type": "PropertyValue",
+        "name": "Durée de résidence exigée pour le recrutement sur titre",
+        "value": "Inférieure à 3 ans"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Statut",
+        "value": "Statut particulier des personnels paramédicaux de la Nouvelle-Calédonie"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Postes à pourvoir",
+        "value": "Susceptible d'être vacant"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Service RH de la collectivité",
+        "value": "Direction des Ressources Humaines / Cellule recrutement"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Adresse de dépôt du dossier",
+        "value": "Direction des Ressources Humaines - Cellule recrutement - Médipôle Koutio"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Adresse postale",
+        "value": "BP J5-98849 - Nouméa cedex"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Courriel de la collectivité",
+        "value": "kelly.miloud@cht.nc"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Fiche d'emploi générique RESPNC",
+        "value": "https://drhfpnc.gouv.nc/sites/default/files/atoms/files/12952074.PDF"
+      }
+    ]
+  },
+  "alternateName": null,
+  "description": "La sage-femme accompagne la femme ou le couple avant, pendant et après la naissance, diagnostique et pratique le suivi de la grossesse, l'accouchement et les soins postnataux, le suivi et les soins du nouveau-né, tant sur le plan médical que psychologique et social.",
+  "disambiguatingDescription": null,
+  "identifier": "26-1934",
+  "image": null,
+  "mainEntityOfPage": "https://teamtailor.com",
+  "name": "Sage-femme en gynécologie-obstétrique",
+  "owner": {
+    "@type": "Organization",
+    "name": "Centre hospitalier territorial \"Gaston Bourret\""
+  },
+  "potentialAction": null,
+  "sameAs": null,
+  "subjectOf": null,
+  "url": null,
+  "@context": "https://schema.org",
+  "@type": "JobPosting",
+  "applicantLocationRequirements": {
+    "@type": "Place",
+    "name": "Médipôle Koutio",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": null,
+      "addressLocality": "Dumbéa",
+      "addressRegion": "Province Sud",
+      "addressCountry": "NC",
+      "province": "province Sud"
+    }
+  },
+  "applicationContact": {
+    "@type": "ContactPoint",
+    "telephone": "20.80.00",
+    "email": "celine.meriadec@cht.nc"
+  },
+  "baseSalary": null,
+  "datePosted": "2026-12-25",
+  "directApply": false,
+  "educationRequirements": {
+    "credentialCategory": "Diplôme d'Etat Sage-femme",
+    "competencyRequired": [
+      "Diagnostic, surveillance de la grossesse, surveillance du travail, accouchement et pratique des soins postnataux chez la mère et le nouveau-né",
+      "Compétences requises en échographie obstétricale",
+      "Préparation et accompagnement à la parentalité",
+      "Entretien prénatal précoce",
+      "Diagnostic anténatal",
+      "Assistance médicale à la procréation",
+      "Rééducation périnéale",
+      "Orthogénie"
+    ]
+  },
+  "eligibilityToWorkRequirement": null,
+  "employerOverview": "Le Centre Hospitalier Territorial Gaston-Bourret est l'établissement de santé de référence en Nouvelle-Calédonie.",
+  "employmentType": "FULL_TIME",
+  "employmentUnit": {
+    "@type": "Organization",
+    "name": "Centre Hospitalier Territorial",
+    "url": null,
+    "logo": null
+  },
+  "estimatedSalary": null,
+  "experienceInPlaceOfEducation": false,
+  "experienceRequirements": "Expérience requise de 2 ans minimum en maternité de niveau 3",
+  "hiringOrganization": {
+    "@type": "Organization",
+    "name": "Centre hospitalier territorial \"Gaston Bourret\""
+  },
+  "incentiveCompensation": "Primes spécifiques (nuit, week-end...)",
+  "industry": "Santé publique soins",
+  "jobBenefits": "Grilles de la santé de Nouvelle Calédonie",
+  "jobDuration": null,
+  "jobImmediateStart": false,
+  "jobLocation": {
+    "@type": "Place",
+    "name": "Médipôle Koutio",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": null,
+      "addressLocality": "Dumbéa",
+      "addressRegion": "Province Sud",
+      "addressCountry": "NC",
+      "province": "province Sud",
+      "postalCode": "98835"
+    }
+  },
+  "jobLocationType": null,
+  "jobStartDate": null,
+  "occupationalCategory": [
+    "Santé publique soins"
+  ],
+  "physicalRequirement": null,
+  "qualifications": "Diplôme d'Etat Sage-femme",
+  "relevantOccupation": {
+    "@type": "Occupation",
+    "name": "Sage-femme"
+  },
+  "responsibilities": [
+    "Diagnostiquer, pratiquer le suivi de la grossesse, dépister et surveiller les grossesses à risques",
+    "Suivre le travail, pratiquer l'accouchement normal et les soins postnatals",
+    "Assurer le suivi et les soins du nouveau-né après la naissance",
+    "Favoriser les actions de prévention, d'information et d'éducation afin de promouvoir la protection et la promotion des femmes enceintes",
+    "Assurer des consultations de gynécologie préventive auprès des femmes en bonne santé (dépistage, information, sexualité, violences)",
+    "Assurer des consultations de contraception, d'orthogénie et de promotion en santé sexuelle",
+    "Favoriser sur le plan médical, psychologique et social l'accompagnement des femmes et du couple avant, pendant et après la naissance",
+    "Exercer de manière polyvalente sur l'ensemble des unités (bloc obstétrical, grossesses à hauts risques, suites de naissance et consultations)"
+  ],
+  "salaryCurrency": "XPF",
+  "securityClearanceRequirement": null,
+  "sensoryRequirement": null,
+  "skills": [
+    "Sens de la communication",
+    "Contact avec les familles",
+    "Sens des priorités",
+    "Organisation",
+    "Sens des responsabilités"
+  ],
+  "specialCommitments": "Travail en horaires adaptés à l'activité du service (week-ends, nuit, jours fériés et chômé)",
+  "title": "Sage-femme en gynécologie-obstétrique",
+  "totalJobOpenings": 1,
+  "validThrough": "2027-01-15",
+  "workHours": "Horaires adaptés (week-ends, nuit, jours fériés et chômé)",
+  "champs_open_data": 12,
+  "employeur_sigle": "CHT",
+  "collectivite": "Centre hospitalier territorial \"Gaston Bourret\"",
+  "direction": "CENTRE HOSPITALIER TERRITORIAL \"GASTON BOURRET\"",
+  "direction_source": "source",
+  "employeur_source": "source",
+  "famille_respnc": "Santé publique soins",
+  "famille_source": "respnc",
+  "famille_score": 1.0,
+  "dossier": "sante-publique-soins"
+}
