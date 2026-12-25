@@ -1,0 +1,172 @@
+{
+  "additionalType": {
+    "corpsDomaine": "ACDP-Grille rémunération 1-Sans diplôme",
+    "direction": "",
+    "uniteOrganisationnelle": "Service Enseignement (SENS)",
+    "nbAgentsEncadres": 0,
+    "superieurHierarchique": "Responsable du Service Enseignement (SENS)",
+    "placeOrganigramme": "Placé sous l’autorité du Maire et du Secrétaire général, rattaché au Responsable du Service Enseignement (SENS) et sous la responsabilité fonctionnelle du directeur ou de la directrice d’école",
+    "relationsFonctionnelles": [
+      "Maire",
+      "Secrétaire général",
+      "Responsable du Service Enseignement (SENS)",
+      "Directeur ou directrice d’école"
+    ],
+    "informationsLibres": [
+      {
+        "@type": "PropertyValue",
+        "name": "Durée de résidence exigée pour le recrutement sur titre",
+        "value": "au moins égale à 10 ans"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Caractéristiques de l'emploi",
+        "value": "Temps complet réparti entre la restauration scolaire et l’entretien des locaux ; horaires susceptibles d’être décalés par rapport au temps scolaire (entretien avant ou après la classe) ; Port d’une tenue de travail et des équipements de protection fournis ; station debout prolongée, port de charges, manipulation de produits d’entretien ; Affectation possible dans les différentes écoles de la commune selon les nécessités de service ; Recrutement subordonné à un bulletin n° 2 du casier judiciaire compatible avec des fonctions auprès de mineurs et à un certificat médical d’aptitude."
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Fiche d'emploi générique RESPNC",
+        "value": "https://drhfpnc.gouv.nc/sites/default/files/atoms/files/12954714.PDF"
+      }
+    ]
+  },
+  "alternateName": "Aide-cantinier(ère) et technicien(ne) de surface",
+  "description": "L'agent assure le service de restauration scolaire et l'entretien des locaux de l'école de Koné. Le poste est à temps complet, réparti entre la restauration scolaire et l'entretien des locaux, avec des horaires susceptibles d'être décalés par rapport au temps scolaire.",
+  "disambiguatingDescription": "Poste d'aide-cantinier(ère) et technicien(ne) de surface à temps complet à pourvoir à la Mairie de Koné pour la rentrée scolaire de février 2027.",
+  "identifier": "26-1933",
+  "image": null,
+  "mainEntityOfPage": null,
+  "name": "Aide-cantiner(e) et technicien(ne) de surface à temps complet",
+  "owner": {
+    "@type": "Organization",
+    "name": "Commune de Koné"
+  },
+  "potentialAction": null,
+  "sameAs": null,
+  "subjectOf": null,
+  "url": null,
+  "@context": "https://schema.org",
+  "@type": "JobPosting",
+  "applicantLocationRequirements": {
+    "@type": "LandmarksOrHistoricalBuildings",
+    "name": "Mairie de KONE",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "154 rue Pierre CHIVOT",
+      "addressLocality": "Koné",
+      "addressRegion": "Province Nord",
+      "addressCountry": "NC",
+      "province": "province Nord"
+    }
+  },
+  "applicationContact": {
+    "@type": "ContactPoint",
+    "telephone": "47.22.06",
+    "email": "cgorohouna@koohne.nc"
+  },
+  "baseSalary": null,
+  "datePosted": "2026-12-25",
+  "directApply": false,
+  "educationRequirements": {
+    "credentialCategory": "Aucun diplôme exigé",
+    "competencyRequired": [
+      "Règles d’hygiène alimentaire (méthode HACCP, chaîne du froid, traçabilité)",
+      "Règles d’hygiène et de sécurité des locaux",
+      "Procédures de nettoyage et de désinfection, dosage des produits",
+      "Gestes et postures",
+      "Formation aux premiers secours (PSC1 ou équivalent) souhaitée"
+    ]
+  },
+  "eligibilityToWorkRequirement": "Durée de résidence exigée pour le recrutement sur titre : au moins égale à 10 ans",
+  "employerOverview": "La Mairie de Koné recrute pour son Service Enseignement (SENS) un aide-cantinier(ère) et technicien(ne) de surface pour l'école de Koné.",
+  "employmentType": "FULL_TIME",
+  "employmentUnit": {
+    "@type": "OrganizationalUnit",
+    "name": "Service Enseignement (SENS)",
+    "url": null,
+    "logo": null
+  },
+  "estimatedSalary": null,
+  "experienceInPlaceOfEducation": true,
+  "experienceRequirements": "Aucune expérience minimale spécifiée, mais une formation en hygiène alimentaire ou premiers secours est un atout.",
+  "hiringOrganization": {
+    "@type": "Organization",
+    "name": "Commune de Koné"
+  },
+  "incentiveCompensation": null,
+  "industry": "Service public",
+  "jobBenefits": "Port d’une tenue de travail et des équipements de protection fournis",
+  "jobDuration": null,
+  "jobImmediateStart": false,
+  "jobLocation": {
+    "@type": "Place",
+    "name": "école de Koné",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": null,
+      "addressLocality": "Koné",
+      "addressRegion": "Province Nord",
+      "addressCountry": "NC",
+      "province": "province Nord",
+      "postalCode": "98860"
+    }
+  },
+  "jobLocationType": null,
+  "jobStartDate": "2027-02-01",
+  "occupationalCategory": [
+    "Restauration collective / hôtellerie",
+    "Entretien, surveillance et logistique"
+  ],
+  "physicalRequirement": "Station debout prolongée, port de charges, manipulation de produits d’entretien",
+  "qualifications": "Permis B souhaité",
+  "relevantOccupation": {
+    "@type": "Occupation",
+    "name": "Aide cuisinier"
+  },
+  "responsibilities": [
+    "Réceptionner et contrôler les repas (températures, quantités, traçabilité)",
+    "Préparer la salle de restauration (mise en place, pointage des effectifs)",
+    "Assurer le service des repas et aider les enfants pendant le repas",
+    "Veiller au respect des régimes particuliers et des allergies signalés",
+    "Surveiller les enfants pendant le temps de cantine",
+    "Nettoyer et désinfecter la salle, le mobilier, la vaisselle et les équipements après chaque service",
+    "Nettoyer et désinfecter les classes, sanitaires, bureaux et espaces communs",
+    "Approvisionner les sanitaires (savon, papier, essuie-mains)",
+    "Trier et évacuer les déchets, vider les corbeilles",
+    "Entretenir la cour et les abords immédiats de l’école (ramassage, ratissage, désherbage, arrosage)",
+    "Entretenir le matériel, suivre le stock de produits et signaler les besoins",
+    "Signaler les dégradations et dysfonctionnements à la direction de l’école et au service",
+    "Participer à la surveillance des élèves (cour, entrées et sorties)",
+    "Remplacer un agent absent dans une autre école de la commune"
+  ],
+  "salaryCurrency": null,
+  "securityClearanceRequirement": "Recrutement subordonné à un bulletin n° 2 du casier judiciaire compatible avec des fonctions auprès de mineurs",
+  "sensoryRequirement": null,
+  "skills": [
+    "Utiliser les produits et le matériel d’entretien selon leurs fiches techniques",
+    "Organiser son travail selon un planning",
+    "Encadrer les enfants avec calme pendant le repas",
+    "Rendre compte et signaler les anomalies",
+    "Rigueur et sens de l’organisation",
+    "Bienveillance envers les enfants",
+    "Autonomie et esprit d’initiative",
+    "Sens du travail en équipe",
+    "Ponctualité, respect des horaires et de la hiérarchie",
+    "Discrétion professionnelle"
+  ],
+  "specialCommitments": null,
+  "title": "Aide-cantiner(e) et technicien(ne) de surface à temps complet",
+  "totalJobOpenings": 4,
+  "validThrough": "2027-01-15",
+  "workHours": "Temps complet",
+  "champs_open_data": 9,
+  "employeur_sigle": "COMMUNE-DE-KONE",
+  "collectivite": "Commune de Koné",
+  "direction": "",
+  "direction_source": "absente",
+  "employeur_source": "document",
+  "famille_respnc": "Restauration collective / hôtellerie",
+  "famille_source": "respnc",
+  "famille_score": 0.748,
+  "dossier": "restauration-collective-hotellerie"
+}
