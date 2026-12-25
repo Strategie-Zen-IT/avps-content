@@ -1,0 +1,176 @@
+{
+  "additionalType": {
+    "corpsDomaine": "Ingénieur",
+    "direction": "UNIVERSITE DE NOUVELLE-CALEDONIE",
+    "uniteOrganisationnelle": "Pôle Applications et plateformes web",
+    "nbAgentsEncadres": 0,
+    "superieurHierarchique": null,
+    "placeOrganigramme": null,
+    "relationsFonctionnelles": [
+      "Équipes de la DNSI",
+      "Services métiers"
+    ],
+    "informationsLibres": [
+      {
+        "@type": "PropertyValue",
+        "name": "Statut du poste",
+        "value": "Fonctionnaire État : Ingénieur(e) d'études / Fonctionnaire NC : Ingénieur(e) 1er ou 2ème grade informatique / Poste ouvert aux contractuels, CDD"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Caractéristiques particulières de l'emploi",
+        "value": "Possibilités de travail en horaires décalés, de façon programmée et exceptionnelles ; Selon certaines conditions, l'UNC offre la possibilité de télétravailler jusqu'à 1,5 jours par semaine."
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Fiche d'emploi générique RESPNC",
+        "value": "https://drhfpnc.gouv.nc/sites/default/files/atoms/files/12955314.PDF"
+      }
+    ]
+  },
+  "alternateName": "Ingénieur d'études en ingénierie logicielle",
+  "description": "L'Université de la Nouvelle-Calédonie recrute un ingénieur ou une ingénieure d'études en développement d'applications et de plateformes web pour renforcer son pôle Applications et plateformes web au sein de la Direction du numérique et des systèmes d'information (DNSI). Au sein d'une équipe de 3 développeurs, la personne recrutée maintient et fait évoluer les applications de gestion et les plateformes web de l'université, en réponse aux besoins des services.",
+  "disambiguatingDescription": "Poste d'ingénieur d'études en développement d'applications et plateformes Web à l'Université de la Nouvelle-Calédonie, ouvert aux fonctionnaires et contractuels.",
+  "identifier": "26-1945",
+  "image": null,
+  "mainEntityOfPage": null,
+  "name": "Ingénieur d'études en développement d'applications et plateformes Web",
+  "owner": {
+    "@type": "Organization",
+    "name": "Université de Nouvelle-Calédonie"
+  },
+  "potentialAction": null,
+  "sameAs": null,
+  "subjectOf": null,
+  "url": null,
+  "@context": "https://schema.org",
+  "@type": "JobPosting",
+  "applicantLocationRequirements": {
+    "@type": "Place",
+    "name": "Campus de Nouville",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Campus de Nouville",
+      "addressLocality": "Nouméa",
+      "addressRegion": "Province Sud",
+      "addressCountry": "NC",
+      "province": "province Sud"
+    }
+  },
+  "applicationContact": {
+    "@type": "ContactPoint",
+    "telephone": null,
+    "email": "recrutement@unc.nc"
+  },
+  "baseSalary": null,
+  "datePosted": "2026-12-25",
+  "directApply": false,
+  "educationRequirements": {
+    "credentialCategory": "Bac+3",
+    "competencyRequired": [
+      "Maîtrise du développement PHP",
+      "Solides connaissances en administration et maintenance de plateformes web",
+      "Expérience de l'administration technique et de la maintenance de Moodle",
+      "Bonne connaissance de Drupal",
+      "Connaissances opérationnelles en Java et dans l'environnement Spring",
+      "Maîtrise des principes du génie logiciel : conception, modélisation, gestion de versions, tests et maintenance",
+      "Connaissance des bases de données relationnelles Oracle et/ou PostgreSQL",
+      "Maîtrise du SQL et connaissance du PL/SQL",
+      "Maîtrise des principes d'intégration et de déploiement continus",
+      "Pratique de GitLab CI/CD et connaissance des environnements Kubernetes",
+      "Connaissance des architectures web, de la sécurité applicative et des pratiques DevSecOps"
+    ]
+  },
+  "eligibilityToWorkRequirement": null,
+  "employerOverview": "L'Université de la Nouvelle-Calédonie est un établissement pluridisciplinaire qui répond notamment aux besoins de formation et de recherche propres à la Nouvelle-Calédonie. L'UNC en chiffres, c'est 250 personnels, 3 800 étudiants, 3 départements de formation, 1 IAE, 1 IUT, 1 INSPE, 1 pôle Formation continue et alternance, 3 équipes de recherche, 2 UMR, 1 école doctorale.",
+  "employmentType": "FULL_TIME",
+  "employmentUnit": {
+    "@type": "OrganizationalUnit",
+    "name": "Université de la Nouvelle-Calédonie",
+    "url": null,
+    "logo": null
+  },
+  "estimatedSalary": null,
+  "experienceInPlaceOfEducation": null,
+  "experienceRequirements": "Expérience professionnelle d'au moins 3 ans.",
+  "hiringOrganization": {
+    "@type": "Organization",
+    "name": "Université de Nouvelle-Calédonie"
+  },
+  "incentiveCompensation": null,
+  "industry": "Education",
+  "jobBenefits": "Possibilité de télétravailler jusqu'à 1,5 jours par semaine.",
+  "jobDuration": null,
+  "jobImmediateStart": false,
+  "jobLocation": {
+    "@type": "Place",
+    "name": "Campus de Nouville",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Campus de Nouville",
+      "addressLocality": "Nouméa",
+      "addressRegion": "Province Sud",
+      "addressCountry": "NC",
+      "province": "province Sud",
+      "postalCode": "98800"
+    }
+  },
+  "jobLocationType": null,
+  "jobStartDate": "2027-03-01",
+  "occupationalCategory": [
+    "Système d'information"
+  ],
+  "physicalRequirement": null,
+  "qualifications": null,
+  "relevantOccupation": {
+    "@type": "Occupation",
+    "name": "Concepteur / développeur"
+  },
+  "responsibilities": [
+    "Recueillir et analyser les besoins des services, étudier et proposer des solutions pérennes répondant à une expression de besoin",
+    "Assurer l'administration technique, la maintenance et l'évolution des plateformes web et pédagogiques, notamment Moodle",
+    "Assurer le rôle de référent PHP : reprise, développement et maintenance des applications, tests, qualité du code et appui technique aux collègues",
+    "Piloter les prestations externalisées de maintenance et d'évolution des plateformes web, notamment sous Drupal",
+    "Participer au développement, à l'intégration, au paramétrage et à la maintenance des applications de gestion, notamment dans l'environnement du PGI Cocktail",
+    "Organiser et mettre en œuvre les déploiements, notamment via GitLab CI/CD et Kubernetes, en coordination avec les équipes internes et les partenaires",
+    "Contribuer à l'administration des serveurs applicatifs et des bases de données",
+    "Suivre les vulnérabilités et les correctifs ; intégrer les contrôles de sécurité aux développements et aux déploiements",
+    "Accompagner les utilisateurs : paramétrage, assistance, résolution des incidents, appui aux tests et formation",
+    "Réaliser des extractions de données, des états et des indicateurs en lien avec les services gestionnaires",
+    "Rédiger et actualiser la documentation technique et fonctionnelle et les procédures d'exploitation"
+  ],
+  "salaryCurrency": null,
+  "securityClearanceRequirement": null,
+  "sensoryRequirement": null,
+  "skills": [
+    "Comprendre les processus et les règles métiers, formaliser les besoins et proposer des solutions adaptées aux contraintes des services",
+    "Conduire un projet, coordonner des intervenants internes et externes, évaluer les prestations et rendre compte de l'avancement",
+    "Diagnostiquer des incidents, organiser les tests et appliquer les bonnes pratiques de qualité, de sécurité, d'ergonomie et d'accessibilité",
+    "Rédiger une documentation claire et communiquer avec des interlocuteurs techniques comme avec les services utilisateurs",
+    "Capacité à se former rapidement, à s'approprier un environnement applicatif diversifié et à développer son autonomie",
+    "Aptitude à s'intégrer à l'équipe, à coopérer et à partager les connaissances",
+    "Curiosité technique et intérêt marqué pour les applications de gestion et les processus métiers",
+    "Rigueur",
+    "Sens de l'organisation",
+    "Réactivité",
+    "Esprit d'initiative",
+    "Qualités d'écoute et de communication",
+    "Sens du service",
+    "Attention aux besoins des utilisateurs"
+  ],
+  "specialCommitments": null,
+  "title": "Ingénieur d'études en développement d'applications et plateformes Web",
+  "totalJobOpenings": 4,
+  "validThrough": "2027-01-15",
+  "workHours": "Possibilités de travail en horaires décalés",
+  "champs_open_data": 9,
+  "employeur_sigle": "UNC",
+  "collectivite": "Université de Nouvelle-Calédonie",
+  "direction": "UNIVERSITE DE NOUVELLE-CALEDONIE",
+  "direction_source": "source",
+  "employeur_source": "source",
+  "famille_respnc": "Système d'information",
+  "famille_source": "respnc",
+  "famille_score": 1.0,
+  "dossier": "systeme-d-information"
+}
