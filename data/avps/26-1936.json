@@ -1,0 +1,175 @@
+{
+  "additionalType": {
+    "corpsDomaine": "Attaché",
+    "direction": "CENTRE HOSPITALIER TERRITORIAL \"GASTON BOURRET\"",
+    "uniteOrganisationnelle": "Service relations patient\tle",
+    "nbAgentsEncadres": 0,
+    "superieurHierarchique": "Directrice Adjointe de la Qualit\t et de la Patient\tle",
+    "placeOrganigramme": null,
+    "relationsFonctionnelles": [
+      "Assistantes sociales",
+      "Repr\tsentants des usagers",
+      "Associations",
+      "Services de soins",
+      "Agents d'accueil",
+      "Assistante administrative"
+    ],
+    "informationsLibres": [
+      {
+        "@type": "PropertyValue",
+        "name": "Dur\te de r\tsidence exig\te pour le recrutement sur titre",
+        "value": null
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Service RH de la collectivité",
+        "value": "Direction des Ressources Humaines / Cellule recrutement"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Adresse de dépôt du dossier",
+        "value": "Direction des Ressources Humaines - Cellule recrutement - Médipôle Koutio"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Adresse postale",
+        "value": "BP J5-98849 - Nouméa cedex"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Courriel de la collectivité",
+        "value": "kelly.miloud@cht.nc"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Fiche d'emploi générique RESPNC",
+        "value": "https://drhfpnc.gouv.nc/sites/default/files/atoms/files/12952024.PDF"
+      }
+    ]
+  },
+  "alternateName": null,
+  "description": "Le chef du service adjoint relations patient\tle est le relais entre le chef de service et l’\tquipe dans son p\trim\ttre de responsabilit\t mais \tgalement en transversalit\t dans le cadre des missions qui lui sont confi\tes. Il est en charge de l’organisation et de la coordination des assistantes sociales, des repr\tsentants des usagers, des relations avec les associations et de la mise en œuvre de la Charte Romain JACOB. Il collabore \u0000 toutes les missions du service patient\tle de mani\tre transversale et remplace le chef de service en cas d’absence.",
+  "disambiguatingDescription": null,
+  "identifier": "26-1936",
+  "image": null,
+  "mainEntityOfPage": null,
+  "name": "Chef de service adjoint - service relations patientèle",
+  "owner": {
+    "@type": "Organization",
+    "name": "Centre hospitalier territorial \"Gaston Bourret\""
+  },
+  "potentialAction": null,
+  "sameAs": null,
+  "subjectOf": null,
+  "url": null,
+  "@context": "https://schema.org",
+  "@type": "JobPosting",
+  "applicantLocationRequirements": null,
+  "applicationContact": {
+    "@type": "ContactPoint",
+    "telephone": "20.80.19",
+    "email": "geraldine.danigo@cht.nc"
+  },
+  "baseSalary": null,
+  "datePosted": "2026-12-25",
+  "directApply": false,
+  "educationRequirements": {
+    "credentialCategory": "Bac+3 ou \tquivalent (Niveau 6)",
+    "competencyRequired": [
+      "Connaissance de la r\tglementation sociale, des institutions et du r\tseau de partenaires",
+      "Connaissance de l’organisation et du fonctionnement interne d’un \ttablissement hospitalier"
+    ]
+  },
+  "eligibilityToWorkRequirement": null,
+  "employerOverview": "Le Centre Hospitalier Territorial Gaston Bourret est l'\ttablissement de sant\t de r\tf\trence en Nouvelle-Cal\tdonie, situ\t au M\tdip\tle Koutio.",
+  "employmentType": "FULL_TIME",
+  "employmentUnit": {
+    "@type": "Organization",
+    "name": "Centre Hospitalier Territorial",
+    "url": null,
+    "logo": null
+  },
+  "estimatedSalary": null,
+  "experienceInPlaceOfEducation": null,
+  "experienceRequirements": "Une exp\trience sur un poste similaire serait un plus.",
+  "hiringOrganization": {
+    "@type": "Organization",
+    "name": "Centre hospitalier territorial \"Gaston Bourret\""
+  },
+  "incentiveCompensation": "Prime statutaire pour les fonctionnaires",
+  "industry": "Sant\t publique",
+  "jobBenefits": "Grilles indiciaires de la fonction publique de Nouvelle-Cal\tdonie (cadre de l'administration g\tn\trale)",
+  "jobDuration": null,
+  "jobImmediateStart": true,
+  "jobLocation": {
+    "@type": "Place",
+    "name": "M\tdip\tle Koutio",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "M\tdip\tle Koutio",
+      "addressLocality": "Dumbéa",
+      "addressRegion": "Province Sud",
+      "addressCountry": "NC",
+      "province": "province Sud",
+      "postalCode": "98835"
+    }
+  },
+  "jobLocationType": null,
+  "jobStartDate": "Imm\tdiatement",
+  "occupationalCategory": [
+    "Administration générale",
+    "Action sociale"
+  ],
+  "physicalRequirement": null,
+  "qualifications": null,
+  "relevantOccupation": {
+    "@type": "Occupation",
+    "name": "Agent des services hospitaliers"
+  },
+  "responsibilities": [
+    "Piloter l’activit\t du service social",
+    "Fournir une expertise sociale \u0000 tous les acteurs hospitaliers en lien avec la patient\tle et l’usager",
+    "Concevoir et mettre en œuvre le projet de service social",
+    "Repr\tsenter le CHT aupr\u0000s des partenaires ext\trieurs au CHT : associations, institutions publiques",
+    "Etablir et entretenir une relation de confiance avec les usagers et les intervenants associatifs ou institutionnels dans l’\ttablissement (accueil, informations, conseils, r\tclamations si besoin)",
+    "Recueillir les besoins et proposer des axes de r\tponse aux attentes des usagers et mettre en œuvre les actions d\ttermin\tes",
+    "Impulser une dynamique au sein de l’\ttablissement qui permette de faire converger les usagers, les associations et les services de soins",
+    "Impulser une collaboration accrue avec les associations dans l’\ttablissement (dons, interventions, partenariat, projets, \tv\tnements)",
+    "Organiser l’instance de la CDU",
+    "Porter la culture du patient partenaire en lien avec le projet d’\ttablissement",
+    "Faire vivre la Charte Romain JACOB au sein de l’\ttablissement en coordonnant les projets",
+    "Participer \u0000 toute activit\t ou projet transversal du service",
+    "Remplacer le chef de service en cas d’absence",
+    "Repr\tsenter le service aupr\u0000s des diff\trents interlocuteurs du CHT mais aussi des partenaires externes et usagers",
+    "Accompagner le chef de service dans sa conduite du changement",
+    "Manager l’\tquipe des agents d’accueil en cas d’absence du responsable de l’accueil",
+    "Manager l’agent d’accueil du service et l’assistante administrative en cas d’absence du chef de service",
+    "Participer au circuit d’information, de d\tcision et d’arbitrage et d\tfendre les int\tr\tts du service vis-\u0000-vis de la hi\trarchie ou d’autres fonctions"
+  ],
+  "salaryCurrency": "XPF",
+  "securityClearanceRequirement": null,
+  "sensoryRequirement": null,
+  "skills": [
+    "Autonomie",
+    "Adaptabilit\t",
+    "Rigueur",
+    "Secret professionnel",
+    "Capacit\ts relationnelles",
+    "Capacit\ts r\tdactionnelles"
+  ],
+  "specialCommitments": null,
+  "title": "Chef de service adjoint - service relations patientèle",
+  "totalJobOpenings": 1,
+  "validThrough": "2027-01-15",
+  "workHours": "Horaires administratifs : 7h30-11h30 / 12h15-16h00 du lundi au vendredi",
+  "champs_open_data": 11,
+  "employeur_sigle": "CHT",
+  "collectivite": "Centre hospitalier territorial \"Gaston Bourret\"",
+  "direction": "CENTRE HOSPITALIER TERRITORIAL \"GASTON BOURRET\"",
+  "direction_source": "source",
+  "employeur_source": "source",
+  "famille_respnc": "Santé publique soins",
+  "famille_source": "respnc",
+  "famille_score": 0.814,
+  "dossier": "sante-publique-soins"
+}
