@@ -1,0 +1,159 @@
+{
+  "additionalType": {
+    "corpsDomaine": "ACDP-Grille rémunération 2-Diplôme niveau V",
+    "direction": "SERVICE TECHNIQUE",
+    "uniteOrganisationnelle": "Service École et entretien",
+    "nbAgentsEncadres": 0,
+    "superieurHierarchique": "Responsable du service scolaire et entretien",
+    "placeOrganigramme": "Sous l'autorité du responsable du service scolaire et entretien, et sous la responsabilité fonctionnelle de la Directrice d'école et de l'enseignant",
+    "relationsFonctionnelles": [
+      "Directrice d'école",
+      "Enseignant",
+      "Maire",
+      "Secrétaire Général",
+      "Directeur des Services Technique"
+    ],
+    "informationsLibres": [
+      {
+        "@type": "PropertyValue",
+        "name": "Durée de résidence exigée pour le recrutement sur titre",
+        "value": null
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Conditions réglementaires",
+        "value": "Jouir de ses droits civiques, casier judiciaire (bulletin n°2) vierge, et satisfaire aux conditions d'accès à l'emploi en Nouvelle-Calédonie."
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Fiche d'emploi générique RESPNC",
+        "value": "https://drhfpnc.gouv.nc/sites/default/files/atoms/files/12952026.PDF"
+      }
+    ]
+  },
+  "alternateName": null,
+  "description": "Sous l'autorité du responsable du service scolaire et entretien, et sous la responsabilité fonctionnelle de la Directrice d'école et de l'enseignant, l'agent est chargé d'assister le personnel enseignant pour l'accueil, l'animation et l'hygiène des très jeunes enfants.",
+  "disambiguatingDescription": null,
+  "identifier": "26-1919",
+  "image": null,
+  "mainEntityOfPage": null,
+  "name": "2 Aides-maternelles - service Ecole et entretien",
+  "owner": {
+    "@type": "Organization",
+    "name": "Commune de Poum"
+  },
+  "potentialAction": null,
+  "sameAs": null,
+  "subjectOf": null,
+  "url": null,
+  "@context": "https://schema.org",
+  "@type": "JobPosting",
+  "applicantLocationRequirements": null,
+  "applicationContact": {
+    "@type": "ContactPoint",
+    "telephone": "47.61.85",
+    "email": "sg@mairie-poum.nc"
+  },
+  "baseSalary": null,
+  "datePosted": "2026-12-25",
+  "directApply": false,
+  "educationRequirements": {
+    "credentialCategory": "CAP petite enfance",
+    "competencyRequired": [
+      "Connaissance des besoins de l'enfant à partir de 2 ans et 9 mois",
+      "Maîtrise des règles d'hygiène et de sécurité en collectivité"
+    ]
+  },
+  "eligibilityToWorkRequirement": null,
+  "employerOverview": null,
+  "employmentType": "TEMPORARY",
+  "employmentUnit": {
+    "@type": "OrganizationalUnit",
+    "name": "MAIRIE DE POUM",
+    "url": null,
+    "logo": null
+  },
+  "estimatedSalary": null,
+  "experienceInPlaceOfEducation": true,
+  "experienceRequirements": "Expérience et autonomie sur un poste similaire exigées à défaut de diplôme.",
+  "hiringOrganization": {
+    "@type": "Organization",
+    "name": "Commune de Poum"
+  },
+  "incentiveCompensation": null,
+  "industry": "Service public",
+  "jobBenefits": null,
+  "jobDuration": null,
+  "jobImmediateStart": true,
+  "jobLocation": {
+    "@type": "Place",
+    "name": "écoles maternelles de Tiabet et d'Arama",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Lotissement municipal",
+      "addressLocality": "Poum",
+      "addressRegion": "Province Nord",
+      "addressCountry": "NC",
+      "province": "province Nord",
+      "postalCode": "98826"
+    }
+  },
+  "jobLocationType": null,
+  "jobStartDate": "Dès que possible",
+  "occupationalCategory": [
+    "Education",
+    "Animation"
+  ],
+  "physicalRequirement": null,
+  "qualifications": "CAP petite enfance",
+  "relevantOccupation": {
+    "@type": "Occupation",
+    "name": "Aide Maternelle"
+  },
+  "responsibilities": [
+    "Accueil et accompagnement : Accueillir les enfants et les parents, et aider l'enfant dans l'apprentissage des gestes de la vie quotidienne et l'acquisition de l'autonomie (habillage, propreté, repas)",
+    "Soutien pédagogique : assister l'enseignant dans la préparation matérielle et l'animation des activités éducatives et ludiques",
+    "Hygiène et soins : Assurer les soins corporels d'hygiène des jeunes enfants et veiller à leur sécurité et leur bien-être (y compris lors de la sieste)",
+    "Entretien des locaux : Préparer, nettoyer et remettre en état de propreté les salles de classe, dortoirs, sanitaires et le matériel servant directement aux enfants",
+    "Temps périscolaires : Participer à l'encadrement des enfants durant la restauration scolaire et la garderie, le cas échéant"
+  ],
+  "salaryCurrency": "XPF",
+  "securityClearanceRequirement": null,
+  "sensoryRequirement": null,
+  "skills": [
+    "Patience",
+    "Écoute",
+    "Bienveillance",
+    "Discrétion professionnelle",
+    "Dynamisme",
+    "Aptitude au travail en équipe",
+    "Sens de l'écoute et de l'observation",
+    "Soins quotidiens",
+    "Éveil de l'enfant",
+    "Sécurité et gestion de l'accueil",
+    "Respect de l'autorité et de la hiérarchie",
+    "Sens de l'organisation et de l'initiative",
+    "Rigueur",
+    "Sérieux",
+    "Esprit d'équipe",
+    "Qualités relationnelles",
+    "Grande disponibilité",
+    "Ponctualité",
+    "Sens du service public"
+  ],
+  "specialCommitments": null,
+  "title": "2 Aides-maternelles - service Ecole et entretien",
+  "totalJobOpenings": 2,
+  "validThrough": "2027-01-15",
+  "workHours": null,
+  "champs_open_data": 7,
+  "employeur_sigle": "COMMUNE-DE-POUM",
+  "collectivite": "Commune de Poum",
+  "direction": "SERVICE TECHNIQUE",
+  "direction_source": "document",
+  "employeur_source": "document",
+  "famille_respnc": "Santé publique soins",
+  "famille_source": "respnc",
+  "famille_score": 0.759,
+  "dossier": "sante-publique-soins"
+}
