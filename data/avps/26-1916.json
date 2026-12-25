@@ -1,0 +1,153 @@
+{
+  "additionalType": {
+    "corpsDomaine": "Éducateur des APS",
+    "direction": "PROVINCE NORD",
+    "uniteOrganisationnelle": "Base nautique de Foaè (Foué)",
+    "nbAgentsEncadres": 0,
+    "superieurHierarchique": "Chef de service du service Animation des Équipements (SAE)",
+    "placeOrganigramme": null,
+    "relationsFonctionnelles": [
+      "Service Animation des Équipements (SAE)",
+      "Direction du développement de l’humain et des identités (DDHI)",
+      "Associations d'activités nautiques"
+    ],
+    "informationsLibres": [
+      {
+        "@type": "PropertyValue",
+        "name": "Durée de résidence exigée pour le recrutement sur titre",
+        "value": null
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Fiche d'emploi générique RESPNC",
+        "value": "https://drhfpnc.gouv.nc/sites/default/files/atoms/files/12952088.PDF"
+      }
+    ]
+  },
+  "alternateName": null,
+  "description": "La Base Nautique de Foué est rattachée au service Animation des Équipements (SAE) de la direction du développement de l’humain et des identités (DDHI). La DDHI est une direction opérationnelle de la province Nord qui met en œuvre la politique provinciale en faveur du développement humain dans les secteurs de la condition féminine, des activités culturelles, physiques, sportives et socio-éducatives participant à l’émancipation des individus et l’animation du lien social. Le présent recrutement a pour objectif de maintenir la dynamique engagée au profit notamment des établissements scolaires, ainsi que de développer les activités nautiques dans leur ensemble.",
+  "disambiguatingDescription": null,
+  "identifier": "26-1916",
+  "image": null,
+  "mainEntityOfPage": null,
+  "name": "Educateur sportif spécialisé voile",
+  "owner": {
+    "@type": "Organization",
+    "name": "Province Nord",
+    "url": "https://www.province-nord.nc"
+  },
+  "potentialAction": null,
+  "sameAs": null,
+  "subjectOf": null,
+  "url": "https://www.province-nord.nc/avp",
+  "@context": "https://schema.org",
+  "@type": "JobPosting",
+  "applicantLocationRequirements": null,
+  "applicationContact": {
+    "@type": "ContactPoint",
+    "telephone": "47.72.16",
+    "email": "a.wema@province-nord.nc"
+  },
+  "baseSalary": null,
+  "datePosted": "2026-12-25",
+  "directApply": false,
+  "educationRequirements": {
+    "credentialCategory": "BPJEPS voile exigé (ou diplôme professionnel équivalent)",
+    "competencyRequired": [
+      "Connaissances des réalités socioculturelles des publics rencontrés",
+      "BPJEPS voile exigé (ou diplôme professionnel équivalent)",
+      "Être titulaire de la carte professionnelle de Nouvelle-Calédonie conformément à la loi de pays 2023-7 du 10/07/2023"
+    ]
+  },
+  "eligibilityToWorkRequirement": null,
+  "employerOverview": "La DDHI est une direction opérationnelle de la province Nord qui met en œuvre la politique provinciale en faveur du développement humain dans les secteurs de la condition féminine, des activités culturelles, physiques, sportives et socio-éducatives participant à l’émancipation des individus et l’animation du lien social.",
+  "employmentType": "FULL_TIME",
+  "employmentUnit": {
+    "@type": "OrganizationalUnit",
+    "name": "Province-Nord",
+    "url": "https://www.province-nord.nc",
+    "logo": null
+  },
+  "estimatedSalary": null,
+  "experienceInPlaceOfEducation": null,
+  "experienceRequirements": null,
+  "hiringOrganization": {
+    "@type": "Organization",
+    "name": "Province Nord",
+    "url": "https://www.province-nord.nc"
+  },
+  "incentiveCompensation": null,
+  "industry": "Service public",
+  "jobBenefits": null,
+  "jobDuration": null,
+  "jobImmediateStart": false,
+  "jobLocation": {
+    "@type": "Place",
+    "name": "Base nautique de Foaè (Foué)",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Base nautique de Foaè (Foué)",
+      "addressLocality": "Koné",
+      "addressRegion": "Province Nord",
+      "addressCountry": "NC",
+      "province": "province Nord",
+      "postalCode": "98860"
+    }
+  },
+  "jobLocationType": null,
+  "jobStartDate": "2027-01-08",
+  "occupationalCategory": [
+    "Animation"
+  ],
+  "physicalRequirement": null,
+  "qualifications": "Être titulaire du permis de conduire B",
+  "relevantOccupation": {
+    "@type": "Occupation",
+    "name": "Éducateur jeunesse et sports"
+  },
+  "responsibilities": [
+    "L’encadrement des activités nautiques proposées",
+    "L’accueil et l'encadrement des scolaires et du public",
+    "La sécurité des pratiquants",
+    "L’entretien des bateaux",
+    "L’entretien et la gestion du matériel d’animation pédagogique",
+    "Force de proposition",
+    "La participation à l’entretien journalier de la base nautique",
+    "La participation aux journées spécifiques d’animation",
+    "La possibilité d’être mis à disposition d’associations d’activités nautiques",
+    "Possibilité de mis à disposition d’autres services de la collectivité pour la conduite d’opérations qui relèvent de ses compétences"
+  ],
+  "salaryCurrency": null,
+  "securityClearanceRequirement": null,
+  "sensoryRequirement": null,
+  "skills": [
+    "Maîtrise des logiciels de bureautique (Excel et Word)",
+    "Sens du service public",
+    "Sens de l’organisation",
+    "Autonomie",
+    "Sens du travail en équipe",
+    "Goût des relations humaines",
+    "Respect de la confidentialité",
+    "Capacité d’adaptation à des interlocuteurs variés",
+    "Esprit d’initiative",
+    "Esprit de synthèse",
+    "Capacité à gérer les urgences",
+    "Rigueur",
+    "Très bon relationnel et diplomatie"
+  ],
+  "specialCommitments": "Travail en horaires atypiques, travail le week-end, jours fériés, vacances",
+  "title": "Educateur sportif spécialisé voile",
+  "totalJobOpenings": 4,
+  "validThrough": "2027-01-15",
+  "workHours": "Travail en horaires atypiques, le week-end, jours fériés, vacances",
+  "champs_open_data": 9,
+  "employeur_sigle": "PVN",
+  "collectivite": "Province Nord",
+  "direction": "PROVINCE NORD",
+  "direction_source": "source",
+  "employeur_source": "source",
+  "famille_respnc": "Animation",
+  "famille_source": "respnc",
+  "famille_score": 0.992,
+  "dossier": "animation"
+}
