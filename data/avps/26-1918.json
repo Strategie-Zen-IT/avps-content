@@ -1,0 +1,157 @@
+{
+  "additionalType": {
+    "corpsDomaine": "Rédacteur",
+    "direction": "PROVINCE SUD",
+    "uniteOrganisationnelle": "Service de l'emploi et du logement de Nouméa",
+    "nbAgentsEncadres": 0,
+    "superieurHierarchique": "Responsable du service de l'emploi et du logement de Nouméa",
+    "placeOrganigramme": null,
+    "relationsFonctionnelles": [
+      "Service administratif et financier",
+      "Responsables de service",
+      "Équipes",
+      "Usagers"
+    ],
+    "informationsLibres": [
+      {
+        "@type": "PropertyValue",
+        "name": "Caractéristiques particulières de l'emploi",
+        "value": "Le poste nécessite une polyvalence administrative et une capacité à intervenir sur plusieurs dispositifs et procédures métiers. Il implique des relations régulières avec les responsables du service, les équipes et les usagers."
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Fiche d'emploi générique RESPNC",
+        "value": "https://drhfpnc.gouv.nc/sites/default/files/atoms/files/12957150.PDF"
+      }
+    ]
+  },
+  "alternateName": null,
+  "description": "La direction de l'emploi et du logement de la province Sud (DEL) est chargée de la mise en œuvre de la politique publique en matière d’emploi, de logement et d’insertion de la province Sud.",
+  "disambiguatingDescription": null,
+  "identifier": "26-1918",
+  "image": null,
+  "mainEntityOfPage": null,
+  "name": "Chargé(e) de gestion et de coordination administrative",
+  "owner": {
+    "@type": "Organization",
+    "name": "Province Sud",
+    "url": "https://www.province-sud.nc"
+  },
+  "potentialAction": null,
+  "sameAs": null,
+  "subjectOf": null,
+  "url": "https://www.province-sud.nc/avpweb/app/avis-vacance-de-poste",
+  "@context": "https://schema.org",
+  "@type": "JobPosting",
+  "applicantLocationRequirements": null,
+  "applicationContact": {
+    "@type": "ContactPoint",
+    "telephone": "20.31.80",
+    "email": "olivier.le-carff@province-sud.nc"
+  },
+  "baseSalary": null,
+  "datePosted": "2026-12-25",
+  "directApply": false,
+  "educationRequirements": {
+    "credentialCategory": "Baccalauréat",
+    "competencyRequired": [
+      "Connaissances des dispositifs publics relatifs à l’emploi, et à l’insertion",
+      "Bonnes maitrise des outils bureautiques",
+      "Connaissances des applications métiers BOOST, TEABLE et ALOHA appréciées"
+    ]
+  },
+  "eligibilityToWorkRequirement": null,
+  "employerOverview": "La direction de l'emploi et du logement de la province Sud (DEL) est chargée de la mise en œuvre de la politique publique en matière d’emploi, de logement et d’insertion de la province Sud.",
+  "employmentType": "FULL_TIME",
+  "employmentUnit": {
+    "@type": "OrganizationalUnit",
+    "name": "Province Sud",
+    "url": "https://www.province-sud.nc",
+    "logo": null
+  },
+  "estimatedSalary": null,
+  "experienceInPlaceOfEducation": null,
+  "experienceRequirements": "Titulaire au minimum d’un baccalauréat ou d’une qualification reconnue équivalente",
+  "hiringOrganization": {
+    "@type": "Organization",
+    "name": "Province Sud",
+    "url": "https://www.province-sud.nc"
+  },
+  "incentiveCompensation": null,
+  "industry": "Service public",
+  "jobBenefits": null,
+  "jobDuration": null,
+  "jobImmediateStart": false,
+  "jobLocation": {
+    "@type": "Place",
+    "name": "Direction de l'Emploi et du Logement",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": null,
+      "addressLocality": "Nouméa",
+      "addressRegion": "Province Sud",
+      "addressCountry": "NC",
+      "province": "province Sud",
+      "postalCode": "98800"
+    }
+  },
+  "jobLocationType": null,
+  "jobStartDate": "2027-01-01",
+  "occupationalCategory": [
+    "Administration générale"
+  ],
+  "physicalRequirement": null,
+  "qualifications": "Titulaire du permis B",
+  "relevantOccupation": {
+    "@type": "Occupation",
+    "name": "Assistant administratif"
+  },
+  "responsibilities": [
+    "Contrôler la conformité des pièces justificatives et vérifier que le demandeur remplit les critères d’éligibilité, relancer les conseillers concernant les pièces manquantes et d'en assurer le suivi",
+    "Analyser les critères techniques et préparer les dossiers de la commission",
+    "Fiabiliser les données et les indicateurs hebdomadaires et s’assurer de la cohérence des informations avec l’application métier des conseillers",
+    "Analyser les résultats des mesures et des dispositifs financés pour évaluer leur impact sur l’emploi, contribuer au bilan d’activité",
+    "Classer, d'archiver et d'assurer la traçabilité des dossiers et le suivi des instructions en lien avec le service administratif et financier",
+    "Assurer la coordination administrative des instances, des réunions de bureau, de service, des groupes de travail métiers et assurer le suivi des décisions",
+    "Actualiser les plannings des équipes en lien avec les responsables concernés",
+    "Coordonner les agendas des managers, d'anticiper les échéances et d'organiser les sollicitations internes et externes",
+    "Réaliser des bilans, des enquêtes de satisfaction et rédiger des rapports à la demande des managers",
+    "Organiser la planification des rendez-vous d’accompagnement et contribuer à la régulation des flux de demandes en ligne",
+    "Contrôler et de valider, dans le périmètre de ses habilitations, les dossiers d’inscriptions sur BOOST et d'assurer le suivi des dossiers incomplets et des relances",
+    "Contribuer au traitement administratif des divers dossiers emploi logement pour fluidifier les demandes du service",
+    "Contrôler et de valider les dossiers job d’été lors de la campagne chaque année, en appui des conseillers"
+  ],
+  "salaryCurrency": null,
+  "securityClearanceRequirement": null,
+  "sensoryRequirement": null,
+  "skills": [
+    "Contrôler des dossiers administratifs au regard de critères réglementaires",
+    "Rédiger des compte-rendu, des notes administratives et des supports d’aide à la décision",
+    "Travailler en transversalité avec différents métiers, services et partenaires",
+    "Être en capacités de s’adapter à l'évolution des procédures",
+    "Être en capacités d'exploiter des tableaux de bord et des outils de suivi",
+    "Avoir une aisance à l'oral et à l'écrit",
+    "Rigueur, méthode et sens de l’organisation",
+    "Capacités d’adaptation et de polyvalence",
+    "Travail en équipe et en relais",
+    "Autonomie, prise d’initiative, et capacité d’anticipation",
+    "Discrétion professionnelle et respect de la confidentialité",
+    "Bon relationnel",
+    "Réactivité et aptitude à gérer les priorités"
+  ],
+  "specialCommitments": null,
+  "title": "Chargé(e) de gestion et de coordination administrative",
+  "totalJobOpenings": 4,
+  "validThrough": "2027-01-15",
+  "workHours": null,
+  "champs_open_data": 9,
+  "employeur_sigle": "PVS",
+  "collectivite": "Province Sud",
+  "direction": "PROVINCE SUD",
+  "direction_source": "source",
+  "employeur_source": "source",
+  "famille_respnc": "Administration générale",
+  "famille_source": "respnc",
+  "famille_score": 1.0,
+  "dossier": "administration-generale"
+}
