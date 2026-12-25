@@ -1,0 +1,163 @@
+{
+  "additionalType": {
+    "corpsDomaine": "ACDP-Grille rémunération 2-Diplôme niveau V",
+    "direction": "SERVICE ENSEIGNEMENT (SENS)",
+    "uniteOrganisationnelle": "école de Koné",
+    "nbAgentsEncadres": 0,
+    "superieurHierarchique": "Responsable du Service Enseignement (SENS)",
+    "placeOrganigramme": "Placé sous l'autorité du Maire et du Secrétaire général, rattaché au Responsable du Service Enseignement (SENS) et sous la responsabilité fonctionnelle du directeur ou de la directrice d'école",
+    "relationsFonctionnelles": [
+      "Maire",
+      "Secrétaire général",
+      "Responsable du Service Enseignement (SENS)",
+      "Directeur ou directrice d'école",
+      "Équipe enseignante",
+      "Équipe éducative"
+    ],
+    "informationsLibres": [
+      {
+        "@type": "PropertyValue",
+        "name": "Durée de résidence exigée pour le recrutement sur titre",
+        "value": "au moins égale à 10 ans"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Casier judiciaire",
+        "value": "Recrutement subordonné à un bulletin n° 2 du casier judiciaire compatible avec des fonctions auprès de mineurs"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Aptitude médicale",
+        "value": "Certificat médical d'aptitude requis"
+      }
+    ]
+  },
+  "alternateName": null,
+  "description": "Placé sous l'autorité du Maire et du Secrétaire général, rattaché au Responsable du Service Enseignement (SENS) et sous la responsabilité fonctionnelle du directeur ou de la directrice d'école pendant le temps scolaire, l'agent assiste l'équipe enseignante dans l'accueil, l'hygiène et l'accompagnement des jeunes enfants.",
+  "disambiguatingDescription": "Aide maternelle à temps complet pour l'école de Koné, sous l'autorité de la Mairie de Koné.",
+  "identifier": "26-1932",
+  "image": null,
+  "mainEntityOfPage": null,
+  "name": "Aide maternelle à temps complet",
+  "owner": {
+    "@type": "Organization",
+    "name": "Commune de Koné"
+  },
+  "potentialAction": null,
+  "sameAs": null,
+  "subjectOf": null,
+  "url": null,
+  "@context": "https://schema.org",
+  "@type": "JobPosting",
+  "applicantLocationRequirements": {
+    "@type": "Place",
+    "name": "Mairie de KONE",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "154 rue Pierre CHIVOT",
+      "addressLocality": "Koné",
+      "addressRegion": "Province Nord",
+      "addressCountry": "NC",
+      "province": "province Nord"
+    }
+  },
+  "applicationContact": {
+    "@type": "ContactPoint",
+    "telephone": "47.22.06",
+    "email": "cgorohouna@koohne.nc"
+  },
+  "baseSalary": null,
+  "datePosted": "2026-12-25",
+  "directApply": false,
+  "educationRequirements": {
+    "credentialCategory": "CAP",
+    "competencyRequired": [
+      "Connaissance du développement et des besoins du jeune enfant",
+      "Règles d'hygiène, de propreté et de sécurité dans un établissement recevant du public",
+      "Procédures de nettoyage et de désinfection",
+      "Gestes et postures"
+    ]
+  },
+  "eligibilityToWorkRequirement": "Durée de résidence exigée pour le recrutement sur titre au moins égale à 10 ans",
+  "employerOverview": null,
+  "employmentType": "FULL_TIME",
+  "employmentUnit": {
+    "@type": "OrganizationalUnit",
+    "name": "Service Enseignement (SENS)",
+    "url": null,
+    "logo": null
+  },
+  "estimatedSalary": null,
+  "experienceInPlaceOfEducation": null,
+  "experienceRequirements": "Expérience auprès de jeunes enfants appréciée (école, crèche, garderie, centre de loisirs)",
+  "hiringOrganization": {
+    "@type": "Organization",
+    "name": "Commune de Koné"
+  },
+  "incentiveCompensation": null,
+  "industry": "Service public",
+  "jobBenefits": null,
+  "jobDuration": null,
+  "jobImmediateStart": false,
+  "jobLocation": {
+    "@type": "Place",
+    "name": "école de Koné",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": null,
+      "addressLocality": "Koné",
+      "addressRegion": "Province Nord",
+      "addressCountry": "NC",
+      "province": "province Nord",
+      "postalCode": "98860"
+    }
+  },
+  "jobLocationType": null,
+  "jobStartDate": "2027-02-01",
+  "occupationalCategory": [
+    "Education",
+    "Animation"
+  ],
+  "physicalRequirement": "Travail auprès de jeunes enfants : station debout, postures accroupies et port d'enfants fréquents",
+  "qualifications": "CAP Accompagnant éducatif petite enfance (AEPE, ex-CAP petite enfance) ou diplôme de niveau 3 équivalent dans le domaine de la petite enfance, Formation aux premiers secours (PSC1 ou équivalent) souhaitée, Permis B souhaité",
+  "relevantOccupation": null,
+  "responsibilities": [
+    "Accueillir les enfants et les familles avec l'enseignant(e), lors des entrées et sorties",
+    "Assister l'enseignant(e) dans la préparation, l'animation et le rangement des activités pédagogiques",
+    "Accompagner les enfants dans l'acquisition de l'autonomie (hygiène corporelle, habillage, repas, règles de vie collective)",
+    "Assurer l'hygiène et les petits soins des enfants, et signaler tout incident à l'enseignant(e) ou à la direction",
+    "Installer le dortoir, accompagner l'endormissement et le lever lors de la sieste",
+    "Nettoyer et désinfecter le matériel pédagogique, le mobilier et les espaces utilisés par les enfants",
+    "Participer à la surveillance des enfants (cantine, sanitaires, cour, portail aux entrées et sorties)",
+    "Remplacer exceptionnellement un agent d'entretien ou d'aide à la cantine absent",
+    "Participer à la vie de l'école (sorties, fêtes, réunions) en lien avec l'équipe éducative"
+  ],
+  "salaryCurrency": null,
+  "securityClearanceRequirement": null,
+  "sensoryRequirement": null,
+  "skills": [
+    "Préparer le matériel et accompagner les enfants pendant les activités",
+    "Appliquer les consignes de l'enseignant(e)",
+    "Repérer les signes de fatigue, de mal-être ou de maladie chez l'enfant et alerter",
+    "Utiliser les équipements courants (photocopieur, téléphone, outils numériques simples)",
+    "Bienveillance, patience et sens de l'écoute",
+    "Discrétion professionnelle et respect de la confidentialité",
+    "Sens du travail en équipe",
+    "Ponctualité, assiduité, respect des horaires et de la hiérarchie",
+    "Capacité d'adaptation et d'anticipation"
+  ],
+  "specialCommitments": null,
+  "title": "Aide maternelle à temps complet",
+  "totalJobOpenings": 4,
+  "validThrough": "2027-01-15",
+  "workHours": "Temps complet ; horaires calés sur le temps scolaire, susceptibles d'être décalés (préparation avant l'arrivée des enfants, rangement après la classe)",
+  "champs_open_data": 9,
+  "employeur_sigle": "COMMUNE-DE-KONE",
+  "collectivite": "Commune de Koné",
+  "direction": "SERVICE ENSEIGNEMENT (SENS)",
+  "direction_source": "document",
+  "employeur_source": "document",
+  "famille_respnc": "Education",
+  "famille_source": "gemini",
+  "dossier": "education"
+}
