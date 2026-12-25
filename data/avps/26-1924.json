@@ -1,0 +1,141 @@
+{
+  "additionalType": {
+    "corpsDomaine": "ACDP-Grille rémunération 1-Sans diplôme",
+    "direction": "DIRECTION DE LA VIE EDUCATIVE ET ASSOCIATIVE (DVEA)",
+    "uniteOrganisationnelle": "Service de la réussite éducative",
+    "nbAgentsEncadres": 0,
+    "superieurHierarchique": "Cheffe du Service de la réussite éducative",
+    "placeOrganigramme": null,
+    "relationsFonctionnelles": [
+      "Directeur de l'établissement scolaire",
+      "Personnels de service",
+      "Équipe enseignante"
+    ],
+    "informationsLibres": [
+      {
+        "@type": "PropertyValue",
+        "name": "Caractéristiques particulières de l'emploi",
+        "value": "Permis B et véhicule souhaités. Pas de vacances pendant la période scolaire. Mobilité au sein des établissements scolaires et si besoin d'autres structures municipales. Port de charges lourdes (>7Kg) et station debout prolongée. Participe à la vie de l'école avec les autres personnels de service et l'équipe enseignante (l'agent peut être amené à accompagner les classes lors de sorties scolaires)."
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Fiche d'emploi générique RESPNC",
+        "value": "https://drhfpnc.gouv.nc/sites/default/files/atoms/files/12953314.PDF"
+      }
+    ]
+  },
+  "alternateName": null,
+  "description": "La Direction de la vie éducative et associative est composée de quatre services dont le Service de la réussite éducative qui gère notamment l'ensemble des écoles maternelles et élémentaires de la commune. A ce titre, l'entretien des structures est assuré et suivi par des agents d'entretien placés sous la responsabilité du SRE.",
+  "disambiguatingDescription": null,
+  "identifier": "26-1924",
+  "image": null,
+  "mainEntityOfPage": null,
+  "name": "Agent d'entretien volant",
+  "owner": {
+    "@type": "Organization",
+    "name": "Ville de Dumbéa"
+  },
+  "potentialAction": null,
+  "sameAs": null,
+  "subjectOf": null,
+  "url": null,
+  "@context": "https://schema.org",
+  "@type": "JobPosting",
+  "applicantLocationRequirements": null,
+  "applicationContact": {
+    "@type": "ContactPoint",
+    "telephone": "41.40.34",
+    "email": "angelique.draghiceviz@ville-dumbea.nc"
+  },
+  "baseSalary": null,
+  "datePosted": "2026-12-25",
+  "directApply": false,
+  "educationRequirements": {
+    "credentialCategory": null,
+    "competencyRequired": [
+      "Expérience professionnelle au sein d'un établissement scolaire souhaitée",
+      "Notion de respect de l'environnement",
+      "Gestes et postures de manutention"
+    ]
+  },
+  "eligibilityToWorkRequirement": null,
+  "employerOverview": null,
+  "employmentType": "FULL_TIME",
+  "employmentUnit": {
+    "@type": "Organization",
+    "name": "Ville de Dumbéa",
+    "url": null,
+    "logo": null
+  },
+  "estimatedSalary": null,
+  "experienceInPlaceOfEducation": null,
+  "experienceRequirements": "Expérience professionnelle au sein d'un établissement scolaire souhaitée",
+  "hiringOrganization": {
+    "@type": "Organization",
+    "name": "Ville de Dumbéa"
+  },
+  "incentiveCompensation": null,
+  "industry": "Service public",
+  "jobBenefits": null,
+  "jobDuration": null,
+  "jobImmediateStart": false,
+  "jobLocation": {
+    "@type": "Place",
+    "name": "Écoles de Dumbéa",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": null,
+      "addressLocality": "Dumbéa",
+      "addressRegion": "Province Sud",
+      "addressCountry": "NC",
+      "province": "province Sud",
+      "postalCode": "98835"
+    }
+  },
+  "jobLocationType": null,
+  "jobStartDate": "2027-02-01",
+  "occupationalCategory": [
+    "Entretien, surveillance et logistique"
+  ],
+  "physicalRequirement": "Port de charges lourdes (>7Kg) et station debout prolongée",
+  "qualifications": "Permis B et véhicule souhaités",
+  "relevantOccupation": {
+    "@type": "Occupation",
+    "name": "Agent d'entretien"
+  },
+  "responsibilities": [
+    "Conserver des installations propres et garantir des conditions d'hygiène et de sécurité satisfaisantes",
+    "L'entretien et le nettoyage de tous les locaux et mobiliers scolaires et des alentours de l'école (parkings, cours, jardins, bassins...) à l'exception de la cantine et ses locaux annexes",
+    "Accompagner les classes lors de sorties scolaires si besoin"
+  ],
+  "salaryCurrency": "XPF",
+  "securityClearanceRequirement": null,
+  "sensoryRequirement": null,
+  "skills": [
+    "Technique de nettoyage des sols et des surfaces",
+    "Application des règles de sécurité et d'hygiène en vigueur",
+    "Qualités relationnelles",
+    "Patience",
+    "Rigueur",
+    "Disponibilité",
+    "Discrétion professionnelle",
+    "Tenue convenable exigée",
+    "Sens du travail en équipe",
+    "Respect des horaires et de la hiérarchie"
+  ],
+  "specialCommitments": null,
+  "title": "Agent d'entretien volant",
+  "totalJobOpenings": 4,
+  "validThrough": "2027-01-15",
+  "workHours": null,
+  "champs_open_data": 9,
+  "employeur_sigle": "VILLE-DE-DUMBEA",
+  "collectivite": "Ville de Dumbéa",
+  "direction": "DIRECTION DE LA VIE EDUCATIVE ET ASSOCIATIVE (DVEA)",
+  "direction_source": "document",
+  "employeur_source": "document",
+  "famille_respnc": "Entretien, surveillance et logistique",
+  "famille_source": "respnc",
+  "famille_score": 0.947,
+  "dossier": "entretien-surveillance-et-logistique"
+}
