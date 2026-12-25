@@ -1,0 +1,153 @@
+{
+  "additionalType": {
+    "corpsDomaine": "Assistant d'enseignement musical",
+    "direction": "CONSERVATOIRE DES ARTS",
+    "uniteOrganisationnelle": null,
+    "nbAgentsEncadres": 0,
+    "superieurHierarchique": "Directeur adjoint du CDA-NC",
+    "placeOrganigramme": null,
+    "relationsFonctionnelles": [
+      "Collectivités publiques",
+      "Établissements et services publics à vocation culturelle"
+    ],
+    "informationsLibres": [
+      {
+        "@type": "PropertyValue",
+        "name": "Catégorie",
+        "value": "Catégorie B"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Temps de travail",
+        "value": "20h"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Caractéristiques particulières de l'emploi",
+        "value": "Cours individuels et ensembles – élèves de guitare basse et parcours de découverte musicale à Païta, ainsi que des interventions en orchestre à l'école."
+      }
+    ]
+  },
+  "alternateName": null,
+  "description": "Le Conservatoire des Arts de la Nouvelle-Calédonie est un établissement public de la Nouvelle-Calédonie. Ses missions sont à la fois pédagogiques et artistiques. Les missions pédagogiques consistent à dispenser l'enseignement de la musique et de la danse sur l'ensemble de la Nouvelle-Calédonie en liaison avec les différentes collectivités publiques. Les missions artistiques consistent à apporter un soutien aux activités pédagogiques de l'établissement.",
+  "disambiguatingDescription": null,
+  "identifier": "26-1921",
+  "image": null,
+  "mainEntityOfPage": null,
+  "name": "Enseignant(e) de la guitare basse - Musiques actuelles parcours découverte musicale",
+  "owner": {
+    "@type": "Organization",
+    "name": "Conservatoire des arts"
+  },
+  "potentialAction": null,
+  "sameAs": null,
+  "subjectOf": null,
+  "url": null,
+  "@context": "https://schema.org",
+  "@type": "JobPosting",
+  "applicantLocationRequirements": null,
+  "applicationContact": {
+    "@type": "ContactPoint",
+    "telephone": "24.63.19",
+    "email": "daf@cdanc.nc"
+  },
+  "baseSalary": null,
+  "datePosted": "2026-12-25",
+  "directApply": false,
+  "educationRequirements": {
+    "credentialCategory": "DE / DEM / CMIT ou équivalent",
+    "competencyRequired": [
+      "DE",
+      "DEM",
+      "CMIT"
+    ]
+  },
+  "eligibilityToWorkRequirement": null,
+  "employerOverview": "Le Conservatoire des Arts de la Nouvelle-Calédonie est un établissement public de la Nouvelle-Calédonie. Ses missions sont à la fois pédagogiques et artistiques.",
+  "employmentType": "PART_TIME",
+  "employmentUnit": {
+    "@type": "Organization",
+    "name": "Conservatoire des Arts de la Nouvelle-Calédonie",
+    "url": null,
+    "logo": null
+  },
+  "estimatedSalary": null,
+  "experienceInPlaceOfEducation": null,
+  "experienceRequirements": "Expérience avérée de l'enseignement et de la pratique collective. Expérience professionnelle de la pédagogie fondamentale. Expérience des concerts, écriture, lecture à vue, accompagnement des élèves aux examens et mini-concerts.",
+  "hiringOrganization": {
+    "@type": "Organization",
+    "name": "Conservatoire des arts"
+  },
+  "incentiveCompensation": null,
+  "industry": "Enseignement artistique",
+  "jobBenefits": null,
+  "jobDuration": null,
+  "jobImmediateStart": false,
+  "jobLocation": {
+    "@type": "Place",
+    "name": "Conservatoire des Arts de la Nouvelle-Calédonie",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "17 avenue des Frères Carcopino",
+      "addressLocality": "Nouméa",
+      "addressRegion": "Province Sud",
+      "addressCountry": "NC",
+      "province": "province Sud",
+      "postalCode": "98800"
+    }
+  },
+  "jobLocationType": null,
+  "jobStartDate": "2027-02-15",
+  "occupationalCategory": [
+    "Education",
+    "Culture"
+  ],
+  "physicalRequirement": null,
+  "qualifications": null,
+  "relevantOccupation": null,
+  "responsibilities": [
+    "Enseigner la guitare basse et assurer le suivi des études de ses élèves en inscrivant son activité dans le projet d'établissement",
+    "Encadrer plusieurs ateliers jazz pour les élèves de 1er cycle, 2ème cycle, et 3ème cycle",
+    "Dispenser les cours en fonction de la diversité des publics et conformément aux programmes officiels",
+    "Développer la curiosité artistique de ses élèves et les encourager à fréquenter le spectacle vivant, dont ceux proposés par la saison culturelle du conservatoire",
+    "Conduire des projets pédagogiques et culturels en lien avec le projet d'établissement",
+    "Participer aux réunions pédagogiques et préparer les auditions d'élèves",
+    "Participer à la mise en œuvre des projets interdisciplinaires",
+    "Tisser les liens avec la pratique amateur"
+  ],
+  "salaryCurrency": null,
+  "securityClearanceRequirement": null,
+  "sensoryRequirement": null,
+  "skills": [
+    "Expérience avérée de l'enseignement et de la pratique collective",
+    "Expérience professionnelle de la pédagogie fondamentale",
+    "Expérience des concerts, écriture, lecture à vue, accompagnement des élèves aux examens et mini-concerts",
+    "Connaître le fonctionnement de la collectivité territoriale",
+    "Développer une réflexion pédagogique",
+    "Développer l'autonomie de l'élève",
+    "Savoir travailler en équipe et avoir le sens du contact avec l'ensemble des usagers du conservatoire",
+    "Être force de proposition pour les futurs projets",
+    "Savoir prendre des initiatives tout en rendant compte",
+    "Avoir le sens du service public et des responsabilités",
+    "Respecter le personnel administratif et technique dans ces missions",
+    "Faire preuve de discrétion",
+    "Rigueur",
+    "Patience",
+    "Disponibilité",
+    "Avoir le sens de l'innovation"
+  ],
+  "specialCommitments": null,
+  "title": "Enseignant(e) de la guitare basse - Musiques actuelles parcours découverte musicale",
+  "totalJobOpenings": 4,
+  "validThrough": "2027-01-15",
+  "workHours": "20h",
+  "champs_open_data": 9,
+  "employeur_sigle": "CDA-NC",
+  "collectivite": "Conservatoire des arts",
+  "direction": "CONSERVATOIRE DES ARTS",
+  "direction_source": "source",
+  "employeur_source": "source",
+  "famille_respnc": "Education",
+  "famille_source": "gemini",
+  "dossier": "education"
+}
