@@ -1,0 +1,184 @@
+{
+  "additionalType": {
+    "corpsDomaine": "Technicien adjoint",
+    "direction": "PROVINCE SUD",
+    "uniteOrganisationnelle": "Bureau topographique Nord",
+    "nbAgentsEncadres": 0,
+    "superieurHierarchique": "Géomètre - chef de brigade",
+    "placeOrganigramme": null,
+    "relationsFonctionnelles": [
+      "Administrés",
+      "Professionnels du secteur"
+    ],
+    "informationsLibres": [
+      {
+        "@type": "PropertyValue",
+        "name": "Durée de résidence exigée",
+        "value": "Au moins égale à 10 ans pour le recrutement sur titre"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Caractéristiques particulières de l'emploi",
+        "value": "En cas de nécessité, le/la candidat(e) retenu(e) sera ponctuellement amené(e) à travailler de nuit et/ou le week-end. Il/elle devra avoir une bonne condition physique, l'absence de problèmes majeurs d'acuité visuelle et l'absence de problèmes physiques, être capable de porter des charges et avoir une faculté d'adaptation aux contextes de travail en extérieur."
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Fiche d'emploi générique RESPNC",
+        "value": "https://drhfpnc.gouv.nc/sites/default/files/atoms/files/12953428.PDF"
+      }
+    ]
+  },
+  "alternateName": null,
+  "description": "La direction de l'aménagement, de l'équipement et des moyens (DAEM) de la province Sud met en œuvre l'ensemble des politiques provinciales sur les champs de l'aménagement du territoire et de l'urbanisme, de la protection et de la mise en valeur du foncier provincial, tant public que privé, du développement et de l'entretien des infrastructures de transport, routières, maritimes et aéronautiques. Pour le compte de l'ensemble des directions provinciales, elle construit et assure le gros entretien des bâtiments accueillant les différents services publics provinciaux, et apporte un soutien logistique au travers d'une gestion des moyens centralisée.",
+  "disambiguatingDescription": null,
+  "identifier": "26-1930",
+  "image": null,
+  "mainEntityOfPage": null,
+  "name": "Opérateur géomètre du bureau topographique Nord",
+  "owner": {
+    "@type": "Organization",
+    "name": "Province Sud",
+    "url": "https://www.province-sud.nc"
+  },
+  "potentialAction": null,
+  "sameAs": null,
+  "subjectOf": null,
+  "url": "https://www.province-sud.nc/avpweb/app/avis-vacance-de-poste",
+  "@context": "https://schema.org",
+  "@type": "JobPosting",
+  "applicantLocationRequirements": {
+    "@type": "Place",
+    "name": "Bureau topographique Nord",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": null,
+      "addressLocality": "La Foa",
+      "addressRegion": "Province Sud",
+      "addressCountry": "NC",
+      "province": "province Sud"
+    }
+  },
+  "applicationContact": {
+    "@type": "ContactPoint",
+    "telephone": "20.43.21",
+    "email": "stephane.burck@province-sud.nc"
+  },
+  "baseSalary": null,
+  "datePosted": "2026-12-25",
+  "directApply": false,
+  "educationRequirements": {
+    "credentialCategory": "Technicien adjoint 1er grade",
+    "competencyRequired": [
+      "Maîtrise des méthodes et des instruments topographiques",
+      "Maîtrise des traitements numériques des mesures",
+      "Maîtrise des outils informatiques et de communication",
+      "Notions avancées de cadastre, de bornage, de droit de la propriété",
+      "Connaissances en théorie des fautes et des erreurs",
+      "Connaissances en droit foncier et domanial",
+      "Connaissances en droit civil et droit de l'urbanisme"
+    ]
+  },
+  "eligibilityToWorkRequirement": "Durée de résidence exigée pour le recrutement sur titre au moins égale à 10 ans",
+  "employerOverview": "La direction de l'aménagement, de l'équipement et des moyens (DAEM) de la province Sud met en œuvre l'ensemble des politiques provinciales sur les champs de l'aménagement du territoire et de l'urbanisme, de la protection et de la mise en valeur du foncier provincial, tant public que privé, du développement et de l'entretien des infrastructures de transport, routières, maritimes et aéronautiques.",
+  "employmentType": "FULL_TIME",
+  "employmentUnit": {
+    "@type": "Organization",
+    "name": "Bureau topographique Nord",
+    "url": null,
+    "logo": null
+  },
+  "estimatedSalary": null,
+  "experienceInPlaceOfEducation": null,
+  "experienceRequirements": "Avoir une expérience professionnelle et topographique",
+  "hiringOrganization": {
+    "@type": "Organization",
+    "name": "Province Sud",
+    "url": "https://www.province-sud.nc"
+  },
+  "incentiveCompensation": null,
+  "industry": "Service public",
+  "jobBenefits": null,
+  "jobDuration": null,
+  "jobImmediateStart": false,
+  "jobLocation": {
+    "@type": "Place",
+    "name": "Bureau topographique Nord",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": null,
+      "addressLocality": "La Foa",
+      "addressRegion": "Province Sud",
+      "addressCountry": "NC",
+      "province": "province Sud",
+      "postalCode": "98880"
+    }
+  },
+  "jobLocationType": null,
+  "jobStartDate": "2027-05-04",
+  "occupationalCategory": [
+    "Topographie et foncier"
+  ],
+  "physicalRequirement": "Bonne condition physique, absence de problèmes majeurs d'acuité visuelle et absence de problèmes physiques, être capable de porter des charges",
+  "qualifications": "Titulaire du Permis B requis (maîtrise de la conduite de véhicule tout terrain souhaitée)",
+  "relevantOccupation": {
+    "@type": "Occupation",
+    "name": "Opérateur géomètre"
+  },
+  "responsibilities": [
+    "Exploiter des données et/ou des archives pour préparer les interventions",
+    "Préparer des chantiers (reconnaissance, balisage, mise en place de l'infrastructure, préparation et vérification du matériel, etc.)",
+    "Assurer les observations aux appareils topographiques (station totale, niveau de précision, GNSS, etc.)",
+    "Exporter, de contrôler et de valider des données collectées sur le terrain",
+    "Contrôler des données et/ou des levés existants, de rechercher des limites",
+    "Rédiger des comptes-rendus succincts et/ou des rapports techniques",
+    "Réaliser l'entretien des véhicules et des matériels affectés au bureau",
+    "Assurer l'accueil physique du public et des professionnels du secteur",
+    "Encadrer d'autres opérateurs géomètres lors de l'établissement de levés topographiques codifiés, d'implantations, de calculs topométriques et de réalisation de plans en DAO",
+    "S'assurer de la bonne transmission de l'information entre sa hiérarchie et ses collaborateurs",
+    "Contrôler la qualité de sa production",
+    "Rendre compte de son activité au sein du bureau",
+    "Être force de proposition technique pour sa hiérarchie",
+    "Instruire les dossiers avec diligence et neutralité dans le respect des délais fixés",
+    "Établir et de garantir les bonnes relations avec les administrés et les professionnels du secteur",
+    "Représenter la direction dans son domaine d'intervention",
+    "Réaliser des devis ou autre pour les besoins du bureau",
+    "Apporter une assistance technique aux utilisateurs"
+  ],
+  "salaryCurrency": null,
+  "securityClearanceRequirement": null,
+  "sensoryRequirement": "Absence de problèmes majeurs d'acuité visuelle",
+  "skills": [
+    "Consulter aisément des bases de données géographiques",
+    "Mener une recherche en collectant des informations",
+    "Lire des plans et des cartes et en extraire rapidement les informations clés",
+    "Effectuer des mesures, les contrôler et les exploiter en conduisant un calcul afin d'élaborer un document écrit et/ou graphique",
+    "Vérifier le matériel topographique et assurer les auto-contrôles",
+    "Conduire un véhicule tout-terrain",
+    "S'adapter à des contextes de travail en extérieur",
+    "Sens du service public",
+    "Rigueur",
+    "Disponibilité et implication",
+    "Grande aptitude au travail en équipe",
+    "Sens des responsabilités et de la sécurité",
+    "Esprit de synthèse pour une communication hiérarchique efficace",
+    "Minutie et vigilance avec le matériel confié",
+    "Habilité et rapidité dans le maniement des appareils",
+    "Facultés d'adaptation aux évolutions techniques et informatiques",
+    "Autonomie et réactivité"
+  ],
+  "specialCommitments": "Astreintes ou travail ponctuel de nuit et/ou le week-end",
+  "title": "Opérateur géomètre du bureau topographique Nord",
+  "totalJobOpenings": 4,
+  "validThrough": "2027-01-15",
+  "workHours": "Travail ponctuel de nuit et/ou le week-end",
+  "champs_open_data": 9,
+  "employeur_sigle": "PVS",
+  "collectivite": "Province Sud",
+  "direction": "PROVINCE SUD",
+  "direction_source": "source",
+  "employeur_source": "source",
+  "famille_respnc": "Topographie et foncier",
+  "famille_source": "respnc",
+  "famille_score": 0.986,
+  "dossier": "topographie-et-foncier"
+}
