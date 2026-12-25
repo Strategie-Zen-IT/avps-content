@@ -1,0 +1,148 @@
+{
+  "additionalType": {
+    "corpsDomaine": "Attaché",
+    "direction": "AUTORITE DE LA CONCURRENCE DE NOUVELLE-CALEDONIE",
+    "uniteOrganisationnelle": "Service juridique",
+    "nbAgentsEncadres": 0,
+    "superieurHierarchique": "Président de l'ACNC",
+    "placeOrganigramme": "Rattaché au Président",
+    "relationsFonctionnelles": [
+      "Président de l'ACNC",
+      "Présidents de séance",
+      "Rapporteure générale",
+      "Équipe de rapporteurs",
+      "Membres du collège",
+      "Service d'instruction",
+      "Services administratifs"
+    ],
+    "informationsLibres": [
+      {
+        "@type": "PropertyValue",
+        "name": "Caractéristiques particulières de l'emploi",
+        "value": "Spécialiste en droit de la concurrence"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Fiche d'emploi générique RESPNC",
+        "value": "https://drhfpnc.gouv.nc/sites/default/files/atoms/files/12953464.PDF"
+      }
+    ]
+  },
+  "alternateName": null,
+  "description": "L'ACNC est une autorité administrative indépendante, créée par la loi du pays du 24 avril 2014 chargée de veiller au libre jeu de la concurrence sur l'ensemble des marchés calédoniens. Le (la) responsable du service juridique travaille directement avec le Président de l'ACNC et assiste également les présidents de séance dans l'examen des affaires, une fois l'instruction terminée, et dans la préparation des décisions et des avis de l'Autorité en veillant à leur cohérence avec la pratique décisionnelle et avec la jurisprudence.",
+  "disambiguatingDescription": "Responsable du service juridique de l'Autorité de la concurrence de la Nouvelle-Calédonie, spécialiste en droit de la concurrence.",
+  "identifier": "26-1942",
+  "image": null,
+  "mainEntityOfPage": null,
+  "name": "Responsable du service juridique",
+  "owner": {
+    "@type": "Organization",
+    "name": "Autorité de la concurrence de Nouvelle-Calédonie"
+  },
+  "potentialAction": null,
+  "sameAs": null,
+  "subjectOf": null,
+  "url": null,
+  "@context": "https://schema.org",
+  "@type": "JobPosting",
+  "applicantLocationRequirements": null,
+  "applicationContact": {
+    "@type": "ContactPoint",
+    "telephone": "25.14.03",
+    "email": "wchaiehloudj@autorite-concurrence.nc"
+  },
+  "baseSalary": null,
+  "datePosted": "2026-12-25",
+  "directApply": false,
+  "educationRequirements": {
+    "credentialCategory": "Bac+5",
+    "competencyRequired": [
+      "Droit économique",
+      "Droit de la concurrence essentielle",
+      "Maîtrise du logiciel de gestion Pégase"
+    ]
+  },
+  "eligibilityToWorkRequirement": null,
+  "employerOverview": "L'ACNC est une autorité administrative indépendante, créée par la loi du pays du 24 avril 2014 chargée de veiller au libre jeu de la concurrence sur l'ensemble des marchés calédoniens. Les décisions sont prises par un collège composé de cinq membres indépendants, dont le président, membre permanent, et quatre membres non permanents, sur la base d'une procédure d'instruction conduite par la rapporteure générale de l'ACNC et son équipe de rapporteurs.",
+  "employmentType": "FULL_TIME",
+  "employmentUnit": {
+    "@type": "OrganizationalUnit",
+    "name": "Autorité de la concurrence de la Nouvelle-Calédonie (ACNC)",
+    "url": null,
+    "logo": null
+  },
+  "estimatedSalary": null,
+  "experienceInPlaceOfEducation": null,
+  "experienceRequirements": "Expérience professionnelle avérée en droit de la concurrence, au sein de cabinets de conseil ou d'autorités de la concurrence (cabinets d'avocats, ADLC, DGCCRF, Commission européenne...).",
+  "hiringOrganization": {
+    "@type": "Organization",
+    "name": "Autorité de la concurrence de Nouvelle-Calédonie"
+  },
+  "incentiveCompensation": null,
+  "industry": "Service public",
+  "jobBenefits": null,
+  "jobDuration": null,
+  "jobImmediateStart": true,
+  "jobLocation": {
+    "@type": "Place",
+    "name": "Autorité de la concurrence de la Nouvelle-Calédonie",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "7 rue du général Galliéni",
+      "addressLocality": "Nouméa",
+      "addressRegion": "Province Sud",
+      "addressCountry": "NC",
+      "province": "province Sud",
+      "postalCode": "98800"
+    }
+  },
+  "jobLocationType": null,
+  "jobStartDate": "Immédiatement",
+  "occupationalCategory": [
+    "Ingénierie juridique"
+  ],
+  "physicalRequirement": null,
+  "qualifications": null,
+  "relevantOccupation": {
+    "@type": "Occupation",
+    "name": "Juriste"
+  },
+  "responsibilities": [
+    "Assistance juridique pour le traitement des dossiers : recherches (textes, jurisprudences, documents), analyses et interprétations (rédaction de notes juridiques), participation aux séances de l'ACNC, préparation de présentation synthétiques sur les dossiers, contribution au rapport annuel de l'ACNC",
+    "Préparation des décisions et avis de l'ACNC : sur la base des éléments transmis par le service d'instruction, en cohérence avec la pratique décisionnelle de l'ACNC, le service juridique propose au collège des projets de décision et avis",
+    "Assistance juridique dans le cadre de la représentation en justice de l'ACNC en matière de contentieux : préparation de ses observations en demande ou en défense",
+    "Suivi des engagements pris par les parties dans le cadre d'opérations de contrôle de concentration, de commerce de détail ou de contentieux : élaboration et suivi de tableaux de bords, analyse des éléments transmis",
+    "Rédaction de textes législatifs et règlementaires : préparation des circulaires et décisions internes de l'ACNC et préparation des modifications législatives ou réglementaires proposées par l'ACNC et des rapports ou courriers de présentation qui les accompagnent",
+    "Mise en œuvre de la communication de l'ACNC : alimentation des réseaux sociaux, élaboration d'infographies, préparation d'éléments de langage et/ou de visuels en vue d'événements presse et de communication",
+    "Réponses aux questions posées via la boite contact de l'ACNC (interprétation des dispositions du code de commerce, rôle de l'Autorité, applicabilité des textes etc)"
+  ],
+  "salaryCurrency": null,
+  "securityClearanceRequirement": null,
+  "sensoryRequirement": null,
+  "skills": [
+    "Excellentes qualités rédactionnelles et de synthèse",
+    "Fort sens de l'organisation",
+    "Élaboration et suivi de rétroplanning pour les projets structurants",
+    "Compétences communicationnelles",
+    "Capacité à travailler dans des délais contraints",
+    "Capacité d'adaptation et créativité",
+    "Aisance relationnelle permettant la collaboration",
+    "Suivi des délais, des procédures et respect des échéances",
+    "Respect des obligations déontologiques et du secret professionnel"
+  ],
+  "specialCommitments": null,
+  "title": "Responsable du service juridique",
+  "totalJobOpenings": 1,
+  "validThrough": "2027-01-15",
+  "workHours": null,
+  "champs_open_data": 7,
+  "employeur_sigle": "AUTORITE-DE-LA-CONCURRENCE-DE-NOUVELLE-CALEDONIE",
+  "collectivite": "Autorité de la concurrence de Nouvelle-Calédonie",
+  "direction": "AUTORITE DE LA CONCURRENCE DE NOUVELLE-CALEDONIE",
+  "direction_source": "source",
+  "employeur_source": "source",
+  "famille_respnc": "Ingénierie juridique",
+  "famille_source": "respnc",
+  "famille_score": 0.89,
+  "dossier": "ingenierie-juridique"
+}
