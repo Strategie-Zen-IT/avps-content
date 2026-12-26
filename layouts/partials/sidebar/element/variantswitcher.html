@@ -12,7 +12,7 @@
      plus la liste des variantes, mais `(dict "variants" … "css" …)`. Sans le champ, le
      `range` parcourait les deux entrées du dictionnaire, `.hidden` n'existait pas sur
      elles, et le BUILD ENTIER échouait — site non déployé jusqu'au correctif. */ -}}
-{{- $allthemevariants := (partialCached "_relearn/themeVariants.gotmpl" site.Home).variants }}
+{{- $allthemevariants := (partialCached "_relearn/themeVariants.gotmpl" site.Home).themevariants }}
 {{- $themevariants := slice }}
 {{- range $allthemevariants }}
   {{- if not .hidden }}

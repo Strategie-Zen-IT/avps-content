@@ -296,8 +296,36 @@
     // page. Les deux reçoivent une carte, la distinction se fait sur le contenu.
     function presenter(lien) {
       if (!parOffre || lien.dataset.avpEnrichi) return;
-      if (parOffre[chemin(lien.getAttribute('href'))]) { enrichir(lien); }
+      var offre = parOffre[chemin(lien.getAttribute('href'))];
+      if (offre) { enrichir(lien); }
       else { enrichirPage(lien); }
+      // Rang d'affichage : offres ouvertes, puis pages du site, puis offres clôturées.
+      lien.dataset.avpRang = offre ? (offre.ouverte ? '0' : '2') : '1';
+      if (!rangementPrevu) {
+        rangementPrevu = true;
+        window.requestAnimationFrame(ranger);
+      }
+    }
+
+    // 📌 Les offres OUVERTES d'abord. Le moteur de recherche du thème (remplacé à la
+    //    montée de Relearn du 26/12/2026) classe par seule pertinence textuelle : une
+    //    recherche « infirmier » ouvrait sur une page de mot-clé et deux offres closes
+    //    depuis des mois, les postes à pourvoir venant ensuite. Le tri est STABLE : à
+    //    rang égal, l'ordre de pertinence du thème est conservé.
+    var rangementPrevu = false;
+    function ranger() {
+      rangementPrevu = false;
+      var liens = Array.prototype.slice.call(conteneur.children).filter(function (e) {
+        return e.matches && e.matches('a.autocomplete-suggestion') && e.dataset.avpRang;
+      });
+      var tries = liens.map(function (e, i) { return { e: e, i: i }; }).sort(function (x, y) {
+        return (x.e.dataset.avpRang - y.e.dataset.avpRang) || (x.i - y.i);
+      });
+      var dejaEnOrdre = tries.every(function (t, i) { return t.e === liens[i]; });
+      if (dejaEnOrdre) return;
+      // Déplacer un nœud le fait repasser par l'observateur : il est déjà marqué
+      // `avpEnrichi`, donc `presenter` l'ignore et aucun nouveau rangement n'est prévu.
+      tries.forEach(function (t) { conteneur.appendChild(t.e); });
     }
 
     function traiter(racine) {
@@ -346,7 +374,7 @@
   //    est écrit par un modèle à partir de PDF externes : il n'est pas de confiance.
   document.addEventListener("DOMContentLoaded", function () {
     var NC_PHONE = /\(?\+?\s*687\)?[\s.\u00a0\-]*\d[\d\s.\u00a0\-]{4,}\d/;
-    document.querySelectorAll('#R-body-inner li, #R-body-inner p').forEach(function (el) {
+    document.querySelectorAll('#R-main li, #R-main p').forEach(function (el) {
       if (el.querySelector('a[href^="tel:"]')) return;                 // déjà cliquable
       if (!/par t[ée]l[ée]phone/i.test(el.textContent)) return;        // bloc « Par téléphone »
       var marcheur = document.createTreeWalker(el, NodeFilter.SHOW_TEXT);

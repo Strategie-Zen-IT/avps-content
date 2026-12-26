@@ -17,7 +17,7 @@
     <meta property="og:locale" content="{{ $locale }}">
 {{- end }}
 
-{{- if and .IsPage (not (partial "_relearn/pageIsSpecial.gotmpl" .)) }}
+{{- if and .IsPage (not (hasPrefix .Path "/_relearn")) }}
     <meta property="og:type" content="article">
   {{- with or .PublishDate .Date }}
     <meta property="article:published_time" {{ .Format $iso8601 | printf "content=%q" | safeHTMLAttr }}>
