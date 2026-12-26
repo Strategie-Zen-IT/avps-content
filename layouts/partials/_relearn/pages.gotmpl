@@ -45,7 +45,7 @@
 
 {{- $filtered_pages := slice }}
 {{- range $pages }}
-	{{- if not (partial "_relearn/pageIsSpecial.gotmpl" .) }}
+	{{- if not (hasPrefix .Path "/_relearn") }}
 		{{- $garder := true }}
 		{{- /* Les FICHES d'offre ne sont plus au menu (19/09/2026) : elles étaient 242,
 		       rendues sur chaque page du site, ce qui noyait les 41 familles de métier et

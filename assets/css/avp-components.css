@@ -895,8 +895,8 @@ article .R-taxonomy.tags a.term-link:after {
 /* Titres alignés à gauche. Le thème centre les H1 d'article et les met en capitales :
    c'est une mise en page de documentation, pas d'offre d'emploi, et c'est l'un des
    traits les plus reconnaissables. */
-#R-body-inner > .flex-block-wrapper article h1,
-#R-body-inner > .flex-block-wrapper article.narrow h1,
+#R-main > .flex-block-wrapper article h1,
+#R-main > .flex-block-wrapper article.narrow h1,
 #R-body h1,
 #R-sidebar h1 {
   text-align: left;
