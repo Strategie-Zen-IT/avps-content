@@ -1,7 +1,7 @@
 :root {
   /* Bloc-marque du menu : logotype crème, sur le fond sombre du menu. Les deux fichiers sont
      produits par avps-app/scripts/generer_icones.py. */
-  --LOGO-url: url("../assets/logo-avps-menu-dark.png");
+  --LOGO-url: url("/assets/logo-avps-menu-dark.png");
   /* avps-dark — pendant sombre de avps-light (voir ce fichier pour les intentions). */
   /* Variables propres au site (préfixe AVP), lues par avp-components.css.
      --AVP-on-primary   : texte posé SUR la couleur primaire (boutons, badges, compteurs).
