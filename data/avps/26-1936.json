@@ -2,22 +2,21 @@
   "additionalType": {
     "corpsDomaine": "Attaché",
     "direction": "CENTRE HOSPITALIER TERRITORIAL \"GASTON BOURRET\"",
-    "uniteOrganisationnelle": "Service relations patient\tle",
+    "uniteOrganisationnelle": "Service relations patientèle",
     "nbAgentsEncadres": 0,
-    "superieurHierarchique": "Directrice Adjointe de la Qualit\t et de la Patient\tle",
-    "placeOrganigramme": null,
+    "superieurHierarchique": "Chef de service",
+    "placeOrganigramme": "Relais entre le chef de service et l'équipe",
     "relationsFonctionnelles": [
       "Assistantes sociales",
-      "Repr\tsentants des usagers",
+      "Représentants des usagers",
       "Associations",
       "Services de soins",
-      "Agents d'accueil",
-      "Assistante administrative"
+      "Direction de la Qualité et de la Patientèle"
     ],
     "informationsLibres": [
       {
         "@type": "PropertyValue",
-        "name": "Dur\te de r\tsidence exig\te pour le recrutement sur titre",
+        "name": "Durée de résidence exigée pour le recrutement sur titre",
         "value": null
       },
       {
@@ -47,9 +46,9 @@
       }
     ]
   },
-  "alternateName": null,
-  "description": "Le chef du service adjoint relations patient\tle est le relais entre le chef de service et l’\tquipe dans son p\trim\ttre de responsabilit\t mais \tgalement en transversalit\t dans le cadre des missions qui lui sont confi\tes. Il est en charge de l’organisation et de la coordination des assistantes sociales, des repr\tsentants des usagers, des relations avec les associations et de la mise en œuvre de la Charte Romain JACOB. Il collabore \u0000 toutes les missions du service patient\tle de mani\tre transversale et remplace le chef de service en cas d’absence.",
-  "disambiguatingDescription": null,
+  "alternateName": "Chef de service adjoint relations patientèle",
+  "description": "Le chef du service adjoint relations patientèle est le relais entre le chef de service et l'équipe dans son périmètre de responsabilité mais également en transversalité dans le cadre des missions qui lui sont confiées. Il est en charge de l'organisation et de la coordination des assistantes sociales, des représentants des usagers, des relations avec les associations et de la mise en œuvre de la Charte Romain JACOB. Il collabore à toutes les missions du service patientèle de manière transversale et remplace le chef de service en cas d'absence.",
+  "disambiguatingDescription": "Poste de cadre de l'administration générale au sein du service relations patientèle du Centre Hospitalier Territorial.",
   "identifier": "26-1936",
   "image": null,
   "mainEntityOfPage": null,
@@ -74,39 +73,39 @@
   "datePosted": "2026-12-25",
   "directApply": false,
   "educationRequirements": {
-    "credentialCategory": "Bac+3 ou \tquivalent (Niveau 6)",
+    "credentialCategory": "Bac+3 ou équivalent (Niveau 6 minimum)",
     "competencyRequired": [
-      "Connaissance de la r\tglementation sociale, des institutions et du r\tseau de partenaires",
-      "Connaissance de l’organisation et du fonctionnement interne d’un \ttablissement hospitalier"
+      "Connaissance de la réglementation sociale, des institutions et du réseau de partenaires",
+      "Connaissance de l'organisation et du fonctionnement interne d'un établissement hospitalier"
     ]
   },
   "eligibilityToWorkRequirement": null,
-  "employerOverview": "Le Centre Hospitalier Territorial Gaston Bourret est l'\ttablissement de sant\t de r\tf\trence en Nouvelle-Cal\tdonie, situ\t au M\tdip\tle Koutio.",
+  "employerOverview": "Le Centre Hospitalier Territorial Gaston Bourret (Médipôle Koutio) est l'établissement de santé de référence en Nouvelle-Calédonie.",
   "employmentType": "FULL_TIME",
   "employmentUnit": {
-    "@type": "Organization",
+    "@type": "OrganizationalUnit",
     "name": "Centre Hospitalier Territorial",
     "url": null,
     "logo": null
   },
   "estimatedSalary": null,
   "experienceInPlaceOfEducation": null,
-  "experienceRequirements": "Une exp\trience sur un poste similaire serait un plus.",
+  "experienceRequirements": "Une expérience sur un poste similaire serait un plus.",
   "hiringOrganization": {
     "@type": "Organization",
     "name": "Centre hospitalier territorial \"Gaston Bourret\""
   },
   "incentiveCompensation": "Prime statutaire pour les fonctionnaires",
-  "industry": "Sant\t publique",
-  "jobBenefits": "Grilles indiciaires de la fonction publique de Nouvelle-Cal\tdonie (cadre de l'administration g\tn\trale)",
+  "industry": "Santé publique",
+  "jobBenefits": "Grilles indiciaires de la fonction publique de Nouvelle-Calédonie (cadre de l'administration générale)",
   "jobDuration": null,
   "jobImmediateStart": true,
   "jobLocation": {
     "@type": "Place",
-    "name": "M\tdip\tle Koutio",
+    "name": "Médipôle Koutio",
     "address": {
       "@type": "PostalAddress",
-      "streetAddress": "M\tdip\tle Koutio",
+      "streetAddress": "Médipôle Koutio",
       "addressLocality": "Dumbéa",
       "addressRegion": "Province Sud",
       "addressCountry": "NC",
@@ -115,10 +114,11 @@
     }
   },
   "jobLocationType": null,
-  "jobStartDate": "Imm\tdiatement",
+  "jobStartDate": "Immédiatement",
   "occupationalCategory": [
     "Administration générale",
-    "Action sociale"
+    "Action sociale",
+    "Santé publique soins"
   ],
   "physicalRequirement": null,
   "qualifications": null,
@@ -127,35 +127,35 @@
     "name": "Agent des services hospitaliers"
   },
   "responsibilities": [
-    "Piloter l’activit\t du service social",
-    "Fournir une expertise sociale \u0000 tous les acteurs hospitaliers en lien avec la patient\tle et l’usager",
+    "Piloter l'activité du service social",
+    "Fournir une expertise sociale à tous les acteurs hospitaliers en lien avec la patientèle et l'usager",
     "Concevoir et mettre en œuvre le projet de service social",
-    "Repr\tsenter le CHT aupr\u0000s des partenaires ext\trieurs au CHT : associations, institutions publiques",
-    "Etablir et entretenir une relation de confiance avec les usagers et les intervenants associatifs ou institutionnels dans l’\ttablissement (accueil, informations, conseils, r\tclamations si besoin)",
-    "Recueillir les besoins et proposer des axes de r\tponse aux attentes des usagers et mettre en œuvre les actions d\ttermin\tes",
-    "Impulser une dynamique au sein de l’\ttablissement qui permette de faire converger les usagers, les associations et les services de soins",
-    "Impulser une collaboration accrue avec les associations dans l’\ttablissement (dons, interventions, partenariat, projets, \tv\tnements)",
-    "Organiser l’instance de la CDU",
-    "Porter la culture du patient partenaire en lien avec le projet d’\ttablissement",
-    "Faire vivre la Charte Romain JACOB au sein de l’\ttablissement en coordonnant les projets",
-    "Participer \u0000 toute activit\t ou projet transversal du service",
-    "Remplacer le chef de service en cas d’absence",
-    "Repr\tsenter le service aupr\u0000s des diff\trents interlocuteurs du CHT mais aussi des partenaires externes et usagers",
+    "Représenter le CHT auprès des partenaires extérieurs au CHT : associations, institutions publiques",
+    "Etablir et entretenir une relation de confiance avec les usagers et les intervenants associatifs ou institutionnels dans l'établissement (accueil, informations, conseils, réclamations si besoin)",
+    "Recueillir les besoins et proposer des axes de réponse aux attentes des usagers et mettre en œuvre les actions déterminées",
+    "Impulser une dynamique au sein de l'établissement qui permette de faire converger les usagers, les associations et les services de soins",
+    "Impulser une collaboration accrue avec les associations dans l'établissement (dons, interventions, partenariat, projets, évènements)",
+    "Organiser l'instance de la CDU",
+    "Porter la culture du patient partenaire en lien avec le projet d'établissement",
+    "Faire vivre la Charte Romain JACOB au sein de l'établissement en coordonnant les projets",
+    "Participer à toute activité ou projet transversal du service",
+    "Remplacer le chef de service en cas d'absence",
+    "Représenter le service auprès des différents interlocuteurs du CHT mais aussi des partenaires externes et usagers",
     "Accompagner le chef de service dans sa conduite du changement",
-    "Manager l’\tquipe des agents d’accueil en cas d’absence du responsable de l’accueil",
-    "Manager l’agent d’accueil du service et l’assistante administrative en cas d’absence du chef de service",
-    "Participer au circuit d’information, de d\tcision et d’arbitrage et d\tfendre les int\tr\tts du service vis-\u0000-vis de la hi\trarchie ou d’autres fonctions"
+    "Manager l'équipe des agents d'accueil en cas d'absence du responsable de l'accueil",
+    "Manager l'agent d'accueil du service et l'assistante administrative en cas d'absence du chef de service",
+    "Participer au circuit d'information, de décision et d'arbitrage et défendre les intérêts du service vis-à-vis de la hiérarchie ou d'autres fonctions"
   ],
   "salaryCurrency": "XPF",
   "securityClearanceRequirement": null,
   "sensoryRequirement": null,
   "skills": [
     "Autonomie",
-    "Adaptabilit\t",
+    "Adaptabilité",
     "Rigueur",
     "Secret professionnel",
-    "Capacit\ts relationnelles",
-    "Capacit\ts r\tdactionnelles"
+    "Capacités relationnelles",
+    "Capacités rédactionnelles"
   ],
   "specialCommitments": null,
   "title": "Chef de service adjoint - service relations patientèle",
