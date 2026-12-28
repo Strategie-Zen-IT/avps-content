@@ -2,24 +2,26 @@
   "additionalType": {
     "corpsDomaine": "Assistant socio-éducatif",
     "direction": "DIRECTION DE LA PROTECTION JUDICIAIRE DE L'ENFANCE ET DE LA JEUNESSE",
-    "uniteOrganisationnelle": "Service éducatif de milieu ouvert et d'insertion",
+    "uniteOrganisationnelle": "Service éducatif de milieu ouvert et d'insertion - UEMO QM SUD",
     "nbAgentsEncadres": 0,
     "superieurHierarchique": "Chef de service",
     "placeOrganigramme": null,
     "relationsFonctionnelles": [
-      "Service éducatif de milieu ouvert - UEMO QM SUD",
-      "Tribunal (PEAT)"
+      "Magistrats",
+      "Tribunal (PEAT)",
+      "Équipe pluridisciplinaire (éducateurs spécialisés, moniteurs éducateurs, psychologues, infirmiers, veilleurs, ouvriers polyvalents, assistants de service social, chefs de service)",
+      "Réseau partenarial social de la Nouvelle-Calédonie"
     ],
     "informationsLibres": [
       {
         "@type": "PropertyValue",
-        "name": "Durée de résidence exigée pour le recrutement sur titre",
-        "value": "au moins égale à 5 ans"
+        "name": "Durée de résidence exigée",
+        "value": "Au moins égale à 5 ans pour le recrutement sur titre"
       },
       {
         "@type": "PropertyValue",
         "name": "Caractéristiques particulières de l'emploi",
-        "value": "Participer aux permanences éducatives auprès du tribunal (PEAT). Pouvoir adapter son emploi du temps individuel au projet des mineurs pris en charge."
+        "value": "Pouvoir adapter son emploi du temps individuel au projet des mineurs pris en charge ; Participer aux permanences éducatives auprès du tribunal (PEAT)"
       },
       {
         "@type": "PropertyValue",
@@ -60,7 +62,7 @@
   },
   "alternateName": null,
   "description": "Par son implication dans une relation socio-éducative de proximité inscrite dans la durée, l'éducateur accompagne les mineurs et jeunes majeurs en difficulté dans la mise en œuvre des mesures éducatives ordonnées par les magistrats, dans le cadre de l'enfance délinquante (CJPM) ou de la protection de l'enfance (articles 375 et suivants du Code civil), confiées au STEMOI.",
-  "disambiguatingDescription": null,
+  "disambiguatingDescription": "Recrutement d'un éducateur spécialisé en milieu ouvert au STEMOI à Nouméa.",
   "identifier": "26-67279/MPRH",
   "image": null,
   "mainEntityOfPage": null,
@@ -76,8 +78,8 @@
   "@context": "https://schema.org",
   "@type": "JobPosting",
   "applicantLocationRequirements": {
-    "@type": "Place",
-    "name": "Nouvelle-Calédonie",
+    "@type": "LandmarksOrHistoricalBuildings",
+    "name": "Service éducatif de milieu ouvert et d'insertion",
     "address": {
       "@type": "PostalAddress",
       "streetAddress": null,
@@ -110,9 +112,7 @@
   "employmentType": "FULL_TIME",
   "employmentUnit": {
     "@type": "OrganizationalUnit",
-    "name": "Service éducatif de milieu ouvert et d'insertion",
-    "url": null,
-    "logo": null
+    "name": "Service éducatif de milieu ouvert et d'insertion"
   },
   "estimatedSalary": null,
   "experienceInPlaceOfEducation": null,
@@ -123,12 +123,12 @@
   },
   "incentiveCompensation": null,
   "industry": "Service public",
-  "jobBenefits": "Grille salariale disponible à l'adresse https://drhfpnc.gouv.nc/sites/default/files/atoms/files/sante_0.pdf",
+  "jobBenefits": null,
   "jobDuration": null,
   "jobImmediateStart": true,
   "jobLocation": {
     "@type": "Place",
-    "name": "Service éducatif de milieu ouvert et d'insertion",
+    "name": "STEMOI",
     "address": {
       "@type": "PostalAddress",
       "streetAddress": null,
@@ -145,7 +145,7 @@
     "Action sociale"
   ],
   "physicalRequirement": null,
-  "qualifications": "Être titulaire du permis de conduire B",
+  "qualifications": "Permis de conduire B ; Diplôme d'État d'éducateur spécialisé et/ou attestation de validation de la formation d'éducateur de la protection judiciaire de la jeunesse délivrée par l'ENPJJ",
   "relevantOccupation": {
     "@type": "Occupation",
     "name": "Educateur spécialisé"
@@ -181,7 +181,7 @@
   "title": "Educateur spécialisé en milieu ouvert - STEMOI",
   "totalJobOpenings": 1,
   "validThrough": "2027-01-01",
-  "workHours": "Horaires adaptables au projet des mineurs pris en charge",
+  "workHours": "Horaires adaptés au projet des mineurs pris en charge",
   "champs_open_data": 27,
   "employeur_sigle": "DPJEJ",
   "collectivite": "Nouvelle-Calédonie",
