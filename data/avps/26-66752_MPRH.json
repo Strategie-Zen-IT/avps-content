@@ -15,7 +15,7 @@
       {
         "@type": "PropertyValue",
         "name": "Caractéristiques particulières de l'emploi",
-        "value": "Titulaire du permis de conduire B."
+        "value": "Titulaire du permis de conduire B"
       },
       {
         "@type": "PropertyValue",
@@ -92,8 +92,8 @@
   "employerOverview": "La Direction de la Protection Judiciaire de l'Enfance et de la Jeunesse (DPJEJ) a notamment pour mission de prévenir et de lutter contre la délinquance des mineurs. À ce titre, elle met en œuvre les orientations de la Nouvelle-Calédonie en matière de protection judiciaire de l'enfance et de la jeunesse et veille à répondre aux besoins liés à l'instruction et à l'exécution des décisions judiciaires concernant les mineurs qui lui sont confiés.",
   "employmentType": "FULL_TIME",
   "employmentUnit": {
-    "@type": "OrganizationalUnit",
-    "name": "Etablissement de placement éducatif - foyer d'action éducative de Nouville",
+    "@type": "Organization",
+    "name": "Nouvelle-Calédonie",
     "url": null,
     "logo": null
   },
@@ -125,10 +125,11 @@
   "jobLocationType": null,
   "jobStartDate": null,
   "occupationalCategory": [
-    "Action sociale"
+    "Action sociale",
+    "Administration générale"
   ],
   "physicalRequirement": null,
-  "qualifications": "Permis B",
+  "qualifications": "Permis de conduire B",
   "relevantOccupation": {
     "@type": "Occupation",
     "name": "Responsable socio éducatif"
@@ -146,7 +147,7 @@
     "En l'absence du chef de service, il assure, par délégation, la continuité du fonctionnement du service ainsi que la continuité de l'accompagnement éducatif et pédagogique des mineurs suivis",
     "Il contribue à l'accueil et à l'intégration des nouveaux professionnels en organisant leur accompagnement, notamment par la mise en place de périodes de tuilage, un soutien dans la prise en charge des premières mesures et des temps réguliers d'échange et de suivi."
   ],
-  "salaryCurrency": null,
+  "salaryCurrency": "XPF",
   "securityClearanceRequirement": null,
   "sensoryRequirement": null,
   "skills": [
