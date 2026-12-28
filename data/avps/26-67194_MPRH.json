@@ -7,7 +7,10 @@
     "superieurHierarchique": "Chef de service de l'établissement de placement judiciaire",
     "placeOrganigramme": null,
     "relationsFonctionnelles": [
-      "Juridictions"
+      "Juridictions",
+      "Réseau partenarial adapté au profil des mineurs",
+      "Équipe pluridisciplinaire",
+      "Collège de direction élargi"
     ],
     "informationsLibres": [
       {
@@ -71,7 +74,7 @@
   "@type": "JobPosting",
   "applicantLocationRequirements": {
     "@type": "Schedule",
-    "name": "Foyer d'action éducative de Paita",
+    "name": "Etablissement de placement éducatif - foyer d'action éducative de Paita",
     "address": {
       "@type": "PostalAddress",
       "streetAddress": null,
@@ -103,10 +106,8 @@
   "employerOverview": "La Direction de la Protection Judiciaire de l'enfance et de la jeunesse a notamment pour mission de prévenir et de lutter contre la délinquance des mineurs. À ce titre, elle met en œuvre les orientations de la Nouvelle-Calédonie en matière de protection judiciaire de l'enfance et de la jeunesse, et veille à répondre aux besoins liés à l'instruction et à l'exécution des décisions judiciaires concernant les mineurs.",
   "employmentType": "FULL_TIME",
   "employmentUnit": {
-    "@type": "OrganizationalUnit",
-    "name": "Etablissement de placement éducatif - foyer d'action éducative de Paita",
-    "url": null,
-    "logo": null
+    "@type": "Organization",
+    "name": "Etablissement de placement éducatif - foyer d'action éducative de Paita"
   },
   "estimatedSalary": null,
   "experienceInPlaceOfEducation": null,
@@ -134,7 +135,7 @@
     }
   },
   "jobLocationType": null,
-  "jobStartDate": null,
+  "jobStartDate": "Immédiatement",
   "occupationalCategory": [
     "Action sociale"
   ],
