@@ -15,12 +15,7 @@
       {
         "@type": "PropertyValue",
         "name": "Poste à pourvoir",
-        "value": "Vacant à partir du 01/04/2027"
-      },
-      {
-        "@type": "PropertyValue",
-        "name": "Informations salaire",
-        "value": "https://drhfpnc.gouv.nc/sites/default/files/atoms/files/cag.pdf"
+        "value": "vacant à partir du 01/04/2027"
       },
       {
         "@type": "PropertyValue",
@@ -87,14 +82,14 @@
   "employerOverview": "La direction des entreprises, de la consommation, de l'attractivité et des télécommunications est responsable de la mise en œuvre de la politique économique du gouvernement de la Nouvelle-Calédonie en matière de commerce intérieur, d'économie numérique et d'attractivité, sous réserve des attributions exercées par d'autres directions et services.\n\nElle concourt notamment à la protection de l'ordre public économique et à la dynamisation du marché intérieur par des actions de soutien, de veille et de régulation au bénéfice de l'ensemble des acteurs économiques et notamment du numérique, afin de constituer un environnement favorable au développement économique et à l'attractivité du territoire.\n\nElle a pour missions principales: la protection physique et économique des consommateurs, la régulation et le développement du marché intérieur, l'enregistrement des entreprises commerciales et des sociétés, le développement de l'économie numérique et des filières d'avenir, et l'amélioration de l'attractivité du territoire.",
   "employmentType": "FULL_TIME",
   "employmentUnit": {
-    "@type": "OrganizationalUnit",
-    "name": "Service des activités réglementées",
+    "@type": "Organization",
+    "name": "Nouvelle-Calédonie",
     "url": null,
     "logo": null
   },
   "estimatedSalary": null,
   "experienceInPlaceOfEducation": null,
-  "experienceRequirements": null,
+  "experienceRequirements": "Un diplôme de niveau 7 (Bac +5 ou équivalent) serait apprécié",
   "hiringOrganization": {
     "@type": "Organization",
     "name": "Nouvelle-Calédonie"
@@ -120,8 +115,8 @@
   "jobLocationType": null,
   "jobStartDate": "2027-04-01",
   "occupationalCategory": [
-    "Administration générale",
-    "Fiscalité et Trésor / douanes / affaires économiques"
+    "Fiscalité et Trésor / douanes / affaires économiques",
+    "Ingénierie juridique"
   ],
   "physicalRequirement": null,
   "qualifications": null,
