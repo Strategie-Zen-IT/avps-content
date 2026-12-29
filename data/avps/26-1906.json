@@ -24,8 +24,8 @@
     ]
   },
   "alternateName": null,
-  "description": "La direction de l'emploi et du logement de la province Sud (DEL) est chargée de mettre en œuvre la politique publique en matière d'emploi, de logement et d'insertion de la province Sud. Le/la candidat(e) retenu(e) aura pour rôle le pilotage de projets transversaux dans le domaine de l'emploi, du logement et de l'insertion ainsi que dans le domaine de la communication interne (à l'échelle de la direction).",
-  "disambiguatingDescription": "Pilotage de projets transversaux liés aux stratégies provinciales en matière d'emploi, de logement et d'insertion, et développement de projets de communication interne.",
+  "description": "La direction de l'emploi et du logement de la province Sud (DEL) est chargée de mettre en œuvre la politique publique en matière d'emploi, de logement et d'insertion de la province Sud. Le/la chargé(e) d'études aura pour rôle le pilotage de projets transversaux dans le domaine de l'emploi, du logement et de l'insertion ainsi que dans le domaine de la communication interne à l'échelle de la direction.",
+  "disambiguatingDescription": null,
   "identifier": "26-1906",
   "image": null,
   "mainEntityOfPage": null,
@@ -53,7 +53,8 @@
   "educationRequirements": {
     "credentialCategory": "Bac+3 à Bac+5",
     "competencyRequired": [
-      "Management, Gestion de Projet ou équivalent",
+      "Management",
+      "Gestion de Projet",
       "Connaissance approfondie des enjeux locaux en matière de logement, d'emploi et d'insertion",
       "Connaissance approfondie en matière d'insertion par le logement et par l'emploi, notamment pour les publics dits spécifiques",
       "Expérience en management, communication interne et digitale et en gestion du bien-être au travail"
@@ -62,12 +63,7 @@
   "eligibilityToWorkRequirement": null,
   "employerOverview": "La direction de l'emploi et du logement de la province Sud (DEL) est chargée de mettre en œuvre la politique publique en matière d'emploi, de logement et d'insertion de la province Sud.",
   "employmentType": "FULL_TIME",
-  "employmentUnit": {
-    "@type": "OrganizationalUnit",
-    "name": "Province Sud",
-    "url": "https://www.province-sud.nc",
-    "logo": null
-  },
+  "employmentUnit": null,
   "estimatedSalary": null,
   "experienceInPlaceOfEducation": null,
   "experienceRequirements": "Expérience professionnelle confirmée dans la conduite de projets transversaux au sein d'une collectivité territoriale ou d'un organisme public. Expérience au minimum de 2 ans dans le domaine de l'emploi et du logement.",
@@ -98,8 +94,7 @@
   "jobStartDate": "2027-03-03",
   "occupationalCategory": [
     "Administration générale",
-    "Habitat et logement",
-    "Politique de santé publique"
+    "Habitat et logement"
   ],
   "physicalRequirement": null,
   "qualifications": null,
@@ -127,9 +122,8 @@
   "skills": [
     "Gestion de projet",
     "Compétences relationnelles",
-    "Communication écrite et orale",
+    "Communication",
     "Organisation",
-    "Rigueur",
     "Créativité",
     "Empathie",
     "Digital",
@@ -139,7 +133,9 @@
     "Sens de l'écoute",
     "Diplomatie",
     "Sensibilité aux enjeux du bien-être au travail",
-    "Forte capacité d'adaptation",
+    "Sensibilité aux enjeux de l'insertion sociale et professionnelle",
+    "Adaptation",
+    "Innovation",
     "Travail en équipe",
     "Respect de la confidentialité"
   ],
