@@ -2,20 +2,25 @@
   "additionalType": {
     "corpsDomaine": "Ingénieur / technicien",
     "direction": "DIRECTION DU NUMERIQUE ET DE LA MODERNISATION",
-    "uniteOrganisationnelle": "Section réseau et datacenter (SRD)",
+    "uniteOrganisationnelle": "Section réseau et datacenter",
     "nbAgentsEncadres": 0,
     "superieurHierarchique": null,
     "placeOrganigramme": null,
     "relationsFonctionnelles": [
       "Service infrastructures",
-      "Service des infrastructures numériques (SIN)",
-      "Fournisseurs et prestataires"
+      "Section réseau et datacenter",
+      "Service des infrastructures numériques"
     ],
     "informationsLibres": [
       {
         "@type": "PropertyValue",
         "name": "Durée de la mission",
-        "value": "Mission ponctuelle d'un an, renouvelable"
+        "value": "Un an, renouvelable"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Type de mission",
+        "value": "Mission ponctuelle"
       },
       {
         "@type": "PropertyValue",
@@ -56,7 +61,7 @@
   },
   "alternateName": null,
   "description": "La Direction du Numérique et de la Modernisation (DINUM) est chargée de définir et d'assurer la mise en œuvre de la politique de développement numérique du gouvernement de la Nouvelle-Calédonie en articulation avec la stratégie générale de la collectivité notamment en matière de transformation numérique de l'action publique, de simplification et de modernisation des services rendus grâce au numérique, de pilotage de la performance par le levier du numérique, de développement de l'économie numérique et de développement de l'innovation technologique. Elle vise également à développer des synergies avec les usagers internes, externes, et les entreprises. \n\nEn définissant en 2024 sa doctrine d'utilisation de l'informatique en nuage au sein de l'administration de la Nouvelle-Calédonie, le gouvernement entend poser un cadre serein et de confiance pour encourager le développement d'une nouvelle génération de services numériques de qualité,  tout en protégeant au mieux les données des entreprises et des habitants de la Nouvelle-Calédonie.\n\nAu-delà des technologies et des offres de services, c'est un changement de culture qui s'engage, afin que les équipes projets et les développeurs, mais aussi les utilisateurs, inscrivent les opportunités du cloud dans leurs pratiques professionnelles au quotidien.\n\nAu sein de la DINUM, c'est la section réseau et datacenter (SRD) du service des infrastructures numériques (SIN) qui évolue pour prendre en charge la mise en œuvre des outils IAAS, PAAS, CAAS de la collectivité, opérer le cloud interne et piloter le cloud externe dédié.\n\nL'administrateur datacenter assure l'administration, la gestion et le maintien en condition opérationnelle et de sécurité des réseaux, des infrastructures et du système de sauvegarde. Il contribue à leur évolution et à leur amélioration en fonction du schéma directeur.",
-  "disambiguatingDescription": "Mission ponctuelle d'un an renouvelable pour un Administrateur Datacenter au sein de la DINUM.",
+  "disambiguatingDescription": "Mission ponctuelle d'un an renouvelable d'Administrateur Datacenter au sein de la DINUM.",
   "identifier": "26-65973/MPRH",
   "image": null,
   "mainEntityOfPage": null,
@@ -72,11 +77,11 @@
   "@context": "https://schema.org",
   "@type": "JobPosting",
   "applicantLocationRequirements": {
-    "@type": "Place",
-    "name": "Direction des ressources humaines et de la fonction publique de Nouvelle-Calédonie",
+    "@type": "LandmarksOrHistoricalBuildings",
+    "name": "Direction du numérique et de la modernisation",
     "address": {
       "@type": "PostalAddress",
-      "streetAddress": "B.P M2",
+      "streetAddress": null,
       "addressLocality": "Nouméa",
       "addressRegion": "Province Sud",
       "addressCountry": "NC",
@@ -125,7 +130,7 @@
   },
   "estimatedSalary": null,
   "experienceInPlaceOfEducation": null,
-  "experienceRequirements": "Expérience requise en administration d'infrastructures Datacenter, systèmes Linux, virtualisation VMware, stockage SAN, réseaux et sécurité.",
+  "experienceRequirements": "Expérience requise dans l'administration d'infrastructures Datacenter, de systèmes Linux, d'environnements de virtualisation et de solutions de stockage et de sauvegarde.",
   "hiringOrganization": {
     "@type": "Organization",
     "name": "Nouvelle-Calédonie"
@@ -133,7 +138,7 @@
   "incentiveCompensation": null,
   "industry": "Service public",
   "jobBenefits": null,
-  "jobDuration": "1 an",
+  "jobDuration": "P1Y",
   "jobImmediateStart": true,
   "jobLocation": {
     "@type": "Place",
