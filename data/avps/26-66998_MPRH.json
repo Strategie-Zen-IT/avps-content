@@ -8,18 +8,17 @@
     "placeOrganigramme": null,
     "relationsFonctionnelles": [
       "Service Administratif (LOG et BIB)",
-      "Service Ingénierie (notamment BGP)",
-      "Délégué Défense Sécurité (DDR)"
+      "Service Ingénierie (notamment BGP)"
     ],
     "informationsLibres": [
       {
         "@type": "PropertyValue",
-        "name": "Durée de résidence exigée pour le recrutement sur titre",
-        "value": "Technicien 1er et 2ème grade du domaine de l'équipement : au moins égale à 10 ans."
+        "name": "Durée de résidence exigée",
+        "value": "Au moins égale à 10 ans pour le recrutement sur titre : Technicien 1er et 2ème grade du domaine de l'équipement"
       },
       {
         "@type": "PropertyValue",
-        "name": "Poste à pourvoir",
+        "name": "Statut du poste",
         "value": "Susceptible d'être vacant"
       },
       {
@@ -76,18 +75,7 @@
   "url": null,
   "@context": "https://schema.org",
   "@type": "JobPosting",
-  "applicantLocationRequirements": {
-    "@type": "Schedule",
-    "name": "TONTOUTA",
-    "address": {
-      "@type": "PostalAddress",
-      "streetAddress": null,
-      "addressLocality": "Païta",
-      "addressRegion": "Province Sud",
-      "addressCountry": "NC",
-      "province": "province Sud"
-    }
-  },
+  "applicantLocationRequirements": null,
   "applicationContact": {
     "@type": "ContactPoint",
     "telephone": "75.74.43",
@@ -97,7 +85,7 @@
   "datePosted": "2026-12-11",
   "directApply": false,
   "educationRequirements": {
-    "credentialCategory": "Technicien 1er et 2ème grade du domaine de l'équipement",
+    "credentialCategory": "Technicien 1er et 2ème grade",
     "competencyRequired": [
       "Connaissance des installations et du fonctionnement du SNA-NC.",
       "Maîtrise des différents logiciels/ applications bureautiques.",
