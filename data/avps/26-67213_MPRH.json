@@ -4,18 +4,17 @@
     "direction": "DIRECTION DES ENTREPRISES, DE LA CONSOMMATION, DE L'ATTRACTIVITE ET DES TELECOMMUNICATIONS",
     "uniteOrganisationnelle": null,
     "nbAgentsEncadres": 0,
-    "superieurHierarchique": "Directeur de la DECAT",
+    "superieurHierarchique": null,
     "placeOrganigramme": null,
     "relationsFonctionnelles": [
-      "Gouvernement de la Nouvelle-Calédonie",
       "Office des Postes et Télécommunications de Nouvelle-Calédonie (OPT-NC)",
-      "Opérateurs de télécommunications"
+      "Gouvernement de la Nouvelle-Calédonie"
     ],
     "informationsLibres": [
       {
         "@type": "PropertyValue",
         "name": "Durée de résidence exigée",
-        "value": "Au moins égale à 10 ans pour le recrutement sur titre d'ingénieur 1er et 2eme grade, domaine numérique et sic."
+        "value": "Ingénieur 1er et 2eme grade, domaine numérique et sic, au moins égale à 10 ans."
       },
       {
         "@type": "PropertyValue",
@@ -51,7 +50,7 @@
   },
   "alternateName": null,
   "description": "Le secteur des télécommunications en Nouvelle-Calédonie s'inscrit dans une nouvelle dynamique de modernisation, marquée notamment par une nouvelle convention d'objectifs et de moyens entre et le gouvernement et l'Office des Postes et Télécommunications de Nouvelle-Calédonie (OPT-NC), la mise en œuvre de la loi du pays « pour une meilleure connectivité en Nouvelle-Calédonie », la préfiguration d'un dispositif de régulation du secteur et le déploiement des actions du Plan Stratégique pour l'Economie Numérique (PSEN) relatives à l'aménagement numérique du territoire.\nRattaché(e) à la direction de la DECAT, le ou la chargé(e) de mission assure le pilotage et la coordination de ces chantiers structurants, instruit les dossiers qui lui sont confiés et apporte à la direction son expertise en matière de télécommunications.",
-  "disambiguatingDescription": "Poste de chargé(e) de mission au sein de la DECAT pour assurer le pilotage et la coordination des chantiers structurants du secteur des télécommunications en Nouvelle-Calédonie.",
+  "disambiguatingDescription": null,
   "identifier": "26-67213/MPRH",
   "image": null,
   "mainEntityOfPage": null,
@@ -87,7 +86,7 @@
   "datePosted": "2026-12-18",
   "directApply": false,
   "educationRequirements": {
-    "credentialCategory": "Ingénieur",
+    "credentialCategory": "Ingénieur 1er et 2eme grade, domaine numérique et sic",
     "competencyRequired": [
       "Connaissance du secteur des télécommunications et de ses enjeux techniques, économiques et réglementaires",
       "Connaissance des principes de régulation sectorielle et du fonctionnement des marchés",
@@ -100,12 +99,7 @@
   "eligibilityToWorkRequirement": "Ingénieur 1er et 2eme grade, domaine numérique et sic, au moins égale à 10 ans.",
   "employerOverview": "La direction des entreprises, de la consommation, de l'attractivité et des télécommunications est responsable de la mise en œuvre de la politique économique du gouvernement de la Nouvelle-Calédonie en matière de commerce intérieur, d'économie numérique et d'attractivité, sous réserve des attributions exercées par d'autres directions et services.\n\nElle concourt notamment à la protection de l'ordre public économique et à la dynamisation du marché intérieur par des actions de soutien, de veille et de régulation au bénéfice de l'ensemble des acteurs économiques et notamment du numérique, afin de constituer un environnement favorable au développement économique et à l'attractivité du territoire.\n\nElle a pour missions principales: la protection physique et économique des consommateurs, la régulation et le développement du marché intérieur, l'enregistrement des entreprises commerciales et des sociétés, le développement de l'économie numérique et des filières d'avenir, et l'amélioration de l'attractivité du territoire.",
   "employmentType": "FULL_TIME",
-  "employmentUnit": {
-    "@type": "OrganizationalUnit",
-    "name": "Direction des entreprises, de la consommation, de l'attractivité et des télécommunications",
-    "url": null,
-    "logo": null
-  },
+  "employmentUnit": null,
   "estimatedSalary": null,
   "experienceInPlaceOfEducation": null,
   "experienceRequirements": null,
@@ -135,7 +129,7 @@
   "jobStartDate": "Immédiatement",
   "occupationalCategory": [
     "Postes et télécommunications",
-    "Pilotage"
+    "Système d'information"
   ],
   "physicalRequirement": null,
   "qualifications": null,
