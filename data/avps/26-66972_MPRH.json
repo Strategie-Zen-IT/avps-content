@@ -5,7 +5,7 @@
     "uniteOrganisationnelle": "Service de la géologie",
     "nbAgentsEncadres": 0,
     "superieurHierarchique": "Chef du service géologique",
-    "placeOrganigramme": "Sous l'autorité du chef du service géologique",
+    "placeOrganigramme": null,
     "relationsFonctionnelles": [
       "Autres services de la DIMENC",
       "La Nouvelle-Calédonie",
@@ -15,7 +15,7 @@
     "informationsLibres": [
       {
         "@type": "PropertyValue",
-        "name": "Durée de résidence exigée",
+        "name": "Durée de résidence exigée pour le recrutement sur titre",
         "value": "Ingénieur 2ème grade domaine de l'équipement : au moins égale à 5 ans, Ingénieur 2ème grade domaine de l'économie rurale : au moins égale à 5 ans."
       },
       {
@@ -102,7 +102,7 @@
   "employerOverview": "La Direction de l'Industrie, des Mines et de l'Énergie de la Nouvelle-Calédonie (DIMENC) est une administration centrale et déconcentrée au service de la politique industrielle et énergétique, de la gestion des risques et de la connaissance géologique de la Nouvelle-Calédonie. Elle applique, évalue et conçoit les politiques publiques dans ses domaines de compétences, dans la perspective de concilier le développement industriel durable du territoire avec la protection des personnes et des biens, et la préservation de l'environnement et des ressources. \n\nAu sein de la DIMENC, le service de la géologie compte 9 personnes dont le chef de service. Il est organisé en 3 pôles correspondant exactement aux principales missions du service à savoir : \n-de contribuer au développement de la connaissance géologique et d'en assurer la conservation et la diffusion ; \n-de reconnaître et de valoriser les ressources du sous-sol dont l'eau ainsi que \n-d'identifier et évaluer les aléas naturels susceptibles de générer des risques pour les populations notamment.",
   "employmentType": "FULL_TIME",
   "employmentUnit": {
-    "@type": "OrganizationalUnit",
+    "@type": "Organization",
     "name": "Service de la géologie",
     "url": null,
     "logo": null
@@ -121,7 +121,7 @@
   "jobImmediateStart": true,
   "jobLocation": {
     "@type": "Place",
-    "name": "DIMENC - Service de la géologie",
+    "name": "Koné ou Nouméa",
     "address": {
       "@type": "PostalAddress",
       "streetAddress": null,
@@ -136,7 +136,7 @@
     "Environnement",
     "Ingénierie industrielle minière et énergétique"
   ],
-  "physicalRequirement": "Grandes dispositions pour le terrain en conditions difficiles",
+  "physicalRequirement": "Dispositions pour le terrain en conditions difficiles",
   "qualifications": null,
   "relevantOccupation": {
     "@type": "Occupation",
