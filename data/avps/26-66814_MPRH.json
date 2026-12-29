@@ -7,13 +7,14 @@
     "superieurHierarchique": "Chef de Subdivision EQ",
     "placeOrganigramme": null,
     "relationsFonctionnelles": [
-      "Responsable SD/QS/FORM de la DT"
+      "Responsable SD/QS/FORM de la DT",
+      "Partenaires et usagers"
     ],
     "informationsLibres": [
       {
         "@type": "PropertyValue",
-        "name": "Poste à pourvoir",
-        "value": "immédiatement"
+        "name": "Activités secondaires",
+        "value": "Peut être amené à participer au CODIV. Peut maintenir une mention d'unité."
       },
       {
         "@type": "PropertyValue",
@@ -54,7 +55,7 @@
   },
   "alternateName": "Responsable QS",
   "description": "Participer au travail quotidien de la Subdivision EQ sous l'autorité du chef de Subdivision. EQ\nEn tant que responsable de la QS au SNA-NC :\nCoordonner le traitement des évènements sécurité impactant ou impliquant les aérodromes de Tontouta, Magenta, Lifou et Koné, le cas échéant, en coordination avec le responsable SD/QS/FORM de la DT.",
-  "disambiguatingDescription": "Poste d'assistant technique navigation aérienne et sécurité axé sur la qualité et la sécurité au sein du Service de la navigation aérienne.",
+  "disambiguatingDescription": null,
   "identifier": "26-66814/MPRH",
   "image": null,
   "mainEntityOfPage": null,
