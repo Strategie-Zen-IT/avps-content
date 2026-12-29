@@ -54,7 +54,7 @@
   },
   "alternateName": null,
   "description": "Sous l'autorité du chef de section et en lien avec l'agent référent sénior dans le cadre d'un compagnonnage , il met en œuvre la politique énergétique du territoire et le cadre réglementaire correspondant. Il contribue aux actions de régulation économique des opérateurs du système électrique. Il réalise l'instruction des dossiers technique et économique du secteur de l'électricité et propose des analyses à partir des référentiels réglementaires en vigueur.  Il concoure à l'élaboration du cadre réglementaire visant à accroitre le développement des énergies renouvelables au sein du système électrique en cohérence avec les objectifs du schéma pour la transition énergétique de la Nouvelle-Calédonie.",
-  "disambiguatingDescription": "Ingénieur Régulation du secteur électrique au sein du Service de l'énergie de la DIMENC.",
+  "disambiguatingDescription": "Poste d'ingénieur chargé de la régulation du secteur électrique au sein du service de l'énergie de la DIMENC.",
   "identifier": "26-66812/MPRH",
   "image": null,
   "mainEntityOfPage": null,
@@ -70,8 +70,8 @@
   "@context": "https://schema.org",
   "@type": "JobPosting",
   "applicantLocationRequirements": {
-    "@type": "Schedule",
-    "name": "DIMENC",
+    "@type": "Place",
+    "name": "Nouméa",
     "address": {
       "@type": "PostalAddress",
       "streetAddress": null,
@@ -105,7 +105,7 @@
   "employerOverview": "La Direction de l'industrie, des mines et de l'énergie de la Nouvelle-Calédonie (DIMENC) est une administration centrale et déconcentrée au service de la politique industrielle et énergétique et de la gestion des risques. Elle conçoit, applique et évalue les politiques publiques dans ses domaines de compétences, dans la perspective de concilier le développement industriel durable du territoire avec la protection des personnes et des biens et la préservation de l'environnement et des ressources.\nLe service de l'énergie de la DIMENC propose et met en œuvre la politique énergétique de la Nouvelle-Calédonie et le cadre réglementaire afférent : il s'agit notamment d'assurer un approvisionnement et une fourniture énergétique de qualité, compétitive et respectueuse de l'environnement. Le service a ainsi la charge des six politiques publiques suivantes :\n1. La sécurité d'approvisionnement énergétique ;\n2. L'électrification rurale ;\n3. La décarbonation et la compétitivité énergétique de l'industrie, en particulier de la métallurgie ;\n4. La décarbonation du transport et mobilité (y compris les véhicules pour l'industrie minière) ;\n5. La décarbonation et la performance énergétique des bâtiments et des équipements ;\n6. La régulation des tarifs publics de l'énergie et lutte contre la précarité énergétique.",
   "employmentType": "FULL_TIME",
   "employmentUnit": {
-    "@type": "OrganizationalUnit",
+    "@type": "Organization",
     "name": "Service de l'énergie",
     "url": null,
     "logo": null
@@ -119,7 +119,7 @@
   },
   "incentiveCompensation": null,
   "industry": "Service public",
-  "jobBenefits": "Grille tarifaire et statut de la fonction publique de Nouvelle-Calédonie.",
+  "jobBenefits": null,
   "jobDuration": null,
   "jobImmediateStart": true,
   "jobLocation": {
@@ -138,7 +138,8 @@
   "jobLocationType": null,
   "jobStartDate": "Immédiatement",
   "occupationalCategory": [
-    "Ingénierie industrielle minière et énergétique"
+    "Ingénierie industrielle minière et énergétique",
+    "Infrastructures, réseaux, eaux et assainissements"
   ],
   "physicalRequirement": null,
   "qualifications": "Permis B",
