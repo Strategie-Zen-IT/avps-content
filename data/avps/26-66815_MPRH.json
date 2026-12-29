@@ -7,15 +7,16 @@
     "superieurHierarchique": "Chef de Subdivision Instruction",
     "placeOrganigramme": null,
     "relationsFonctionnelles": [
-      "Subdivision EQ",
+      "CDQi Tontouta",
+      "Assistant de sub CO CA Magenta",
       "DSAC",
-      "SNA-NC"
+      "Subdivision EQ"
     ],
     "informationsLibres": [
       {
         "@type": "PropertyValue",
-        "name": "Durée de résidence exigée pour le recrutement sur titre",
-        "value": null
+        "name": "Responsabilité en matières de SMI",
+        "value": "Participe au suivi des indicateurs processus S2 b"
       },
       {
         "@type": "PropertyValue",
@@ -124,10 +125,9 @@
     }
   },
   "jobLocationType": null,
-  "jobStartDate": null,
+  "jobStartDate": "Immédiatement",
   "occupationalCategory": [
-    "Aviation civile",
-    "Formation professionnelle"
+    "Aviation civile"
   ],
   "physicalRequirement": null,
   "qualifications": null,
