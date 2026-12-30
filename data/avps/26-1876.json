@@ -19,7 +19,7 @@
       {
         "@type": "PropertyValue",
         "name": "Poste à pourvoir",
-        "value": "susceptible d'être vacant"
+        "value": "Susceptible d'être vacant"
       },
       {
         "@type": "PropertyValue",
@@ -28,9 +28,9 @@
       }
     ]
   },
-  "alternateName": "Chef de section prévention prévision opérations (PPO)",
-  "description": "La ville de Nouméa et ses 1 500 collaborateurs sont engagés quotidiennement au service des 86 000 Nouméens. Ils œuvrent au développement de la Ville avec plus de 200 équipements et services en lien avec les nombreux domaines de compétence dévolus à la Commune. Placée sous l’autorité directe du secrétaire général en charge du pôle sécurité, la direction des services d’incendie et de secours est composée de plusieurs unités opérationnelles qui permettent la gestion des alertes (appel 18), le traitement des opérations, le secours aux personnes, la surveillance des plages ainsi que la protection des biens et de l’environnement.",
-  "disambiguatingDescription": "Recrutement d'un chef de section prévention prévision opérations au sein de la direction des services d'incendie et de secours de la Ville de Nouméa.",
+  "alternateName": "Chef de section PPO",
+  "description": "La ville de Nouméa et ses 1 500 collaborateurs sont engagés quotidiennement au service des 86 000 Nouméens. Placée sous l'autorité directe du secrétaire général en charge du pôle sécurité, la direction des services d'incendie et de secours est composée de plusieurs unités opérationnelles qui permettent la gestion des alertes, le traitement des opérations, le secours aux personnes, la surveillance des plages ainsi que la protection des biens et de l'environnement.",
+  "disambiguatingDescription": "Chef de section prévention prévision opérations au sein du service support et moyens opérationnels de la direction des services d'incendie et de secours de la Ville de Nouméa.",
   "identifier": "26-1876",
   "image": null,
   "mainEntityOfPage": null,
@@ -45,7 +45,18 @@
   "url": null,
   "@context": "https://schema.org",
   "@type": "JobPosting",
-  "applicantLocationRequirements": null,
+  "applicantLocationRequirements": {
+    "@type": "Schedule",
+    "name": "Mairie de Nouméa",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "16, rue du général Mangin",
+      "addressLocality": "Nouméa",
+      "addressRegion": "Province Sud",
+      "addressCountry": "NC",
+      "province": "province Sud"
+    }
+  },
   "applicationContact": {
     "@type": "ContactPoint",
     "telephone": "24.38.17",
@@ -55,9 +66,8 @@
   "datePosted": "2026-12-11",
   "directApply": false,
   "educationRequirements": {
-    "credentialCategory": "Chef de groupe et PRV 2",
+    "credentialCategory": "Diplômes exigés : chef de groupe et PRV 2",
     "competencyRequired": [
-      "Diplômes exigés : chef de groupe et PRV 2",
       "Maîtrise des techniques rédactionnelles et des outils informatique",
       "Méthodes de pilotage",
       "Techniques de management",
@@ -66,7 +76,7 @@
     ]
   },
   "eligibilityToWorkRequirement": null,
-  "employerOverview": "La ville de Nouméa et ses 1 500 collaborateurs sont engagés quotidiennement au service des 86 000 Nouméens. Ils œuvrent au développement de la Ville avec plus de 200 équipements et services en lien avec les nombreux domaines de compétence dévolus à la Commune.",
+  "employerOverview": "La ville de Nouméa et ses 1 500 collaborateurs œuvrent au développement de la Ville avec plus de 200 équipements et services en lien avec les nombreux domaines de compétence dévolus à la Commune.",
   "employmentType": "FULL_TIME",
   "employmentUnit": {
     "@type": "OrganizationalUnit",
@@ -76,22 +86,22 @@
   },
   "estimatedSalary": null,
   "experienceInPlaceOfEducation": null,
-  "experienceRequirements": null,
+  "experienceRequirements": "Expérience requise dans le commandement opérationnel et la gestion d'équipe de sapeurs-pompiers.",
   "hiringOrganization": {
     "@type": "Organization",
     "name": "Ville de Nouméa"
   },
   "incentiveCompensation": null,
   "industry": "Service public",
-  "jobBenefits": "Régime de travail en hebdo-garde",
+  "jobBenefits": null,
   "jobDuration": null,
   "jobImmediateStart": false,
   "jobLocation": {
     "@type": "Place",
-    "name": "Ville de Nouméa",
+    "name": "Direction des services d'incendie et de secours",
     "address": {
       "@type": "PostalAddress",
-      "streetAddress": "16, rue du général Mangin",
+      "streetAddress": null,
       "addressLocality": "Nouméa",
       "addressRegion": "Province Sud",
       "addressCountry": "NC",
@@ -108,7 +118,7 @@
   "qualifications": "Diplômes exigés : chef de groupe et PRV 2",
   "relevantOccupation": {
     "@type": "Occupation",
-    "name": "Chef d’équipe de prévention et de sécurité incendie"
+    "name": "Chef de section prévention prévision opérations"
   },
   "responsibilities": [
     "Assurer la gestion des agents placés sous sa responsabilité",
@@ -134,14 +144,14 @@
   "skills": [
     "Autonomie",
     "Rigueur",
-    "Esprit d’initiative",
-    "Maîtrise de soi dans les situations de crise, d’urgence ou dangereuse",
-    "Grande disponibilité",
+    "Esprit d'initiative",
+    "Maîtrise de soi dans les situations de crise, d'urgence ou dangereuse",
+    "Disponibilité",
     "Réactivité",
     "Sens aigu du service public",
     "Discipline"
   ],
-  "specialCommitments": "Régime de travail en hebdo-garde, gardes de chef de groupe",
+  "specialCommitments": "Régime de travail en hebdo-garde et gardes de chef de groupe",
   "title": "Chef de section prévention prévision opérations (PPO)",
   "totalJobOpenings": 1,
   "validThrough": "2027-01-01",
@@ -154,6 +164,6 @@
   "employeur_source": "document",
   "famille_respnc": "Prévention et sécurité",
   "famille_source": "respnc",
-  "famille_score": 0.826,
+  "famille_score": 0.843,
   "dossier": "prevention-et-securite"
 }
