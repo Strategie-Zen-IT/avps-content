@@ -2,14 +2,18 @@
   "additionalType": {
     "corpsDomaine": "Infirmier en soins généraux",
     "direction": "PROVINCE SUD",
-    "uniteOrganisationnelle": "Service des ressources humaines et des moyens",
+    "uniteOrganisationnelle": "Service des ressources humaines et des moyens (SRHM)",
     "nbAgentsEncadres": 0,
-    "superieurHierarchique": "Chef du service des ressources humaines et des moyens",
+    "superieurHierarchique": "Chef du service des ressources humaines et des moyens (SRHM)",
     "placeOrganigramme": null,
     "relationsFonctionnelles": [
-      "Service des ressources humaines et des moyens",
-      "Unités provinciales d'action sanitaire et sociale",
-      "Centres médico-sociaux"
+      "Unités provinciales d'action sanitaire et sociale (UPASS)",
+      "Centres médico-sociaux (CMS)",
+      "Médecins",
+      "Sages-femmes",
+      "Assistantes sociales",
+      "Spécialistes vacataires",
+      "Psychothérapeutes"
     ],
     "informationsLibres": [
       {
@@ -53,7 +57,7 @@
     "address": {
       "@type": "PostalAddress",
       "streetAddress": null,
-      "addressLocality": "Bourail",
+      "addressLocality": "Nouméa",
       "addressRegion": "Province Sud",
       "addressCountry": "NC",
       "province": "province Sud"
@@ -70,17 +74,16 @@
   "educationRequirements": {
     "credentialCategory": "Diplôme d'État d'infirmier",
     "competencyRequired": [
+      "Diplôme d'État d'infirmier",
       "Connaissances en prévention et en promotion de la santé (charte d'Ottawa)"
     ]
   },
-  "eligibilityToWorkRequirement": "Durée de résidence exigée pour le recrutement sur titre : au moins égale à 5 ans pour les infirmiers en soins généraux",
+  "eligibilityToWorkRequirement": "Durée de résidence au moins égale à 5 ans pour le recrutement sur titre",
   "employerOverview": "La direction de l'action sanitaire et sociale de la province Sud (DPASS) contribue dans une dynamique de synergie médico-sociale à offrir des prestations de santé publique, à mener des actions de prévention et de promotion de la santé, à permettre l'accès aux soins, à répondre aux difficultés sociales, à soutenir et à accompagner les établissements médico-sociaux, et à prendre en charge les difficultés intrafamiliales.",
   "employmentType": "FULL_TIME",
   "employmentUnit": {
-    "@type": "Organization",
-    "name": "Service des ressources humaines et des moyens",
-    "url": null,
-    "logo": null
+    "@type": "OrganizationalUnit",
+    "name": "Service des ressources humaines et des moyens (SRHM)"
   },
   "estimatedSalary": null,
   "experienceInPlaceOfEducation": null,
@@ -91,13 +94,13 @@
     "url": "https://www.province-sud.nc"
   },
   "incentiveCompensation": null,
-  "industry": "Service public",
+  "industry": "Santé publique",
   "jobBenefits": "Lors des remplacements en brousse, un logement provincial sera mis à disposition.",
   "jobDuration": null,
   "jobImmediateStart": false,
   "jobLocation": {
     "@type": "Place",
-    "name": "Unités provinciales d'action sanitaire et sociale et centres médico-sociaux",
+    "name": "Unités provinciales d'action sanitaire et sociale et CMS",
     "address": {
       "@type": "PostalAddress",
       "streetAddress": null,
@@ -127,7 +130,7 @@
     "Prendre en charge des patients admis en observation",
     "Réaliser le suivi de la pharmacie et du matériel"
   ],
-  "salaryCurrency": null,
+  "salaryCurrency": "XPF",
   "securityClearanceRequirement": null,
   "sensoryRequirement": null,
   "skills": [
