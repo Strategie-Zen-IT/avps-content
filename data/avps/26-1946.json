@@ -1,0 +1,140 @@
+{
+  "additionalType": {
+    "corpsDomaine": "Attaché",
+    "direction": "AUTORITE DE LA CONCURRENCE DE NOUVELLE-CALEDONIE",
+    "uniteOrganisationnelle": null,
+    "nbAgentsEncadres": 0,
+    "superieurHierarchique": "Rapporteure générale",
+    "placeOrganigramme": null,
+    "relationsFonctionnelles": [
+      "Rapporteurs du service d'instruction"
+    ],
+    "informationsLibres": [
+      {
+        "@type": "PropertyValue",
+        "name": "Durée de la mission",
+        "value": "3 à 4 mois"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Interlocuteur",
+        "value": "Sophie CHARLOT"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Fiche d'emploi générique RESPNC",
+        "value": "https://drhfpnc.gouv.nc/sites/default/files/atoms/files/12952004.PDF"
+      }
+    ]
+  },
+  "alternateName": "Analyste financier",
+  "description": "- une mission consultative : elle répond aux demandes d'avis portant sur les projets de texte et sur toute question impactant la concurrence et le fonctionnement concurrentiel des marchés ;\n- une mission préventive : elle veille à ce que les opérations de concentration et les demandes d'ouverture et d'agrandissement de surfaces commerciales, de changement d'enseigne, de changement de secteur d'activité et de reprise par un nouvel exploitant ne portent pas atteinte à la concurrence ;\n - une mission répressive : elle sanctionne les pratiques anticoncurrentielles et les pratiques restrictives de concurrence ;\n- une mission informative : elle informe les entreprises, les administrations et les citoyens sur son rôle, ses missions et ses procédures.",
+  "disambiguatingDescription": "Mission ponctuelle de 3 à 4 mois d'analyste financier au sein du service d'instruction de l'ACNC.",
+  "identifier": "26-1946",
+  "image": null,
+  "mainEntityOfPage": null,
+  "name": "Chargé de mission - analyste financier",
+  "owner": {
+    "@type": "Organization",
+    "name": "Autorité de la concurrence de Nouvelle-Calédonie",
+    "url": "http://www.autorite-concurrence.nc"
+  },
+  "potentialAction": null,
+  "sameAs": null,
+  "subjectOf": null,
+  "url": null,
+  "@context": "https://schema.org",
+  "@type": "JobPosting",
+  "applicantLocationRequirements": null,
+  "applicationContact": {
+    "@type": "ContactPoint",
+    "telephone": "25.14.03",
+    "email": "scharlot@autorite-concurrence.nc"
+  },
+  "baseSalary": null,
+  "datePosted": "2026-12-29",
+  "directApply": false,
+  "educationRequirements": {
+    "credentialCategory": "Bac+5",
+    "competencyRequired": [
+      "Bac + 5 avec une spécialisation en économie-finance, analyse financière, finance d'entreprise, comptabilité finance ou équivalent.",
+      "Première expérience professionnelle significative vous permettant d'appliquer ces connaissances dans un cadre professionnel"
+    ]
+  },
+  "eligibilityToWorkRequirement": null,
+  "employerOverview": "L'ACNC est une autorité administrative indépendante, créée par la loi du pays du 24 avril 2014 chargée de veiller au libre jeu de la concurrence sur l'ensemble des marchés calédoniens. Elle exerce quatre missions : consultative, préventive, répressive et informative.",
+  "employmentType": "TEMPORARY",
+  "employmentUnit": {
+    "@type": "OrganizationalUnit",
+    "name": "Service d'instruction",
+    "url": null,
+    "logo": null
+  },
+  "estimatedSalary": null,
+  "experienceInPlaceOfEducation": null,
+  "experienceRequirements": "Première expérience professionnelle significative vous permettant d'appliquer ces connaissances dans un cadre professionnel. Une expérience dans le domaine du commerce ou de la grande distribution et/ou des connaissances complémentaires en économie seront valorisées.",
+  "hiringOrganization": {
+    "@type": "Organization",
+    "name": "Autorité de la concurrence de Nouvelle-Calédonie",
+    "url": "http://www.autorite-concurrence.nc"
+  },
+  "incentiveCompensation": null,
+  "industry": "Service public",
+  "jobBenefits": null,
+  "jobDuration": "3 à 4 mois",
+  "jobImmediateStart": true,
+  "jobLocation": {
+    "@type": "Place",
+    "name": "Autorité de la concurrence de la Nouvelle-Calédonie",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": null,
+      "addressLocality": "Nouméa",
+      "addressRegion": "Province Sud",
+      "addressCountry": "NC",
+      "province": "province Sud",
+      "postalCode": "98800"
+    }
+  },
+  "jobLocationType": null,
+  "jobStartDate": "Immédiatement",
+  "occupationalCategory": [
+    "Finances et budget",
+    "Administration générale"
+  ],
+  "physicalRequirement": null,
+  "qualifications": null,
+  "relevantOccupation": {
+    "@type": "Occupation",
+    "name": "Analyste financier"
+  },
+  "responsibilities": [
+    "Le chargé de mission - analyste financier sera amené à travailler en collaboration avec les rapporteurs du service d'instruction, sur des dossiers d'avis, de concentration, de pratiques anticoncurrentielles ou de pratiques restrictives de concurrence. Il aura pour mission principale d'intervenir sur des problématiques nécessitant des analyses financières. A l'issue de la collecte des informations pertinentes (documents comptables, commerciaux, bilans financiers...), il réalise une instruction des impacts de certaines stratégies d'entreprises ou de leur situation financière.",
+    "A titre d'exemple, les questions posées peuvent concerner la définition de marchés pertinents,  l'analyse du fonctionnement des entreprises ou des effets possibles d'une législation, l'analyse de marges commerciales, ou celle de la capacité contributive des entreprises mises en cause. Ces questions demandent souvent de travailler sur des données statistiques ou comptables, et de comprendre le fonctionnement du secteur et des marchés."
+  ],
+  "salaryCurrency": "XPF",
+  "securityClearanceRequirement": null,
+  "sensoryRequirement": null,
+  "skills": [
+    "Esprit d'analyse et de synthèse",
+    "Aisance relationnelle , capacité de dialogue et d'ouverture d'esprit",
+    "Capacité à travailler dans des délais contraints",
+    "Capacité d'adaptation",
+    "Force de proposition et d'innovation"
+  ],
+  "specialCommitments": null,
+  "title": "Chargé de mission - analyste financier",
+  "totalJobOpenings": 1,
+  "validThrough": "2027-01-15",
+  "workHours": null,
+  "champs_open_data": 14,
+  "employeur_sigle": "AUTORITE-DE-LA-CONCURRENCE-DE-NOUVELLE-CALEDONIE",
+  "collectivite": "Autorité de la concurrence de Nouvelle-Calédonie",
+  "direction": "AUTORITE DE LA CONCURRENCE DE NOUVELLE-CALEDONIE",
+  "direction_source": "source",
+  "employeur_source": "source",
+  "famille_respnc": "Finances et budget",
+  "famille_source": "respnc",
+  "famille_score": 0.892,
+  "dossier": "finances-et-budget"
+}
