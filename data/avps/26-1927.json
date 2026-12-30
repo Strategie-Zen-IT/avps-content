@@ -1,0 +1,175 @@
+{
+  "additionalType": {
+    "corpsDomaine": "Ingénieur",
+    "direction": "PROVINCE SUD",
+    "uniteOrganisationnelle": "Service des Développements et des Opérations",
+    "nbAgentsEncadres": 0,
+    "superieurHierarchique": "Chef de service",
+    "placeOrganigramme": null,
+    "relationsFonctionnelles": [
+      "Managers du DEVOPS",
+      "Product managers du POP",
+      "Equipes opérationnelles DEVOPS et SIL"
+    ],
+    "informationsLibres": [
+      {
+        "@type": "PropertyValue",
+        "name": "Durée de résidence exigée pour le recrutement sur titre",
+        "value": "Au moins égale à 5 ans"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Caractéristiques particulières de l'emploi",
+        "value": "Poste à temps partiel à 60 %"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Fiche d'emploi générique RESPNC",
+        "value": "https://drhfpnc.gouv.nc/sites/default/files/atoms/files/12955314.PDF"
+      }
+    ]
+  },
+  "alternateName": null,
+  "description": "La province Sud place l'usager au coeur de ses priorités et a pour ambition de mener une véritable stratégie client. Leader en matière d'e-administration sur le territoire, son objectif est de tendre vers une administration 100% numérique afin de moderniser, de simplifier et d'optimiser les procédures administratives et les démarches des usagers. La direction du système d'information et du numérique de la province Sud (DSIN) tient un rôle essentiel dans la transformation opérée par la collectivité, et est responsable de la politique de développement du numérique.",
+  "disambiguatingDescription": "Développeur d'applications à temps partiel (60 %) au sein du service des développements et des opérations de la DSIN.",
+  "identifier": "26-1927",
+  "image": null,
+  "mainEntityOfPage": null,
+  "name": "Développeur d'applications",
+  "owner": {
+    "@type": "Organization",
+    "name": "Province Sud",
+    "url": "https://www.province-sud.nc"
+  },
+  "potentialAction": null,
+  "sameAs": null,
+  "subjectOf": null,
+  "url": "https://www.province-sud.nc/avpweb/app/avis-vacance-de-poste",
+  "@context": "https://schema.org",
+  "@type": "JobPosting",
+  "applicantLocationRequirements": {
+    "@type": "LandmarksOrHistoricalBuildings",
+    "name": "Hôtel de province",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "6 route des artifices",
+      "addressLocality": "Nouméa",
+      "addressRegion": "Province Sud",
+      "addressCountry": "NC",
+      "province": "province Sud"
+    }
+  },
+  "applicationContact": {
+    "@type": "ContactPoint",
+    "telephone": "20.32.19",
+    "email": "mathieu.fabre@province-sud.nc"
+  },
+  "baseSalary": null,
+  "datePosted": "2026-12-29",
+  "directApply": false,
+  "educationRequirements": {
+    "credentialCategory": "Ingénieur",
+    "competencyRequired": [
+      "Bonne connaissance du développement d'applications sur les technologies : Java, Javascript, HTML et CSS",
+      "Bonne connaissance des frameworks Grails, ExtJs et Angular appréciée",
+      "Maîtrise des architectures Web type micro-services RIA/REST",
+      "Maîtrise des méthodes et des techniques de gestion de projets informatiques (Agile/Scrum)",
+      "Maîtrise des techniques de recueil de besoin, de modélisation et de conception (UML)",
+      "Maîtrise en développement d'applications Web et Mobile"
+    ]
+  },
+  "eligibilityToWorkRequirement": "Durée de résidence exigée pour le recrutement sur titre au moins égale à 5 ans",
+  "employerOverview": "La direction du système d'information et du numérique de la province Sud (DSIN) est une direction d'une cinquantaine de personnes, regroupées dans 4 services : CDS, SIL, DEVOPS et POP. Sa nouvelle ambition est de faire de la donnée un axe prioritaire, et d'intégrer l'intelligence artificielle dans ses outils pour améliorer la performance de ses services.",
+  "employmentType": "PART_TIME",
+  "employmentUnit": {
+    "@type": "OrganizationalUnit",
+    "name": "Service des Développements et des Opérations",
+    "url": null,
+    "logo": null
+  },
+  "estimatedSalary": null,
+  "experienceInPlaceOfEducation": null,
+  "experienceRequirements": "Non spécifié",
+  "hiringOrganization": {
+    "@type": "Organization",
+    "name": "Province Sud",
+    "url": "https://www.province-sud.nc"
+  },
+  "incentiveCompensation": null,
+  "industry": "Système d'information",
+  "jobBenefits": null,
+  "jobDuration": null,
+  "jobImmediateStart": false,
+  "jobLocation": {
+    "@type": "Place",
+    "name": "Direction du Système d'Information et du Numérique",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": null,
+      "addressLocality": "Nouméa",
+      "addressRegion": "Province Sud",
+      "addressCountry": "NC",
+      "province": "province Sud",
+      "postalCode": "98800"
+    }
+  },
+  "jobLocationType": null,
+  "jobStartDate": "2027-04-20",
+  "occupationalCategory": [
+    "Système d'information"
+  ],
+  "physicalRequirement": null,
+  "qualifications": null,
+  "relevantOccupation": {
+    "@type": "Occupation",
+    "name": "Concepteur / développeur"
+  },
+  "responsibilities": [
+    "Concevoir, développer et maintenir des applications informatiques en utilisant les technologies et les langages de programmation appropriés",
+    "Suivre les développements réalisés par des sous-traitants si le projet a été externalisé",
+    "Collaborer avec les équipes internes et les directions métiers pour comprendre leurs besoins et créer des solutions sur mesure",
+    "Fournir un leadership technique en supervisant une équipe de développeurs et en assurant la qualité du code produit",
+    "Participer à la gestion du cycle de vie du projet (planification, budgétisation, gestion des ressources et coordination des activités de développement)",
+    "Assurer la livraison des projets dans les délais impartis en identifiant et en résolvant les problèmes potentiels",
+    "Réaliser des travaux de maintenance corrective, réglementaire et évolutive d'applications",
+    "Maintenir une veille technologique constante pour rester à jour avec les dernières tendances et les meilleures pratiques du secteur"
+  ],
+  "salaryCurrency": "XPF",
+  "securityClearanceRequirement": null,
+  "sensoryRequirement": null,
+  "skills": [
+    "Capacité à s'adapter aux changements et à ajuster la stratégie en conséquence",
+    "Capacité à adapter ses explications techniques envers des non-initiés",
+    "Capacité à assurer une gestion précise des priorités et des ressources",
+    "Capacité à gérer plusieurs projets en parallèle",
+    "Esprit d'analyse",
+    "Souci de la qualité",
+    "Méthode",
+    "Rigueur",
+    "Grande capacité d'adaptation face à la multiplicité des tâches et au travail en réseau",
+    "Gestion de la pression et du stress",
+    "Capacité d'écoute et de dialogue",
+    "Capacité à négocier",
+    "Diplomatie",
+    "Autonomie",
+    "Disponibilité",
+    "Prise d'initiatives",
+    "Curiosité professionnelle",
+    "Sens du service public et du service aux utilisateurs"
+  ],
+  "specialCommitments": null,
+  "title": "Développeur d'applications",
+  "totalJobOpenings": 4,
+  "validThrough": "2027-01-15",
+  "workHours": "Temps partiel à 60 %",
+  "champs_open_data": 9,
+  "employeur_sigle": "PVS",
+  "collectivite": "Province Sud",
+  "direction": "PROVINCE SUD",
+  "direction_source": "source",
+  "employeur_source": "source",
+  "famille_respnc": "Système d'information",
+  "famille_source": "respnc",
+  "famille_score": 1.0,
+  "dossier": "systeme-d-information"
+}
