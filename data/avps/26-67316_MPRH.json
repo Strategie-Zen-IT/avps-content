@@ -58,7 +58,7 @@
   },
   "alternateName": null,
   "description": "Le directeur conduit, anime et coordonne l'action de la DIMENC. Il conseille les autorités compétentes, contribue à l'élaboration des politiques publiques dans les domaines de la direction et pilote leur mise en œuvre et leur évaluation conformément aux orientations arrêtées par ces autorités. Il veille à la cohérence des interventions réalisées pour les différents mandants et au respect des principes de neutralité, de confidentialité et de continuité du service public. Il est appuyé par un directeur adjoint et par les collaborateurs prévus dans l'organisation de la direction.",
-  "disambiguatingDescription": "Poste de direction de la DIMENC, assurant la coordination des interventions auprès de multiples mandants (gouvernement, provinces, État) et le management de 74 agents.",
+  "disambiguatingDescription": null,
   "identifier": "26-67316/MPRH",
   "image": null,
   "mainEntityOfPage": null,
@@ -95,13 +95,13 @@
   "employmentType": "FULL_TIME",
   "employmentUnit": {
     "@type": "OrganizationalUnit",
-    "name": "Direction de l'industrie, des mines et de l'énergie",
+    "name": "Direction de l'industrie, des mines et de l'énergie (DIMENC)",
     "url": null,
     "logo": null
   },
   "estimatedSalary": null,
   "experienceInPlaceOfEducation": null,
-  "experienceRequirements": "Expérience professionnelle significative dans l'énergie, les mines, l'industrie, l'environnement industriel ou la géologie. Expérience confirmée de la direction de services administratifs techniques et maîtrise de l'environnement institutionnel, politique et juridique de la Nouvelle-Calédonie.",
+  "experienceRequirements": "Expérience confirmée de la direction de services administratifs techniques et expérience professionnelle significative dans l'énergie, les mines, l'industrie, l'environnement industriel ou la géologie.",
   "hiringOrganization": {
     "@type": "Organization",
     "name": "Nouvelle-Calédonie"
@@ -159,7 +159,7 @@
     "Organiser une veille stratégique sur les risques industriels, miniers, énergétiques et environnementaux majeurs; contribuer à l'anticipation des crises et fournir aux autorités compétentes l'expertise technique nécessaire à leurs décisions.",
     "Veiller, dans le périmètre des missions de la direction, à la qualité de la concertation avec les collectivités, les populations et les acteurs socio-économiques concernés par les projets structurants."
   ],
-  "salaryCurrency": null,
+  "salaryCurrency": "XPF",
   "securityClearanceRequirement": null,
   "sensoryRequirement": null,
   "skills": [
