@@ -8,8 +8,7 @@
     "placeOrganigramme": null,
     "relationsFonctionnelles": [
       "Service de la protection sociale",
-      "Commissions médicales des permis de conduire (CMPC)",
-      "Établissements d'accueil et des services de l'emploi"
+      "Commissions médicales des permis de conduire (CMPC)"
     ],
     "informationsLibres": [
       {
@@ -61,7 +60,7 @@
   },
   "alternateName": null,
   "description": "Au sein d'une équipe pluridisciplinaire, contribuer au service public de reconnaissance du handicap par l'appréciation médicale des situations et l'élaboration de propositions adaptées.",
-  "disambiguatingDescription": null,
+  "disambiguatingDescription": "Au sein d'une équipe pluridisciplinaire, contribuer au service public de reconnaissance du handicap par l'appréciation médicale des situations et l'élaboration de propositions adaptées.",
   "identifier": "26-67154/MPRH",
   "image": null,
   "mainEntityOfPage": null,
@@ -76,18 +75,7 @@
   "url": null,
   "@context": "https://schema.org",
   "@type": "JobPosting",
-  "applicantLocationRequirements": {
-    "@type": "Place",
-    "name": "Nouméa",
-    "address": {
-      "@type": "PostalAddress",
-      "streetAddress": null,
-      "addressLocality": "Nouméa",
-      "addressRegion": "Province Sud",
-      "addressCountry": "NC",
-      "province": "province Sud"
-    }
-  },
+  "applicantLocationRequirements": null,
   "applicationContact": {
     "@type": "ContactPoint",
     "telephone": "24.22.11",
@@ -97,7 +85,7 @@
   "datePosted": "2026-12-11",
   "directApply": false,
   "educationRequirements": {
-    "credentialCategory": "Doctorat en médecine générale",
+    "credentialCategory": "Doctorat",
     "competencyRequired": [
       "Doctorat en médecine générale",
       "Maîtriser le guide barème pour l'évaluation des déficiences et incapacités des personnes handicapées (Arrêté n° 2009-3023/GNC du 7 juillet 2009)",
@@ -155,7 +143,7 @@
     "Santé publique soins"
   ],
   "physicalRequirement": null,
-  "qualifications": null,
+  "qualifications": "Doctorat en médecine générale",
   "relevantOccupation": {
     "@type": "Occupation",
     "name": "Médecin conseil"
@@ -177,7 +165,7 @@
     "Etre une des personnes ressources sur la composante médicale du handicap, en particulier pour les familles et les professionnels médicaux et paramédicaux des établissements d'accueil et des services de l'emploi",
     "Participer aux réunions proposées au sein du service."
   ],
-  "salaryCurrency": null,
+  "salaryCurrency": "XPF",
   "securityClearanceRequirement": null,
   "sensoryRequirement": null,
   "skills": [
