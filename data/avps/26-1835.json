@@ -4,18 +4,23 @@
     "direction": "PROVINCE NORD",
     "uniteOrganisationnelle": "CMS de TOUHO",
     "nbAgentsEncadres": 0,
-    "superieurHierarchique": "Chef(fe) de bureau de proximité des soins",
+    "superieurHierarchique": "Chef de bureau de proximité des soins",
     "placeOrganigramme": null,
     "relationsFonctionnelles": [
-      "Bureau de Proximité de Soins",
+      "Chef du Bureau de Proximité de Soins",
       "Pôle Soins",
-      "Direction des Ressources Humaines"
+      "DASSPS"
     ],
     "informationsLibres": [
       {
         "@type": "PropertyValue",
+        "name": "Durée de résidence exigée pour le recrutement sur titre",
+        "value": "au moins égale 5 ans"
+      },
+      {
+        "@type": "PropertyValue",
         "name": "Caractéristiques particulières de l'emploi",
-        "value": "Ce poste est soumis à astreinte de nuit."
+        "value": "Ce poste est soumis à astreinte de nuit"
       },
       {
         "@type": "PropertyValue",
@@ -43,8 +48,8 @@
   "@context": "https://schema.org",
   "@type": "JobPosting",
   "applicantLocationRequirements": {
-    "@type": "Schedule",
-    "name": "Province Nord",
+    "@type": "AreaServed",
+    "name": "CMS de TOUHO",
     "address": {
       "@type": "PostalAddress",
       "streetAddress": null,
@@ -71,7 +76,7 @@
     ]
   },
   "eligibilityToWorkRequirement": "Durée de résidence exigée pour le recrutement sur titre : au moins égale 5 ans",
-  "employerOverview": "La Direction des Affaires sanitaires, Sociales, de la Prévention et de la Solidarité est organisée en 4 pôles, 8 services et 14 bureaux. La DASSPS comprend 249 agents.",
+  "employerOverview": "La Direction des Affaires sanitaires, Sociales, de la Prévention et de la Solidarité est organisée en 4 pôles (administration générale, Solidarité, Prévention et promotion de la santé, Soins), 8 services et 14 bureaux. La DASSPS comprend 249 agents.",
   "employmentType": "FULL_TIME",
   "employmentUnit": {
     "@type": "OrganizationalUnit",
@@ -81,14 +86,14 @@
   },
   "estimatedSalary": null,
   "experienceInPlaceOfEducation": null,
-  "experienceRequirements": "Expérience du travail en poste isolé et expérience des urgences exigées.",
+  "experienceRequirements": "Expérience du travail en poste isolé et expérience des urgences requises.",
   "hiringOrganization": {
     "@type": "Organization",
     "name": "Province Nord",
     "url": "https://www.province-nord.nc"
   },
   "incentiveCompensation": null,
-  "industry": "Santé publique",
+  "industry": "Santé publique soins",
   "jobBenefits": null,
   "jobDuration": null,
   "jobImmediateStart": true,
@@ -117,19 +122,19 @@
     "name": "Infirmier"
   },
   "responsibilities": [
-    "Assurer sa fonction en conformité avec les textes régissant la profession et les protocoles organisationnels spécifiques définis institutionnellement et en équipe",
     "Assurer les actes curatifs (consultations, urgences, soins)",
     "Assurer les actes préventifs (vaccinations, dépistages, PMI, santé scolaire, médecine du travail, suivi des maladies chroniques...)",
     "Assurer les actes éducatifs (hygiène de vie, éducation thérapeutique des patients chroniques, santé scolaire…)",
     "Assurer la téléconsultation (en l'absence de médecin en présentiel)",
     "Assurer l'encadrement des stagiaires, notamment les étudiants infirmiers"
   ],
-  "salaryCurrency": null,
+  "salaryCurrency": "XPF",
   "securityClearanceRequirement": null,
   "sensoryRequirement": null,
   "skills": [
     "Maîtrise des logiciels de bureautique (Excel et Word)",
-    "Disponibilité et rigueur",
+    "Disponibilité",
+    "Rigueur",
     "Respect de la confidentialité des informations et du secret médical",
     "Sens des responsabilités",
     "Goût des relations humaines",
@@ -140,7 +145,7 @@
   "specialCommitments": "Astreinte de nuit",
   "title": "Infirmier(e) en soins généraux au CMS de Touho",
   "totalJobOpenings": 1,
-  "validThrough": "2026-12-25",
+  "validThrough": "2027-01-08",
   "workHours": "Astreinte de nuit",
   "champs_open_data": 7,
   "employeur_sigle": "PVN",
