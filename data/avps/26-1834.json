@@ -4,12 +4,12 @@
     "direction": "PROVINCE NORD",
     "uniteOrganisationnelle": "CMS de HOUAILOU",
     "nbAgentsEncadres": 0,
-    "superieurHierarchique": "Chef de bureau de proximité des soins",
+    "superieurHierarchique": "Chef du Bureau de Proximité de Soins (BPS)",
     "placeOrganigramme": null,
     "relationsFonctionnelles": [
-      "Chef du Bureau de Proximité de Soins",
+      "Chef du Bureau de Proximité de Soins (BPS)",
       "Pôle Soins",
-      "DASSPS"
+      "Direction des affaires sanitaires et sociales, de la prévention et de la solidarité"
     ],
     "informationsLibres": [
       {
@@ -20,7 +20,7 @@
       {
         "@type": "PropertyValue",
         "name": "Caractéristiques particulières de l'emploi",
-        "value": "Ce poste est soumis à astreinte de nuit."
+        "value": "Ce poste est soumis à astreinte de nuit"
       },
       {
         "@type": "PropertyValue",
@@ -48,7 +48,7 @@
   "@context": "https://schema.org",
   "@type": "JobPosting",
   "applicantLocationRequirements": {
-    "@type": "Area",
+    "@type": "LandmarksOrHistoricalBuildings",
     "name": "CMS de HOUAILOU",
     "address": {
       "@type": "PostalAddress",
@@ -79,9 +79,9 @@
   "employerOverview": "La Direction des Affaires sanitaires, Sociales, de la Prévention et de la Solidarité est organisée en 4 pôles (administration générale, Solidarité, Prévention et promotion de la santé, Soins), 8 services et 14 bureaux. La DASSPS comprend 249 agents.",
   "employmentType": "FULL_TIME",
   "employmentUnit": {
-    "@type": "OrganizationalUnit",
-    "name": "PROVINCE NORD",
-    "url": "https://www.province-nord.nc",
+    "@type": "Organization",
+    "name": "CMS de HOUAILOU",
+    "url": null,
     "logo": null
   },
   "estimatedSalary": null,
@@ -93,7 +93,7 @@
     "url": "https://www.province-nord.nc"
   },
   "incentiveCompensation": null,
-  "industry": "Santé publique soins",
+  "industry": "Santé publique",
   "jobBenefits": null,
   "jobDuration": null,
   "jobImmediateStart": true,
@@ -116,20 +116,20 @@
     "Santé publique soins"
   ],
   "physicalRequirement": null,
-  "qualifications": "Être titulaire du permis de conduire B.",
+  "qualifications": "Permis de conduire B",
   "relevantOccupation": {
     "@type": "Occupation",
     "name": "Infirmier"
   },
   "responsibilities": [
     "Assurer sa fonction en conformité avec les textes régissant la profession et les protocoles organisationnels spécifiques définis institutionnellement et en équipe",
-    "Assurer les actes curatifs (consultations, urgences, soins)",
-    "Assurer les actes préventifs (vaccinations, dépistages, PMI, santé scolaire, médecine du travail, suivi des maladies chroniques...)",
-    "Assurer les actes éducatifs (hygiène de vie, éducation thérapeutique des patients chroniques, santé scolaire…)",
+    "Réaliser les actes curatifs (consultations, urgences, soins)",
+    "Réaliser les actes préventifs (vaccinations, dépistages, PMI, santé scolaire, médecine du travail, suivi des maladies chroniques...)",
+    "Réaliser les actes éducatifs (hygiène de vie, éducation thérapeutique des patients chroniques, santé scolaire…)",
     "Assurer la téléconsultation (en l'absence de médecin en présentiel)",
     "Assurer l'encadrement des stagiaires, notamment les étudiants infirmiers"
   ],
-  "salaryCurrency": null,
+  "salaryCurrency": "XPF",
   "securityClearanceRequirement": null,
   "sensoryRequirement": null,
   "skills": [
@@ -145,7 +145,7 @@
   "specialCommitments": "Astreinte de nuit",
   "title": "Infirmier(e) en soins généraux à Houailou",
   "totalJobOpenings": 1,
-  "validThrough": "2026-12-25",
+  "validThrough": "2027-01-08",
   "workHours": "Astreinte de nuit",
   "champs_open_data": 7,
   "employeur_sigle": "PVN",
