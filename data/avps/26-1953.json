@@ -1,0 +1,154 @@
+{
+  "additionalType": {
+    "corpsDomaine": "Adjoint administratif",
+    "direction": "SERVICE ADMINISTRATION ET FINANCES (SAF)",
+    "uniteOrganisationnelle": null,
+    "nbAgentsEncadres": 0,
+    "superieurHierarchique": "Responsable du Service Administration et Finances (SAF)",
+    "placeOrganigramme": "Placé sous l’autorité du Maire et du Secrétaire Général, sous la responsabilité de la Responsable du Service Administration et Finances (SAF) et du responsable des Finances",
+    "relationsFonctionnelles": [
+      "Maire",
+      "Secrétaire Général",
+      "Responsable du Service Administration et Finances (SAF)",
+      "Responsable des Finances",
+      "Trésorerie",
+      "Usagers",
+      "Services communaux"
+    ],
+    "informationsLibres": [
+      {
+        "@type": "PropertyValue",
+        "name": "Durée de résidence exigée",
+        "value": "Durée de résidence exigée pour le recrutement sans concours des adjoints administratifs : au moins égale à 10 ans"
+      }
+    ]
+  },
+  "alternateName": null,
+  "description": "Placé sous l’autorité du Maire et du Secrétaire Général, sous la responsabilité de la Responsable du Service Administration et Finances (SAF) et du responsable des Finances, l’agent recruté apporte un appui technique et opérationnel au responsable des finances dans la gestion et la réalisation des travaux budgétaires et comptable de la collectivité.",
+  "disambiguatingDescription": null,
+  "identifier": "26-1953",
+  "image": null,
+  "mainEntityOfPage": null,
+  "name": "Comptable",
+  "owner": {
+    "@type": "Organization",
+    "name": "Commune de Koné"
+  },
+  "potentialAction": null,
+  "sameAs": null,
+  "subjectOf": null,
+  "url": null,
+  "@context": "https://schema.org",
+  "@type": "JobPosting",
+  "applicantLocationRequirements": {
+    "@type": "AreaServed",
+    "name": "Mairie de KONE",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "154 rue Pierre CHIVOT",
+      "addressLocality": "Koné",
+      "addressRegion": "Province Nord",
+      "addressCountry": "NC",
+      "province": "province Nord"
+    }
+  },
+  "applicationContact": {
+    "@type": "ContactPoint",
+    "telephone": "47.22.07",
+    "email": "m.tourte@koohne.nc"
+  },
+  "baseSalary": null,
+  "datePosted": "2027-01-01",
+  "directApply": false,
+  "educationRequirements": {
+    "credentialCategory": "Diplôme dans le domaine de la comptabilité et des finances",
+    "competencyRequired": [
+      "Connaissance du fonctionnement de l’organisation des collectivités publiques et des procédures administratives et financières",
+      "Connaissance des règles de la comptabilité publique et des finances communales",
+      "Connaissance des procédures de la commande publique"
+    ]
+  },
+  "eligibilityToWorkRequirement": null,
+  "employerOverview": null,
+  "employmentType": "FULL_TIME",
+  "employmentUnit": {
+    "@type": "OrganizationalUnit",
+    "name": "MAIRIE DE KONE",
+    "url": null,
+    "logo": null
+  },
+  "estimatedSalary": null,
+  "experienceInPlaceOfEducation": null,
+  "experienceRequirements": null,
+  "hiringOrganization": {
+    "@type": "Organization",
+    "name": "Commune de Koné"
+  },
+  "incentiveCompensation": null,
+  "industry": "Service public",
+  "jobBenefits": null,
+  "jobDuration": null,
+  "jobImmediateStart": true,
+  "jobLocation": {
+    "@type": "Place",
+    "name": "Mairie de KONE",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "154 rue Pierre CHIVOT",
+      "addressLocality": "Koné",
+      "addressRegion": "Province Nord",
+      "addressCountry": "NC",
+      "province": "province Nord",
+      "postalCode": "98860"
+    }
+  },
+  "jobLocationType": null,
+  "jobStartDate": "Immédiatement",
+  "occupationalCategory": [
+    "Finances et budget"
+  ],
+  "physicalRequirement": null,
+  "qualifications": "Permis B obligatoire",
+  "relevantOccupation": null,
+  "responsibilities": [
+    "D’assurer le traitement et le suivi des engagements et des bons de commandes",
+    "De procéder à la saisie et au contrôle des mandats et titres de recettes",
+    "De vérifier la conformité des pièces justificatives et des imputations comptables",
+    "D’assurer le suivi des factures et des liquidations",
+    "De suivre les opérations de paiement en lien avec la Trésorerie",
+    "De contribuer au suivi de l’exécution budgétaire et des renseignements des tableaux de bord",
+    "De participer à la préparation des actes budgétaires (budget, bilans…)",
+    "D’exécuter les tâches administratives courantes (réception, classement, archivage, suivi de dossiers, frappe et mise en forme de courriers)",
+    "D’assurer la relation avec les usagers et les services communaux"
+  ],
+  "salaryCurrency": "XPF",
+  "securityClearanceRequirement": null,
+  "sensoryRequirement": null,
+  "skills": [
+    "Maîtrise du logiciel de gestion financière MILLESIME",
+    "Capacité à contrôler et fiabiliser les opérations comptables",
+    "Aptitude à respecter les échéances et les procédures comptables",
+    "Capacité à élaborer des tableaux de suivi et des états financiers",
+    "Capacité à rendre compte à sa hiérarchie",
+    "Rigueur",
+    "Sens de l’organisation et de l’anticipation",
+    "Discrétion professionnelle",
+    "Sens du travail en équipe et qualités relationnelles",
+    "Autonomie et réactivité",
+    "Sens du service public"
+  ],
+  "specialCommitments": null,
+  "title": "Comptable",
+  "totalJobOpenings": 1,
+  "validThrough": "2027-01-22",
+  "workHours": null,
+  "champs_open_data": 7,
+  "employeur_sigle": "COMMUNE-DE-KONE",
+  "collectivite": "Commune de Koné",
+  "direction": "SERVICE ADMINISTRATION ET FINANCES (SAF)",
+  "direction_source": "document",
+  "employeur_source": "document",
+  "famille_respnc": "Finances et budget",
+  "famille_source": "gemini",
+  "dossier": "finances-et-budget"
+}
