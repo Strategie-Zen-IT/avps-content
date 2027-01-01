@@ -1,0 +1,175 @@
+{
+  "additionalType": {
+    "corpsDomaine": "ACDP-Grille rémunération 1-Sans diplôme",
+    "direction": "SERVICE DE LA VIE SCOLAIRE",
+    "uniteOrganisationnelle": null,
+    "nbAgentsEncadres": 0,
+    "superieurHierarchique": "Chef du service de la Vie Scolaire",
+    "placeOrganigramme": "Placé sous l'autorité du chef du service de la Vie Scolaire",
+    "relationsFonctionnelles": [
+      "Responsable de secteur"
+    ],
+    "informationsLibres": [
+      {
+        "@type": "PropertyValue",
+        "name": "Grille indiciaire",
+        "value": "Grille 1"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Fiche d'emploi générique RESPNC",
+        "value": "https://drhfpnc.gouv.nc/sites/default/files/atoms/files/12954576.PDF"
+      }
+    ]
+  },
+  "alternateName": "Agent de cantine",
+  "description": "Placé sous l'autorité du chef du service de la Vie Scolaire, l'agent d'office (ou de cantine) doit accompagner les enfants de l'école à la cantine, aider les enfants pendant l'heure de restauration, surveiller et animer pendant le temps de pause avant la reprise des cours.",
+  "disambiguatingDescription": "Recrutement d'agents d'office pour la Ville de Païta pour la rentrée scolaire 2027.",
+  "identifier": "26-1961",
+  "image": null,
+  "mainEntityOfPage": null,
+  "name": "5 postes d'agents d'office",
+  "owner": {
+    "@type": "Organization",
+    "name": "Ville de Païta"
+  },
+  "potentialAction": null,
+  "sameAs": null,
+  "subjectOf": null,
+  "url": null,
+  "@context": "https://schema.org",
+  "@type": "JobPosting",
+  "applicantLocationRequirements": {
+    "@type": "AdministrativeArea",
+    "name": "Mairie de Païta",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "VU 12, route de la Mairie",
+      "addressLocality": "Païta",
+      "addressRegion": "Province Sud",
+      "addressCountry": "NC",
+      "province": "province Sud"
+    }
+  },
+  "applicationContact": {
+    "@type": "ContactPoint",
+    "telephone": "35.23.45",
+    "email": "recrutement@ville-paita.nc"
+  },
+  "baseSalary": null,
+  "datePosted": "2027-01-01",
+  "directApply": false,
+  "educationRequirements": {
+    "credentialCategory": "CAP ou BEP en restauration collective souhaité",
+    "competencyRequired": [
+      "Connaissance des règles d'hygiène HACCP (Hazard Analysis and Critical Control Point)",
+      "Connaissances des gestes barrières covid19",
+      "Principes de nettoyage et de désinfection",
+      "Règles d'accueil",
+      "Gestes de premiers secours"
+    ]
+  },
+  "eligibilityToWorkRequirement": null,
+  "employerOverview": null,
+  "employmentType": "TEMPORARY",
+  "employmentUnit": {
+    "@type": "Organization",
+    "name": "Service de la Vie Scolaire",
+    "url": null,
+    "logo": null
+  },
+  "estimatedSalary": null,
+  "experienceInPlaceOfEducation": null,
+  "experienceRequirements": null,
+  "hiringOrganization": {
+    "@type": "Organization",
+    "name": "Ville de Païta"
+  },
+  "incentiveCompensation": null,
+  "industry": "Service public",
+  "jobBenefits": null,
+  "jobDuration": "Rentrée scolaire 2027",
+  "jobImmediateStart": false,
+  "jobLocation": {
+    "@type": "Place",
+    "name": "Mairie de Païta",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "VU 12, route de la Mairie",
+      "addressLocality": "Païta",
+      "addressRegion": "Province Sud",
+      "addressCountry": "NC",
+      "province": "province Sud",
+      "postalCode": "98890"
+    }
+  },
+  "jobLocationType": null,
+  "jobStartDate": "2027-02-15",
+  "occupationalCategory": [
+    "Restauration collective / hôtellerie",
+    "Animation"
+  ],
+  "physicalRequirement": null,
+  "qualifications": "Diplôme CAP ou BEP en restauration collective est souhaité",
+  "relevantOccupation": {
+    "@type": "Occupation",
+    "name": "agent d'office"
+  },
+  "responsibilities": [
+    "Assurer le service : distribution et service des repas dans le respect des bonnes pratiques d'hygiène",
+    "Avoir la responsabilité des enfants qui lui sont confiés sous l'autorité du responsable de secteur",
+    "Encadrer les enfants, les aider à la prise des repas si nécessaire particulièrement avec les enfants de maternelle",
+    "Savoir maintenir et/ou remettre en température les préparations culinaires préparées à l'avance",
+    "Connaître et savoir appliquer les règles d'hygiène et de sécurité liées au service des repas",
+    "Savoir accueillir et encadrer un groupe d'enfants",
+    "Savoir adopter et maintenir des attitudes éducatives conformément au projet de la structure",
+    "Savoir gérer les conflits entre enfants",
+    "Savoir assurer la sécurité et prévenir l'accident",
+    "Savoir organiser, animer et encadrer des jeux, des ateliers d'éveil et d'expression",
+    "Prendre en compte chaque enfant en tant qu'individu unique",
+    "Connaître et savoir appliquer le protocole d'entretien de la structure",
+    "Savoir gérer le stock des produits d'entretien",
+    "Connaître et respecter les conditions d'utilisation des produits",
+    "Connaître et savoir appliquer le tri sélectif",
+    "Connaître les techniques d'entretien et savoir les appliquer",
+    "Respecter le règlement intérieur",
+    "Assurer le nettoyage et la désinfection des lieux et matériels",
+    "Respecter les gestes barrières covid19"
+  ],
+  "salaryCurrency": null,
+  "securityClearanceRequirement": null,
+  "sensoryRequirement": null,
+  "skills": [
+    "Assurer le service des repas dans le respect des règles d'hygiène (plateau témoin, contrôle, maintien des températures, tenue obligatoire, application et surveillance du respect des procédures d'entretien des locaux et du matériel)",
+    "Gérer les effectifs journaliers",
+    "Réceptionner et gérer les produits d'entretien",
+    "Organiser le travail journalier",
+    "Repérer les dysfonctionnements et les signaler à la hiérarchie",
+    "Appliquer les consignes de règles d'accueil",
+    "Employer un langage correspondant à la mission éducative propre à l'emploi",
+    "Obéissance et respect de la hiérarchie",
+    "Sens du contact, de l'écoute, de l'observation auprès des enfants",
+    "Adopter une attitude éducative",
+    "Dynamisme, réactivité, esprit d'initiative",
+    "Etre autonome au quotidien dans l'organisation du travail",
+    "Sens des responsabilités, du travail en équipe",
+    "Sens du service public",
+    "Ponctualité, assiduité, disponibilité, discrétion",
+    "Rigueur, vigilance"
+  ],
+  "specialCommitments": null,
+  "title": "5 postes d'agents d'office",
+  "totalJobOpenings": 4,
+  "validThrough": "2027-01-22",
+  "workHours": "Temps de restauration scolaire et de pause",
+  "champs_open_data": 9,
+  "employeur_sigle": "VILLE-DE-PAITA",
+  "collectivite": "Ville de Païta",
+  "direction": "SERVICE DE LA VIE SCOLAIRE",
+  "direction_source": "document",
+  "employeur_source": "document",
+  "famille_respnc": "Restauration collective / hôtellerie",
+  "famille_source": "respnc",
+  "famille_score": 0.989,
+  "dossier": "restauration-collective-hotellerie"
+}
