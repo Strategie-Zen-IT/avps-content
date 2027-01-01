@@ -8,7 +8,7 @@
     "placeOrganigramme": null,
     "relationsFonctionnelles": [
       "Personnels soignants des CMS",
-      "Équipes enseignantes des écoles maternelles et primaires",
+      "Equipes enseignantes des écoles maternelles et primaires",
       "Partenaires de la petite enfance",
       "Antenne sectorielle psychiatrique"
     ],
@@ -16,7 +16,7 @@
       {
         "@type": "PropertyValue",
         "name": "Durée de résidence exigée pour le recrutement sur titre",
-        "value": "au moins égale à 10 ans"
+        "value": "Au moins égale à 10 ans"
       },
       {
         "@type": "PropertyValue",
@@ -48,18 +48,7 @@
   "url": null,
   "@context": "https://schema.org",
   "@type": "JobPosting",
-  "applicantLocationRequirements": {
-    "@type": "Place",
-    "name": "CME KOUMAC",
-    "address": {
-      "@type": "PostalAddress",
-      "streetAddress": null,
-      "addressLocality": "Koumac",
-      "addressRegion": "Province Nord",
-      "addressCountry": "NC",
-      "province": "province Nord"
-    }
-  },
+  "applicantLocationRequirements": null,
   "applicationContact": {
     "@type": "ContactPoint",
     "telephone": "47.71.00",
@@ -75,14 +64,12 @@
       "Connaissance des réalités locales et culturelles"
     ]
   },
-  "eligibilityToWorkRequirement": "Durée de résidence exigée pour le recrutement sur titre au moins égale à 10 ans",
+  "eligibilityToWorkRequirement": "Durée de résidence exigée pour le recrutement sur titre : au moins égale à 10 ans",
   "employerOverview": "La DASSPS compte 249 agents. Elle comprend une direction, des services centraux et décentralisés regroupés en quatre pôles (Administration Générale, Solidarité, Prévention et Promotion de la Santé, Soins), 8 services et 14 bureaux.",
   "employmentType": "FULL_TIME",
   "employmentUnit": {
-    "@type": "OrganizationalUnit",
-    "name": "Centre Mère Enfant",
-    "url": null,
-    "logo": null
+    "@type": "Organization",
+    "name": "CME KOUMAC"
   },
   "estimatedSalary": null,
   "experienceInPlaceOfEducation": null,
@@ -93,7 +80,7 @@
     "url": "http://www.province-nord.nc"
   },
   "incentiveCompensation": null,
-  "industry": "Santé publique soins",
+  "industry": "Santé publique",
   "jobBenefits": null,
   "jobDuration": null,
   "jobImmediateStart": true,
@@ -122,32 +109,30 @@
     "name": "Psychomotricien"
   },
   "responsibilities": [
-    "Dépistage en psychomotricité",
-    "Bilan et élaboration du projet thérapeutique et du suivi psychomoteur",
-    "Rééducation des troubles du développement psychomoteur (enfants de 0 à 10 ans)",
-    "Prévention du développement psychomoteur chez les enfants de moins de 18 mois dans le cadre de la PMI",
-    "Information, formation et sensibilisation des personnels soignants des CMS et des équipes enseignantes des écoles maternelles et primaires au développement psychomoteur et au dépistage de l'enfant",
-    "Prise en charge spécifique de l'enfant handicapé (déficience intellectuelle et/ou motrice)",
-    "Développement du travail en réseau avec les partenaires de la petite enfance, notamment les enseignants, les CMS et l'antenne sectorielle psychiatrique",
-    "Restitution d'un bilan d'activités et participation à l'évaluation et à l'évolution du schéma de prise en charge de l'enfant"
+    "Le dépistage en psychomotricité",
+    "Le bilan et l'élaboration du projet thérapeutique et du suivi psychomoteur",
+    "La rééducation des troubles du développement psychomoteur (enfants de 0 à 10 ans)",
+    "La prévention du développement psychomoteur chez les enfants de moins de 18 mois dans le cadre de la PMI",
+    "L'information, la formation et la sensibilisation des personnels soignants des CMS et des équipes enseignantes des écoles maternelles et primaires au développement psychomoteur et au dépistage de l'enfant",
+    "La prise en charge spécifique de l'enfant handicapé (déficience intellectuelle et/ou motrice)",
+    "Le développement du travail en réseau avec les partenaires de la petite enfance, notamment les enseignants, les CMS et l'antenne sectorielle psychiatrique",
+    "La restitution d'un bilan d'activités et la participation à l'évaluation et à l'évolution du schéma de prise en charge de l'enfant"
   ],
   "salaryCurrency": null,
   "securityClearanceRequirement": null,
   "sensoryRequirement": null,
   "skills": [
     "Maîtrise des logiciels de bureautique (Excel et Word)",
-    "Capacité à travailler en autonomie",
-    "Capacité à travailler en équipe pluridisciplinaire",
-    "Capacité à travailler en lien avec le réseau des partenaires concernés",
+    "Capacité à travailler en autonomie, en équipe pluridisciplinaire, en lien avec le réseau des partenaires concernés",
     "Rigueur",
     "Esprit d'initiative et disponibilité",
     "Respect de la confidentialité",
     "Empathie"
   ],
-  "specialCommitments": "Nombreux déplacements",
+  "specialCommitments": null,
   "title": "Psychomotricien à Koumac",
   "totalJobOpenings": 1,
-  "validThrough": "2026-12-25",
+  "validThrough": "2027-01-08",
   "workHours": null,
   "champs_open_data": 7,
   "employeur_sigle": "PVN",
