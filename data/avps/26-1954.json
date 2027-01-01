@@ -1,0 +1,187 @@
+{
+  "additionalType": {
+    "corpsDomaine": "Technicien / ingénieur",
+    "direction": "",
+    "uniteOrganisationnelle": "Service aménagement, foncier et travaux (SAFT)",
+    "nbAgentsEncadres": 0,
+    "superieurHierarchique": "Secrétaire général",
+    "placeOrganigramme": "Placé sous l'autorité du secrétaire général",
+    "relationsFonctionnelles": [
+      "Partenaires institutionnels",
+      "Autorités coutumières"
+    ],
+    "informationsLibres": [
+      {
+        "@type": "PropertyValue",
+        "name": "Durée de résidence exigée pour le recrutement sur titre",
+        "value": "technicien : au moins égale à 10 ans ; ingénieur : au moins égale à 5 ans"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Logement",
+        "value": "Logement non fourni"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Astreintes",
+        "value": "Astreintes et participation à la gestion de crise"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Fiche d'emploi générique RESPNC",
+        "value": "https://drhfpnc.gouv.nc/sites/default/files/atoms/files/12955402.PDF"
+      }
+    ]
+  },
+  "alternateName": "Responsable du SAFT",
+  "description": "Placé sous l'autorité du secrétaire général, le ou la responsable du SAFT dirige le service chargé des travaux neufs, de l'entretien du patrimoine communal (voirie, bâtiments, espaces publics, réseaux) et des questions foncières et d'aménagement. Il ou elle assure la conduite des opérations d'investissement décidées par l'Exécutif, de leur montage à leur réception. Il coordonne les projets dans le cadre de la maîtrise d'ouvrage souhaitée par l'Exécutif.",
+  "disambiguatingDescription": "Direction du service chargé des travaux neufs, de l'entretien du patrimoine communal et des questions foncières et d'aménagement à la Mairie de Koné.",
+  "identifier": "26-1954",
+  "image": null,
+  "mainEntityOfPage": null,
+  "name": "Responsable du service aménagement, foncier et travaux (SAFT)",
+  "owner": {
+    "@type": "Organization",
+    "name": "Commune de Koné"
+  },
+  "potentialAction": null,
+  "sameAs": null,
+  "subjectOf": null,
+  "url": null,
+  "@context": "https://schema.org",
+  "@type": "JobPosting",
+  "applicantLocationRequirements": {
+    "@type": "AdministrativeArea",
+    "name": "Mairie de KONE",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "154 rue Pierre CHIVOT",
+      "addressLocality": "Koné",
+      "addressRegion": "Province Nord",
+      "addressCountry": "NC",
+      "province": "province Nord"
+    }
+  },
+  "applicationContact": {
+    "@type": "ContactPoint",
+    "telephone": "74.65.34",
+    "email": "sg@koohne.nc"
+  },
+  "baseSalary": null,
+  "datePosted": "2027-01-01",
+  "directApply": false,
+  "educationRequirements": {
+    "credentialCategory": "Bac+5",
+    "competencyRequired": [
+      "Réglementation de la commande publique applicable en Nouvelle-Calédonie (délibération n° 424)",
+      "Techniques du BTP : voirie et réseaux divers, bâtiment, ouvrages hydrauliques",
+      "Conduite d'opération et maîtrise d'ouvrage publique",
+      "Règles applicables aux établissements recevant du public et à la sécurité des chantiers",
+      "Réglementation de l'urbanisme et du foncier en Nouvelle-Calédonie (domaine communal, terres coutumières)",
+      "Finances communales (budget, AP/CP) et dispositifs de financement des investissements",
+      "Fonctionnement des collectivités et des établissements publics de Nouvelle-Calédonie",
+      "Techniques managériales"
+    ]
+  },
+  "eligibilityToWorkRequirement": null,
+  "employerOverview": null,
+  "employmentType": "FULL_TIME",
+  "employmentUnit": {
+    "@type": "OrganizationalUnit",
+    "name": "Service aménagement, foncier et travaux (SAFT)",
+    "url": null,
+    "logo": null
+  },
+  "estimatedSalary": null,
+  "experienceInPlaceOfEducation": true,
+  "experienceRequirements": "Bac+5 en génie civil, BTP ou aménagement avec au moins 3 ans d'expérience professionnelle, ou Bac+2/Bac+3 dans les mêmes domaines avec au moins 5 ans d'expérience professionnelle. Expérience de l'encadrement d'équipes, de préférence en collectivité.",
+  "hiringOrganization": {
+    "@type": "Organization",
+    "name": "Commune de Koné"
+  },
+  "incentiveCompensation": null,
+  "industry": "Service public",
+  "jobBenefits": null,
+  "jobDuration": null,
+  "jobImmediateStart": false,
+  "jobLocation": {
+    "@type": "Place",
+    "name": "Mairie de KONE",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "154 rue Pierre CHIVOT",
+      "addressLocality": "Koné",
+      "addressRegion": "Province Nord",
+      "addressCountry": "NC",
+      "province": "province Nord",
+      "postalCode": "98860"
+    }
+  },
+  "jobLocationType": null,
+  "jobStartDate": "2027-03-01",
+  "occupationalCategory": [
+    "Infrastructures, réseaux, eaux et assainissements",
+    "Urbanisme",
+    "Patrimoine bâti"
+  ],
+  "physicalRequirement": null,
+  "qualifications": "Permis B exigé",
+  "relevantOccupation": {
+    "@type": "Occupation",
+    "name": "Responsable des constructions"
+  },
+  "responsibilities": [
+    "Encadrer et organiser les cellules du service (aménagement et foncier, exploitation travaux – voirie et espaces verts, secrétariat), fixer les objectifs des équipes et en assurer le suivi",
+    "Gérer les moyens humains, matériels et financiers du service",
+    "Programmer les opérations d'investissement et d'entretien, préparer le budget du service (AP/CP) et en suivre l'exécution",
+    "Monter les dossiers de financement (État, Nouvelle-Calédonie, province) et suivre les appels de fonds",
+    "Piloter les études et rédiger ou faire rédiger les pièces techniques (programme, APS, APD, DCE)",
+    "Conduire les procédures de commande publique et suivre l'exécution des marchés (ordres de service, décomptes, réceptions, garanties)",
+    "Suivre les chantiers et coordonner les intervenants (maîtres d'œuvre, entreprises, concessionnaires)",
+    "Assurer l'entretien et la mise en conformité du patrimoine bâti communal, en particulier des établissements recevant du public",
+    "Suivre les dossiers fonciers de la commune et donner l'avis technique de la commune sur les projets d'urbanisme et d'aménagement instruits par la province",
+    "Entretenir les relations avec les partenaires institutionnels et avec les autorités coutumières pour les opérations en tribu",
+    "Garantir la qualité administrative des dossiers transmis à l'Exécutif et instruire les dossiers confiés dans le respect des délais fixés",
+    "Conseiller l'Exécutif et l'alerter sur les risques techniques, juridiques et financiers des projets",
+    "Participer aux astreintes et au dispositif communal de gestion de crise (cyclone, sécheresse, intempéries)"
+  ],
+  "salaryCurrency": null,
+  "securityClearanceRequirement": null,
+  "sensoryRequirement": null,
+  "skills": [
+    "Conduire et piloter un projet",
+    "Respecter la commande définie par le maître d'ouvrage",
+    "Rédiger des rapports et des notes de synthèse",
+    "Élaborer et mettre en œuvre des tableaux de bord par opération",
+    "Effectuer une veille technique et réglementaire",
+    "Définir des priorités en fonction des exigences de la commande du maître d'ouvrage (MOA)",
+    "Maîtriser les outils informatiques (suite Office, AutoCAD, SIG/QGIS)",
+    "Autonomie",
+    "Sens de l'anticipation",
+    "Rigueur",
+    "Sens de l'organisation et des priorités",
+    "Sens du travail en équipe",
+    "Esprit d'analyse",
+    "Sens des responsabilités",
+    "Sens de la communication",
+    "Bon relationnel",
+    "Adaptabilité",
+    "Force de proposition",
+    "Disponibilité"
+  ],
+  "specialCommitments": "Astreintes et participation à la gestion de crise",
+  "title": "Responsable du service aménagement, foncier et travaux (SAFT)",
+  "totalJobOpenings": 4,
+  "validThrough": "2027-01-22",
+  "workHours": "Astreintes",
+  "champs_open_data": 9,
+  "employeur_sigle": "COMMUNE-DE-KONE",
+  "collectivite": "Commune de Koné",
+  "direction": "",
+  "direction_source": "absente",
+  "employeur_source": "document",
+  "famille_respnc": "Patrimoine bâti",
+  "famille_source": "respnc",
+  "famille_score": 0.838,
+  "dossier": "patrimoine-bati"
+}
