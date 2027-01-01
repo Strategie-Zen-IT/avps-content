@@ -1,0 +1,153 @@
+{
+  "additionalType": {
+    "corpsDomaine": "ACDP-Grille rémunération 2-Diplôme niveau V",
+    "direction": "VILLE DU MONT-DORE",
+    "uniteOrganisationnelle": "Service de la vie scolaire",
+    "nbAgentsEncadres": 0,
+    "superieurHierarchique": "Cheffe du service de la vie scolaire",
+    "placeOrganigramme": null,
+    "relationsFonctionnelles": [
+      "Directeurs d'établissements scolaires",
+      "Personnels de service",
+      "Équipe enseignante"
+    ],
+    "informationsLibres": [
+      {
+        "@type": "PropertyValue",
+        "name": "Catégorie",
+        "value": "Catégorie C"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Caractéristiques particulières de l'emploi",
+        "value": "L'agent affecté au service de la vie scolaire est mis à disposition des écoles de la Ville. L'agent peut être amené à travailler au sein de l'ensemble des établissements scolaires de la Ville. L'agent peut être aussi amené à travailler au sein d'autres structures municipales si nécessités de service (temps de vacances scolaires ou journées pédagogiques). L'agent participe à la vie de l'école en partenariat avec les autres personnels de service et l'équipe enseignante affectés au sein de l'établissement (accompagner les élèves lors de sorties scolaires...). De plus, l'agent sera amené à porter des charges lourdes (supérieur à 7kg) et faire des travaux de jardin."
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Fiche d'emploi générique RESPNC",
+        "value": "https://drhfpnc.gouv.nc/sites/default/files/atoms/files/12952116.PDF"
+      }
+    ]
+  },
+  "alternateName": null,
+  "description": "Placé sous l'autorité de la cheffe du service de la vie scolaire de la direction administrative, l'agent retenu sera affecté au service de la vie scolaire et mis à disposition auprès de chaque directeur d'établissements scolaires de la Ville. Il est à préciser que l'affectation n'est pas définitive et que l'agent pourra être amené à travailler au sein de l'ensemble des établissements scolaires de la Ville.",
+  "disambiguatingDescription": null,
+  "identifier": "26-1949",
+  "image": null,
+  "mainEntityOfPage": null,
+  "name": "1 Aide-maternelle",
+  "owner": {
+    "@type": "Organization",
+    "name": "Ville du Mont-Dore"
+  },
+  "potentialAction": null,
+  "sameAs": null,
+  "subjectOf": null,
+  "url": null,
+  "@context": "https://schema.org",
+  "@type": "JobPosting",
+  "applicantLocationRequirements": null,
+  "applicationContact": {
+    "@type": "ContactPoint",
+    "telephone": "43.72.20",
+    "email": "scolaire@ville-montdore.nc"
+  },
+  "baseSalary": null,
+  "datePosted": "2027-01-01",
+  "directApply": false,
+  "educationRequirements": {
+    "credentialCategory": "CAP de Petite Enfance",
+    "competencyRequired": [
+      "Normes et procédures d'hygiène et de sécurité",
+      "Règlement intérieur de l'école et procédures internes",
+      "Notions de respect de l'environnement"
+    ]
+  },
+  "eligibilityToWorkRequirement": null,
+  "employerOverview": null,
+  "employmentType": "TEMPORARY",
+  "employmentUnit": {
+    "@type": "OrganizationalUnit",
+    "name": "Service de la vie scolaire",
+    "url": null,
+    "logo": null
+  },
+  "estimatedSalary": null,
+  "experienceInPlaceOfEducation": null,
+  "experienceRequirements": "Expérience professionnelle au sein d'un établissement scolaire souhaitée",
+  "hiringOrganization": {
+    "@type": "Organization",
+    "name": "Ville du Mont-Dore"
+  },
+  "incentiveCompensation": null,
+  "industry": "Service public",
+  "jobBenefits": null,
+  "jobDuration": null,
+  "jobImmediateStart": false,
+  "jobLocation": {
+    "@type": "Place",
+    "name": "Établissements scolaires de la commune",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": null,
+      "addressLocality": "Mont-Dore",
+      "addressRegion": "Province Sud",
+      "addressCountry": "NC",
+      "province": "province Sud",
+      "postalCode": "98809"
+    }
+  },
+  "jobLocationType": null,
+  "jobStartDate": "2027-02-15",
+  "occupationalCategory": [
+    "Education"
+  ],
+  "physicalRequirement": "L'agent sera amené à porter des charges lourdes (supérieur à 7kg) et faire des travaux de jardin",
+  "qualifications": "Titulaire du permis B et véhiculé",
+  "relevantOccupation": {
+    "@type": "Occupation",
+    "name": "Assistant(e) maternel(le)"
+  },
+  "responsibilities": [
+    "Aider à l'accueil des enfants et à leur surveillance, sous la responsabilité d'un enseignant",
+    "Apporter leur concours aux enseignants dans les tâches matérielles (rangement des classes, installation des dortoirs...)",
+    "Assurer certaines tâches matérielles communes à toute l'école (préparation et distribution du goûter, préparation du matériel entrant dans le cadre des activités pédagogiques, confection et entretien du matériel scolaire...)",
+    "Assurer les soins corporels d'hygiène des jeunes enfants",
+    "Accompagner les enfants à la sieste",
+    "Participer à la vie de l'école en partenariat avec les autres personnels de service et l'équipe enseignante affectés au sein de l'établissement"
+  ],
+  "salaryCurrency": null,
+  "securityClearanceRequirement": null,
+  "sensoryRequirement": null,
+  "skills": [
+    "Faire preuve d'esprit d'initiative",
+    "Sens du travail en équipe obligatoire, respect impératif des horaires et de la hiérarchie",
+    "Aptitude à travailler au contact des enfants (patience et écoute)",
+    "Préparer des supports pédagogiques selon les consignes de l'enseignant (mise en place et participation aux ateliers)",
+    "Participer et/ou animer des activités sous la responsabilité de l'enseignant",
+    "Porter attention au bien-être des enfants",
+    "Repérer et signaler à l'enseignant les enfants en détresse",
+    "Accompagner l'enfant dans les apprentissages scolaires quotidiens",
+    "Accompagner l'enfant dans l'apprentissage des règles de vie en collectivité (respect d'autrui, de l'environnement, etc.) et de l'hygiène corporelle",
+    "Aider l'enfant dans l'acquisition de l'autonomie (vestimentaire, alimentaire, motrice, etc.)",
+    "Gérer les conflits entre les enfants",
+    "Qualités relationnelles, patience, rigueur et disponibilité exigées",
+    "Discrétion professionnelle et tenue convenable exigées",
+    "Bonne élocution"
+  ],
+  "specialCommitments": null,
+  "title": "1 Aide-maternelle",
+  "totalJobOpenings": 4,
+  "validThrough": "2027-01-22",
+  "workHours": null,
+  "champs_open_data": 9,
+  "employeur_sigle": "VILLE-DU-MONT-DORE",
+  "collectivite": "Ville du Mont-Dore",
+  "direction": "VILLE DU MONT-DORE",
+  "direction_source": "source",
+  "employeur_source": "source",
+  "famille_respnc": "Education",
+  "famille_source": "respnc",
+  "famille_score": 0.951,
+  "dossier": "education"
+}
