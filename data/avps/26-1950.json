@@ -1,0 +1,165 @@
+{
+  "additionalType": {
+    "corpsDomaine": "Attaché",
+    "direction": "SECRETARIAT GENERAL",
+    "uniteOrganisationnelle": null,
+    "nbAgentsEncadres": 40,
+    "superieurHierarchique": "Secrétaire général",
+    "placeOrganigramme": null,
+    "relationsFonctionnelles": [
+      "Maire",
+      "Elus",
+      "Contrôleur de gestion",
+      "Organismes publics",
+      "Partenaires de la commune"
+    ],
+    "informationsLibres": [
+      {
+        "@type": "PropertyValue",
+        "name": "Filière",
+        "value": "filière administrative des communes de Nouvelle-Calédonie et leurs établissements publics"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Caractéristiques particulières de l'emploi",
+        "value": "Très grande disponibilité, Véhicule de fonction"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Fiche d'emploi générique RESPNC",
+        "value": "https://drhfpnc.gouv.nc/sites/default/files/atoms/files/12957714.PDF"
+      }
+    ]
+  },
+  "alternateName": null,
+  "description": "Deuxième commune de Nouvelle Calédonie avec ses 35 000 habitants, DUMBEA s'affiche comme une ville d'avenir, dynamique, vivante et multiculturelle dans laquelle il fait bon vivre. Sa richesse est de réunir à la fois un caractère très urbain au sud et plus rural au nord. De nombreuses infrastructures structurantes ont été réalisées depuis plusieurs années, dont le Médipôle, le Dumbéa Mall, le complexe cinématographique de Dumbéa centre, la centralité Apogoti, entraînant un besoin constant d'adaptation des services communaux pour répondre aux nouvelles attentes des administrés et offrir un service public de qualité.",
+  "disambiguatingDescription": null,
+  "identifier": "26-1950",
+  "image": null,
+  "mainEntityOfPage": null,
+  "name": "Directeur administratif et financier",
+  "owner": {
+    "@type": "Organization",
+    "name": "Ville de Dumbéa"
+  },
+  "potentialAction": null,
+  "sameAs": null,
+  "subjectOf": null,
+  "url": null,
+  "@context": "https://schema.org",
+  "@type": "JobPosting",
+  "applicantLocationRequirements": null,
+  "applicationContact": {
+    "@type": "ContactPoint",
+    "telephone": "41.40.00",
+    "email": "courrier@ville-dumbea.nc"
+  },
+  "baseSalary": null,
+  "datePosted": "2027-01-01",
+  "directApply": false,
+  "educationRequirements": {
+    "credentialCategory": null,
+    "competencyRequired": [
+      "Principes de la fonction publique de la Nouvelle-Calédonie",
+      "Principes de la comptabilité publique (préparation budgétaire, commande publique, exécution comptable, gestion de la dette)",
+      "Droit administratif",
+      "Droit privé",
+      "Organisation institutionnelle de la Nouvelle-Calédonie",
+      "Instances et processus de décision de la collectivité",
+      "Méthodes et outils d'analyse et de diagnostic"
+    ]
+  },
+  "eligibilityToWorkRequirement": null,
+  "employerOverview": null,
+  "employmentType": "FULL_TIME",
+  "employmentUnit": null,
+  "estimatedSalary": null,
+  "experienceInPlaceOfEducation": null,
+  "experienceRequirements": "Expérience significative au sein d'une collectivité publique, Expérience confirmée en management et pilotage de services",
+  "hiringOrganization": {
+    "@type": "Organization",
+    "name": "Ville de Dumbéa"
+  },
+  "incentiveCompensation": null,
+  "industry": "Service public",
+  "jobBenefits": null,
+  "jobDuration": null,
+  "jobImmediateStart": true,
+  "jobLocation": {
+    "@type": "Place",
+    "name": "Hôtel de ville de Dumbéa",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "66 avenue de la vallée",
+      "addressLocality": "Dumbéa",
+      "addressRegion": "Province Sud",
+      "addressCountry": "NC",
+      "province": "province Sud",
+      "postalCode": "98835"
+    }
+  },
+  "jobLocationType": null,
+  "jobStartDate": "dans les meilleurs délais",
+  "occupationalCategory": [
+    "Administration générale",
+    "Finances et budget"
+  ],
+  "physicalRequirement": null,
+  "qualifications": null,
+  "relevantOccupation": {
+    "@type": "Occupation",
+    "name": "Directeur"
+  },
+  "responsibilities": [
+    "Superviser, arbitrer et organiser les moyens et les ressources, piloter et adapter le projet d'organisation de la collectivité en déclinant les objectifs par services",
+    "Veiller à la gestion rationalisée et optimisée des deniers publics de l'administration",
+    "Assister le Secrétariat général dans l'élaboration et la préparation des décisions à soumettre au Maire et aux élus dans son champ de compétences",
+    "Assurer la responsabilité de cinq services : Ressources humaines et rémunération, Finances et budget, Systèmes d'information, Etat civil et élections, Administratif et comptable de la direction, ainsi que le suivi des affaires juridiques et de la commande publique",
+    "Manager opérationnellement les services placés sous son autorité, en coordonner les moyens et les actions",
+    "Animer et piloter les équipes",
+    "Mettre en œuvre les objectifs et orientations définis par l'exécutif municipal",
+    "Impulser, organiser et coordonner la mise en œuvre des projets de service en fonction des objectifs définis par le Secrétariat Général",
+    "Etablir et mettre en œuvre des plans d'actions pluriannuels dans les secteurs dédiés",
+    "Formaliser, mettre à jour et moderniser les procédures administratives de la Direction et de la Ville dans son champ de compétences",
+    "Participer à la mise en œuvre des orientations financières et stratégiques en réalisant les analyses rétrospectives et prospectives nécessaires, en veillant et contrôlant les étapes budgétaires de la collectivité et les modalités d'exécution des deniers publics au sein de la collectivité",
+    "Garantir et veiller au respect des procédures de la commande publique et notamment en matière de marchés publics",
+    "Contrôler le respect juridique des actes administratifs passés par la commune en relations avec les autres directions afin d'éviter les risques de contentieux",
+    "Assurer la coordination du suivi des dossiers juridiques avec les différents conseils, instruire certains d'entre eux et représenter la Ville devant les juridictions le cas échéant",
+    "Effectuer une veille juridique et réglementaire",
+    "Veiller également au respect de la réglementation en matière de protection des données personnelles",
+    "En collaboration avec le contrôleur de gestion, veiller à la mise en œuvre et au suivi des mesures d'optimisation des procédures et process communaux",
+    "Représenter la collectivité auprès des différents organismes publics et partenaires de la commune"
+  ],
+  "salaryCurrency": null,
+  "securityClearanceRequirement": null,
+  "sensoryRequirement": null,
+  "skills": [
+    "Établir des scénarios sur les différentes stratégies possibles conformément aux demandes et projets politiques",
+    "Définir les modalités de mise en œuvre des orientations politiques et des projets avec la ligne hiérarchique",
+    "Établir des argumentaires stratégiques sur les conditions et les modalités de mise en œuvre de la demande politique",
+    "Réaliser des comptes-rendus et présentations synthétiques et des bilans chiffrés",
+    "Aptitude à l'encadrement et sens des responsabilités",
+    "Rigueur, autonomie et capacité d'adaptation",
+    "Esprit de synthèse et d'analyse",
+    "Qualités relationnelles et rédactionnelles, sens de la communication et de la diplomatie",
+    "Grande disponibilité et discrétion",
+    "Grande capacité d'adaptation face à la multiplicité des tâches et au travail en réseau",
+    "Savoir gérer la pression et le stress",
+    "Force de proposition"
+  ],
+  "specialCommitments": null,
+  "title": "Directeur administratif et financier",
+  "totalJobOpenings": 1,
+  "validThrough": "2027-01-22",
+  "workHours": null,
+  "champs_open_data": 7,
+  "employeur_sigle": "VILLE-DE-DUMBEA",
+  "collectivite": "Ville de Dumbéa",
+  "direction": "SECRETARIAT GENERAL",
+  "direction_source": "document",
+  "employeur_source": "document",
+  "famille_respnc": "Pilotage",
+  "famille_source": "respnc",
+  "famille_score": 0.821,
+  "dossier": "pilotage"
+}
