@@ -1,0 +1,142 @@
+{
+  "additionalType": {
+    "corpsDomaine": "ACDP-Grille rémunération 2-Diplôme niveau V",
+    "direction": "DE L'ESPACE PUBLIC",
+    "uniteOrganisationnelle": "Service paysage et propreté urbaine",
+    "nbAgentsEncadres": 0,
+    "superieurHierarchique": "Chef de section",
+    "placeOrganigramme": "Sous l’autorité du chef de section, au sein du service paysage et propreté urbaine de la direction de l’espace public",
+    "relationsFonctionnelles": [
+      "Section Allô Mairie",
+      "Service aménagement de l’espace public",
+      "Service exploitation de l’espace public",
+      "Service eau électricité déchets",
+      "Service paysage et propreté urbaine"
+    ],
+    "informationsLibres": [
+      {
+        "@type": "PropertyValue",
+        "name": "Réorganisation interne",
+        "value": "Oui"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Fiche d'emploi générique RESPNC",
+        "value": "https://drhfpnc.gouv.nc/sites/default/files/atoms/files/12953830.PDF"
+      }
+    ]
+  },
+  "alternateName": null,
+  "description": "La ville de Nouméa et ses 1500 collaborateurs sont engagés quotidiennement au service des 86.000 Nouméens. Ils œuvrent au développement de la Ville avec plus de 200 équipements et services en lien avec les nombreux domaines de compétence dévolus à la Commune. Sous l’autorité du secrétaire général adjoint en charge du pôle aménagement, la direction de l’espace public regroupe les métiers en relation avec la création et la gestion des espaces publics (hors construction). Le service paysage et propreté urbaine est composé de 2 sections et 27 postes. Il planifie, étudie, produit et livre les aménagements paysagers, garantit l’exploitation des espaces paysagers du domaine public et des structures municipales et produit le patrimoine végétal grâce à l’outil pépinière municipale. Il assure également les missions de nettoyage de l’espace public.",
+  "disambiguatingDescription": null,
+  "identifier": "26-1960",
+  "image": null,
+  "mainEntityOfPage": null,
+  "name": "1 Ouvrier qualifié - conducteur",
+  "owner": {
+    "@type": "Organization",
+    "name": "Ville de Nouméa"
+  },
+  "potentialAction": null,
+  "sameAs": null,
+  "subjectOf": null,
+  "url": null,
+  "@context": "https://schema.org",
+  "@type": "JobPosting",
+  "applicantLocationRequirements": null,
+  "applicationContact": {
+    "@type": "ContactPoint",
+    "telephone": "23.27.96",
+    "email": "florian.fontagnol@ville-noumea.nc"
+  },
+  "baseSalary": null,
+  "datePosted": "2027-01-01",
+  "directApply": false,
+  "educationRequirements": {
+    "credentialCategory": "Bac+2",
+    "competencyRequired": [
+      "Techniques horticoles et paysagères d'entretien et de création",
+      "Entretien des matériels en dotation"
+    ]
+  },
+  "eligibilityToWorkRequirement": null,
+  "employerOverview": "La ville de Nouméa et ses 1500 collaborateurs sont engagés quotidiennement au service des 86.000 Nouméens. Ils œuvrent au développement de la Ville avec plus de 200 équipements et services en lien avec les nombreux domaines de compétence dévolus à la Commune.",
+  "employmentType": "FULL_TIME",
+  "employmentUnit": {
+    "@type": "OrganizationalUnit",
+    "name": "Ville de Nouméa",
+    "url": null,
+    "logo": null
+  },
+  "estimatedSalary": null,
+  "experienceInPlaceOfEducation": null,
+  "experienceRequirements": "Avoir travaillé et manœuvré avec des engins spécialisés (CACES)",
+  "hiringOrganization": {
+    "@type": "Organization",
+    "name": "Ville de Nouméa"
+  },
+  "incentiveCompensation": null,
+  "industry": "Service public",
+  "jobBenefits": null,
+  "jobDuration": null,
+  "jobImmediateStart": true,
+  "jobLocation": {
+    "@type": "Place",
+    "name": "Nouméa",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": null,
+      "addressLocality": "Nouméa",
+      "addressRegion": "Province Sud",
+      "addressCountry": "NC",
+      "province": "province Sud",
+      "postalCode": "98800"
+    }
+  },
+  "jobLocationType": null,
+  "jobStartDate": "Immédiatement",
+  "occupationalCategory": [
+    "Espaces verts",
+    "Propreté et gestion des déchets"
+  ],
+  "physicalRequirement": null,
+  "qualifications": "Titulaire du permis B, CACES",
+  "relevantOccupation": {
+    "@type": "Occupation",
+    "name": "Ouvrier qualifié - conducteur"
+  },
+  "responsibilities": [
+    "Contrôler la bonne réalisation des travaux d'exécution, en conformité avec les bonnes pratiques techniques du métier et les consignes",
+    "Maintenir en état de fonctionnement et effectuer les travaux d'entretien de premier niveau dans un ou plusieurs corps de métiers de l’aménagement urbain et espaces verts, en suivant des consignes ou d'après des documents techniques",
+    "Réaliser des diagnostics et des contrôles sur les équipements relevant de sa ou ses spécialités",
+    "Conduire, manœuvrer un véhicule, terrasser et effectuer la mise en œuvre de réseaux divers",
+    "Assurer les travaux d’entretien courant et la maintenance des équipements relevant de sa ou ses spécialités ainsi que de son propre matériel",
+    "Coordonner l'activité des ouvriers à pied, participer à la préparation du chantier, exécuter et contrôler le chantier",
+    "Effectuer des travaux d'aménagements paysagers (multiplication et rempotage en pépinière, mise à disposition de plantes auprès de différents services, etc.)",
+    "Respecter les consignes relatives à l’hygiène, la santé et la sécurité au travail et alerter sur les dysfonctionnements et les situations à risque"
+  ],
+  "salaryCurrency": "XPF",
+  "securityClearanceRequirement": null,
+  "sensoryRequirement": null,
+  "skills": [
+    "Rigueur",
+    "Grand sens de l’organisation",
+    "Sens du service public",
+    "Travail en équipe"
+  ],
+  "specialCommitments": "Astreintes éventuelles",
+  "title": "1 Ouvrier qualifié - conducteur",
+  "totalJobOpenings": 1,
+  "validThrough": "2027-01-22",
+  "workHours": "Horaires décalés (6h-14h)",
+  "champs_open_data": 7,
+  "employeur_sigle": "VILLE-DE-NOUMEA",
+  "collectivite": "Ville de Nouméa",
+  "direction": "DE L'ESPACE PUBLIC",
+  "direction_source": "document",
+  "employeur_source": "document",
+  "famille_respnc": "Transports terrestres et maritimes",
+  "famille_source": "respnc",
+  "famille_score": 0.834,
+  "dossier": "transports-terrestres-et-maritimes"
+}
