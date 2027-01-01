@@ -1,0 +1,177 @@
+{
+  "additionalType": {
+    "corpsDomaine": "Technicien de laboratoire",
+    "direction": "CENTRE HOSPITALIER TERRITORIAL \"GASTON BOURRET\"",
+    "uniteOrganisationnelle": "Service de transfusion sanguine",
+    "nbAgentsEncadres": 0,
+    "superieurHierarchique": "Cadre supérieur de santé",
+    "placeOrganigramme": null,
+    "relationsFonctionnelles": [],
+    "informationsLibres": [
+      {
+        "@type": "PropertyValue",
+        "name": "Statut",
+        "value": "Statut particulier des personnels paramédicaux"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Durée de résidence exigée pour le recrutement sur titre",
+        "value": "Au moins égale à 3 ans"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Service RH de la collectivité",
+        "value": "Direction des Ressources Humaines / Cellule recrutement"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Adresse de dépôt du dossier",
+        "value": "Direction des Ressources Humaines - Cellule recrutement - Médipôle Koutio"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Adresse postale",
+        "value": "BP J5-98849 - Nouméa cedex"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Courriel de la collectivité",
+        "value": "kelly.miloud@cht.nc"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Fiche d'emploi générique RESPNC",
+        "value": "https://drhfpnc.gouv.nc/sites/default/files/atoms/files/12953308.PDF"
+      }
+    ]
+  },
+  "alternateName": null,
+  "description": "Le service de transfusion sanguine assure la collecte, la qualification et la délivrance des PSL en Nouvelle-Calédonie et à Wallis-et-Futuna, ainsi que les examens d’immuno-hématologie, d’histocompatibilité et la gestion des MDS.",
+  "disambiguatingDescription": null,
+  "identifier": "26-1967",
+  "image": null,
+  "mainEntityOfPage": null,
+  "name": "1 Technicien(ne) de laboratoires - service de transfusion sanguine",
+  "owner": {
+    "@type": "Organization",
+    "name": "Centre hospitalier territorial \"Gaston Bourret\""
+  },
+  "potentialAction": null,
+  "sameAs": null,
+  "subjectOf": null,
+  "url": null,
+  "@context": "https://schema.org",
+  "@type": "JobPosting",
+  "applicantLocationRequirements": {
+    "@type": "Schedule",
+    "name": "Médipôle Koutio",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": null,
+      "addressLocality": "Dumbéa",
+      "addressRegion": "Province Sud",
+      "addressCountry": "NC",
+      "province": "province Sud"
+    }
+  },
+  "applicationContact": {
+    "@type": "ContactPoint",
+    "telephone": "20.80.00",
+    "email": "anne.ledu@cht.nc"
+  },
+  "baseSalary": null,
+  "datePosted": "2027-01-01",
+  "directApply": false,
+  "educationRequirements": {
+    "credentialCategory": "Bac+2",
+    "competencyRequired": [
+      "Diplôme de technicien de laboratoire BAC +2 (BTS en Analyses biologiques, DETAB, DUT) ou équivalent",
+      "Maîtrise des techniques en immunohématologie et transfusion sanguine",
+      "Maîtrise des outils informatiques et bureautiques (SIL, ...)"
+    ]
+  },
+  "eligibilityToWorkRequirement": "Durée de résidence exigée pour le recrutement sur titre : au moins égale à 3 ans",
+  "employerOverview": null,
+  "employmentType": "FULL_TIME",
+  "employmentUnit": {
+    "@type": "Organization",
+    "name": "Centre Hospitalier Territorial",
+    "url": null,
+    "logo": null
+  },
+  "estimatedSalary": null,
+  "experienceInPlaceOfEducation": null,
+  "experienceRequirements": "Ce poste requiert la maîtrise des techniques en immunohématologie et transfusion sanguine ainsi que des outils informatiques et bureautiques (SIL, ...)",
+  "hiringOrganization": {
+    "@type": "Organization",
+    "name": "Centre hospitalier territorial \"Gaston Bourret\""
+  },
+  "incentiveCompensation": null,
+  "industry": "Santé publique",
+  "jobBenefits": "Grilles indiciaires de la fonction publique de Nouvelle-Calédonie",
+  "jobDuration": null,
+  "jobImmediateStart": false,
+  "jobLocation": {
+    "@type": "Place",
+    "name": "Médipôle Koutio",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": null,
+      "addressLocality": "Dumbéa",
+      "addressRegion": "Province Sud",
+      "addressCountry": "NC",
+      "province": "province Sud",
+      "postalCode": "98835"
+    }
+  },
+  "jobLocationType": null,
+  "jobStartDate": "2027-02-01",
+  "occupationalCategory": [
+    "Santé publique soins",
+    "Laboratoire"
+  ],
+  "physicalRequirement": null,
+  "qualifications": "Diplôme de technicien de laboratoire BAC +2 (BTS en Analyses biologiques, DETAB, DUT) ou équivalent",
+  "relevantOccupation": {
+    "@type": "Occupation",
+    "name": "Technicien de laboratoire"
+  },
+  "responsibilities": [
+    "Réception et enregistrement des examens et des prescriptions",
+    "Réalisation des analyses",
+    "Validation technique",
+    "Distribution et délivrance de produits sanguins labiles et médicaments dérivés du sang",
+    "Gestion des incidents transfusionnels",
+    "Application des procédures techniques",
+    "Gestion des non-conformités",
+    "Participation à la démarche qualité",
+    "Maintenance des équipements",
+    "Participation à la mise en œuvre des projets établis par le responsable d’analyse",
+    "Gestion des stocks",
+    "Gestion des déchets"
+  ],
+  "salaryCurrency": "XPF",
+  "securityClearanceRequirement": null,
+  "sensoryRequirement": null,
+  "skills": [
+    "Rigueur",
+    "Méthode",
+    "Sens du travail en équipe",
+    "Confidentialité"
+  ],
+  "specialCommitments": null,
+  "title": "1 Technicien(ne) de laboratoires - service de transfusion sanguine",
+  "totalJobOpenings": 4,
+  "validThrough": "2027-01-22",
+  "workHours": "Travail en horaires adaptés à l'activité du service (week-ends, nuit, jours fériés et chômé)",
+  "champs_open_data": 13,
+  "employeur_sigle": "CHT",
+  "collectivite": "Centre hospitalier territorial \"Gaston Bourret\"",
+  "direction": "CENTRE HOSPITALIER TERRITORIAL \"GASTON BOURRET\"",
+  "direction_source": "source",
+  "employeur_source": "source",
+  "famille_respnc": "Laboratoire",
+  "famille_source": "respnc",
+  "famille_score": 0.852,
+  "dossier": "laboratoire"
+}
