@@ -4,11 +4,11 @@
     "direction": "PROVINCE NORD",
     "uniteOrganisationnelle": "CMS de BELEP",
     "nbAgentsEncadres": 0,
-    "superieurHierarchique": "Directeur(trice) adjoint(e) des Affaires Sanitaires et Sociales, de la Prévention et de la Solidarité",
+    "superieurHierarchique": "Directeur adjoint des Affaires Sanitaires et Sociales, de la Prévention et de la Solidarité",
     "placeOrganigramme": null,
     "relationsFonctionnelles": [
       "CMS limitrophes",
-      "Bureau de Proximité de Soins (BPS) du Pôle Soins"
+      "Bureau de Proximité de Soins"
     ],
     "informationsLibres": [
       {
@@ -19,7 +19,7 @@
       {
         "@type": "PropertyValue",
         "name": "Caractéristiques particulières de l'emploi",
-        "value": "Poste soumis à astreintes"
+        "value": "Poste soumis à astreintes."
       },
       {
         "@type": "PropertyValue",
@@ -38,15 +38,26 @@
   "owner": {
     "@type": "Organization",
     "name": "Province Nord",
-    "url": "http://www.province-nord.nc"
+    "url": "www.province-nord.nc"
   },
   "potentialAction": null,
   "sameAs": null,
   "subjectOf": null,
-  "url": null,
+  "url": "www.province-nord.nc",
   "@context": "https://schema.org",
   "@type": "JobPosting",
-  "applicantLocationRequirements": null,
+  "applicantLocationRequirements": {
+    "@type": "Place",
+    "name": "CMS de BELEP",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": null,
+      "addressLocality": "Bélep",
+      "addressRegion": "Province Nord",
+      "addressCountry": "NC",
+      "province": "province Nord"
+    }
+  },
   "applicationContact": {
     "@type": "ContactPoint",
     "telephone": "47.71.00",
@@ -58,18 +69,18 @@
   "educationRequirements": {
     "credentialCategory": "Médecin",
     "competencyRequired": [
-      "Maîtrise de la médecine générale et de l'urgence (CAMU souhaité)",
+      "Maîtrise de la médecine générale et de l'urgence",
       "Connaissance en santé publique",
       "Connaissances en gynécologie-obstétrique, pédiatrie, cardiologie, endocrinologie et/ou infectiologie"
     ]
   },
-  "eligibilityToWorkRequirement": null,
-  "employerOverview": null,
+  "eligibilityToWorkRequirement": "Durée de résidence exigée pour le recrutement sur titre : inférieure à 3 ans",
+  "employerOverview": "La Direction des Affaires sanitaires, sociales, de la Prévention et de la Solidarité est organisée en 4 pôles, 8 services et 14 bureaux, et comprend 249 agents.",
   "employmentType": "FULL_TIME",
   "employmentUnit": {
     "@type": "OrganizationalUnit",
     "name": "PROVINCE NORD",
-    "url": null,
+    "url": "www.province-nord.nc",
     "logo": null
   },
   "estimatedSalary": null,
@@ -78,11 +89,11 @@
   "hiringOrganization": {
     "@type": "Organization",
     "name": "Province Nord",
-    "url": "http://www.province-nord.nc"
+    "url": "www.province-nord.nc"
   },
   "incentiveCompensation": null,
-  "industry": "Santé",
-  "jobBenefits": null,
+  "industry": "Santé publique",
+  "jobBenefits": "Poste soumis à astreintes",
   "jobDuration": null,
   "jobImmediateStart": true,
   "jobLocation": {
@@ -101,8 +112,8 @@
   "jobLocationType": null,
   "jobStartDate": "Immédiatement",
   "occupationalCategory": [
-    "Santé publique soins",
-    "Politique de santé publique"
+    "Politique de santé publique",
+    "Santé publique soins"
   ],
   "physicalRequirement": null,
   "qualifications": "Être titulaire du permis de conduire B",
@@ -135,7 +146,7 @@
   "specialCommitments": "Poste soumis à astreintes",
   "title": "Médecin à Belep",
   "totalJobOpenings": 1,
-  "validThrough": "2026-12-25",
+  "validThrough": "2027-01-08",
   "workHours": "Astreintes",
   "champs_open_data": 7,
   "employeur_sigle": "PVN",
