@@ -1,0 +1,167 @@
+{
+  "additionalType": {
+    "corpsDomaine": "Attaché",
+    "direction": "INSTITUT DE LA STATISTIQUE ET DES ETUDES ECONOMIQUES",
+    "uniteOrganisationnelle": "Département indices immobilier et état-civil (DIIEC)",
+    "nbAgentsEncadres": 0,
+    "superieurHierarchique": "Chef du département indices immobilier et état-civil",
+    "placeOrganigramme": null,
+    "relationsFonctionnelles": [
+      "Service informatique",
+      "Enquêteurs et agents chargés de la collecte des prix"
+    ],
+    "informationsLibres": [
+      {
+        "@type": "PropertyValue",
+        "name": "Durée de résidence exigée recrutement sur titre",
+        "value": null
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Télétravail",
+        "value": "Possibilité de télé-travailler jusqu'à 2 jours par semaine"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Horaires",
+        "value": "Système d'horaires de travail variables"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Environnement de travail",
+        "value": "Un espace cafétéria dédié est à disposition des agents pour les repas, collations et autres évènements de cohésion"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Fiche d'emploi générique RESPNC",
+        "value": "https://drhfpnc.gouv.nc/sites/default/files/atoms/files/12957150.PDF"
+      }
+    ]
+  },
+  "alternateName": null,
+  "description": "L'ISEE, établissement public créé par la délibération n° 121 du 25 juillet 1985, collecte et traite les informations statistiques nécessaires à la Nouvelle-Calédonie : recensements, enquêtes et gestion de répertoires administratifs. Il produit des études destinées à éclairer la situation économique et sociale et assure la diffusion de l'information statistique. Le département indices immobilier et état-civil (DIIEC), placé au sein du service collecte et production (SCP), est chargé de la production de l'indice des prix à la consommation, des indices et index du BTP, de l'indice de révision des loyers, de l'indice des prix d'achat des moyens de production agricole, du suivi des transactions immobilières ainsi que des statistiques démographiques liées à l'état-civil.",
+  "disambiguatingDescription": null,
+  "identifier": "26-1969",
+  "image": null,
+  "mainEntityOfPage": null,
+  "name": "Adjoint au chef du département indices immobilier et état-civil",
+  "owner": {
+    "@type": "Organization",
+    "name": "Institut de la statistique et des études économiques"
+  },
+  "potentialAction": null,
+  "sameAs": null,
+  "subjectOf": null,
+  "url": null,
+  "@context": "https://schema.org",
+  "@type": "JobPosting",
+  "applicantLocationRequirements": null,
+  "applicationContact": {
+    "@type": "ContactPoint",
+    "telephone": "28.31.56",
+    "email": "isee@isee.nc"
+  },
+  "baseSalary": null,
+  "datePosted": "2027-01-01",
+  "directApply": false,
+  "educationRequirements": {
+    "credentialCategory": "Bac+3",
+    "competencyRequired": [
+      "Diplôme de niveau BAC +3 minimum dans le domaine des mathématiques ou de la statistique, ou expérience professionnelle équivalente",
+      "Maîtrises des fondamentaux de la statistique (statistique descriptive, traitement, contrôle et analyse des données)",
+      "Maîtrise des concepts d'inflation et d'indices",
+      "Management d'équipe"
+    ]
+  },
+  "eligibilityToWorkRequirement": null,
+  "employerOverview": "L'ISEE, établissement public créé par la délibération n° 121 du 25 juillet 1985, collecte et traite les informations statistiques nécessaires à la Nouvelle-Calédonie : recensements, enquêtes et gestion de répertoires administratifs.",
+  "employmentType": "FULL_TIME",
+  "employmentUnit": {
+    "@type": "OrganizationalUnit",
+    "name": "Institut de la statistique et des études économiques",
+    "url": null,
+    "logo": null
+  },
+  "estimatedSalary": null,
+  "experienceInPlaceOfEducation": true,
+  "experienceRequirements": "Expérience professionnelle équivalente acceptée en l'absence de diplôme de niveau BAC +3 minimum dans le domaine des mathématiques ou de la statistique.",
+  "hiringOrganization": {
+    "@type": "Organization",
+    "name": "Institut de la statistique et des études économiques"
+  },
+  "incentiveCompensation": null,
+  "industry": "Service public",
+  "jobBenefits": "Système d'horaires de travail variables, possibilité de télétravail jusqu'à 2 jours par semaine, espace cafétéria dédié.",
+  "jobDuration": null,
+  "jobImmediateStart": false,
+  "jobLocation": {
+    "@type": "Place",
+    "name": "Institut de la statistique et des études économiques",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "52, Avenue du Maréchal FOCH, Immeuble Malawi, 3ème étage",
+      "addressLocality": "Nouméa",
+      "addressRegion": "Province Sud",
+      "addressCountry": "NC",
+      "province": "province Sud",
+      "postalCode": "98800"
+    }
+  },
+  "jobLocationType": null,
+  "jobStartDate": "2027-02-08",
+  "occupationalCategory": [
+    "Administration générale",
+    "Pilotage"
+  ],
+  "physicalRequirement": null,
+  "qualifications": "Permis B obligatoire.",
+  "relevantOccupation": {
+    "@type": "Occupation",
+    "name": "Adjoint au chef de département – responsable administratif"
+  },
+  "responsibilities": [
+    "Organiser, encadrer et contrôler les activités des enquêteurs et agents chargés de la collecte des prix",
+    "Assurer le suivi de la collecte, le contrôle de cohérence et la fiabilisation des données",
+    "Participer au calcul, à la validation, à l'analyse et à la préparation des résultats des indices de prix",
+    "Contribuer à l'amélioration des méthodes, à la documentation des procédures et à l'automatisation des traitements statistiques",
+    "Participer aux projets de refonte ou d'évolution des applicatifs métiers, en lien avec le service informatique (expression des besoins, tests et recette)",
+    "Suppléer le chef du DIIEC en cas d'absence, afin d'assurer à minima le déroulement mensuel de la chaîne de production informatique des indices et la livraison des tableaux finaux à la direction",
+    "Contribuer au suivi et à la production des statistiques relatives aux transactions immobilières et à l'état civil",
+    "Participer à la réalisation d'autres travaux, ponctuels ou pérennes, du département (enquêtes, analyses, etc.)"
+  ],
+  "salaryCurrency": "XPF",
+  "securityClearanceRequirement": null,
+  "sensoryRequirement": null,
+  "skills": [
+    "Très bonne maîtrise d'Excel",
+    "Maîtrise de l'outil informatique en général",
+    "Pratique de base de la programmation statistique, idéalement sous R (lire, comprendre, adapter et exécuter des scripts)",
+    "Connaissance de la gestion de bases de données",
+    "Capacité à contrôler, analyser et interpréter des données et des résultats statistiques",
+    "Capacité à formaliser des procédures et à documenter des traitements statistiques",
+    "Aptitude à exprimer des besoins fonctionnels et à participer aux phases de tests et de recette d'applications informatiques",
+    "Capacité à organiser, coordonner et suivre les travaux d'une équipe",
+    "Maîtrise de l'expression écrite et orale",
+    "Esprit d'analyse, rigueur et sens de la qualité statistique",
+    "Autonomie, organisation et respect des échéances",
+    "Compétences managériales",
+    "Qualités relationnelles et goût pour le travail en équipe",
+    "Sens de l'anticipation et capacité d'alerte",
+    "Engagement au respect de la confidentialité et du secret statistique"
+  ],
+  "specialCommitments": null,
+  "title": "Adjoint au chef du département indices immobilier et état-civil",
+  "totalJobOpenings": 4,
+  "validThrough": "2027-01-22",
+  "workHours": "Horaires variables",
+  "champs_open_data": 9,
+  "employeur_sigle": "ISEE",
+  "collectivite": "Institut de la statistique et des études économiques",
+  "direction": "INSTITUT DE LA STATISTIQUE ET DES ETUDES ECONOMIQUES",
+  "direction_source": "source",
+  "employeur_source": "source",
+  "famille_respnc": "Administration générale",
+  "famille_source": "respnc",
+  "famille_score": 0.86,
+  "dossier": "administration-generale"
+}
