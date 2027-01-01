@@ -1,0 +1,169 @@
+{
+  "additionalType": {
+    "corpsDomaine": "Ingénieur",
+    "direction": "INSTITUT DE LA STATISTIQUE ET DES ETUDES ECONOMIQUES",
+    "uniteOrganisationnelle": "Département informatique",
+    "nbAgentsEncadres": 0,
+    "superieurHierarchique": "Chef du Service informatique et répertoires",
+    "placeOrganigramme": "Sous l’autorité du chef du SIR",
+    "relationsFonctionnelles": [
+      "Maîtrise d’ouvrage",
+      "Assistance à maîtrise d’ouvrage (AMOA)"
+    ],
+    "informationsLibres": [
+      {
+        "@type": "PropertyValue",
+        "name": "Durée de résidence exigée recrutement sur titre",
+        "value": "Au moins égale à 5 ans"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Caractéristiques particulières de l'emploi",
+        "value": "Le poste associe encadrement, pilotage de projets et expertise technique. Une expérience significative en développement et conduite de projets est souhaitée ; une expérience d’encadrement ou de coordination sera appréciée. La suppléance et les actes nécessitant une délégation formelle s’exercent dans les limites de celle-ci, en lien avec les référents désignés. Confidentialité renforcée pour les données personnelles et électorales. Adaptations d’horaires possibles lors des mises en production, incidents ou campagnes électorales, dans le cadre réglementaire."
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Fiche d'emploi générique RESPNC",
+        "value": "https://drhfpnc.gouv.nc/sites/default/files/atoms/files/12955314.PDF"
+      }
+    ]
+  },
+  "alternateName": "Responsable du développement",
+  "description": "L’ISEE, établissement public créé par la délibération n° 121 du 25 juillet 1985, collecte et traite les informations statistiques nécessaires à la Nouvelle-Calédonie : recensements, enquêtes et gestion de répertoires administratifs. Il produit des études destinées à éclairer la situation économique et sociale et assure la diffusion de l’information statistique. Le Service informatique et répertoires regroupe les départements informatique et répertoires. Le département informatique met en œuvre les systèmes d’information, assure leur maintien en condition opérationnelle, leur cohérence et leur sécurité, et développe les applications métiers ainsi que les outils de diffusion des données statistiques. Sous l’autorité du chef du SIR, l’adjoint encadre les agents chargés du développement et pilote la maîtrise d’œuvre des projets applicatifs. Il seconde le chef de service et assure sa suppléance, dans le cadre des délégations reçues. Il conserve une contribution technique adaptée à ses responsabilités d’encadrement.",
+  "disambiguatingDescription": "Adjoint au chef du Service informatique et répertoires - Responsable du développement",
+  "identifier": "26-1970",
+  "image": null,
+  "mainEntityOfPage": null,
+  "name": "Adjoint au chef du service informatique et répertoires - Responsable du développement",
+  "owner": {
+    "@type": "Organization",
+    "name": "Institut de la statistique et des études économiques"
+  },
+  "potentialAction": null,
+  "sameAs": null,
+  "subjectOf": null,
+  "url": null,
+  "@context": "https://schema.org",
+  "@type": "JobPosting",
+  "applicantLocationRequirements": {
+    "@type": "Place",
+    "name": "Institut de la statistique et des études économiques",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "52, avenue du Maréchal Foch, immeuble Malawi, 3e étage",
+      "addressLocality": "Nouméa",
+      "addressRegion": "Province Sud",
+      "addressCountry": "NC",
+      "province": "province Sud"
+    }
+  },
+  "applicationContact": {
+    "@type": "ContactPoint",
+    "telephone": "28.31.56",
+    "email": "isee@isee.nc"
+  },
+  "baseSalary": null,
+  "datePosted": "2027-01-01",
+  "directApply": false,
+  "educationRequirements": {
+    "credentialCategory": "Formation supérieure en informatique",
+    "competencyRequired": [
+      "Conception, modélisation et architecture d’applications",
+      "Maîtrise des langages, méthodes et outils de développement, notamment Web et XML",
+      "Conception et administration des bases de données relationnelles (SGBDR)",
+      "Sécurité des applications et des données",
+      "Conduite de projets informatiques, maîtrise d’œuvre, planification, contrôle qualité et documentation des développements",
+      "Méthodes d’encadrement et d’animation d’équipe",
+      "Démarche qualité et amélioration continue",
+      "Connaissance du RIDET, du fichier électoral et du cadre applicable"
+    ]
+  },
+  "eligibilityToWorkRequirement": "Durée de résidence exigée recrutement sur titre : au moins égale à 5 ans",
+  "employerOverview": "L’ISEE, établissement public créé par la délibération n° 121 du 25 juillet 1985, collecte et traite les informations statistiques nécessaires à la Nouvelle-Calédonie : recensements, enquêtes et gestion de répertoires administratifs.",
+  "employmentType": "FULL_TIME",
+  "employmentUnit": {
+    "@type": "OrganizationalUnit",
+    "name": "Département informatique",
+    "url": null,
+    "logo": null
+  },
+  "estimatedSalary": null,
+  "experienceInPlaceOfEducation": null,
+  "experienceRequirements": "Une expérience significative en développement et conduite de projets est souhaitée ; une expérience d’encadrement ou de coordination sera appréciée.",
+  "hiringOrganization": {
+    "@type": "Organization",
+    "name": "Institut de la statistique et des études économiques"
+  },
+  "incentiveCompensation": null,
+  "industry": "Service public",
+  "jobBenefits": null,
+  "jobDuration": null,
+  "jobImmediateStart": true,
+  "jobLocation": {
+    "@type": "Place",
+    "name": "Institut de la statistique et des études économiques",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "52, avenue du Maréchal Foch, immeuble Malawi, 3e étage",
+      "addressLocality": "Nouméa",
+      "addressRegion": "Province Sud",
+      "addressCountry": "NC",
+      "province": "province Sud",
+      "postalCode": "98800"
+    }
+  },
+  "jobLocationType": null,
+  "jobStartDate": "Immédiatement",
+  "occupationalCategory": [
+    "Système d'information"
+  ],
+  "physicalRequirement": null,
+  "qualifications": null,
+  "relevantOccupation": {
+    "@type": "Occupation",
+    "name": "concepteur – développeur"
+  },
+  "responsibilities": [
+    "Encadrer et animer l’équipe de développement ; répartir les missions, planifier les travaux et ajuster la charge selon les priorités du service",
+    "Piloter la maîtrise d’œuvre des développements, évolutions et corrections ; suivre les délais, contrôler la qualité et valider techniquement les livrables",
+    "Coordonner les recettes, livraisons et mises en production avec la maîtrise d’ouvrage et l’assistance à maîtrise d’ouvrage (AMOA)",
+    "Concevoir et développer les applications complexes ou critiques ; apporter une expertise en architecture applicative et bases de données et un appui de second niveau sur les incidents",
+    "Accompagner les agents, identifier leurs besoins de formation et contribuer à leur développement professionnel ; participer aux évaluations selon les délégations reçues",
+    "Seconder le chef de service et assurer, en cas d’absence ou d’empêchement et dans le cadre de la délégation, la continuité du management des répertoires, de l’AMOA, du centre de service, des systèmes, des réseaux et de la sécurité",
+    "Préparer les tableaux de bord et bilans, rendre compte de l’avancement et des difficultés, et contribuer à la coordination des activités du service",
+    "Harmoniser les méthodes et outils, documenter les processus et contribuer au système de management de la qualité (SMQ)"
+  ],
+  "salaryCurrency": null,
+  "securityClearanceRequirement": null,
+  "sensoryRequirement": null,
+  "skills": [
+    "Organiser, prioriser et déléguer",
+    "Répartir et suivre la charge de travail",
+    "Animer une équipe, accompagner les agents, conduire un entretien et gérer les tensions professionnelles",
+    "Traduire les besoins métiers en solutions techniques",
+    "Conduire un projet jusqu’à sa mise en production",
+    "Rédiger des notes, procédures et tableaux de bord",
+    "Alerter et rendre compte avec clarté",
+    "Coordonner des interlocuteurs de métiers différents",
+    "Assurer la continuité d’activité",
+    "Sens du service public, loyauté, impartialité, discrétion et confidentialité",
+    "Rigueur, autonomie, capacité d’analyse, réactivité et sens des responsabilités",
+    "Écoute, pédagogie, aptitude au travail en équipe et capacité à fédérer",
+    "Disponibilité, adaptabilité et force de proposition"
+  ],
+  "specialCommitments": "Adaptations d’horaires possibles lors des mises en production, incidents ou campagnes électorales",
+  "title": "Adjoint au chef du service informatique et répertoires - Responsable du développement",
+  "totalJobOpenings": 1,
+  "validThrough": "2027-01-22",
+  "workHours": "Adaptations d’horaires possibles lors des mises en production, incidents ou campagnes électorales",
+  "champs_open_data": 7,
+  "employeur_sigle": "ISEE",
+  "collectivite": "Institut de la statistique et des études économiques",
+  "direction": "INSTITUT DE LA STATISTIQUE ET DES ETUDES ECONOMIQUES",
+  "direction_source": "source",
+  "employeur_source": "source",
+  "famille_respnc": "Système d'information",
+  "famille_source": "respnc",
+  "famille_score": 0.98,
+  "dossier": "systeme-d-information"
+}
