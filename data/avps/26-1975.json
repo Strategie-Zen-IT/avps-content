@@ -1,0 +1,181 @@
+{
+  "additionalType": {
+    "corpsDomaine": "Adjoint d'éducation",
+    "direction": "PROVINCE DES ILES LOYAUTE",
+    "uniteOrganisationnelle": "Résidence scolaire Laura BOULA - Lifou",
+    "nbAgentsEncadres": 0,
+    "superieurHierarchique": "Directeur de la résidence scolaire Laura BOULA",
+    "placeOrganigramme": null,
+    "relationsFonctionnelles": [
+      "Direction de l’enseignement",
+      "Résidence scolaire Laura BOULA"
+    ],
+    "informationsLibres": [
+      {
+        "@type": "PropertyValue",
+        "name": "Durée de résidence exigée",
+        "value": "Au moins égale à 10 ans"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Spécificité de recrutement",
+        "value": "Poste ouvert exclusivement aux candidatures féminines pour dortoir filles"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Service RH de la collectivité",
+        "value": "la direction de l'administration générale de la province des îles Loyauté, service des RH"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Adresse de dépôt du dossier",
+        "value": "Hôtel de la province des îles Loyauté à Wé - Lifou"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Adresse postale",
+        "value": "BP 50 - 98820 WE LIFOU"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Courriel de la collectivité",
+        "value": "dag-recrutement@loyalty.nc"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Fiche d'emploi générique RESPNC",
+        "value": "https://drhfpnc.gouv.nc/sites/default/files/atoms/files/12952114.PDF"
+      }
+    ]
+  },
+  "alternateName": null,
+  "description": "La direction de l’enseignement (DE) est une direction opérationnelle, ainsi la DE a en charge d’animer la réflexion et la mise en œuvre des actions concourant à la réussite des élèves, dont le développement des pédagogies adaptées aux îles avec une dimension plurilinguistique, d’identifier et de commander le plan de formation professionnelle, d’identifier et de commander les actions d’insertion favorisant notamment l’entreprenariat aux îles Loyauté.",
+  "disambiguatingDescription": "Poste d'adjoint d'éducation ouvert exclusivement aux candidatures féminines pour le dortoir des filles à la résidence scolaire Laura BOULA à Lifou.",
+  "identifier": "26-1975",
+  "image": null,
+  "mainEntityOfPage": null,
+  "name": "Adjoint d'éducation (poste ouvert exclusivement aux candidatures féminines pour dortoir filles)",
+  "owner": {
+    "@type": "Organization",
+    "name": "Province des îles Loyauté"
+  },
+  "potentialAction": null,
+  "sameAs": null,
+  "subjectOf": null,
+  "url": null,
+  "@context": "https://schema.org",
+  "@type": "JobPosting",
+  "applicantLocationRequirements": {
+    "@type": "Place",
+    "name": "Résidence scolaire Laura BOULA",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": null,
+      "addressLocality": "Lifou",
+      "addressRegion": "Province des îles Loyauté",
+      "addressCountry": "NC",
+      "province": "province des îles Loyauté"
+    }
+  },
+  "applicationContact": {
+    "@type": "ContactPoint",
+    "telephone": "45.52.20",
+    "email": "sec-de@loyalty.nc"
+  },
+  "baseSalary": null,
+  "datePosted": "2027-01-01",
+  "directApply": false,
+  "educationRequirements": {
+    "credentialCategory": "Niveau 4 minimum",
+    "competencyRequired": [
+      "Connaissances du fonctionnement d’une résidence scolaire",
+      "Connaissances des objectifs et des projets éducatifs de l’établissement",
+      "Notions de psychologie des élèves",
+      "Techniques de communication et d’animation de groupe",
+      "Connaissances des réalités socio-culturelles des publics rencontrés"
+    ]
+  },
+  "eligibilityToWorkRequirement": "Durée de résidence exigée : Au moins égale à 10 ans",
+  "employerOverview": "La direction de l’enseignement (DE) est une direction opérationnelle de la Province des îles Loyauté en charge d'animer la réflexion et la mise en œuvre des actions concourant à la réussite des élèves.",
+  "employmentType": "FULL_TIME",
+  "employmentUnit": {
+    "@type": "Organization",
+    "name": "Province des îles Loyauté",
+    "url": null,
+    "logo": null
+  },
+  "estimatedSalary": null,
+  "experienceInPlaceOfEducation": null,
+  "experienceRequirements": null,
+  "hiringOrganization": {
+    "@type": "Organization",
+    "name": "Province des îles Loyauté"
+  },
+  "incentiveCompensation": null,
+  "industry": "Education",
+  "jobBenefits": null,
+  "jobDuration": null,
+  "jobImmediateStart": false,
+  "jobLocation": {
+    "@type": "Place",
+    "name": "Résidence scolaire Laura BOULA",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": null,
+      "addressLocality": "Lifou",
+      "addressRegion": "Province des îles Loyauté",
+      "addressCountry": "NC",
+      "province": "province des îles Loyauté",
+      "postalCode": "98820"
+    }
+  },
+  "jobLocationType": null,
+  "jobStartDate": "2027-02-15",
+  "occupationalCategory": [
+    "Education"
+  ],
+  "physicalRequirement": null,
+  "qualifications": "Titulaire d’un diplôme de niveau 4 minimum",
+  "relevantOccupation": {
+    "@type": "Occupation",
+    "name": "Adjoint d'éducation"
+  },
+  "responsibilities": [
+    "Le suivi administratif de la vie scolaire (la gestion des absences et le contrôle des effectifs, des autorisations de sortie et de l'assiduité)",
+    "La surveillance active des élèves et de leurs mouvements dans le réfectoire, le dortoir, la cour et autres lieux confiés à la charge des adjoints d'éducation, afin d'éviter tout incident et d'assurer leur sécurité",
+    "L’encadrement des enfants durant les activités périscolaires de l'établissement",
+    "L’éducation et la participation transversale au projet de l'établissement avec une priorité de préoccupation pour la réussite scolaire",
+    "L'implication dans les animations socioculturelles, sportives et dans les sorties à caractère pédagogique ou éducatif",
+    "L'accueil des enfants et les renseignements auprès des familles"
+  ],
+  "salaryCurrency": "XPF",
+  "securityClearanceRequirement": null,
+  "sensoryRequirement": null,
+  "skills": [
+    "Faire preuve d'autorité tout en instaurant un bon climat relationnel basé sur des valeurs de respect et de confiance",
+    "Élaborer un projet éducatif",
+    "Mettre en œuvre des activités d'animation",
+    "Savoir agir face à des situations de violence",
+    "Connaître les techniques de communication et d'animation de groupe",
+    "Excellentes aptitudes à travailler en équipe",
+    "Respect de la hiérarchie",
+    "Calme",
+    "Pondération",
+    "Impartialité"
+  ],
+  "specialCommitments": "Travail de nuit (de l’extinction des feux au lever des élèves), les dimanches et certains jours fériés",
+  "title": "Adjoint d'éducation (poste ouvert exclusivement aux candidatures féminines pour dortoir filles)",
+  "totalJobOpenings": 4,
+  "validThrough": "2027-01-22",
+  "workHours": "Contraintes horaires : emploi du temps incluant du travail de nuit, les dimanches et certains jours fériés",
+  "champs_open_data": 13,
+  "employeur_sigle": "PIL",
+  "collectivite": "Province des îles Loyauté",
+  "direction": "PROVINCE DES ILES LOYAUTE",
+  "direction_source": "source",
+  "employeur_source": "source",
+  "famille_respnc": "Education",
+  "famille_source": "respnc",
+  "famille_score": 1.0,
+  "dossier": "education"
+}
