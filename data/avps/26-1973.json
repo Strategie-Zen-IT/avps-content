@@ -1,0 +1,160 @@
+{
+  "additionalType": {
+    "corpsDomaine": "ACDP-Grille rémunération 2-Diplôme niveau V",
+    "direction": "CAISSE DES ECOLES",
+    "uniteOrganisationnelle": null,
+    "nbAgentsEncadres": 0,
+    "superieurHierarchique": "Coordinateur périscolaire et encadrement de proximité",
+    "placeOrganigramme": "Sous l'autorité de la direction, sous l'encadrement fonctionnel du coordinateur périscolaire et de l'encadrement de proximité désigné",
+    "relationsFonctionnelles": [
+      "Coordinateur périscolaire",
+      "Encadrement de proximité",
+      "Agents d'office"
+    ],
+    "informationsLibres": [
+      {
+        "@type": "PropertyValue",
+        "name": "Caractéristiques particulières de l'emploi",
+        "value": "Temps partiel selon acte d'engagement et planning : 16 heures de travail hebdomadaires, hors vacances scolaires et jours fériés. Intervention sur la pause méridienne (11 h 30 à 12 h 45, hors mercredi), avec préparation et rangement selon planning. Mobilité possible entre écoles publiques du Mont-Dore. Travail principalement en extérieur : déplacements fréquents, bruit et conditions climatiques. Renfort ponctuel de garderie périscolaire possible."
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Modalités de recrutement",
+        "value": "Dans le cadre d'une réorganisation interne de la pause méridienne, la Caisse des Écoles distingue les missions de restauration scolaire de celles de surveillance et d'animation périscolaire afin de professionnaliser ces deux familles d'emploi. Cette spécialisation concerne les nouveaux recrutements à compter de 2027."
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Fiche d'emploi générique RESPNC",
+        "value": "https://drhfpnc.gouv.nc/sites/default/files/atoms/files/12952090.PDF"
+      }
+    ]
+  },
+  "alternateName": null,
+  "description": "Établissement public communal, la Caisse des Écoles assure la restauration et l'accueil périscolaire des écoles publiques du Mont-Dore. Sous l'autorité de la direction, l'agent intervient sous l'encadrement fonctionnel du coordinateur périscolaire et de l'encadrement de proximité désigné.",
+  "disambiguatingDescription": "Réorganisation interne de la pause méridienne visant à professionnaliser les missions de surveillance et d'animation périscolaire.",
+  "identifier": "26-1973",
+  "image": null,
+  "mainEntityOfPage": null,
+  "name": "Surveillants-animateur périscolaire (H/F) - 20 postes prévisionnels",
+  "owner": {
+    "@type": "Organization",
+    "name": "Caisse des Écoles du Mont-Dore"
+  },
+  "potentialAction": null,
+  "sameAs": null,
+  "subjectOf": null,
+  "url": null,
+  "@context": "https://schema.org",
+  "@type": "JobPosting",
+  "applicantLocationRequirements": null,
+  "applicationContact": {
+    "@type": "ContactPoint",
+    "telephone": "43.55.32",
+    "email": "dir.cde.md@mls.nc"
+  },
+  "baseSalary": null,
+  "datePosted": "2027-01-01",
+  "directApply": false,
+  "educationRequirements": {
+    "credentialCategory": "BAFA ou qualification équivalente appréciés",
+    "competencyRequired": [
+      "Connaissance des besoins de l'enfant",
+      "Techniques d'animation",
+      "Règles de sécurité collective"
+    ]
+  },
+  "eligibilityToWorkRequirement": null,
+  "employerOverview": "Établissement public communal, la Caisse des Écoles assure la restauration et l'accueil périscolaire des écoles publiques du Mont-Dore.",
+  "employmentType": "PART_TIME",
+  "employmentUnit": {
+    "@type": "OrganizationalUnit",
+    "name": "Caisse des Écoles du Mont-Dore",
+    "url": null,
+    "logo": null
+  },
+  "estimatedSalary": null,
+  "experienceInPlaceOfEducation": null,
+  "experienceRequirements": "Expérience en animation auprès d'enfants appréciée",
+  "hiringOrganization": {
+    "@type": "Organization",
+    "name": "Caisse des Écoles du Mont-Dore"
+  },
+  "incentiveCompensation": null,
+  "industry": "Service public",
+  "jobBenefits": null,
+  "jobDuration": null,
+  "jobImmediateStart": false,
+  "jobLocation": {
+    "@type": "Place",
+    "name": "Écoles publiques de la commune",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "79 rue Antoine Griscelli, Boulari",
+      "addressLocality": "Mont-Dore",
+      "addressRegion": "Province Sud",
+      "addressCountry": "NC",
+      "province": "province Sud",
+      "postalCode": "98809"
+    }
+  },
+  "jobLocationType": null,
+  "jobStartDate": "2027-02-01",
+  "occupationalCategory": [
+    "Animation",
+    "Education"
+  ],
+  "physicalRequirement": "Travail principalement en extérieur, déplacements fréquents, exposition au bruit et aux conditions climatiques",
+  "qualifications": "Permis B et véhicule souhaités pour faciliter la mobilité",
+  "relevantOccupation": {
+    "@type": "Occupation",
+    "name": "Surveillant-animateur périscolaire"
+  },
+  "responsibilities": [
+    "Prendre en charge les groupes d'enfants pendant la pause méridienne, effectuer les comptages et sécuriser les déplacements entre cour, réfectoire et classe",
+    "Assurer une surveillance active des espaces attribués, notamment des cours, sanitaires et zones de jeux, anticiper les risques et ne jamais laisser un groupe sans surveillance",
+    "Préparer et encadrer des activités ludiques, sportives, culturelles et créatives adaptées à l'âge, aux capacités et aux conditions météorologiques",
+    "Favoriser la vie collective, l'inclusion, le respect des règles et la résolution non violente des conflits",
+    "Vérifier, ranger et entretenir le matériel d'animation, contribuer au projet d'animation et aux bilans",
+    "Accompagner les transitions et, si nécessaire, les enfants au réfectoire en coordination avec les agents d'office",
+    "Assurer un renfort ponctuel de garderie périscolaire ou d'autres missions demandées par l'encadrement"
+  ],
+  "salaryCurrency": null,
+  "securityClearanceRequirement": null,
+  "sensoryRequirement": null,
+  "skills": [
+    "Capacité à gérer un groupe",
+    "Adapter les activités",
+    "Prévenir les conflits",
+    "Rendre compte",
+    "Garantir la sécurité physique et morale des enfants",
+    "Appliquer les consignes de sécurité et les PAI",
+    "Prévenir toute violence ou humiliation",
+    "Respecter la dignité des enfants",
+    "Signaler les incidents et suspicions de maltraitance selon les procédures",
+    "Protéger et alerter les secours",
+    "Informer l'encadrement",
+    "Ponctualité",
+    "Assiduité",
+    "Rigueur",
+    "Patience",
+    "Maîtrise de soi",
+    "Esprit d'équipe",
+    "Discrétion",
+    "Sens du service public"
+  ],
+  "specialCommitments": null,
+  "title": "Surveillants-animateur périscolaire (H/F) - 20 postes prévisionnels",
+  "totalJobOpenings": 4,
+  "validThrough": "2027-01-22",
+  "workHours": "16 heures de travail hebdomadaires, hors vacances scolaires et jours fériés",
+  "champs_open_data": 9,
+  "employeur_sigle": "CAISSE-DES-ECOLES-DU-MONT-DORE",
+  "collectivite": "Caisse des Écoles du Mont-Dore",
+  "direction": "CAISSE DES ECOLES",
+  "direction_source": "document",
+  "employeur_source": "document",
+  "famille_respnc": "Animation",
+  "famille_source": "respnc",
+  "famille_score": 0.918,
+  "dossier": "animation"
+}
