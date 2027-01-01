@@ -1,0 +1,147 @@
+{
+  "additionalType": {
+    "corpsDomaine": "ACDP-Grille rémunération 1-Sans diplôme",
+    "direction": "CAISSE DES ECOLES",
+    "uniteOrganisationnelle": null,
+    "nbAgentsEncadres": 0,
+    "superieurHierarchique": null,
+    "placeOrganigramme": null,
+    "relationsFonctionnelles": [],
+    "informationsLibres": [
+      {
+        "@type": "PropertyValue",
+        "name": "Caractéristiques particulières de l'emploi",
+        "value": "Temps partiel selon acte d'engagement et planning. 16 heures de travail hebdomadaires les lundis, mardis, jeudis et vendredis - hors vacances scolaires et jours fériés. Intervention sur la pause méridienne avec préparation et rangement selon planning. Mobilité possible entre écoles publiques du Mont-Dore. Travail principalement en réfectoire et office : station debout, manutention, bruit, chaleur et produits d'entretien."
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Postes à pourvoir",
+        "value": "Février et Mars 2027 selon les besoins"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Fiche d'emploi générique RESPNC",
+        "value": "https://drhfpnc.gouv.nc/sites/default/files/atoms/files/12954576.PDF"
+      }
+    ]
+  },
+  "alternateName": null,
+  "description": "Établissement public communal, la Caisse des Écoles assure la restauration et l'accueil périscolaire des écoles publiques du Mont-Dore. Le poste relève de la direction et de l'encadrement de proximité désigné.",
+  "disambiguatingDescription": "Réorganisation interne de la pause méridienne visant à distinguer les missions de restauration scolaire de celles de surveillance et d'animation périscolaire.",
+  "identifier": "26-1972",
+  "image": null,
+  "mainEntityOfPage": null,
+  "name": "Agent d'office en restauration scolaire (H/F) - 10 postes prévisionnels",
+  "owner": {
+    "@type": "Organization",
+    "name": "CAISSE DES ÉCOLES DU MONT-DORE"
+  },
+  "potentialAction": null,
+  "sameAs": null,
+  "subjectOf": null,
+  "url": null,
+  "@context": "https://schema.org",
+  "@type": "JobPosting",
+  "applicantLocationRequirements": null,
+  "applicationContact": {
+    "@type": "ContactPoint",
+    "telephone": "43.55.32",
+    "email": "adm.cde.md@mls.nc"
+  },
+  "baseSalary": null,
+  "datePosted": "2027-01-01",
+  "directApply": false,
+  "educationRequirements": {
+    "credentialCategory": "CAP Petite enfance",
+    "competencyRequired": [
+      "Connaissance des principes HACCP, des chaînes du froid et du chaud, du nettoyage et de la désinfection",
+      "Expérience en restauration collective ou auprès d'enfants appréciée",
+      "Formation hygiène alimentaire",
+      "BAFA"
+    ]
+  },
+  "eligibilityToWorkRequirement": null,
+  "employerOverview": "Établissement public communal, la Caisse des Écoles assure la restauration et l'accueil périscolaire des écoles publiques du Mont-Dore.",
+  "employmentType": "PART_TIME",
+  "employmentUnit": {
+    "@type": "Organization",
+    "name": "CAISSE DES ÉCOLES DU MONT-DORE",
+    "url": null,
+    "logo": null
+  },
+  "estimatedSalary": null,
+  "experienceInPlaceOfEducation": null,
+  "experienceRequirements": "Expérience en restauration collective ou auprès d'enfants appréciée",
+  "hiringOrganization": {
+    "@type": "Organization",
+    "name": "CAISSE DES ÉCOLES DU MONT-DORE"
+  },
+  "incentiveCompensation": null,
+  "industry": "Restauration collective / hôtellerie",
+  "jobBenefits": null,
+  "jobDuration": null,
+  "jobImmediateStart": false,
+  "jobLocation": {
+    "@type": "Place",
+    "name": "Cantines scolaires de la commune",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "79 rue Antoine Griscelli, Boulari",
+      "addressLocality": "Mont-Dore",
+      "addressRegion": "Province Sud",
+      "addressCountry": "NC",
+      "province": "province Sud",
+      "postalCode": "98809"
+    }
+  },
+  "jobLocationType": null,
+  "jobStartDate": "2027-02-01",
+  "occupationalCategory": [
+    "Restauration collective / hôtellerie"
+  ],
+  "physicalRequirement": "Station debout, manutention, bruit, chaleur",
+  "qualifications": "Permis B et véhicule souhaités pour faciliter la mobilité",
+  "relevantOccupation": {
+    "@type": "Occupation",
+    "name": "Agent d'office"
+  },
+  "responsibilities": [
+    "Participer à la réception des repas en liaison froide : quantités, état des livraisons, températures et traçabilité ; signaler les anomalies à la référente",
+    "Préparer le réfectoire et le matériel ; participer à la remise en température et au maintien des températures selon les procédures",
+    "Participer aux prélèvements des plats témoins (100 g par élément, filmés, datés, conservés 7 jours selon le protocole interne) et renseigner les fiches de suivi selon les tâches confiées",
+    "Accueillir les enfants, veiller au lavage des mains, servir les portions prévues et respecter les consignes de service et les PAI",
+    "Accompagner le repas avec bienveillance, favoriser l'autonomie et assurer la surveillance active dans le réfectoire",
+    "Nettoyer et désinfecter les locaux, matériels et surfaces selon le plan d'hygiène ; trier les déchets et ranger les équipements",
+    "Un renfort ponctuel dans l'autre famille de missions peut être demandé par l'encadrement, dans les limites de l'acte d'engagement, des compétences et des consignes de sécurité, sans compromettre la surveillance ni l'hygiène alimentaire"
+  ],
+  "salaryCurrency": "XPF",
+  "securityClearanceRequirement": null,
+  "sensoryRequirement": null,
+  "skills": [
+    "Capacité à appliquer les procédures de service, de traçabilité et de manutention",
+    "Respect des consignes de sécurité, des PAI et de la dignité des enfants",
+    "Ponctualité",
+    "Assiduité",
+    "Rigueur",
+    "Patience",
+    "Maîtrise de soi",
+    "Esprit d'équipe",
+    "Discrétion",
+    "Sens du service public"
+  ],
+  "specialCommitments": null,
+  "title": "Agent d'office en restauration scolaire (H/F) - 10 postes prévisionnels",
+  "totalJobOpenings": 4,
+  "validThrough": "2027-01-22",
+  "workHours": "16 heures de travail hebdomadaires les lundis, mardis, jeudis et vendredis - hors vacances scolaires et jours fériés",
+  "champs_open_data": 9,
+  "employeur_sigle": "CAISSE-DES-ECOLES-DU-MONT-DORE",
+  "collectivite": "CAISSE DES ÉCOLES DU MONT-DORE",
+  "direction": "CAISSE DES ECOLES",
+  "direction_source": "document",
+  "employeur_source": "document",
+  "famille_respnc": "Restauration collective / hôtellerie",
+  "famille_source": "respnc",
+  "famille_score": 1.0,
+  "dossier": "restauration-collective-hotellerie"
+}
