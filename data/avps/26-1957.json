@@ -1,0 +1,173 @@
+{
+  "additionalType": {
+    "corpsDomaine": "Adjoint administratif",
+    "direction": "POLE AMENAGEMENT",
+    "uniteOrganisationnelle": "Section marché municipal",
+    "nbAgentsEncadres": 0,
+    "superieurHierarchique": "Chef de la section marché municipal",
+    "placeOrganigramme": "Sous l'autorité du secrétaire général adjoint en charge du pôle aménagement, au sein du service construction et exploitation des bâtiments",
+    "relationsFonctionnelles": [
+      "Secrétaire général adjoint en charge du pôle aménagement",
+      "Chef de la section marché municipal",
+      "Ouvriers d'entretien",
+      "Commerçants du marché municipal",
+      "Public et usagers"
+    ],
+    "informationsLibres": [
+      {
+        "@type": "PropertyValue",
+        "name": "Durée de résidence exigée",
+        "value": "Durée de résidence exigée pour le recrutement sans concours des adjoints administratifs : au moins égale à 10 ans"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Caractéristiques particulières de l'emploi",
+        "value": "Horaires de travail selon un planning établi, avec des interventions envisageables sur des plages horaires spécifiques en fonction des exigences de la hiérarchie, des contraintes du week-end ou des astreintes éventuelles. Suppléer le gestionnaire en cas d'absence."
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Fiche d'emploi générique RESPNC",
+        "value": "https://drhfpnc.gouv.nc/sites/default/files/atoms/files/12957712.PDF"
+      }
+    ]
+  },
+  "alternateName": "Régisseur principal",
+  "description": "La ville de Nouméa et ses 1500 collaborateurs sont engagés quotidiennement au service des 86 000 Nouméens. Ils oeuvrent au développement de la Ville avec plus de 200 équipements et services en lien avec les nombreux domaines de compétence dévolus à la commune. Sous l'autorité du secrétaire général adjoint en charge du pôle aménagement, le service construction et exploitation des bâtiments a pour mission de décliner les grandes orientations de la politique patrimoniale et immobilière de la Ville. Il établit et met en oeuvre le plan pluriannuel de travaux dans une logique de création de valeur pour l'usager et d'optimisation. Il préserve et valorise les actifs de la Ville.",
+  "disambiguatingDescription": "Assistant de gestion et régisseur principal au sein de la section marché municipal de la ville de Nouméa.",
+  "identifier": "26-1957",
+  "image": null,
+  "mainEntityOfPage": null,
+  "name": "1 Assitant de gestion - régisseur principal",
+  "owner": {
+    "@type": "Organization",
+    "name": "Ville de Nouméa"
+  },
+  "potentialAction": null,
+  "sameAs": null,
+  "subjectOf": null,
+  "url": null,
+  "@context": "https://schema.org",
+  "@type": "JobPosting",
+  "applicantLocationRequirements": {
+    "@type": "LandmarksOrHistoricalBuildings",
+    "name": "Mairie de Nouméa",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "16, rue du général Mangin",
+      "addressLocality": "Nouméa",
+      "addressRegion": "Province Sud",
+      "addressCountry": "NC",
+      "province": "province Sud"
+    }
+  },
+  "applicationContact": {
+    "@type": "ContactPoint",
+    "telephone": "27.07.52",
+    "email": "didier.pourcelot@ville-noumea.nc"
+  },
+  "baseSalary": null,
+  "datePosted": "2027-01-01",
+  "directApply": false,
+  "educationRequirements": {
+    "credentialCategory": "Non spécifié",
+    "competencyRequired": [
+      "Maîtriser les techniques de secrétariat dont l'utilisation de logiciels de bureautique, la prise de notes et la mise en forme de documents",
+      "Connaître le fonctionnement et les procédures de la collectivité",
+      "Connaître les techniques de communication orale et écrite",
+      "Maîtriser les procédures administratives et financières",
+      "Maîtriser les règles budgétaires et comptables de la comptabilité publique",
+      "Maîtriser les outils informatiques et les logiciels de gestion",
+      "Savoir gérer une base d'informations et la tenir à jour"
+    ]
+  },
+  "eligibilityToWorkRequirement": "Durée de résidence en Nouvelle-Calédonie au moins égale à 10 ans pour le recrutement sans concours",
+  "employerOverview": "La ville de Nouméa compte 1500 collaborateurs au service de 86 000 habitants, gérant plus de 200 équipements et services.",
+  "employmentType": "FULL_TIME",
+  "employmentUnit": {
+    "@type": "OrganizationalUnit",
+    "name": "Section marché municipal",
+    "url": null,
+    "logo": null
+  },
+  "estimatedSalary": null,
+  "experienceInPlaceOfEducation": null,
+  "experienceRequirements": "Non spécifié",
+  "hiringOrganization": {
+    "@type": "Organization",
+    "name": "Ville de Nouméa"
+  },
+  "incentiveCompensation": null,
+  "industry": "Service public",
+  "jobBenefits": null,
+  "jobDuration": null,
+  "jobImmediateStart": false,
+  "jobLocation": {
+    "@type": "Place",
+    "name": "Marché municipal de Nouméa",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Marché municipal",
+      "addressLocality": "Nouméa",
+      "addressRegion": "Province Sud",
+      "addressCountry": "NC",
+      "province": "province Sud",
+      "postalCode": "98800"
+    }
+  },
+  "jobLocationType": null,
+  "jobStartDate": "2027-02-01",
+  "occupationalCategory": [
+    "Administration générale",
+    "Finances et budget"
+  ],
+  "physicalRequirement": null,
+  "qualifications": "Titulaire du permis de conduire B",
+  "relevantOccupation": {
+    "@type": "Occupation",
+    "name": "Contrôleur de gestion"
+  },
+  "responsibilities": [
+    "Recueillir et traiter les informations nécessaires au fonctionnement administratif du marché municipal et l'application du règlement avec l'appui des 3 ouvriers d'entretien",
+    "Assurer la tenue de régies d'avances ou de recettes liées au recouvrement des loyers et de la vente de tickets ainsi que la procédure de suivi et des versements hebdomadaires",
+    "Traiter des dossiers et rédiger des documents administratifs",
+    "Accueillir, conseiller et orienter le public vers l'interlocuteur ou le service compétent",
+    "Renseigner des tableaux de suivi des activités du service",
+    "Assurer la gestion de l'information, le classement et l'archivage de documents",
+    "Réceptionner, traiter, vérifier et classer des pièces comptables",
+    "Contrôler les factures du service",
+    "Tenir à jour des tableaux de bord de suivi des engagements et réalisations",
+    "Détecter et signaler les dysfonctionnements et dégradations constatés sur un bâtiment",
+    "Suivre divers contrats de maintenance",
+    "Coordonner les interventions urgentes"
+  ],
+  "salaryCurrency": "XPF",
+  "securityClearanceRequirement": null,
+  "sensoryRequirement": null,
+  "skills": [
+    "Recevoir, orienter et hiérarchiser les demandes ou informations selon leur caractère d'urgence ou priorité",
+    "Conseiller les usagers et agents sur les procédures",
+    "Surveiller les accès et les restreindre aux lieux et aux informations",
+    "Rigueur",
+    "Autonomie",
+    "Bon relationnel",
+    "Méthode",
+    "Disponibilité",
+    "Discrétion",
+    "Qualités rédactionnelles"
+  ],
+  "specialCommitments": "Astreintes éventuelles et contraintes du week-end",
+  "title": "1 Assitant de gestion - régisseur principal",
+  "totalJobOpenings": 4,
+  "validThrough": "2027-01-22",
+  "workHours": "Horaires selon planning établi avec interventions sur plages horaires spécifiques",
+  "champs_open_data": 9,
+  "employeur_sigle": "VILLE-DE-NOUMEA",
+  "collectivite": "Ville de Nouméa",
+  "direction": "POLE AMENAGEMENT",
+  "direction_source": "document",
+  "employeur_source": "document",
+  "famille_respnc": "Pilotage",
+  "famille_source": "respnc",
+  "famille_score": 0.832,
+  "dossier": "pilotage"
+}
