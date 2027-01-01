@@ -4,22 +4,14 @@
     "direction": "PROVINCE NORD",
     "uniteOrganisationnelle": "CMS de CANALA",
     "nbAgentsEncadres": 0,
-    "superieurHierarchique": "Chef de bureau de proximité des soins",
+    "superieurHierarchique": "Chef(fe) de bureau de proximité des soins",
     "placeOrganigramme": null,
-    "relationsFonctionnelles": [
-      "Chef du Bureau de Proximité de Soins",
-      "Pôle Soins"
-    ],
+    "relationsFonctionnelles": [],
     "informationsLibres": [
       {
         "@type": "PropertyValue",
         "name": "Durée de résidence exigée pour le recrutement sur titre",
         "value": "au moins égale 5 ans"
-      },
-      {
-        "@type": "PropertyValue",
-        "name": "Caractéristiques particulières de l'emploi",
-        "value": "Ce poste est soumis à astreinte de nuit."
       },
       {
         "@type": "PropertyValue",
@@ -46,7 +38,18 @@
   "url": "https://www.province-nord.nc/avp",
   "@context": "https://schema.org",
   "@type": "JobPosting",
-  "applicantLocationRequirements": null,
+  "applicantLocationRequirements": {
+    "@type": "Place",
+    "name": "CMS de CANALA",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": null,
+      "addressLocality": "Canala",
+      "addressRegion": "Province Nord",
+      "addressCountry": "NC",
+      "province": "province Nord"
+    }
+  },
   "applicationContact": {
     "@type": "ContactPoint",
     "telephone": "47.71.00",
@@ -67,21 +70,21 @@
   "employerOverview": "La Direction des Affaires sanitaires, Sociales, de la Prévention et de la Solidarité est organisée en 4 pôles (administration générale, Solidarité, Prévention et promotion de la santé, Soins), 8 services et 14 bureaux. La DASSPS comprend 249 agents.",
   "employmentType": "FULL_TIME",
   "employmentUnit": {
-    "@type": "OrganizationalUnit",
-    "name": "PROVINCE NORD",
-    "url": "https://www.province-nord.nc",
+    "@type": "Organization",
+    "name": "CMS de CANALA",
+    "url": null,
     "logo": null
   },
   "estimatedSalary": null,
   "experienceInPlaceOfEducation": null,
-  "experienceRequirements": "Expérience du travail en poste isolé et expérience des urgences exigées.",
+  "experienceRequirements": "Expérience du travail en poste isolé et expérience des urgences requises.",
   "hiringOrganization": {
     "@type": "Organization",
     "name": "Province Nord",
     "url": "https://www.province-nord.nc"
   },
   "incentiveCompensation": null,
-  "industry": "Santé publique",
+  "industry": "Santé publique soins",
   "jobBenefits": null,
   "jobDuration": null,
   "jobImmediateStart": true,
@@ -111,13 +114,13 @@
   },
   "responsibilities": [
     "Assurer sa fonction en conformité avec les textes régissant la profession et les protocoles organisationnels spécifiques définis institutionnellement et en équipe",
-    "Les actes curatifs (consultations, urgences, soins)",
-    "Les actes préventifs (vaccinations, dépistages, PMI, santé scolaire, médecine du travail, suivi des maladies chroniques...)",
-    "Les actes éducatifs (hygiène de vie, éducation thérapeutique des patients chroniques, santé scolaire…)",
-    "La téléconsultation (en l'absence de médecin en présentiel)",
+    "Assurer les actes curatifs (consultations, urgences, soins)",
+    "Assurer les actes préventifs (vaccinations, dépistages, PMI, santé scolaire, médecine du travail, suivi des maladies chroniques...)",
+    "Assurer les actes éducatifs (hygiène de vie, éducation thérapeutique des patients chroniques, santé scolaire…)",
+    "Assurer la téléconsultation (en l'absence de médecin en présentiel)",
     "Assurer l'encadrement des stagiaires, notamment les étudiants infirmiers"
   ],
-  "salaryCurrency": null,
+  "salaryCurrency": "XPF",
   "securityClearanceRequirement": null,
   "sensoryRequirement": null,
   "skills": [
@@ -130,10 +133,10 @@
     "Capacité d'écoute",
     "Goût du travail en équipe"
   ],
-  "specialCommitments": "Astreinte de nuit",
+  "specialCommitments": "Ce poste est soumis à astreinte de nuit.",
   "title": "Infirmier(e) en soins généraux à Canala",
   "totalJobOpenings": 1,
-  "validThrough": "2026-12-25",
+  "validThrough": "2027-01-08",
   "workHours": "Astreinte de nuit",
   "champs_open_data": 7,
   "employeur_sigle": "PVN",
