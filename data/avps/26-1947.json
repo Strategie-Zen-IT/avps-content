@@ -1,0 +1,178 @@
+{
+  "additionalType": {
+    "corpsDomaine": "Technicien",
+    "direction": "",
+    "uniteOrganisationnelle": "Service technique",
+    "nbAgentsEncadres": 0,
+    "superieurHierarchique": "Chef du service technique",
+    "placeOrganigramme": null,
+    "relationsFonctionnelles": [
+      "Chargé HSE",
+      "Services du PANC",
+      "Entreprises exploitantes",
+      "Entreprises intervenantes"
+    ],
+    "informationsLibres": [
+      {
+        "@type": "PropertyValue",
+        "name": "Durée de résidence exigée pour le recrutement sur titre",
+        "value": "Au moins égale à 10 ans"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Cadre d'emploi",
+        "value": "Techniciens 1er ou 2ème grade de l'Equipement"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Fiche d'emploi générique RESPNC",
+        "value": "https://drhfpnc.gouv.nc/sites/default/files/atoms/files/12955382.PDF"
+      }
+    ]
+  },
+  "alternateName": null,
+  "description": "Le Port Autonome est un établissement public de la Nouvelle-Calédonie à caractère industriel et commercial composé d'une quarantaine d'employés. Il est chargé de gérer le domaine maritime et terrestre confié par la Nouvelle-Calédonie, d'en assurer l'administration, l'entretien, la protection et l'exploitation.",
+  "disambiguatingDescription": null,
+  "identifier": "26-1947",
+  "image": null,
+  "mainEntityOfPage": null,
+  "name": "Chargé(e) de suivi de travaux",
+  "owner": {
+    "@type": "Organization",
+    "name": "Port autonome de Nouvelle-Calédonie"
+  },
+  "potentialAction": null,
+  "sameAs": null,
+  "subjectOf": null,
+  "url": null,
+  "@context": "https://schema.org",
+  "@type": "JobPosting",
+  "applicantLocationRequirements": {
+    "@type": "Schedule",
+    "name": "Port Autonome de la Nouvelle-Calédonie",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "34 avenue James Cook, Nouville",
+      "addressLocality": "Nouméa",
+      "addressRegion": "Province Sud",
+      "addressCountry": "NC",
+      "province": "province Sud"
+    }
+  },
+  "applicationContact": {
+    "@type": "ContactPoint",
+    "telephone": "25.50.00",
+    "email": "recrutement@noumeaport.nc"
+  },
+  "baseSalary": null,
+  "datePosted": "2027-01-01",
+  "directApply": false,
+  "educationRequirements": {
+    "credentialCategory": "Formation supérieure dans le domaine",
+    "competencyRequired": [
+      "Compétences en conduite de projets",
+      "Connaissances des règles des marchés publics",
+      "Connaissances du milieu maritime"
+    ]
+  },
+  "eligibilityToWorkRequirement": "Durée de résidence exigée pour le recrutement sur titre au moins égale à 10 ans",
+  "employerOverview": "Le Port Autonome est un établissement public de la Nouvelle-Calédonie à caractère industriel et commercial composé d'une quarantaine d'employés. Il est chargé de gérer le domaine maritime et terrestre confié par la Nouvelle-Calédonie, d'en assurer l'administration, l'entretien, la protection et l'exploitation.",
+  "employmentType": "FULL_TIME",
+  "employmentUnit": {
+    "@type": "OrganizationalUnit",
+    "name": "Service technique",
+    "url": null,
+    "logo": null
+  },
+  "estimatedSalary": null,
+  "experienceInPlaceOfEducation": null,
+  "experienceRequirements": "Disposer d'une expérience significative sur ce type de poste",
+  "hiringOrganization": {
+    "@type": "Organization",
+    "name": "Port autonome de Nouvelle-Calédonie"
+  },
+  "incentiveCompensation": null,
+  "industry": "Service public",
+  "jobBenefits": null,
+  "jobDuration": null,
+  "jobImmediateStart": true,
+  "jobLocation": {
+    "@type": "Place",
+    "name": "Port Autonome de la Nouvelle-Calédonie",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "34 avenue James Cook, Nouville",
+      "addressLocality": "Nouméa",
+      "addressRegion": "Province Sud",
+      "addressCountry": "NC",
+      "province": "province Sud",
+      "postalCode": "98800"
+    }
+  },
+  "jobLocationType": null,
+  "jobStartDate": "Immédiatement",
+  "occupationalCategory": [
+    "Infrastructures, réseaux, eaux et assainissements",
+    "Patrimoine bâti"
+  ],
+  "physicalRequirement": null,
+  "qualifications": null,
+  "relevantOccupation": {
+    "@type": "Occupation",
+    "name": "Contrôleur de travaux en bâtiment"
+  },
+  "responsibilities": [
+    "Garantir le suivi d'opérations de travaux du PANC sous l'autorité du chef du service technique",
+    "Réaliser ou superviser la production d'études préliminaires de définition des projets",
+    "Réaliser ou superviser la production de Dossiers de Consultation des Entreprises",
+    "Organiser et participer aux visites de site dans le cadre des consultations, appels d'offres et devis",
+    "Participe à la production des rapports d'analyse des devis et offres",
+    "Assurer le suivi technique, administratif et financier des opérations (planning, budget, situations de travaux, modifications en cours de chantier)",
+    "Veiller à la qualité, à la sécurité et à la sûreté des chantiers, en lien avec les services",
+    "S'assurer du bon déroulement des travaux depuis la période de préparation jusqu'à la réception et la levée des garanties (respect des règles de l'art, règles de sécurité et santé au travail, contrôle des quantités)",
+    "Réaliser les relevés, métrés, diagnostics et inspections des ouvrages et équipements portuaires (quais, bâtiments, voiries, réseaux, cales de halage) afin d'identifier les besoins d'entretien, de réparation ou de renouvellement",
+    "Participer à l'élaboration des études préliminaires, des estimations et des programmes de travaux",
+    "Contribuer à la rédaction des pièces techniques des dossiers de consultation (CCTP, bordereaux de prix, quantitatifs, plans)",
+    "Organiser et participer aux visites de site et à l'analyse des devis et des offres",
+    "Préparer les chantiers : planning, accès, plans de prévention (en lien avec la HSE), coordination avec les services du PANC et les entreprises exploitantes",
+    "Suivre l'exécution des travaux sur le terrain : conformité aux pièces du marché, qualité, quantités, délais, comptes rendus de visite et de réunion de chantier",
+    "Vérifier les situations de travaux et les quantités mises en oeuvre",
+    "Suivre les modifications en cours de chantier et en rendre compte au responsable du service technique afin qu'il établisse les actes de régularisation (ordres de service, travaux supplémentaires, avenants)",
+    "Organiser et suivre les opérations de réception, la levée des réserves et la remise des dossiers des ouvrages exécutés",
+    "Suivre les travaux d'entretien et de maintenance du patrimoine portuaire, préventifs et curatifs externalisés (sous contrat pluriannuel ou sur devis / contrat ponctuel)",
+    "Contrôler, dans le cadre de ses missions de suivi, la bonne application des prescriptions de sécurité et des consignes de sûreté portuaire par les entreprises intervenantes, en coordination avec le chargé HSE et les services concernés",
+    "Tenir à jour les outils de suivi (tableaux de bord, planning) et l'archivage des plans de récolement et des dossiers de marché",
+    "Réaliser ponctuellement des plans simples et des métrés sur support informatique",
+    "Contribuer à la veille technique et réglementaire et à l'alimentation des documents de planification du service (programmation pluriannuelle, Schéma Directeur)"
+  ],
+  "salaryCurrency": null,
+  "securityClearanceRequirement": null,
+  "sensoryRequirement": null,
+  "skills": [
+    "Analyse et résolution de problèmes",
+    "Capacité à gérer des situations complexes",
+    "Loyauté",
+    "Autonomie",
+    "Rigueur",
+    "Capacité à fédérer",
+    "Capacité d'écoute",
+    "Sens du relationnel et du contact humain",
+    "Force de proposition",
+    "Sens du service public"
+  ],
+  "specialCommitments": null,
+  "title": "Chargé(e) de suivi de travaux",
+  "totalJobOpenings": 1,
+  "validThrough": "2027-01-22",
+  "workHours": null,
+  "champs_open_data": 7,
+  "employeur_sigle": "PORT-AUTONOME-DE-NOUVELLE-CALEDONIE",
+  "collectivite": "Port autonome de Nouvelle-Calédonie",
+  "direction": "",
+  "direction_source": "absente",
+  "employeur_source": "source",
+  "famille_respnc": "Patrimoine bâti",
+  "famille_source": "respnc",
+  "famille_score": 0.825,
+  "dossier": "patrimoine-bati"
+}
