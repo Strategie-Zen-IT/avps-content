@@ -1,0 +1,173 @@
+{
+  "additionalType": {
+    "corpsDomaine": "Attaché",
+    "direction": "PROVINCE NORD",
+    "uniteOrganisationnelle": "Service administratif et financier",
+    "nbAgentsEncadres": 18,
+    "superieurHierarchique": "Directeur de la DASSPS",
+    "placeOrganigramme": null,
+    "relationsFonctionnelles": [
+      "Pôle Administration Générale",
+      "Services de la direction",
+      "Communes",
+      "SAEML",
+      "Etat",
+      "Partenaires institutionnels",
+      "Usagers"
+    ],
+    "informationsLibres": [
+      {
+        "@type": "PropertyValue",
+        "name": "Durée de résidence exigée pour le recrutement surtitre",
+        "value": null
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Caractéristiques particulières de l'emploi",
+        "value": null
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Fiche d'emploi générique RESPNC",
+        "value": "https://drhfpnc.gouv.nc/sites/default/files/atoms/files/12957366.PDF"
+      }
+    ]
+  },
+  "alternateName": null,
+  "description": "La direction des affaires sanitaires, sociales, de la prévention et de la solidarité est organisée en 4 pôles (Administration Générale, Solidarité, Prévention et promotion de la santé, Soins), 9 services et 14 bureaux. La DASSPS comprend 249 agents, répartis sur l'ensemble de la Province Nord. Le service administratif et financier est rattaché au pôle Administration Générale et a pour principales missions la préparation, l'exécution et le suivi du budget de la direction, l'accompagnement et la coordination administrative, ainsi que la gestion du patrimoine affecté à la direction.",
+  "disambiguatingDescription": null,
+  "identifier": "26-1964",
+  "image": null,
+  "mainEntityOfPage": null,
+  "name": "Chef du service administratif et financier",
+  "owner": {
+    "@type": "Organization",
+    "name": "Province Nord",
+    "url": "https://www.province-nord.nc"
+  },
+  "potentialAction": null,
+  "sameAs": null,
+  "subjectOf": null,
+  "url": "https://www.province-nord.nc/avp",
+  "@context": "https://schema.org",
+  "@type": "JobPosting",
+  "applicantLocationRequirements": null,
+  "applicationContact": {
+    "@type": "ContactPoint",
+    "telephone": "47.72.30",
+    "email": "n.labenski@province-nord.nc"
+  },
+  "baseSalary": null,
+  "datePosted": "2027-01-01",
+  "directApply": false,
+  "educationRequirements": {
+    "credentialCategory": null,
+    "competencyRequired": [
+      "Connaissance des réalités économiques et socioculturelles de la province Nord",
+      "Maîtrise de la réglementation en matière budgétaire et comptabilité publique (M52)",
+      "Maîtrise de la réglementation relative aux marchés publics",
+      "Maîtrise de la réglementation relative aux régies de recettes et de dépenses",
+      "Connaissance des réglementations en matière de santé publique et de l'action sociale",
+      "Connaissance de la réglementation du travail en Nouvelle-Calédonie (statut des fonctionnaires, du code du travail etc..)"
+    ]
+  },
+  "eligibilityToWorkRequirement": null,
+  "employerOverview": null,
+  "employmentType": "FULL_TIME",
+  "employmentUnit": {
+    "@type": "OrganizationalUnit",
+    "name": "Service administratif et financier",
+    "url": null,
+    "logo": null
+  },
+  "estimatedSalary": null,
+  "experienceInPlaceOfEducation": null,
+  "experienceRequirements": "Expérience professionnelle appréciée en management",
+  "hiringOrganization": {
+    "@type": "Organization",
+    "name": "Province Nord",
+    "url": "https://www.province-nord.nc"
+  },
+  "incentiveCompensation": null,
+  "industry": "Service public",
+  "jobBenefits": null,
+  "jobDuration": null,
+  "jobImmediateStart": true,
+  "jobLocation": {
+    "@type": "Place",
+    "name": "DASSPS",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": null,
+      "addressLocality": "Koné",
+      "addressRegion": "Province Nord",
+      "addressCountry": "NC",
+      "province": "province Nord",
+      "postalCode": "98860"
+    }
+  },
+  "jobLocationType": null,
+  "jobStartDate": "Immédiatement",
+  "occupationalCategory": [
+    "Finances et budget",
+    "Administration générale"
+  ],
+  "physicalRequirement": null,
+  "qualifications": "Etre titulaire du permis de conduire B",
+  "relevantOccupation": {
+    "@type": "Occupation",
+    "name": "responsable administratif et financier"
+  },
+  "responsibilities": [
+    "Assister et conseiller la direction dans les domaines administratifs, comptables, financiers et logistiques en organisant et coordonnant les moyens mis à sa disposition",
+    "Préparer et gérer le budget de la direction",
+    "Assurer l'encadrement d'une équipe de 18 agents",
+    "Elaborer, préparer, et analyser le budget de la DASSPS",
+    "Suivre le patrimoine et des équipements de la DASSPS",
+    "Accompagner administrativement et financièrement les services de la direction",
+    "Elaborer et suivre les programmes de constructions, d'entretien et d'équipement des biens immeubles confiés à la direction (CMS, CME, logements, etc.)",
+    "Suivre les actes administratifs dont les subventions aux associations",
+    "Suivre les régies",
+    "Suivre financièrement les opérations avec les communes, les SAEML et l'Etat (contrat de développement)",
+    "Suivre le Plan Pluriannuel d'Investissement (PPI) et du Plan Pluriannuel de Fonctionnement (PPF)",
+    "Apporter des propositions dans les différents groupes de travail de la DASSPS en matière administrative et financière",
+    "Elaborer, suivre et contrôler les procédures internes",
+    "Gérer quotidiennement le personnel (congés, récupération, EAE, ...)",
+    "Assurer la veille juridique et réglementaire de son périmètre d'intervention",
+    "Développer les relations de transversalité au sein de la direction, en interne de la collectivité ainsi qu'avec les partenaires institutionnels et les usagers",
+    "Mettre en place des tableaux de bord relatifs à l'activité et à la performance",
+    "Définir, mettre en place et suivre les procédures administratives et de contrôle/gestion des moyens"
+  ],
+  "salaryCurrency": null,
+  "securityClearanceRequirement": null,
+  "sensoryRequirement": null,
+  "skills": [
+    "Maîtrise des procédures administratives",
+    "Maîtrise des logiciels de bureautique (Excel, Word, Astre-SURFI, Applications portails collaboratifs Intranet)",
+    "Capacité à diriger une équipe",
+    "Capacité à gérer et à hiérarchiser des urgences et des échéances",
+    "Capacité à élaborer et à utiliser des outils d'amélioration continue (indicateurs, tableaux de bord, ...)",
+    "Capacité à animer des réunions",
+    "Capacité à travailler en équipe et en réseau",
+    "Goût des relations humaines avec les partenaires externes",
+    "Esprit d'autonomie et d'initiative",
+    "Rigueur et organisation",
+    "Ponctualité et grande disponibilité avec amplitude horaire importante",
+    "Discrétion et confidentialité"
+  ],
+  "specialCommitments": null,
+  "title": "Chef du service administratif et financier",
+  "totalJobOpenings": 1,
+  "validThrough": "2027-01-22",
+  "workHours": "Grande disponibilité avec amplitude horaire importante",
+  "champs_open_data": 7,
+  "employeur_sigle": "PVN",
+  "collectivite": "Province Nord",
+  "direction": "PROVINCE NORD",
+  "direction_source": "source",
+  "employeur_source": "source",
+  "famille_respnc": "Administration générale",
+  "famille_source": "respnc",
+  "famille_score": 0.858,
+  "dossier": "administration-generale"
+}
